@@ -1,0 +1,159 @@
+{
+  "area": "MAC",
+  "version": 1,
+  "casos": [
+    {
+      "id": "MAC-2.1-C01", "subarea": "2.1",
+      "titulo": "Una economía que produce tortillas y cortes de cabello",
+      "texto": "Una pequeña economía solo produce dos bienes finales. Usa 2023 como año base.",
+      "tabla": {
+        "encabezados": ["Bien", "Precio 2023", "Cantidad 2023", "Precio 2024", "Cantidad 2024"],
+        "filas": [
+          ["Tortillas (kg)", "20", "50", "24", "60"],
+          ["Cortes de cabello", "100", "10", "110", "12"]
+        ]
+      }
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "MAC-2.1-001", "subarea": "2.1", "tema": "pib-real-deflactor",
+      "tipo": "caso", "formato": "unica", "dificultad": 2, "casoId": "MAC-2.1-C01",
+      "enunciado": "¿Cuál es el PIB real de 2024, a precios de 2023?",
+      "opciones": { "A": "2,760", "B": "2,400", "C": "2,000" },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 2,760 es el PIB nominal de 2024 (24 × 60 + 110 × 12), valuado a precios de 2024.",
+        "B": "Correcta: PIB real 2024 = cantidades de 2024 × precios del año base = 20 × 60 + 100 × 12 = 1,200 + 1,200 = 2,400.",
+        "C": "Incorrecta: 2,000 es el PIB de 2023 (20 × 50 + 100 × 10); en el año base el nominal y el real coinciden."
+      },
+      "formula": "F-MAC-02",
+      "fuente": "Presentación Semana 3, PIB nominal, PIB real y deflactor"
+    },
+    {
+      "id": "MAC-2.1-002", "subarea": "2.1", "tema": "pib-real-deflactor",
+      "tipo": "caso", "formato": "unica", "dificultad": 2, "casoId": "MAC-2.1-C01",
+      "enunciado": "¿Cuál es el deflactor del PIB en 2024?",
+      "opciones": { "A": "115", "B": "87", "C": "138" },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: deflactor = (PIB nominal / PIB real) × 100 = (2,760 / 2,400) × 100 = 115. Los precios subieron, en promedio, 15 % respecto a 2023.",
+        "B": "Incorrecta: 87 ≈ (2,400 / 2,760) × 100 invierte el cociente (real entre nominal).",
+        "C": "Incorrecta: 138 = (2,760 / 2,000) × 100 compara el nominal de 2024 con el PIB de 2023; mezcla cambio de precios y de cantidades."
+      },
+      "formula": "F-MAC-02",
+      "fuente": "Presentación Semana 3, PIB nominal, PIB real y deflactor"
+    },
+    {
+      "id": "MAC-2.1-003", "subarea": "2.1", "tema": "crecimiento-percapita",
+      "tipo": "caso", "formato": "unica", "dificultad": 2, "casoId": "MAC-2.1-C01",
+      "enunciado": "¿Cuál fue la tasa de crecimiento del PIB real entre 2023 y 2024?",
+      "opciones": { "A": "38 %", "B": "15 %", "C": "20 %" },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 38 % = (2,760 − 2,000)/2,000 es el crecimiento del PIB nominal, que incluye el aumento de precios.",
+        "B": "Incorrecta: 15 % es el aumento del nivel de precios que mide el deflactor, no el crecimiento de la producción.",
+        "C": "Correcta: g = (2,400 − 2,000)/2,000 × 100 = 20 %. Para medir crecimiento económico se usa el PIB real."
+      },
+      "formula": "F-MAC-03",
+      "fuente": "Presentación Semana 3, tasa de crecimiento del PIB"
+    },
+    {
+      "id": "MAC-2.2-001", "subarea": "2.2", "tema": "cruz-keynesiana",
+      "tipo": "calculo", "formato": "unica", "dificultad": 2, "casoId": null,
+      "enunciado": "En una economía la propensión marginal a consumir es 0.6. Si el gobierno aumenta su gasto en 200 millones y todo lo demás permanece constante, ¿cuánto aumenta la producción de equilibrio según la cruz keynesiana?",
+      "opciones": { "A": "120 millones", "B": "333.3 millones", "C": "500 millones" },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 120 = 200 × 0.6 multiplica por la PMC en lugar de usar el multiplicador.",
+        "B": "Incorrecta: 333.3 = 200 / 0.6 divide entre la PMC; el multiplicador usa 1 − PMC en el denominador.",
+        "C": "Correcta: multiplicador = 1/(1 − PMC) = 1/0.4 = 2.5; ΔY = 2.5 × 200 = 500 millones."
+      },
+      "formula": "F-MAC-05",
+      "fuente": "Presentación Semana 3, cruz keynesiana"
+    },
+    {
+      "id": "MAC-2.2-002", "subarea": "2.2", "tema": "is-lm",
+      "tipo": "grafica", "formato": "unica", "dificultad": 2, "casoId": null,
+      "enunciado": "En el modelo IS-LM, el banco central aumenta la oferta de dinero. ¿Qué ocurre en el corto plazo?",
+      "opciones": {
+        "A": "La IS se desplaza a la derecha; suben la producción y la tasa de interés.",
+        "B": "La LM se desplaza a la derecha; sube la producción y baja la tasa de interés.",
+        "C": "La LM se desplaza a la izquierda; baja la producción y sube la tasa de interés."
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: ese es el efecto de una política fiscal expansiva (más G o menos T), que mueve la IS.",
+        "B": "Correcta: más dinero desplaza la LM a la derecha; la tasa de interés baja, se estimula la inversión y aumenta la producción.",
+        "C": "Incorrecta: describe una política monetaria contractiva (menos oferta de dinero o un alza del nivel de precios)."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, política fiscal y monetaria en el modelo IS-LM"
+    },
+    {
+      "id": "MAC-2.3-001", "subarea": "2.3", "tema": "crecimiento-regla70",
+      "tipo": "calculo", "formato": "unica", "dificultad": 1, "casoId": null,
+      "enunciado": "Si el PIB per cápita de un país crece a una tasa constante de 3.5 % anual, ¿aproximadamente en cuántos años se duplicará?",
+      "opciones": { "A": "20 años", "B": "35 años", "C": "245 años" },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: regla del 70 → años para duplicarse ≈ 70 / 3.5 = 20.",
+        "B": "Incorrecta: 35 = 70/2 correspondería a una tasa de 2 % anual.",
+        "C": "Incorrecta: 245 = 70 × 3.5 multiplica en lugar de dividir."
+      },
+      "formula": "F-MAC-06",
+      "fuente": "Presentación Semana 4, importancia del crecimiento"
+    },
+    {
+      "id": "MAC-2.3-002", "subarea": "2.3", "tema": "solow",
+      "tipo": "calculo", "formato": "unica", "dificultad": 3, "casoId": null,
+      "enunciado": "En el modelo de Solow sin crecimiento de la población ni de la tecnología, la producción por trabajador es y = √k, la tasa de ahorro es s = 0.3 y la depreciación es δ = 0.1. ¿Cuál es el capital por trabajador de estado estacionario (k*)?",
+      "opciones": { "A": "k* = 3", "B": "k* = 9", "C": "k* = 81" },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 3 es √k* = s/δ, es decir, la producción por trabajador de estado estacionario (y*), no el capital.",
+        "B": "Correcta: en estado estacionario Δk = 0 → s·√k = δk → √k = s/δ = 3 → k* = 9 (y* = 3).",
+        "C": "Incorrecta: 81 eleva al cuadrado dos veces (9²); k* ya es el cuadrado de s/δ."
+      },
+      "formula": "F-MAC-07",
+      "fuente": "Presentación Semana 4, modelo de Solow"
+    },
+    {
+      "id": "MAC-2.3-003", "subarea": "2.3", "tema": "banxico",
+      "tipo": "conceptual", "formato": "unica", "dificultad": 1, "casoId": null,
+      "enunciado": "¿En qué año entró en vigor la autonomía del Banco de México, que fortaleció el papel de la política monetaria en el país?",
+      "opciones": { "A": "1982", "B": "1994", "C": "2001" },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 1982 marca la crisis de la deuda y el fin del modelo desarrollista, no la autonomía del banco central.",
+        "B": "Correcta: la autonomía de Banxico entró en vigor en 1994, el mismo año del TLCAN y del inicio de la flotación del peso.",
+        "C": "Incorrecta: en 2001 Banxico adoptó formalmente el esquema de objetivos de inflación, ya siendo autónomo."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, Banco de México"
+    }
+  ],
+  "formulas": [
+    { "id": "F-MAC-01", "subarea": "2.1", "nombre": "PIB por el lado del gasto", "expresion": "Y = C + I + G + (X − M)",
+      "variables": "C: consumo; I: inversión; G: gasto de gobierno; X: exportaciones; M: importaciones",
+      "ejemplo": "C = 700, I = 200, G = 150, X = 120, M = 170 → Y = 1,000." },
+    { "id": "F-MAC-02", "subarea": "2.1", "nombre": "PIB real y deflactor", "expresion": "PIB real = Σ Q_t × P_base;  Deflactor = (PIB nominal / PIB real) × 100",
+      "variables": "Q_t: cantidades del año; P_base: precios del año base",
+      "ejemplo": "Nominal 2,530 y real 2,200 → deflactor = 115." },
+    { "id": "F-MAC-03", "subarea": "2.1", "nombre": "Tasa de crecimiento", "expresion": "g = (X_t − X_t−1) / X_t−1 × 100",
+      "variables": "X: PIB real, INPC (inflación) o cualquier variable",
+      "ejemplo": "PIB real de 100 a 103 → g = 3 %. Per cápita ≈ g del PIB − g de la población." },
+    { "id": "F-MAC-04", "subarea": "2.1", "nombre": "Inflación y desempleo", "expresion": "π = (INPC_t − INPC_t−1)/INPC_t−1 × 100;  u = Desocupados / PEA × 100",
+      "variables": "INPC: Índice Nacional de Precios al Consumidor (INEGI); PEA: población económicamente activa (ENOE)",
+      "ejemplo": "Desocupados = 1.8 millones, PEA = 60 millones → u = 3 %." },
+    { "id": "F-MAC-05", "subarea": "2.2", "nombre": "Multiplicador del gasto", "expresion": "k = 1 / (1 − PMC);  ΔY = k × ΔG",
+      "variables": "PMC: propensión marginal a consumir",
+      "ejemplo": "PMC = 0.8 → k = 5; ΔG = 100 → ΔY = 500." },
+    { "id": "F-MAC-06", "subarea": "2.3", "nombre": "Regla del 70", "expresion": "Años para duplicarse ≈ 70 / g (%)",
+      "variables": "g: tasa de crecimiento anual en porcentaje",
+      "ejemplo": "g = 2 % → 35 años; g = 7 % → 10 años." },
+    { "id": "F-MAC-07", "subarea": "2.3", "nombre": "Modelo de Solow", "expresion": "Δk = s·f(k) − δk;  estado estacionario: s·f(k*) = δk*;  con población: s·f(k*) = (δ + n)k*",
+      "variables": "s: tasa de ahorro; δ: depreciación; n: crecimiento de la población; k: capital por trabajador",
+      "ejemplo": "f(k) = √k, s = 0.3, δ = 0.1 → k* = 9, y* = 3." }
+  ]
+}

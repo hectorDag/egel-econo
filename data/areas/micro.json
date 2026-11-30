@@ -1,0 +1,122 @@
+{
+  "area": "MIC",
+  "version": 1,
+  "casos": [],
+  "preguntas": [
+    {
+      "id": "MIC-1.1-001", "subarea": "1.1", "tema": "conjunto-presupuestal",
+      "tipo": "calculo", "formato": "unica", "dificultad": 1, "casoId": null,
+      "enunciado": "Un consumidor tiene un ingreso de 2,000 u.m. y enfrenta los precios p1 = 2 y p2 = 4. ¿Cuál es la cantidad máxima del bien 2 que puede comprar?",
+      "opciones": { "A": "1,000", "B": "500", "C": "250" },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 1,000 es la cantidad máxima del bien 1 (m/p1 = 2,000/2).",
+        "B": "Correcta: x2 máx = m/p2 = 2,000/4 = 500. Es la intersección de la recta presupuestal con el eje vertical.",
+        "C": "Incorrecta: resulta de dividir 2,000 entre 8 (p1 × p2), que no es ningún precio."
+      },
+      "formula": "F-MIC-02",
+      "fuente": "Presentación Semana 2, conjunto presupuestal"
+    },
+    {
+      "id": "MIC-1.1-002", "subarea": "1.1", "tema": "impuestos-presupuesto",
+      "tipo": "calculo", "formato": "unica", "dificultad": 2, "casoId": null,
+      "enunciado": "Un consumidor dispone de m = 900 u.m.; los precios son p1 = 5 y p2 = 10. El gobierno aplica un impuesto ad valorem de 20 % al bien 2. ¿Cuál es ahora la cantidad máxima del bien 2 que puede comprar?",
+      "opciones": { "A": "90", "B": "75", "C": "72" },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 90 = 900/10 es la cantidad máxima antes del impuesto; ignora que el precio del bien 2 cambió.",
+        "B": "Correcta: con impuesto ad valorem el precio es p2' = p2(1 + τ) = 10(1.2) = 12, así que x2 máx = 900/12 = 75.",
+        "C": "Incorrecta: 72 = (900 × 0.8)/10 trata el impuesto como si fuera directo sobre el ingreso (m − T), cuando en realidad encarece el bien 2."
+      },
+      "formula": "F-MIC-03",
+      "fuente": "Presentación Semana 2, impuestos y conjunto presupuestal"
+    },
+    {
+      "id": "MIC-1.1-003", "subarea": "1.1", "tema": "utilidad",
+      "tipo": "calculo", "formato": "unica", "dificultad": 1, "casoId": null,
+      "enunciado": "La utilidad total de una persona al comer rebanadas de pizza es: 1 rebanada = 12, 2 rebanadas = 21, 3 rebanadas = 27, 4 rebanadas = 30. ¿Cuál es la utilidad marginal de la tercera rebanada?",
+      "opciones": { "A": "9", "B": "6", "C": "27" },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 9 = 21 − 12 es la utilidad marginal de la segunda rebanada.",
+        "B": "Correcta: UMg = ΔUT/ΔQ = (27 − 21)/(3 − 2) = 6. Además confirma la utilidad marginal decreciente (12, 9, 6, 3).",
+        "C": "Incorrecta: 27 es la utilidad total con tres rebanadas, no el cambio que aporta la tercera."
+      },
+      "formula": "F-MIC-01",
+      "fuente": "Presentación Semana 2, teoría del consumidor: supuestos y utilidad"
+    },
+    {
+      "id": "MIC-1.1-004", "subarea": "1.1", "tema": "costos-beneficio",
+      "tipo": "calculo", "formato": "unica", "dificultad": 2, "casoId": null,
+      "enunciado": "Una empresa en competencia perfecta vende su producto a P = 40 u.m. Su costo marginal es CMg = 4 + 2q. ¿Qué cantidad maximiza su beneficio?",
+      "opciones": { "A": "18", "B": "20", "C": "22" },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: en competencia perfecta IMg = P, así que la condición IMg = CMg es 40 = 4 + 2q → 2q = 36 → q = 18.",
+        "B": "Incorrecta: 20 = 40/2 ignora el componente fijo del costo marginal (el 4).",
+        "C": "Incorrecta: 22 = (40 + 4)/2 suma el 4 en lugar de restarlo al despejar q."
+      },
+      "formula": "F-MIC-04",
+      "fuente": "Presentación Semana 2, costos y maximización del beneficio"
+    },
+    {
+      "id": "MIC-1.2-001", "subarea": "1.2", "tema": "equilibrio",
+      "tipo": "calculo", "formato": "unica", "dificultad": 2, "casoId": null,
+      "enunciado": "En el mercado de jitomate, la demanda es Qd = 120 − 4P y la oferta es Qs = 20 + 6P. ¿Cuáles son el precio y la cantidad de equilibrio?",
+      "opciones": { "A": "P = 10 y Q = 80", "B": "P = 10 y Q = 100", "C": "P = 20 y Q = 40" },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: Qd = Qs → 120 − 4P = 20 + 6P → 100 = 10P → P = 10. Sustituyendo: Qd = 120 − 40 = 80 y Qs = 20 + 60 = 80.",
+        "B": "Incorrecta: el precio es correcto, pero Q = 100 no sale de sustituir P = 10 en ninguna de las dos funciones (es solo 120 − 20).",
+        "C": "Incorrecta: P = 20 resulta de dividir 100 entre 5 en lugar de 10. Con P = 20, Qd = 40 pero Qs = 140: habría un excedente, no equilibrio."
+      },
+      "formula": "F-MIC-05",
+      "fuente": "Presentación Semana 2, equilibrio de mercado"
+    },
+    {
+      "id": "MIC-1.2-002", "subarea": "1.2", "tema": "fallas-mercado",
+      "tipo": "conceptual", "formato": "dos_correctas", "dificultad": 1, "casoId": null,
+      "enunciado": "Selecciona las DOS características que definen a un bien público puro, como el alumbrado de una calle.",
+      "opciones": { "A": "No rival en el consumo", "B": "Excluible mediante el precio", "C": "No excluible" },
+      "correcta": ["A", "C"],
+      "explicacion": {
+        "A": "Correcta: que un vecino use el alumbrado no reduce la luz disponible para los demás.",
+        "B": "Incorrecta: un bien público no permite excluir a quien no paga; por eso aparece el problema del polizón.",
+        "C": "Correcta: no se puede impedir que alguien se beneficie aunque no pague, lo que desincentiva la provisión privada."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 2, fallas de mercado"
+    },
+    {
+      "id": "MIC-1.2-003", "subarea": "1.2", "tema": "demanda",
+      "tipo": "conceptual", "formato": "unica", "dificultad": 1, "casoId": null,
+      "enunciado": "Cuando aumenta el ingreso de los hogares de una ciudad, disminuye la demanda de viajes en transporte público. Para esos hogares, el transporte público es un bien:",
+      "opciones": { "A": "normal", "B": "inferior", "C": "complementario" },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: la demanda de un bien normal aumenta cuando sube el ingreso.",
+        "B": "Correcta: un bien inferior es aquel cuya demanda disminuye cuando aumenta el ingreso (los hogares lo sustituyen, por ejemplo, por auto propio).",
+        "C": "Incorrecta: \"complementario\" describe la relación entre dos bienes ante cambios de precio, no la respuesta al ingreso."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 2, demanda y sus determinantes"
+    }
+  ],
+  "formulas": [
+    { "id": "F-MIC-01", "subarea": "1.1", "nombre": "Utilidad marginal", "expresion": "UMg = ΔUT / ΔQ",
+      "variables": "UT: utilidad total; Q: unidades consumidas",
+      "ejemplo": "Si UT pasa de 18 a 24 al consumir la 3.ª unidad, UMg = 6." },
+    { "id": "F-MIC-02", "subarea": "1.1", "nombre": "Recta presupuestal y cantidades máximas", "expresion": "p1x1 + p2x2 = m;  x1 máx = m/p1;  x2 máx = m/p2;  pendiente = −p1/p2",
+      "variables": "m: ingreso; p1, p2: precios; x1, x2: cantidades",
+      "ejemplo": "m = 1,200, p1 = 3, p2 = 6 → x1 máx = 400, x2 máx = 200, pendiente = −0.5." },
+    { "id": "F-MIC-03", "subarea": "1.1", "nombre": "Impuestos y conjunto presupuestal", "expresion": "A la cantidad: p1' = p1 + t;  ad valorem: p2' = p2(1 + τ);  directo: m' = m − T",
+      "variables": "t: impuesto por unidad; τ: tasa ad valorem; T: impuesto de suma fija",
+      "ejemplo": "p2 = 10 con τ = 20 % → p2' = 12." },
+    { "id": "F-MIC-04", "subarea": "1.1", "nombre": "Maximización del beneficio", "expresion": "π = IT − CT;  IMg = CMg;  en competencia perfecta P = CMg",
+      "variables": "IT = P × Q; CT = CF + CV; CMg = ΔCT/ΔQ",
+      "ejemplo": "P = 40 y CMg = 4 + 2q → q = 18." },
+    { "id": "F-MIC-05", "subarea": "1.2", "nombre": "Equilibrio de mercado", "expresion": "Qd = Qs",
+      "variables": "Qd: cantidad demandada; Qs: cantidad ofrecida",
+      "ejemplo": "120 − 4P = 20 + 6P → P = 10, Q = 80. Si P > P*: excedente; si P < P*: escasez." }
+  ]
+}
