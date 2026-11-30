@@ -3,52 +3,189 @@
   "version": 1,
   "casos": [
     {
-      "id": "MAC-2.1-C01", "subarea": "2.1",
+      "id": "MAC-2.1-C01",
+      "subarea": "2.1",
       "titulo": "Una economía que produce tortillas y cortes de cabello",
       "texto": "Una pequeña economía solo produce dos bienes finales. Usa 2023 como año base.",
       "tabla": {
-        "encabezados": ["Bien", "Precio 2023", "Cantidad 2023", "Precio 2024", "Cantidad 2024"],
+        "encabezados": [
+          "Bien",
+          "Precio 2023",
+          "Cantidad 2023",
+          "Precio 2024",
+          "Cantidad 2024"
+        ],
         "filas": [
-          ["Tortillas (kg)", "20", "50", "24", "60"],
-          ["Cortes de cabello", "100", "10", "110", "12"]
+          [
+            "Tortillas (kg)",
+            "20",
+            "50",
+            "24",
+            "60"
+          ],
+          [
+            "Cortes de cabello",
+            "100",
+            "10",
+            "110",
+            "12"
+          ]
         ]
       }
+    },
+    {
+      "id": "MAC-2.1-C02",
+      "subarea": "2.1",
+      "titulo": "Las cuentas nacionales de Valle Verde",
+      "texto": "La oficina de estadística de Valle Verde publicó los siguientes datos anuales (millones de pesos). La población del país es de 3 millones de personas.",
+      "tabla": {
+        "encabezados": [
+          "Concepto",
+          "Monto"
+        ],
+        "filas": [
+          [
+            "Consumo de los hogares (C)",
+            "600"
+          ],
+          [
+            "Inversión (I)",
+            "150"
+          ],
+          [
+            "Compras del gobierno (G)",
+            "200"
+          ],
+          [
+            "Transferencias del gobierno (pensiones y apoyos)",
+            "50"
+          ],
+          [
+            "Exportaciones (X)",
+            "180"
+          ],
+          [
+            "Importaciones (M)",
+            "230"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "MAC-2.1-C03",
+      "subarea": "2.1",
+      "titulo": "Indicadores de un país en dos años",
+      "texto": "Usa la siguiente información para responder.",
+      "tabla": {
+        "encabezados": [
+          "Indicador",
+          "Año 1",
+          "Año 2"
+        ],
+        "filas": [
+          [
+            "INPC (índice)",
+            "125.0",
+            "130.0"
+          ],
+          [
+            "Población de 15 años y más (millones)",
+            "98",
+            "100"
+          ],
+          [
+            "Población económicamente activa, PEA (millones)",
+            "59",
+            "60"
+          ],
+          [
+            "Población ocupada (millones)",
+            "56.6",
+            "57.6"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "MAC-2.2-C01",
+      "subarea": "2.2",
+      "titulo": "Una economía cerrada en la cruz keynesiana",
+      "texto": "En una economía cerrada:\n**C = 100 + 0.8(Y − T)**\n**I = 200**, **G = 150**, **T = 100**\nEl equilibrio se alcanza cuando el gasto planeado es igual a la producción (E = Y)."
+    },
+    {
+      "id": "MAC-2.2-C02",
+      "subarea": "2.2",
+      "titulo": "Un modelo IS-LM numérico",
+      "texto": "En una economía cerrada, las curvas son:\n**IS: Y = 1,000 − 50r**\n**LM: Y = 600 + 50r**\ndonde Y es la producción y r la tasa de interés (%)."
+    },
+    {
+      "id": "MAC-2.3-C01",
+      "subarea": "2.3",
+      "titulo": "El modelo de Solow en Tierra Alta",
+      "texto": "En Tierra Alta la producción por trabajador es **y = √k**. La tasa de ahorro es **s = 0.2**, la depreciación es **δ = 0.05** y la población crece a **n = 0.05** (5 % anual). No hay progreso tecnológico.\nLa acumulación de capital por trabajador es **Δk = s·f(k) − (δ + n)k**."
     }
   ],
   "preguntas": [
     {
-      "id": "MAC-2.1-001", "subarea": "2.1", "tema": "pib-real-deflactor",
-      "tipo": "caso", "formato": "unica", "dificultad": 2, "casoId": "MAC-2.1-C01",
+      "id": "MAC-2.1-001",
+      "subarea": "2.1",
+      "tema": "pib-real-deflactor",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "MAC-2.1-C01",
       "enunciado": "¿Cuál es el PIB real de 2024, a precios de 2023?",
-      "opciones": { "A": "2,760", "B": "2,400", "C": "2,000" },
-      "correcta": "B",
+      "opciones": {
+        "A": "2,400",
+        "B": "2,760",
+        "C": "2,000"
+      },
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: 2,760 es el PIB nominal de 2024 (24 × 60 + 110 × 12), valuado a precios de 2024.",
-        "B": "Correcta: PIB real 2024 = cantidades de 2024 × precios del año base = 20 × 60 + 100 × 12 = 1,200 + 1,200 = 2,400.",
+        "A": "Correcta: PIB real 2024 = cantidades de 2024 × precios del año base = 20 × 60 + 100 × 12 = 1,200 + 1,200 = 2,400.",
+        "B": "Incorrecta: 2,760 es el PIB nominal de 2024 (24 × 60 + 110 × 12), valuado a precios de 2024.",
         "C": "Incorrecta: 2,000 es el PIB de 2023 (20 × 50 + 100 × 10); en el año base el nominal y el real coinciden."
       },
       "formula": "F-MAC-02",
       "fuente": "Presentación Semana 3, PIB nominal, PIB real y deflactor"
     },
     {
-      "id": "MAC-2.1-002", "subarea": "2.1", "tema": "pib-real-deflactor",
-      "tipo": "caso", "formato": "unica", "dificultad": 2, "casoId": "MAC-2.1-C01",
+      "id": "MAC-2.1-002",
+      "subarea": "2.1",
+      "tema": "pib-real-deflactor",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "MAC-2.1-C01",
       "enunciado": "¿Cuál es el deflactor del PIB en 2024?",
-      "opciones": { "A": "115", "B": "87", "C": "138" },
-      "correcta": "A",
+      "opciones": {
+        "A": "87",
+        "B": "115",
+        "C": "138"
+      },
+      "correcta": "B",
       "explicacion": {
-        "A": "Correcta: deflactor = (PIB nominal / PIB real) × 100 = (2,760 / 2,400) × 100 = 115. Los precios subieron, en promedio, 15 % respecto a 2023.",
-        "B": "Incorrecta: 87 ≈ (2,400 / 2,760) × 100 invierte el cociente (real entre nominal).",
+        "A": "Incorrecta: 87 ≈ (2,400 / 2,760) × 100 invierte el cociente (real entre nominal).",
+        "B": "Correcta: deflactor = (PIB nominal / PIB real) × 100 = (2,760 / 2,400) × 100 = 115. Los precios subieron, en promedio, 15 % respecto a 2023.",
         "C": "Incorrecta: 138 = (2,760 / 2,000) × 100 compara el nominal de 2024 con el PIB de 2023; mezcla cambio de precios y de cantidades."
       },
       "formula": "F-MAC-02",
       "fuente": "Presentación Semana 3, PIB nominal, PIB real y deflactor"
     },
     {
-      "id": "MAC-2.1-003", "subarea": "2.1", "tema": "crecimiento-percapita",
-      "tipo": "caso", "formato": "unica", "dificultad": 2, "casoId": "MAC-2.1-C01",
+      "id": "MAC-2.1-003",
+      "subarea": "2.1",
+      "tema": "crecimiento-percapita",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "MAC-2.1-C01",
       "enunciado": "¿Cuál fue la tasa de crecimiento del PIB real entre 2023 y 2024?",
-      "opciones": { "A": "38 %", "B": "15 %", "C": "20 %" },
+      "opciones": {
+        "A": "38 %",
+        "B": "15 %",
+        "C": "20 %"
+      },
       "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: 38 % = (2,760 − 2,000)/2,000 es el crecimiento del PIB nominal, que incluye el aumento de precios.",
@@ -59,10 +196,735 @@
       "fuente": "Presentación Semana 3, tasa de crecimiento del PIB"
     },
     {
-      "id": "MAC-2.2-001", "subarea": "2.2", "tema": "cruz-keynesiana",
-      "tipo": "calculo", "formato": "unica", "dificultad": 2, "casoId": null,
+      "id": "MAC-2.1-004",
+      "subarea": "2.1",
+      "tema": "agregados",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué estudia la macroeconomía?",
+      "opciones": {
+        "A": "Las decisiones de un consumidor o de una empresa en un mercado específico",
+        "B": "La economía en su conjunto: producción total, nivel general de precios, empleo y relaciones con el exterior",
+        "C": "Solo la política monetaria del banco central"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: ese es el objeto de la microeconomía.",
+        "B": "Correcta: la macroeconomía analiza los grandes agregados y cómo los afectan las políticas del gobierno y del banco central.",
+        "C": "Incorrecta: la política monetaria es solo uno de los temas macroeconómicos."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, ¿qué es la macroeconomía?"
+    },
+    {
+      "id": "MAC-2.1-005",
+      "subarea": "2.1",
+      "tema": "agregados",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "En macroeconomía se habla de un \"agente representativo\". ¿A qué se refiere?",
+      "opciones": {
+        "A": "Al diputado que aprueba el presupuesto",
+        "B": "Al representante legal de las empresas ante el gobierno",
+        "C": "A un hogar o una empresa \"típicos\" que resumen el comportamiento de todos los de su tipo"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no se refiere a representantes políticos.",
+        "B": "Incorrecta: no es una figura legal, sino una simplificación del modelo.",
+        "C": "Correcta: se modela un agente típico y sus decisiones se suman para obtener los grandes agregados."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, agentes representativos y grandes agregados"
+    },
+    {
+      "id": "MAC-2.1-006",
+      "subarea": "2.1",
+      "tema": "agregados",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué agente macroeconómico fija la tasa de interés y controla la cantidad de dinero?",
+      "opciones": {
+        "A": "El gobierno, mediante la política fiscal",
+        "B": "El banco central, mediante la política monetaria",
+        "C": "El sector externo, mediante el tipo de cambio"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el gobierno gasta, cobra impuestos y se endeuda (política fiscal).",
+        "B": "Correcta: en México, el Banco de México fija la tasa de interés objetivo.",
+        "C": "Incorrecta: el sector externo compra y vende al país y mueve capitales."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, agentes representativos y grandes agregados"
+    },
+    {
+      "id": "MAC-2.1-007",
+      "subarea": "2.1",
+      "tema": "agregados",
+      "tipo": "conceptual",
+      "formato": "dos_correctas",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Selecciona las DOS acciones que corresponden a la política fiscal.",
+      "opciones": {
+        "A": "Cambiar el gasto público",
+        "B": "Modificar la tasa de interés objetivo",
+        "C": "Cambiar los impuestos"
+      },
+      "correcta": [
+        "A",
+        "C"
+      ],
+      "explicacion": {
+        "A": "Correcta: el gasto (G) es un instrumento de la política fiscal.",
+        "B": "Incorrecta: la tasa de interés es instrumento de la política monetaria del banco central.",
+        "C": "Correcta: los impuestos (T) son el otro instrumento de la política fiscal."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, agentes representativos y grandes agregados"
+    },
+    {
+      "id": "MAC-2.1-008",
+      "subarea": "2.1",
+      "tema": "pib-enfoques",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cuál es la definición correcta del PIB?",
+      "opciones": {
+        "A": "El total de bienes intermedios y finales vendidos en un año",
+        "B": "El valor de todos los bienes y servicios producidos por los nacionales de un país, dentro o fuera de él",
+        "C": "El valor de mercado de todos los bienes y servicios finales producidos dentro de un país durante un periodo determinado"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: incluir bienes intermedios contaría dos veces su valor.",
+        "B": "Incorrecta: el PIB cuenta lo producido dentro del territorio sin importar la nacionalidad del productor.",
+        "C": "Correcta: valor de mercado, bienes finales, producidos dentro del país y en un periodo."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, el producto interno bruto"
+    },
+    {
+      "id": "MAC-2.1-009",
+      "subarea": "2.1",
+      "tema": "pib-enfoques",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Por qué no se suma el valor de la harina y además el del pan al calcular el PIB?",
+      "opciones": {
+        "A": "Porque el valor de la harina ya está incluido en el precio del pan; sumarla sería contarla dos veces",
+        "B": "Porque la harina es un bien importado",
+        "C": "Porque la harina no tiene precio de mercado"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: solo se cuentan los bienes finales para evitar la doble contabilidad.",
+        "B": "Incorrecta: aunque la harina se produjera en el país, se excluiría por ser un bien intermedio.",
+        "C": "Incorrecta: la harina sí tiene precio de mercado; se excluye por ser intermedia."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, actividad de reforzamiento"
+    },
+    {
+      "id": "MAC-2.1-010",
+      "subarea": "2.1",
+      "tema": "pib-enfoques",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál de las siguientes operaciones SÍ se incluye en el PIB de México de este año?",
+      "opciones": {
+        "A": "Un auto ensamblado en Puebla este año por una empresa alemana",
+        "B": "La venta de una casa construida hace 10 años",
+        "C": "La compra de acciones de una empresa en la bolsa"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: se produjo dentro del país en el periodo; la nacionalidad de la empresa no importa.",
+        "B": "Incorrecta: los bienes usados no cuentan; su valor ya se incluyó en el PIB del año en que se produjeron.",
+        "C": "Incorrecta: es una transacción financiera, no la producción de un bien o servicio."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, el producto interno bruto"
+    },
+    {
+      "id": "MAC-2.1-011",
+      "subarea": "2.1",
+      "tema": "pib-enfoques",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un agricultor vende maíz a un molino en $8; el molino vende la masa a una tortillería en $20; la tortillería vende las tortillas al consumidor en $35. ¿Cuánto aporta esta cadena al PIB?",
+      "opciones": {
+        "A": "$63",
+        "B": "$27",
+        "C": "$35"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: $63 = 8 + 20 + 35 suma también los bienes intermedios (doble contabilidad).",
+        "B": "Incorrecta: $27 = 12 + 15 omite el valor agregado del agricultor ($8).",
+        "C": "Correcta: por valor agregado, 8 + (20 − 8) + (35 − 20) = 8 + 12 + 15 = $35, igual al valor del bien final."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, tres formas de medir el PIB"
+    },
+    {
+      "id": "MAC-2.1-012",
+      "subarea": "2.1",
+      "tema": "pib-enfoques",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué suma el enfoque del ingreso para medir el PIB?",
+      "opciones": {
+        "A": "Salarios, rentas, intereses y ganancias (más impuestos indirectos netos y depreciación)",
+        "B": "El valor de la producción menos los insumos intermedios",
+        "C": "Consumo, inversión, gasto público y exportaciones netas"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: suma lo que reciben los dueños de los factores de la producción.",
+        "B": "Incorrecta: ese es el enfoque de la producción (valor agregado).",
+        "C": "Incorrecta: ese es el enfoque del gasto."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, tres formas de medir el PIB"
+    },
+    {
+      "id": "MAC-2.1-013",
+      "subarea": "2.1",
+      "tema": "pib-enfoques",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Por qué los tres enfoques de medición del PIB (gasto, ingreso y producción) deben dar el mismo resultado?",
+      "opciones": {
+        "A": "Porque los tres usan los mismos precios de un año base",
+        "B": "Porque el INEGI ajusta los datos hasta que coincidan",
+        "C": "Porque, por el flujo circular, lo que se gasta es igual a lo que se produce y a lo que se gana"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la igualdad se cumple tanto a precios corrientes como constantes.",
+        "B": "Incorrecta: la igualdad es conceptual; las diferencias en la práctica son discrepancias estadísticas.",
+        "C": "Correcta: cada peso gastado en bienes finales es ingreso de alguien y corresponde al valor de lo producido."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, tres formas de medir el PIB"
+    },
+    {
+      "id": "MAC-2.1-014",
+      "subarea": "2.1",
+      "tema": "pib-enfoques",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Dentro del componente de gasto de gobierno (G) del PIB, ¿qué NO se incluye?",
+      "opciones": {
+        "A": "Los sueldos de los maestros de escuelas públicas",
+        "B": "La construcción de una carretera",
+        "C": "Las pensiones y los apoyos sociales (transferencias)"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: pagar a los maestros es comprar un servicio; sí entra en G.",
+        "B": "Incorrecta: la carretera es una compra de bienes; sí entra en G.",
+        "C": "Correcta: las transferencias redistribuyen ingreso, pero no pagan por producción; se excluyen de G."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, el PIB por el lado del gasto"
+    },
+    {
+      "id": "MAC-2.1-015",
+      "subarea": "2.1",
+      "tema": "pib-enfoques",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿En qué componente del PIB por el lado del gasto se registra la compra de una vivienda nueva por parte de una familia?",
+      "opciones": {
+        "A": "Consumo (C)",
+        "B": "Gasto de gobierno (G)",
+        "C": "Inversión (I)"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: aunque la compra una familia, la vivienda nueva se clasifica como inversión.",
+        "B": "Incorrecta: G son compras del gobierno.",
+        "C": "Correcta: la inversión incluye bienes de capital, vivienda nueva y variación de inventarios."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, el PIB por el lado del gasto"
+    },
+    {
+      "id": "MAC-2.1-016",
+      "subarea": "2.1",
+      "tema": "pib-enfoques",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "MAC-2.1-C02",
+      "enunciado": "¿Cuál es el PIB de Valle Verde por el lado del gasto?",
+      "opciones": {
+        "A": "950",
+        "B": "900",
+        "C": "1,360"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 950 suma las transferencias, que no son compra de bienes ni servicios.",
+        "B": "Correcta: Y = C + I + G + (X − M) = 600 + 150 + 200 + (180 − 230) = 900.",
+        "C": "Incorrecta: 1,360 suma las importaciones en lugar de restarlas (y además incluye las transferencias)."
+      },
+      "formula": "F-MAC-01",
+      "fuente": "Presentación Semana 3, el PIB por el lado del gasto"
+    },
+    {
+      "id": "MAC-2.1-017",
+      "subarea": "2.1",
+      "tema": "pib-enfoques",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": "MAC-2.1-C02",
+      "enunciado": "¿Cuál es el saldo de las exportaciones netas de Valle Verde y qué indica?",
+      "opciones": {
+        "A": "+50: superávit comercial",
+        "B": "−50: el país compra al exterior más de lo que le vende",
+        "C": "410: el volumen total de comercio"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el signo está invertido; X − M = 180 − 230 es negativo.",
+        "B": "Correcta: XN = 180 − 230 = −50, un déficit comercial que resta al PIB.",
+        "C": "Incorrecta: 410 = X + M mide la apertura comercial, no las exportaciones netas."
+      },
+      "formula": "F-MAC-01",
+      "fuente": "Presentación Semana 3, el PIB por el lado del gasto"
+    },
+    {
+      "id": "MAC-2.1-018",
+      "subarea": "2.1",
+      "tema": "crecimiento-percapita",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "MAC-2.1-C02",
+      "enunciado": "¿Cuál es el PIB per cápita de Valle Verde?",
+      "opciones": {
+        "A": "300 pesos por persona",
+        "B": "2,700 pesos por persona",
+        "C": "300 millones de pesos"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: PIB per cápita = PIB / población = 900 millones / 3 millones de personas = 300 pesos por persona.",
+        "B": "Incorrecta: 2,700 = 900 × 3 multiplica por la población en lugar de dividir.",
+        "C": "Incorrecta: divide 900 entre 3 pero conserva \"millones\"; al dividir millones entre millones de personas, el resultado es en pesos por persona."
+      },
+      "formula": "F-MAC-03",
+      "fuente": "Presentación Semana 3, tasa de crecimiento del PIB"
+    },
+    {
+      "id": "MAC-2.1-019",
+      "subarea": "2.1",
+      "tema": "pib-real-deflactor",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Por qué, para medir el crecimiento económico, se usa el PIB real y no el nominal?",
+      "opciones": {
+        "A": "Porque el PIB real incluye los bienes intermedios",
+        "B": "Porque el PIB real se mide en dólares",
+        "C": "Porque el PIB nominal puede subir solo porque aumentaron los precios, sin que se produzca más"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: ni el PIB real ni el nominal incluyen bienes intermedios.",
+        "B": "Incorrecta: el PIB real se mide en moneda nacional a precios constantes.",
+        "C": "Correcta: el PIB real valora las cantidades a precios de un año base, así que solo cambia si cambia la producción."
+      },
+      "formula": "F-MAC-02",
+      "fuente": "Presentación Semana 3, PIB nominal, PIB real y deflactor"
+    },
+    {
+      "id": "MAC-2.1-020",
+      "subarea": "2.1",
+      "tema": "pib-real-deflactor",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Si el PIB nominal creció 8 % y los precios (deflactor) subieron 5 %, ¿aproximadamente cuánto creció el PIB real?",
+      "opciones": {
+        "A": "3 %",
+        "B": "13 %",
+        "C": "1.6 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: crecimiento real ≈ crecimiento nominal − inflación = 8 % − 5 % = 3 % (el cálculo exacto da 1.08/1.05 − 1 ≈ 2.9 %).",
+        "B": "Incorrecta: 13 % suma las dos tasas; el aumento de precios hay que restarlo.",
+        "C": "Incorrecta: 1.6 = 8/5 divide las tasas, lo cual no tiene interpretación económica."
+      },
+      "formula": "F-MAC-02",
+      "fuente": "Presentación Semana 3, actividad de reforzamiento"
+    },
+    {
+      "id": "MAC-2.1-021",
+      "subarea": "2.1",
+      "tema": "pib-real-deflactor",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "En 2025 el PIB nominal de un país fue de 4,500 y su PIB real (a precios de 2018) fue de 3,600. ¿Cuál es el deflactor del PIB en 2025?",
+      "opciones": {
+        "A": "125",
+        "B": "80",
+        "C": "900"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: deflactor = (4,500/3,600) × 100 = 125; los precios son 25 % más altos que en 2018.",
+        "B": "Incorrecta: 80 = 3,600/4,500 × 100 invierte el cociente.",
+        "C": "Incorrecta: 900 = 4,500 − 3,600 es una diferencia, no un índice de precios."
+      },
+      "formula": "F-MAC-02",
+      "fuente": "Presentación Semana 3, PIB nominal, PIB real y deflactor"
+    },
+    {
+      "id": "MAC-2.1-022",
+      "subarea": "2.1",
+      "tema": "pib-real-deflactor",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "El PIB nominal de un año es de 2,400 y el deflactor del PIB es 120. ¿Cuál es el PIB real?",
+      "opciones": {
+        "A": "2,880",
+        "B": "2,000",
+        "C": "2,280"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 2,880 = 2,400 × 1.2 multiplica por el deflactor en lugar de dividir.",
+        "B": "Correcta: PIB real = PIB nominal / deflactor × 100 = 2,400/120 × 100 = 2,000.",
+        "C": "Incorrecta: 2,280 = 2,400 − 120 resta el índice como si fuera un monto."
+      },
+      "formula": "F-MAC-02",
+      "fuente": "Presentación Semana 3, PIB nominal, PIB real y deflactor"
+    },
+    {
+      "id": "MAC-2.1-023",
+      "subarea": "2.1",
+      "tema": "pib-real-deflactor",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuánto vale el deflactor del PIB en el año base?",
+      "opciones": {
+        "A": "100",
+        "B": "1,000",
+        "C": "0"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: en el año base el PIB nominal y el real coinciden, así que (nominal/real) × 100 = 100.",
+        "B": "Incorrecta: no hay ninguna convención que lo fije en 1,000.",
+        "C": "Incorrecta: el deflactor es un índice que compara precios; no puede ser cero."
+      },
+      "formula": "F-MAC-02",
+      "fuente": "Presentación Semana 3, PIB nominal, PIB real y deflactor"
+    },
+    {
+      "id": "MAC-2.1-024",
+      "subarea": "2.1",
+      "tema": "crecimiento-percapita",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "El PIB real de un país pasó de 2.50 billones en 2024 a 2.45 billones en 2025. ¿Cuál fue su tasa de crecimiento?",
+      "opciones": {
+        "A": "2 %",
+        "B": "−2 %",
+        "C": "−0.05 %"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el PIB bajó, así que la tasa debe ser negativa.",
+        "B": "Correcta: g = (2.45 − 2.50)/2.50 × 100 = −2 %; la economía se contrajo.",
+        "C": "Incorrecta: −0.05 es la diferencia en billones, no la tasa porcentual."
+      },
+      "formula": "F-MAC-03",
+      "fuente": "Presentación Semana 3, tasa de crecimiento del PIB"
+    },
+    {
+      "id": "MAC-2.1-025",
+      "subarea": "2.1",
+      "tema": "crecimiento-percapita",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un año, el PIB real de un país creció 3 % y su población creció 1 %. ¿Aproximadamente cuánto creció el PIB per cápita?",
+      "opciones": {
+        "A": "4 %",
+        "B": "3 %",
+        "C": "2 %"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el crecimiento de la población se resta, no se suma.",
+        "B": "Incorrecta: ignora que el ingreso se reparte entre más personas.",
+        "C": "Correcta: g per cápita ≈ g del PIB − g de la población = 3 % − 1 % = 2 %."
+      },
+      "formula": "F-MAC-03",
+      "fuente": "Presentación Semana 3, tasa de crecimiento del PIB"
+    },
+    {
+      "id": "MAC-2.1-026",
+      "subarea": "2.1",
+      "tema": "crecimiento-percapita",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Las tasas de crecimiento del PIB real de un país en cuatro años fueron 2 %, −1 %, 3 % y 4 %. ¿Cuál fue su crecimiento promedio en el periodo?",
+      "opciones": {
+        "A": "8 %",
+        "B": "2.67 %",
+        "C": "2 %"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 8 % es la suma de las tasas, no el promedio.",
+        "B": "Incorrecta: 2.67 = 8/3 divide entre 3, como si se omitiera el año negativo.",
+        "C": "Correcta: promedio = (2 − 1 + 3 + 4)/4 = 8/4 = 2 %."
+      },
+      "formula": "F-MAC-03",
+      "fuente": "Presentación Semana 3, tasa de crecimiento del PIB"
+    },
+    {
+      "id": "MAC-2.1-027",
+      "subarea": "2.1",
+      "tema": "crecimiento-percapita",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué aproxima el PIB per cápita?",
+      "opciones": {
+        "A": "El salario mínimo del país",
+        "B": "El nivel de vida promedio de los habitantes",
+        "C": "La distribución del ingreso entre los hogares"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el salario mínimo lo fija una comisión; no se calcula con el PIB.",
+        "B": "Correcta: divide la producción entre la población, así que aproxima el ingreso promedio por persona.",
+        "C": "Incorrecta: un promedio no dice cómo se reparte el ingreso; para eso se usan indicadores de desigualdad."
+      },
+      "formula": "F-MAC-03",
+      "fuente": "Presentación Semana 3, tasa de crecimiento del PIB"
+    },
+    {
+      "id": "MAC-2.1-028",
+      "subarea": "2.1",
+      "tema": "inflacion-desempleo",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": "MAC-2.1-C03",
+      "enunciado": "¿Cuál fue la tasa de inflación del año 2?",
+      "opciones": {
+        "A": "5 %",
+        "B": "3.85 %",
+        "C": "4 %"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 5 es la diferencia en puntos del índice, no la variación porcentual.",
+        "B": "Incorrecta: 3.85 % = 5/130 divide entre el índice del año 2; la base es el año anterior.",
+        "C": "Correcta: π = (130 − 125)/125 × 100 = 4 %."
+      },
+      "formula": "F-MAC-04",
+      "fuente": "Presentación Semana 3, otros indicadores clave"
+    },
+    {
+      "id": "MAC-2.1-029",
+      "subarea": "2.1",
+      "tema": "inflacion-desempleo",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "MAC-2.1-C03",
+      "enunciado": "¿Cuál fue la tasa de desempleo del año 2?",
+      "opciones": {
+        "A": "2.4 %",
+        "B": "4 %",
+        "C": "42.4 %"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 2.4 son los millones de desocupados (2.4 = 60 − 57.6), no la tasa.",
+        "B": "Correcta: desocupados = 60 − 57.6 = 2.4 millones; u = 2.4/60 × 100 = 4 %.",
+        "C": "Incorrecta: 42.4 % = (100 − 57.6)/100 incluye a quienes no buscan trabajo (fuera de la PEA)."
+      },
+      "formula": "F-MAC-04",
+      "fuente": "Presentación Semana 3, otros indicadores clave"
+    },
+    {
+      "id": "MAC-2.1-030",
+      "subarea": "2.1",
+      "tema": "inflacion-desempleo",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": "MAC-2.1-C03",
+      "enunciado": "Entre el año 1 y el año 2, ¿qué pasó con la tasa de desempleo?",
+      "opciones": {
+        "A": "Bajó ligeramente, de cerca de 4.07 % a 4 %.",
+        "B": "Subió, porque aumentó la PEA.",
+        "C": "No cambió, porque los desocupados siguieron siendo 2.4 millones."
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: año 1: (59 − 56.6)/59 ≈ 4.07 %; año 2: 2.4/60 = 4 %. Los desocupados son los mismos, pero la PEA creció.",
+        "B": "Incorrecta: el número de desocupados no cambió y la PEA creció, así que la tasa bajó.",
+        "C": "Incorrecta: el número de desocupados no cambió, pero la tasa es un cociente y su denominador (la PEA) aumentó."
+      },
+      "formula": "F-MAC-04",
+      "fuente": "Presentación Semana 3, otros indicadores clave"
+    },
+    {
+      "id": "MAC-2.1-031",
+      "subarea": "2.1",
+      "tema": "inflacion-desempleo",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué fuentes oficiales se usan en México para medir la inflación y el desempleo?",
+      "opciones": {
+        "A": "El Banco de México para los dos indicadores",
+        "B": "El INPC y la ENOE, ambos del INEGI",
+        "C": "La Secretaría de Hacienda y el IMSS"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: Banxico usa el INPC para su meta de inflación, pero no lo elabora ni mide el desempleo.",
+        "B": "Correcta: la inflación se calcula con el Índice Nacional de Precios al Consumidor y el desempleo con la Encuesta Nacional de Ocupación y Empleo; los dos los publica el INEGI.",
+        "C": "Incorrecta: el IMSS registra empleo formal asegurado, no la tasa de desempleo oficial."
+      },
+      "formula": "F-MAC-04",
+      "fuente": "Presentación Semana 3, otros indicadores clave"
+    },
+    {
+      "id": "MAC-2.1-032",
+      "subarea": "2.1",
+      "tema": "inflacion-desempleo",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué es la inflación?",
+      "opciones": {
+        "A": "El aumento generalizado y sostenido del nivel de precios",
+        "B": "El aumento del precio de un solo bien importante, como la gasolina",
+        "C": "La caída del valor de la moneda frente al dólar"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la inflación implica que suben los precios en general y de forma persistente.",
+        "B": "Incorrecta: el alza de un solo precio es un cambio de precio relativo, no inflación.",
+        "C": "Incorrecta: eso es una depreciación del tipo de cambio, que puede causar inflación, pero no es lo mismo."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, desequilibrios macroeconómicos"
+    },
+    {
+      "id": "MAC-2.1-033",
+      "subarea": "2.1",
+      "tema": "inflacion-desempleo",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Según la ley de Okun, si la tasa de desempleo de un país aumenta, se espera que:",
+      "opciones": {
+        "A": "El PIB real crezca más rápido",
+        "B": "El PIB real crezca menos o incluso caiga",
+        "C": "Baje la inflación de inmediato"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: la relación es inversa: más desempleo va con menor crecimiento.",
+        "B": "Correcta: hay una relación negativa entre los cambios en el desempleo y el crecimiento del PIB real.",
+        "C": "Incorrecta: la ley de Okun relaciona desempleo y producción, no inflación."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, otros indicadores clave"
+    },
+    {
+      "id": "MAC-2.1-034",
+      "subarea": "2.1",
+      "tema": "inflacion-desempleo",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una persona dejó de buscar empleo porque cree que no encontrará. Según la ENOE, ¿cómo se clasifica?",
+      "opciones": {
+        "A": "Fuera de la población económicamente activa, por lo que no cuenta en la tasa de desempleo",
+        "B": "Como desocupada, dentro de la PEA",
+        "C": "Como ocupada informal"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: al no buscar trabajo sale de la PEA; por eso la tasa de desempleo puede subestimar la falta de empleo.",
+        "B": "Incorrecta: para contar como desocupada, la persona debe estar buscando trabajo.",
+        "C": "Incorrecta: no trabaja, así que no está ocupada."
+      },
+      "formula": "F-MAC-04",
+      "fuente": "Presentación Semana 3, otros indicadores clave"
+    },
+    {
+      "id": "MAC-2.2-001",
+      "subarea": "2.2",
+      "tema": "cruz-keynesiana",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
       "enunciado": "En una economía la propensión marginal a consumir es 0.6. Si el gobierno aumenta su gasto en 200 millones y todo lo demás permanece constante, ¿cuánto aumenta la producción de equilibrio según la cruz keynesiana?",
-      "opciones": { "A": "120 millones", "B": "333.3 millones", "C": "500 millones" },
+      "opciones": {
+        "A": "120 millones",
+        "B": "333.3 millones",
+        "C": "500 millones"
+      },
       "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: 120 = 200 × 0.6 multiplica por la PMC en lugar de usar el multiplicador.",
@@ -73,8 +935,13 @@
       "fuente": "Presentación Semana 3, cruz keynesiana"
     },
     {
-      "id": "MAC-2.2-002", "subarea": "2.2", "tema": "is-lm",
-      "tipo": "grafica", "formato": "unica", "dificultad": 2, "casoId": null,
+      "id": "MAC-2.2-002",
+      "subarea": "2.2",
+      "tema": "is-lm",
+      "tipo": "grafica",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
       "enunciado": "En el modelo IS-LM, el banco central aumenta la oferta de dinero. ¿Qué ocurre en el corto plazo?",
       "opciones": {
         "A": "La IS se desplaza a la derecha; suben la producción y la tasa de interés.",
@@ -91,10 +958,761 @@
       "fuente": "Presentación Semana 3, política fiscal y monetaria en el modelo IS-LM"
     },
     {
-      "id": "MAC-2.3-001", "subarea": "2.3", "tema": "crecimiento-regla70",
-      "tipo": "calculo", "formato": "unica", "dificultad": 1, "casoId": null,
+      "id": "MAC-2.2-003",
+      "subarea": "2.2",
+      "tema": "fluctuaciones",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué ocurre típicamente durante una recesión?",
+      "opciones": {
+        "A": "Cae el PIB real, sube el desempleo y caen la inversión y el consumo de bienes duraderos.",
+        "B": "Sube el PIB real y baja el desempleo.",
+        "C": "Sube la inversión porque las tasas de interés son altas."
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: son los rasgos característicos de una recesión.",
+        "B": "Incorrecta: eso describe una expansión.",
+        "C": "Incorrecta: en las recesiones la inversión suele caer, y tasas altas la desalientan aún más."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, las fluctuaciones económicas"
+    },
+    {
+      "id": "MAC-2.2-004",
+      "subarea": "2.2",
+      "tema": "fluctuaciones",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un alza fuerte del precio internacional del petróleo eleva los costos de producción en muchos países. ¿Qué tipo de choque es?",
+      "opciones": {
+        "A": "Un choque de demanda",
+        "B": "Un choque monetario",
+        "C": "Un choque de oferta"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: un choque de demanda cambia el gasto (consumo, inversión, exportaciones).",
+        "B": "Incorrecta: no se origina en la cantidad de dinero ni en la tasa de interés.",
+        "C": "Correcta: afecta los costos y la capacidad de producir; es un choque de oferta."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, las fluctuaciones económicas"
+    },
+    {
+      "id": "MAC-2.2-005",
+      "subarea": "2.2",
+      "tema": "fluctuaciones",
+      "tipo": "conceptual",
+      "formato": "dos_correctas",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Selecciona las DOS situaciones que son choques de demanda.",
+      "opciones": {
+        "A": "Una crisis financiera que reduce el crédito y el gasto de los hogares",
+        "B": "Un huracán que destruye plantas industriales",
+        "C": "Una caída de la demanda externa de las exportaciones del país"
+      },
+      "correcta": [
+        "A",
+        "C"
+      ],
+      "explicacion": {
+        "A": "Correcta: reduce el consumo y la inversión, es decir, el gasto.",
+        "B": "Incorrecta: destruye capacidad productiva; es un choque de oferta.",
+        "C": "Correcta: menos exportaciones es menos gasto en bienes del país."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, las fluctuaciones económicas"
+    },
+    {
+      "id": "MAC-2.2-006",
+      "subarea": "2.2",
+      "tema": "fluctuaciones",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿En qué años registró México las dos caídas recientes más fuertes del PIB, y cuál fue su causa principal?",
+      "opciones": {
+        "A": "1995 y 2001, por la apertura comercial",
+        "B": "2009 por la crisis financiera mundial y 2020 por la pandemia",
+        "C": "2008 por el alza del petróleo y 2019 por la inflación"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: no corresponden a las dos caídas recientes que analizamos en clase.",
+        "B": "Correcta: el PIB cayó 5.3 % en 2009 y 8.2 % en 2020, según los datos vistos en clase.",
+        "C": "Incorrecta: ni las fechas ni las causas coinciden."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, las fluctuaciones económicas"
+    },
+    {
+      "id": "MAC-2.2-007",
+      "subarea": "2.2",
+      "tema": "fluctuaciones",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Ante una recesión, ¿qué agentes aplican la política fiscal y la política monetaria, respectivamente?",
+      "opciones": {
+        "A": "El banco central y el gobierno",
+        "B": "El gobierno y el banco central",
+        "C": "El Congreso y el INEGI"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el orden está invertido.",
+        "B": "Correcta: el gobierno maneja gasto e impuestos; el banco central, la tasa de interés y el dinero.",
+        "C": "Incorrecta: el INEGI mide la economía; no aplica políticas."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, las fluctuaciones económicas"
+    },
+    {
+      "id": "MAC-2.2-008",
+      "subarea": "2.2",
+      "tema": "desequilibrios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué es un déficit fiscal?",
+      "opciones": {
+        "A": "Cuando los precios suben de forma generalizada",
+        "B": "Cuando el país importa más de lo que exporta",
+        "C": "Cuando el gobierno gasta más de lo que recauda"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: eso es la inflación.",
+        "B": "Incorrecta: eso se relaciona con el déficit externo (cuenta corriente).",
+        "C": "Correcta: el déficit fiscal mide la diferencia entre gasto e ingresos públicos."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, desequilibrios macroeconómicos"
+    },
+    {
+      "id": "MAC-2.2-009",
+      "subarea": "2.2",
+      "tema": "desequilibrios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál de las siguientes es una causa de inflación?",
+      "opciones": {
+        "A": "La emisión de dinero para financiar el déficit del gobierno",
+        "B": "Una caída fuerte de la demanda agregada",
+        "C": "Una revaluación de la moneda"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: financiar el déficit con dinero nuevo aumenta la demanda sin más producción y eleva los precios.",
+        "B": "Incorrecta: menos demanda tiende a bajar la presión sobre los precios.",
+        "C": "Incorrecta: una moneda más fuerte abarata las importaciones; tiende a reducir la inflación."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, desequilibrios macroeconómicos"
+    },
+    {
+      "id": "MAC-2.2-010",
+      "subarea": "2.2",
+      "tema": "desequilibrios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un país tiene un déficit externo en cuenta corriente durante muchos años. ¿Qué riesgo enfrenta?",
+      "opciones": {
+        "A": "Que termine en una devaluación y una crisis",
+        "B": "Que su moneda se aprecie de manera permanente",
+        "C": "Que su inflación sea siempre negativa"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: un déficit externo prolongado exige financiamiento; si se corta, puede forzar una devaluación y crisis.",
+        "B": "Incorrecta: lo usual es lo contrario, la presión hacia la depreciación.",
+        "C": "Incorrecta: no hay relación directa entre el déficit externo y una deflación persistente."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, desequilibrios macroeconómicos"
+    },
+    {
+      "id": "MAC-2.2-011",
+      "subarea": "2.2",
+      "tema": "desequilibrios",
+      "tipo": "conceptual",
+      "formato": "dos_correctas",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Selecciona las DOS fuerzas que pueden generar desempleo.",
+      "opciones": {
+        "A": "Una caída de la demanda (recesión)",
+        "B": "Un aumento de las exportaciones",
+        "C": "Salarios rígidos o cambios tecnológicos que vuelven obsoletos algunos empleos"
+      },
+      "correcta": [
+        "A",
+        "C"
+      ],
+      "explicacion": {
+        "A": "Correcta: con menos demanda, las empresas producen menos y contratan menos.",
+        "B": "Incorrecta: más exportaciones elevan la producción y el empleo.",
+        "C": "Correcta: ambas impiden que el mercado laboral absorba a todos los que buscan trabajo."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, desequilibrios macroeconómicos"
+    },
+    {
+      "id": "MAC-2.2-012",
+      "subarea": "2.2",
+      "tema": "desequilibrios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Cómo están conectados el déficit fiscal y la inflación?",
+      "opciones": {
+        "A": "Un déficit fiscal financiado con emisión de dinero genera inflación.",
+        "B": "No hay ninguna relación entre ellos.",
+        "C": "Un déficit fiscal siempre reduce la inflación porque aumenta la producción."
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: si el banco central imprime dinero para pagar el déficit, aumenta la cantidad de dinero y suben los precios.",
+        "B": "Incorrecta: los desequilibrios macroeconómicos están conectados entre sí.",
+        "C": "Incorrecta: un déficit puede estimular la demanda, pero no reduce la inflación; más bien la presiona al alza."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, desequilibrios macroeconómicos"
+    },
+    {
+      "id": "MAC-2.2-013",
+      "subarea": "2.2",
+      "tema": "horizontes",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cuál es la característica clave del corto plazo en macroeconomía?",
+      "opciones": {
+        "A": "Los precios son flexibles y se ajustan por completo.",
+        "B": "Los precios son rígidos, por lo que los cambios en la demanda afectan la producción.",
+        "C": "La producción depende solo de la tecnología."
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: eso caracteriza el largo plazo.",
+        "B": "Correcta: como los precios tardan en ajustarse, la demanda agregada determina cuánto se produce.",
+        "C": "Incorrecta: en el largo plazo la producción depende de capital, trabajo y tecnología."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, corto plazo vs. largo plazo"
+    },
+    {
+      "id": "MAC-2.2-014",
+      "subarea": "2.2",
+      "tema": "horizontes",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Según la neutralidad del dinero, en el largo plazo un aumento de la cantidad de dinero:",
+      "opciones": {
+        "A": "Solo eleva los precios",
+        "B": "Eleva la producción y el empleo de forma permanente",
+        "C": "Reduce la producción"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: con precios flexibles, el dinero no afecta las variables reales; solo el nivel de precios.",
+        "B": "Incorrecta: eso puede pasar en el corto plazo, cuando los precios son rígidos, pero no de forma permanente.",
+        "C": "Incorrecta: el dinero es neutral en el largo plazo; no reduce la producción."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, corto plazo vs. largo plazo"
+    },
+    {
+      "id": "MAC-2.2-015",
+      "subarea": "2.2",
+      "tema": "horizontes",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué modelo se usa para responder \"¿por qué unos países crecen más que otros?\"",
+      "opciones": {
+        "A": "El modelo IS-LM",
+        "B": "La cruz keynesiana",
+        "C": "El modelo de Solow"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: IS-LM es un modelo de corto plazo para explicar fluctuaciones.",
+        "B": "Incorrecta: la cruz keynesiana también es de corto plazo.",
+        "C": "Correcta: Solow es el modelo de largo plazo, centrado en capital, población y tecnología."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, corto plazo vs. largo plazo"
+    },
+    {
+      "id": "MAC-2.2-016",
+      "subarea": "2.2",
+      "tema": "horizontes",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué forma tiene la curva de oferta agregada en el mediano plazo?",
+      "opciones": {
+        "A": "Con pendiente positiva: más producción va con precios más altos",
+        "B": "Vertical",
+        "C": "Horizontal"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: en el mediano plazo los precios se ajustan poco a poco.",
+        "B": "Incorrecta: es vertical en el largo plazo, en el nivel natural de producción.",
+        "C": "Incorrecta: es horizontal en el corto plazo, con precios fijos."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, corto, mediano y largo plazo"
+    },
+    {
+      "id": "MAC-2.2-017",
+      "subarea": "2.2",
+      "tema": "horizontes",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Ante un choque de oferta negativo (alza del petróleo), suben a la vez la inflación y el desempleo. Si el banco central estimula la demanda, ¿qué ocurre?",
+      "opciones": {
+        "A": "Sube el desempleo y baja la inflación.",
+        "B": "Bajan el desempleo y la inflación al mismo tiempo.",
+        "C": "Baja el desempleo, pero sube aún más la inflación."
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: eso sería el efecto de una política restrictiva, no de un estímulo.",
+        "B": "Incorrecta: con un choque de oferta no se pueden resolver ambos problemas solo con la demanda.",
+        "C": "Correcta: es el dilema de estabilización: al estimular la demanda se gana empleo a costa de más inflación."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, corto, mediano y largo plazo"
+    },
+    {
+      "id": "MAC-2.2-018",
+      "subarea": "2.2",
+      "tema": "oa-da",
+      "tipo": "grafica",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué pendiente tiene la curva de demanda agregada?",
+      "opciones": {
+        "A": "Positiva",
+        "B": "Negativa",
+        "C": "Es vertical"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: la pendiente positiva corresponde a la oferta agregada de mediano plazo.",
+        "B": "Correcta: a mayor nivel de precios, menor producción demandada.",
+        "C": "Incorrecta: la curva vertical es la oferta agregada de largo plazo."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, oferta y demanda agregadas"
+    },
+    {
+      "id": "MAC-2.2-019",
+      "subarea": "2.2",
+      "tema": "oa-da",
+      "tipo": "grafica",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "La oferta agregada de largo plazo (OALP) es vertical. ¿Qué significa?",
+      "opciones": {
+        "A": "Que la demanda agregada no existe en el largo plazo",
+        "B": "Que los precios nunca cambian",
+        "C": "Que la producción de largo plazo está en su nivel natural y no depende del nivel de precios"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la demanda existe, pero solo determina el nivel de precios.",
+        "B": "Incorrecta: en el largo plazo los precios son flexibles; lo que no cambia con ellos es la producción.",
+        "C": "Correcta: en el largo plazo la producción depende de capital, trabajo y tecnología, no de los precios."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, oferta y demanda agregadas"
+    },
+    {
+      "id": "MAC-2.2-020",
+      "subarea": "2.2",
+      "tema": "oa-da",
+      "tipo": "grafica",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En el modelo OA-DA, cae la demanda agregada. ¿Qué ocurre en el corto plazo y en el largo plazo?",
+      "opciones": {
+        "A": "Bajan los precios de inmediato y la producción no cambia en ningún plazo.",
+        "B": "Baja la producción en el corto plazo; con el tiempo bajan los precios y la economía regresa a su nivel natural.",
+        "C": "Baja la producción de forma permanente."
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: en el corto plazo los precios son rígidos, así que la producción sí cae.",
+        "B": "Correcta: con precios rígidos el ajuste es por cantidad; a largo plazo se ajustan los precios y la producción vuelve a su nivel natural.",
+        "C": "Incorrecta: en el largo plazo la producción regresa a su nivel natural."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, oferta y demanda agregadas"
+    },
+    {
+      "id": "MAC-2.2-021",
+      "subarea": "2.2",
+      "tema": "oa-da",
+      "tipo": "grafica",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿De dónde se deriva la curva de demanda agregada en el modelo IS-LM?",
+      "opciones": {
+        "A": "Si sube el nivel de precios, aumenta el gasto público.",
+        "B": "Si sube el nivel de precios, la IS se desplaza a la derecha y sube la producción.",
+        "C": "Si sube el nivel de precios, baja la oferta real de dinero (M/P), la LM se desplaza a la izquierda y cae la producción."
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el gasto público es una decisión de política, no depende del nivel de precios en el modelo.",
+        "B": "Incorrecta: el nivel de precios afecta el mercado de dinero (LM), no directamente la IS.",
+        "C": "Correcta: así se obtiene la relación negativa entre el nivel de precios y la producción."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, demanda agregada II: el modelo IS-LM"
+    },
+    {
+      "id": "MAC-2.2-022",
+      "subarea": "2.2",
+      "tema": "cruz-keynesiana",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "MAC-2.2-C01",
+      "enunciado": "¿Cuál es la producción de equilibrio?",
+      "opciones": {
+        "A": "2,250",
+        "B": "1,850",
+        "C": "450"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 2,250 = (100 + 200 + 150)/0.2 olvida restar el efecto de los impuestos sobre el consumo (0.8 × 100 = 80).",
+        "B": "Correcta: Y = 100 + 0.8(Y − 100) + 200 + 150 → Y = 370 + 0.8Y → 0.2Y = 370 → Y = 1,850.",
+        "C": "Incorrecta: 450 = 100 + 200 + 150 es el gasto autónomo sin aplicar el multiplicador."
+      },
+      "formula": "F-MAC-05",
+      "fuente": "Presentación Semana 3, demanda agregada I: la cruz keynesiana"
+    },
+    {
+      "id": "MAC-2.2-023",
+      "subarea": "2.2",
+      "tema": "cruz-keynesiana",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": "MAC-2.2-C01",
+      "enunciado": "¿Cuál es el valor del multiplicador del gasto en esta economía?",
+      "opciones": {
+        "A": "5",
+        "B": "0.8",
+        "C": "1.25"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: multiplicador = 1/(1 − PMC) = 1/(1 − 0.8) = 1/0.2 = 5.",
+        "B": "Incorrecta: 0.8 es la propensión marginal a consumir.",
+        "C": "Incorrecta: 1.25 = 1/0.8 usa la PMC en el denominador en lugar de 1 − PMC."
+      },
+      "formula": "F-MAC-05",
+      "fuente": "Presentación Semana 3, demanda agregada I: la cruz keynesiana"
+    },
+    {
+      "id": "MAC-2.2-024",
+      "subarea": "2.2",
+      "tema": "cruz-keynesiana",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "MAC-2.2-C01",
+      "enunciado": "Si el gasto público aumenta de 150 a 200, ¿cuál es la nueva producción de equilibrio?",
+      "opciones": {
+        "A": "1,900",
+        "B": "2,100",
+        "C": "2,350"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 1,900 = 1,850 + 50 suma el aumento del gasto sin el efecto multiplicador.",
+        "B": "Correcta: ΔY = 5 × 50 = 250; Y = 1,850 + 250 = 2,100.",
+        "C": "Incorrecta: 2,350 = 1,850 + 500 aplica un multiplicador de 10."
+      },
+      "formula": "F-MAC-05",
+      "fuente": "Presentación Semana 3, demanda agregada I: la cruz keynesiana"
+    },
+    {
+      "id": "MAC-2.2-025",
+      "subarea": "2.2",
+      "tema": "cruz-keynesiana",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": "MAC-2.2-C01",
+      "enunciado": "Partiendo del equilibrio original, ¿qué ocurre con la producción si los impuestos suben de 100 a 150?",
+      "opciones": {
+        "A": "Baja 250",
+        "B": "Baja 50",
+        "C": "Baja 200"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: aplica el multiplicador del gasto (5) al impuesto; pero un peso de impuestos reduce el consumo solo en 0.8.",
+        "B": "Incorrecta: solo considera el aumento del impuesto, sin el efecto multiplicador.",
+        "C": "Correcta: el consumo autónomo baja 0.8 × 50 = 40, y ΔY = 5 × (−40) = −200; la producción pasa a 1,650."
+      },
+      "formula": "F-MAC-05",
+      "fuente": "Presentación Semana 3, demanda agregada I: la cruz keynesiana"
+    },
+    {
+      "id": "MAC-2.2-026",
+      "subarea": "2.2",
+      "tema": "cruz-keynesiana",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Con una propensión marginal a consumir de 0.75, ¿cuánto vale el multiplicador del gasto?",
+      "opciones": {
+        "A": "4",
+        "B": "1.33",
+        "C": "0.25"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 1/(1 − 0.75) = 1/0.25 = 4.",
+        "B": "Incorrecta: 1.33 = 1/0.75 usa la PMC en el denominador.",
+        "C": "Incorrecta: 0.25 es 1 − PMC (la propensión marginal a ahorrar), no el multiplicador."
+      },
+      "formula": "F-MAC-05",
+      "fuente": "Presentación Semana 3, actividad de reforzamiento"
+    },
+    {
+      "id": "MAC-2.2-027",
+      "subarea": "2.2",
+      "tema": "cruz-keynesiana",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Si los hogares deciden consumir una proporción mayor de cada peso adicional de ingreso (sube la PMC), el multiplicador del gasto:",
+      "opciones": {
+        "A": "Disminuye",
+        "B": "Aumenta",
+        "C": "No cambia"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: al aumentar la PMC, el denominador 1 − PMC se hace más pequeño, así que el multiplicador crece.",
+        "B": "Correcta: cada peso gastado genera más rondas de consumo; por ejemplo, con PMC = 0.6 vale 2.5 y con 0.8 vale 5.",
+        "C": "Incorrecta: el multiplicador depende directamente de la PMC."
+      },
+      "formula": "F-MAC-05",
+      "fuente": "Presentación Semana 3, demanda agregada I: la cruz keynesiana"
+    },
+    {
+      "id": "MAC-2.2-028",
+      "subarea": "2.2",
+      "tema": "is-lm",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "MAC-2.2-C02",
+      "enunciado": "¿Cuál es el equilibrio del modelo?",
+      "opciones": {
+        "A": "r = 8 % y Y = 600",
+        "B": "r = 4 % y Y = 800",
+        "C": "r = 4 % y Y = 1,000"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: con r = 8 la IS da Y = 600, pero la LM daría Y = 1,000; no es un equilibrio.",
+        "B": "Correcta: 1,000 − 50r = 600 + 50r → 400 = 100r → r = 4; Y = 1,000 − 200 = 800.",
+        "C": "Incorrecta: Y = 1,000 corresponde a la IS con r = 0."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, demanda agregada II: el modelo IS-LM"
+    },
+    {
+      "id": "MAC-2.2-029",
+      "subarea": "2.2",
+      "tema": "is-lm",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": "MAC-2.2-C02",
+      "enunciado": "Un aumento del gasto público desplaza la IS a Y = 1,100 − 50r. ¿Cuál es el nuevo equilibrio y por qué la producción aumenta menos de 100?",
+      "opciones": {
+        "A": "r = 5 % y Y = 850: el alza de la tasa de interés reduce parte de la inversión (efecto expulsión).",
+        "B": "r = 4 % y Y = 900: la tasa no cambia porque solo se movió la IS.",
+        "C": "r = 3 % y Y = 750: la política fiscal expansiva baja la tasa de interés."
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 1,100 − 50r = 600 + 50r → r = 5; Y = 850. A tasa constante la producción subiría 100, pero el alza de r desplaza inversión privada.",
+        "B": "Incorrecta: al moverse la IS sobre una LM con pendiente positiva, la tasa de interés sube.",
+        "C": "Incorrecta: la política fiscal expansiva eleva la tasa de interés, no la baja."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, política fiscal y monetaria en el modelo IS-LM"
+    },
+    {
+      "id": "MAC-2.2-030",
+      "subarea": "2.2",
+      "tema": "is-lm",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "MAC-2.2-C02",
+      "enunciado": "Partiendo del equilibrio original, el banco central aumenta la oferta de dinero y la LM pasa a Y = 700 + 50r. ¿Cuál es el nuevo equilibrio?",
+      "opciones": {
+        "A": "r = 3 % y Y = 850",
+        "B": "r = 5 % y Y = 850",
+        "C": "r = 4 % y Y = 900"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 1,000 − 50r = 700 + 50r → 300 = 100r → r = 3; Y = 1,000 − 150 = 850.",
+        "B": "Incorrecta: con política monetaria expansiva la tasa de interés baja, no sube.",
+        "C": "Incorrecta: la tasa de interés no se queda igual; la nueva LM corta la IS en r = 3."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, política fiscal y monetaria en el modelo IS-LM"
+    },
+    {
+      "id": "MAC-2.2-031",
+      "subarea": "2.2",
+      "tema": "is-lm",
+      "tipo": "grafica",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Por qué la curva IS tiene pendiente negativa?",
+      "opciones": {
+        "A": "Porque una tasa de interés mayor aumenta el ahorro y la producción.",
+        "B": "Porque una producción mayor eleva la demanda de dinero y la tasa de interés.",
+        "C": "Porque una tasa de interés mayor reduce la inversión, el gasto planeado y la producción de equilibrio."
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: una tasa mayor reduce la producción de equilibrio en el mercado de bienes.",
+        "B": "Incorrecta: ese razonamiento explica la pendiente positiva de la LM.",
+        "C": "Correcta: ↑r → ↓I → ↓E → ↓Y en el mercado de bienes."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, la curva IS: mercado de bienes"
+    },
+    {
+      "id": "MAC-2.2-032",
+      "subarea": "2.2",
+      "tema": "is-lm",
+      "tipo": "grafica",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Por qué la curva LM tiene pendiente positiva?",
+      "opciones": {
+        "A": "Porque más producción reduce la demanda de dinero.",
+        "B": "Porque, con oferta de dinero fija, más producción eleva la demanda de dinero y la tasa de interés.",
+        "C": "Porque el banco central sube la tasa cada vez que crece la economía."
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: más producción (más transacciones) aumenta la demanda de dinero.",
+        "B": "Correcta: ↑Y → ↑demanda de dinero → con M/P fija, ↑r para equilibrar el mercado de dinero.",
+        "C": "Incorrecta: en el modelo, el movimiento a lo largo de la LM no es una decisión del banco central, sino el equilibrio del mercado de dinero."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, la curva LM: mercado de dinero"
+    },
+    {
+      "id": "MAC-2.2-033",
+      "subarea": "2.2",
+      "tema": "is-lm",
+      "tipo": "grafica",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Si Banxico baja la tasa de interés (aumenta la oferta de dinero), ¿qué curva se mueve y qué pasa con la producción?",
+      "opciones": {
+        "A": "La LM a la derecha; sube la producción.",
+        "B": "La LM a la izquierda; baja la producción.",
+        "C": "La IS a la izquierda; baja la producción."
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la expansión monetaria desplaza la LM a la derecha; la tasa más baja estimula la inversión y la producción.",
+        "B": "Incorrecta: eso describe una política monetaria restrictiva.",
+        "C": "Incorrecta: la IS se mueve con la política fiscal."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, actividad de reforzamiento"
+    },
+    {
+      "id": "MAC-2.2-034",
+      "subarea": "2.2",
+      "tema": "is-lm",
+      "tipo": "grafica",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En el modelo IS-LM, el gobierno reduce los impuestos. ¿Qué efecto tiene en el corto plazo?",
+      "opciones": {
+        "A": "La IS se desplaza a la izquierda; bajan la producción y la tasa de interés.",
+        "B": "La LM se desplaza a la derecha; sube la producción y baja la tasa de interés.",
+        "C": "La IS se desplaza a la derecha; suben la producción y la tasa de interés."
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: eso describe una política fiscal contractiva (más impuestos o menos gasto).",
+        "B": "Incorrecta: eso describe una política monetaria expansiva.",
+        "C": "Correcta: menos impuestos aumentan el ingreso disponible y el consumo; es una política fiscal expansiva."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 3, la curva IS: mercado de bienes"
+    },
+    {
+      "id": "MAC-2.3-001",
+      "subarea": "2.3",
+      "tema": "crecimiento-regla70",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
       "enunciado": "Si el PIB per cápita de un país crece a una tasa constante de 3.5 % anual, ¿aproximadamente en cuántos años se duplicará?",
-      "opciones": { "A": "20 años", "B": "35 años", "C": "245 años" },
+      "opciones": {
+        "A": "20 años",
+        "B": "35 años",
+        "C": "245 años"
+      },
       "correcta": "A",
       "explicacion": {
         "A": "Correcta: regla del 70 → años para duplicarse ≈ 70 / 3.5 = 20.",
@@ -105,24 +1723,42 @@
       "fuente": "Presentación Semana 4, importancia del crecimiento"
     },
     {
-      "id": "MAC-2.3-002", "subarea": "2.3", "tema": "solow",
-      "tipo": "calculo", "formato": "unica", "dificultad": 3, "casoId": null,
+      "id": "MAC-2.3-002",
+      "subarea": "2.3",
+      "tema": "solow",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
       "enunciado": "En el modelo de Solow sin crecimiento de la población ni de la tecnología, la producción por trabajador es y = √k, la tasa de ahorro es s = 0.3 y la depreciación es δ = 0.1. ¿Cuál es el capital por trabajador de estado estacionario (k*)?",
-      "opciones": { "A": "k* = 3", "B": "k* = 9", "C": "k* = 81" },
-      "correcta": "B",
+      "opciones": {
+        "A": "k* = 3",
+        "B": "k* = 81",
+        "C": "k* = 9"
+      },
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: 3 es √k* = s/δ, es decir, la producción por trabajador de estado estacionario (y*), no el capital.",
-        "B": "Correcta: en estado estacionario Δk = 0 → s·√k = δk → √k = s/δ = 3 → k* = 9 (y* = 3).",
-        "C": "Incorrecta: 81 eleva al cuadrado dos veces (9²); k* ya es el cuadrado de s/δ."
+        "B": "Incorrecta: 81 eleva al cuadrado dos veces (9²); k* ya es el cuadrado de s/δ.",
+        "C": "Correcta: en estado estacionario Δk = 0 → s·√k = δk → √k = s/δ = 3 → k* = 9 (y* = 3)."
       },
       "formula": "F-MAC-07",
       "fuente": "Presentación Semana 4, modelo de Solow"
     },
     {
-      "id": "MAC-2.3-003", "subarea": "2.3", "tema": "banxico",
-      "tipo": "conceptual", "formato": "unica", "dificultad": 1, "casoId": null,
+      "id": "MAC-2.3-003",
+      "subarea": "2.3",
+      "tema": "banxico",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
       "enunciado": "¿En qué año entró en vigor la autonomía del Banco de México, que fortaleció el papel de la política monetaria en el país?",
-      "opciones": { "A": "1982", "B": "1994", "C": "2001" },
+      "opciones": {
+        "A": "1982",
+        "B": "1994",
+        "C": "2001"
+      },
       "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: 1982 marca la crisis de la deuda y el fin del modelo desarrollista, no la autonomía del banco central.",
@@ -131,29 +1767,921 @@
       },
       "formula": null,
       "fuente": "Presentación Semana 4, Banco de México"
+    },
+    {
+      "id": "MAC-2.3-004",
+      "subarea": "2.3",
+      "tema": "crecimiento-regla70",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Si el PIB de un país crece 2 % anual, ¿aproximadamente en cuántos años se duplica?",
+      "opciones": {
+        "A": "140 años",
+        "B": "14 años",
+        "C": "35 años"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 140 = 70 × 2 multiplica en lugar de dividir.",
+        "B": "Incorrecta: 14 años corresponde a un crecimiento de 5 % anual.",
+        "C": "Correcta: regla del 70 → 70 / 2 = 35 años."
+      },
+      "formula": "F-MAC-06",
+      "fuente": "Presentación Semana 4, ¿por qué importa el crecimiento económico?"
+    },
+    {
+      "id": "MAC-2.3-005",
+      "subarea": "2.3",
+      "tema": "crecimiento-regla70",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En la Actividad 3 se calculó que el PIB de México creció en promedio 6.05 % anual en 1934–1982 y 1.94 % en 1983–2020. Según la regla del 70, ¿en cuántos años se duplicaba la economía en cada periodo?",
+      "opciones": {
+        "A": "Unos 12 años y 36 años",
+        "B": "Unos 6 años y 2 años",
+        "C": "Unos 36 años y 12 años"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 70/6.05 ≈ 11.6 años en el modelo desarrollista y 70/1.94 ≈ 36 años en el de libre mercado.",
+        "B": "Incorrecta: confunde la tasa de crecimiento con los años; hay que dividir 70 entre la tasa.",
+        "C": "Incorrecta: los periodos están invertidos; con mayor crecimiento la economía se duplica más rápido."
+      },
+      "formula": "F-MAC-06",
+      "fuente": "Actividad 3 y Presentación Semana 4, regla del 70"
+    },
+    {
+      "id": "MAC-2.3-006",
+      "subarea": "2.3",
+      "tema": "crecimiento-regla70",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "La economía A crece 1 % anual y la economía B, 7 % anual. Según la regla del 70, ¿cuántas veces se duplica la economía B mientras la A se duplica una sola vez?",
+      "opciones": {
+        "A": "70 veces",
+        "B": "6 veces",
+        "C": "7 veces"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 70 son los años que tarda A, no el número de duplicaciones de B.",
+        "B": "Incorrecta: 6 = 7 − 1 resta las tasas, lo cual no mide duplicaciones.",
+        "C": "Correcta: A tarda 70/1 = 70 años en duplicarse; B tarda 70/7 = 10 años, así que en 70 años B se duplica 70/10 = 7 veces."
+      },
+      "formula": "F-MAC-06",
+      "fuente": "Presentación Semana 4, ¿por qué importa el crecimiento económico?"
+    },
+    {
+      "id": "MAC-2.3-007",
+      "subarea": "2.3",
+      "tema": "crecimiento-regla70",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Por qué importan las diferencias pequeñas en la tasa de crecimiento económico?",
+      "opciones": {
+        "A": "No importan: lo relevante es el nivel actual del PIB.",
+        "B": "Porque cambian la inflación del año siguiente.",
+        "C": "Porque se acumulan con el tiempo y generan diferencias enormes en el nivel de ingreso."
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el nivel futuro depende de la tasa a la que se crezca.",
+        "B": "Incorrecta: la tasa de crecimiento de largo plazo no se relaciona directamente con la inflación del año siguiente.",
+        "C": "Correcta: el crecimiento es compuesto; por ejemplo, crecer 2 % en vez de 1 % reduce a la mitad el tiempo para duplicar el ingreso."
+      },
+      "formula": "F-MAC-06",
+      "fuente": "Presentación Semana 4, ¿por qué importa el crecimiento económico?"
+    },
+    {
+      "id": "MAC-2.3-008",
+      "subarea": "2.3",
+      "tema": "funcion-agregada",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "En la función de producción por trabajador y = f(k), ¿qué representa k?",
+      "opciones": {
+        "A": "El número total de máquinas",
+        "B": "La tasa de crecimiento de la población",
+        "C": "El capital por trabajador (K/L)"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el capital total es K; k es la razón entre capital y trabajadores.",
+        "B": "Incorrecta: la tasa de crecimiento de la población se representa con n.",
+        "C": "Correcta: k = K/L y y = Y/L; la función relaciona el capital por trabajador con la producción por trabajador."
+      },
+      "formula": "F-MAC-07",
+      "fuente": "Presentación Semana 4, la función de producción agregada"
+    },
+    {
+      "id": "MAC-2.3-009",
+      "subarea": "2.3",
+      "tema": "funcion-agregada",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Por qué, según la teoría del crecimiento, acumular capital no basta para crecer indefinidamente?",
+      "opciones": {
+        "A": "Porque el capital se deprecia por completo cada año",
+        "B": "Porque el gobierno limita la inversión privada",
+        "C": "Por los rendimientos decrecientes del capital: cada máquina adicional aumenta la producción cada vez menos"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la depreciación es parcial (una tasa δ), no total.",
+        "B": "Incorrecta: el argumento es tecnológico, no de regulación.",
+        "C": "Correcta: el producto marginal del capital disminuye; llega un punto en que la inversión solo repone la depreciación."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, la función de producción agregada"
+    },
+    {
+      "id": "MAC-2.3-010",
+      "subarea": "2.3",
+      "tema": "funcion-agregada",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Si la producción por trabajador es y = √k, ¿cuánto aumenta y cuando k pasa de 4 a 9, y cuánto cuando pasa de 9 a 16?",
+      "opciones": {
+        "A": "Aumenta 1 en ambos casos, aunque k aumentó 5 y luego 7: rendimientos decrecientes.",
+        "B": "Aumenta 5 y luego 7, igual que k.",
+        "C": "Aumenta 1 y luego 2."
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: √4 = 2, √9 = 3, √16 = 4; con aumentos de capital cada vez mayores, la producción sube lo mismo.",
+        "B": "Incorrecta: confunde el aumento de k con el de y.",
+        "C": "Incorrecta: de 9 a 16, y pasa de 3 a 4; el aumento es 1, no 2."
+      },
+      "formula": "F-MAC-07",
+      "fuente": "Presentación Semana 4, la función de producción agregada"
+    },
+    {
+      "id": "MAC-2.3-011",
+      "subarea": "2.3",
+      "tema": "funcion-agregada",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "En la función de producción agregada Y = F(K, L), ¿qué factor se considera dado al analizar la relación entre capital, trabajo y producción?",
+      "opciones": {
+        "A": "El trabajo",
+        "B": "El capital",
+        "C": "La tecnología"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el trabajo (L) es la otra variable de la función.",
+        "B": "Incorrecta: el capital (K) es una de las variables de la función.",
+        "C": "Correcta: para una tecnología dada, la producción depende de cuánto capital y trabajo se usan; el progreso tecnológico desplaza la función."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, la función de producción agregada"
+    },
+    {
+      "id": "MAC-2.3-012",
+      "subarea": "2.3",
+      "tema": "solow",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "MAC-2.3-C01",
+      "enunciado": "¿Cuál es el capital por trabajador de estado estacionario (k*)?",
+      "opciones": {
+        "A": "k* = 2",
+        "B": "k* = 4",
+        "C": "k* = 16"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 2 = s/(δ + n) es √k*, es decir, la producción por trabajador y*.",
+        "B": "Correcta: s√k = (δ + n)k → √k = 0.2/0.1 = 2 → k* = 4.",
+        "C": "Incorrecta: 16 = (0.2/0.05)² usa solo la depreciación y olvida el crecimiento de la población."
+      },
+      "formula": "F-MAC-07",
+      "fuente": "Presentación Semana 4, el modelo de Solow"
+    },
+    {
+      "id": "MAC-2.3-013",
+      "subarea": "2.3",
+      "tema": "solow",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "MAC-2.3-C01",
+      "enunciado": "En el estado estacionario, ¿cuál es el consumo por trabajador?",
+      "opciones": {
+        "A": "2",
+        "B": "1.6",
+        "C": "0.4"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 2 es la producción por trabajador; una parte (s) se ahorra.",
+        "B": "Correcta: y* = √4 = 2 y c* = (1 − s)·y* = 0.8 × 2 = 1.6.",
+        "C": "Incorrecta: 0.4 = s·y* es la inversión (ahorro) por trabajador."
+      },
+      "formula": "F-MAC-07",
+      "fuente": "Presentación Semana 4, el modelo de Solow"
+    },
+    {
+      "id": "MAC-2.3-014",
+      "subarea": "2.3",
+      "tema": "solow",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "MAC-2.3-C01",
+      "enunciado": "Si hoy Tierra Alta tiene k = 1, ¿qué pasará con su capital por trabajador?",
+      "opciones": {
+        "A": "Disminuirá, porque la depreciación supera a la inversión.",
+        "B": "Aumentará, porque la inversión (0.2) supera a la depreciación más la dilución (0.1).",
+        "C": "Se mantendrá, porque ya está en el estado estacionario."
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: con k = 1, la inversión es 0.2 × 1 = 0.2 y la reposición es 0.1 × 1 = 0.1; la inversión es mayor.",
+        "B": "Correcta: Δk = 0.2 − 0.1 = 0.1 > 0; k crece hasta llegar a k* = 4.",
+        "C": "Incorrecta: el estado estacionario es k* = 4, no 1."
+      },
+      "formula": "F-MAC-07",
+      "fuente": "Presentación Semana 4, el modelo de Solow"
+    },
+    {
+      "id": "MAC-2.3-015",
+      "subarea": "2.3",
+      "tema": "solow",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": "MAC-2.3-C01",
+      "enunciado": "Si el crecimiento de la población subiera a n = 0.15, ¿qué pasaría con el estado estacionario?",
+      "opciones": {
+        "A": "k* bajaría a 1: el capital se reparte entre más trabajadores.",
+        "B": "k* subiría a 16, porque hay más trabajadores.",
+        "C": "k* no cambiaría, porque n no aparece en la función de producción."
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: √k = 0.2/(0.05 + 0.15) = 1 → k* = 1 y y* = 1; menos capital y producción por trabajador.",
+        "B": "Incorrecta: más trabajadores diluyen el capital; k* baja.",
+        "C": "Incorrecta: n aparece en la ecuación de acumulación, Δk = s·f(k) − (δ + n)k."
+      },
+      "formula": "F-MAC-07",
+      "fuente": "Presentación Semana 4, ahorro, población y tecnología"
+    },
+    {
+      "id": "MAC-2.3-016",
+      "subarea": "2.3",
+      "tema": "solow",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": "MAC-2.3-C01",
+      "enunciado": "La tasa de ahorro que corresponde a la regla de oro en Tierra Alta es 0.5. Con s = 0.2, ¿qué se puede concluir?",
+      "opciones": {
+        "A": "Tierra Alta ahorra demasiado y debería consumir más.",
+        "B": "Tierra Alta ahorra menos que en la regla de oro; un mayor ahorro elevaría el consumo por trabajador en el estado estacionario.",
+        "C": "Tierra Alta ya maximiza su consumo por trabajador en el estado estacionario."
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: ahorra menos (0.2) que la tasa de regla de oro (0.5), no más.",
+        "B": "Correcta: la regla de oro es la tasa de ahorro que maximiza el consumo por trabajador en el estado estacionario; con s = 0.2 hay \"ahorro de menos\".",
+        "C": "Incorrecta: solo maximizaría el consumo de estado estacionario si s fuera igual a 0.5."
+      },
+      "formula": "F-MAC-07",
+      "fuente": "Presentación Semana 4, ahorro, población y tecnología"
+    },
+    {
+      "id": "MAC-2.3-017",
+      "subarea": "2.3",
+      "tema": "solow",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Según el modelo de Solow, ¿qué es lo único que permite que el ingreso por persona crezca de forma sostenida?",
+      "opciones": {
+        "A": "El aumento de la tasa de ahorro",
+        "B": "El progreso tecnológico",
+        "C": "El crecimiento de la población"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: más ahorro solo genera crecimiento temporal hasta un nuevo estado estacionario.",
+        "B": "Correcta: la tecnología permite que cada trabajador produzca más con el mismo capital; es la única fuente de crecimiento sostenido del ingreso por persona.",
+        "C": "Incorrecta: más población reduce el capital y la producción por trabajador de estado estacionario."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, actividad de reforzamiento"
+    },
+    {
+      "id": "MAC-2.3-018",
+      "subarea": "2.3",
+      "tema": "solow",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En el modelo de Solow, un país aumenta permanentemente su tasa de ahorro. ¿Qué ocurre?",
+      "opciones": {
+        "A": "La producción por trabajador crece a mayor tasa para siempre.",
+        "B": "No cambia nada, porque el ahorro no afecta la inversión.",
+        "C": "Aumentan el capital y la producción por trabajador de estado estacionario; el crecimiento más rápido es temporal."
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: por los rendimientos decrecientes, el crecimiento adicional se agota al llegar al nuevo estado estacionario.",
+        "B": "Incorrecta: en el modelo, el ahorro es igual a la inversión, s·f(k).",
+        "C": "Correcta: hay un nivel más alto de k* y y*, pero el crecimiento sostenido solo viene de la tecnología."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, ahorro, población y tecnología"
+    },
+    {
+      "id": "MAC-2.3-019",
+      "subarea": "2.3",
+      "tema": "solow",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué caracteriza al estado estacionario en el modelo de Solow?",
+      "opciones": {
+        "A": "La inversión es igual a la depreciación (más la dilución por población), y k deja de cambiar.",
+        "B": "La inversión es cero.",
+        "C": "La producción total del país deja de crecer aunque crezca la población."
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: s·f(k*) = (δ + n)k*; el capital y la producción por trabajador se mantienen constantes.",
+        "B": "Incorrecta: la inversión es positiva; solo alcanza para reponer el capital desgastado y equipar a los nuevos trabajadores.",
+        "C": "Incorrecta: si la población crece, la producción total crece a la tasa n aunque la producción por trabajador sea constante."
+      },
+      "formula": "F-MAC-07",
+      "fuente": "Presentación Semana 4, el modelo de Solow"
+    },
+    {
+      "id": "MAC-2.3-020",
+      "subarea": "2.3",
+      "tema": "politicas-crecimiento",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un gobierno amplía la cobertura de educación media superior y los programas de capacitación. ¿Sobre qué factor del crecimiento actúa principalmente?",
+      "opciones": {
+        "A": "Tipo de cambio",
+        "B": "Estabilidad macroeconómica",
+        "C": "Capital humano"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el tipo de cambio no es una política de crecimiento de largo plazo en este contexto.",
+        "B": "Incorrecta: la estabilidad macro se refiere a inflación baja y finanzas públicas sanas.",
+        "C": "Correcta: la educación, la salud y la capacitación elevan la productividad de los trabajadores."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, políticas para impulsar el crecimiento"
+    },
+    {
+      "id": "MAC-2.3-021",
+      "subarea": "2.3",
+      "tema": "politicas-crecimiento",
+      "tipo": "conceptual",
+      "formato": "dos_correctas",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Selecciona las DOS políticas que, según el modelo de Solow, pueden elevar el ingreso por persona.",
+      "opciones": {
+        "A": "Incentivar la investigación y el desarrollo (innovación)",
+        "B": "Fomentar un crecimiento más rápido de la población",
+        "C": "Incentivar el ahorro interno y la inversión productiva"
+      },
+      "correcta": [
+        "A",
+        "C"
+      ],
+      "explicacion": {
+        "A": "Correcta: la innovación mejora la tecnología, la fuente del crecimiento sostenido.",
+        "B": "Incorrecta: en Solow, más crecimiento poblacional reduce el capital por trabajador.",
+        "C": "Correcta: más ahorro e inversión elevan el capital y el ingreso por trabajador de estado estacionario."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, políticas para impulsar el crecimiento"
+    },
+    {
+      "id": "MAC-2.3-022",
+      "subarea": "2.3",
+      "tema": "politicas-crecimiento",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un aumento del gasto público acompañado de un alza de tasas de interés de Banxico, ¿cómo interactúa?",
+      "opciones": {
+        "A": "Las dos políticas se refuerzan y la producción sube con certeza.",
+        "B": "Las dos políticas son contractivas.",
+        "C": "Las políticas se contrarrestan: el efecto sobre la producción es incierto y las tasas de interés quedan altas (efecto expulsión)."
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la política fiscal es expansiva y la monetaria restrictiva; van en direcciones opuestas.",
+        "B": "Incorrecta: el aumento del gasto público es una política fiscal expansiva.",
+        "C": "Correcta: es un policy mix de fiscal expansiva con monetaria restrictiva."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, el policy mix"
+    },
+    {
+      "id": "MAC-2.3-023",
+      "subarea": "2.3",
+      "tema": "politicas-crecimiento",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué combinación de políticas da un fuerte impulso a la producción, pero con riesgo de inflación?",
+      "opciones": {
+        "A": "Fiscal expansiva y monetaria expansiva",
+        "B": "Fiscal contractiva y monetaria expansiva",
+        "C": "Fiscal contractiva y monetaria restrictiva"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: ambas empujan la demanda en la misma dirección.",
+        "B": "Incorrecta: el efecto sobre la producción es incierto, con tasas de interés bajas.",
+        "C": "Incorrecta: esa combinación frena fuertemente la economía y la inflación."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, el policy mix"
+    },
+    {
+      "id": "MAC-2.3-024",
+      "subarea": "2.3",
+      "tema": "politicas-crecimiento",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué institución conduce la política fiscal en México?",
+      "opciones": {
+        "A": "El Banco de México",
+        "B": "La Secretaría de Hacienda y Crédito Público (SHCP)",
+        "C": "El INEGI"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: Banxico conduce la política monetaria.",
+        "B": "Correcta: la SHCP maneja el gasto público, los impuestos y la deuda.",
+        "C": "Incorrecta: el INEGI produce estadísticas."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, la política fiscal"
+    },
+    {
+      "id": "MAC-2.3-025",
+      "subarea": "2.3",
+      "tema": "politicas-crecimiento",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál es el principal riesgo de una política fiscal expansiva sostenida?",
+      "opciones": {
+        "A": "Una caída inmediata de la producción",
+        "B": "Un déficit y una deuda pública crecientes",
+        "C": "Una apreciación permanente del salario real"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: en el corto plazo la política fiscal expansiva tiende a elevar la producción.",
+        "B": "Correcta: gastar más o cobrar menos impuestos de forma persistente aumenta el déficit y la deuda.",
+        "C": "Incorrecta: no es un riesgo asociado directamente a la política fiscal expansiva."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, la política fiscal"
+    },
+    {
+      "id": "MAC-2.3-026",
+      "subarea": "2.3",
+      "tema": "economia-abierta",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Si el peso se deprecia frente al dólar, ¿qué ocurre con el comercio exterior de México?",
+      "opciones": {
+        "A": "Las exportaciones mexicanas se vuelven más baratas y las importaciones más caras.",
+        "B": "Las exportaciones se encarecen y las importaciones se abaratan.",
+        "C": "No cambia nada, porque el tipo de cambio no afecta los precios."
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: con un peso más débil, los productos mexicanos cuestan menos dólares y los extranjeros cuestan más pesos.",
+        "B": "Incorrecta: eso ocurre con una apreciación del peso.",
+        "C": "Incorrecta: el tipo de cambio convierte los precios entre países."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, economía abierta"
+    },
+    {
+      "id": "MAC-2.3-027",
+      "subarea": "2.3",
+      "tema": "economia-abierta",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿En qué cuenta de la balanza de pagos se registran las remesas que envían los migrantes desde EE. UU.?",
+      "opciones": {
+        "A": "Cuenta corriente",
+        "B": "Cuenta financiera",
+        "C": "Reservas internacionales"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la cuenta corriente incluye el comercio de bienes y servicios, los ingresos por inversiones y las remesas.",
+        "B": "Incorrecta: la cuenta financiera registra inversión extranjera directa, de cartera y deuda.",
+        "C": "Incorrecta: las reservas son los activos del banco central, no el registro de las remesas."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, economía abierta"
+    },
+    {
+      "id": "MAC-2.3-028",
+      "subarea": "2.3",
+      "tema": "economia-abierta",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Si Banxico sube su tasa de interés, ¿qué tiende a pasar con los flujos de capital y el peso?",
+      "opciones": {
+        "A": "Entran capitales en busca de mayor rendimiento y el peso tiende a apreciarse.",
+        "B": "No hay efecto, porque el tipo de cambio es fijo.",
+        "C": "Salen capitales y el peso se deprecia."
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: los capitales buscan mejor rendimiento; al entrar, aumenta la demanda de pesos.",
+        "B": "Incorrecta: México tiene tipo de cambio flexible desde 1994.",
+        "C": "Incorrecta: tasas más altas atraen capitales, no los expulsan."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, economía abierta"
+    },
+    {
+      "id": "MAC-2.3-029",
+      "subarea": "2.3",
+      "tema": "economia-abierta",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Según el modelo Mundell-Fleming (economía pequeña, abierta y con libre movilidad de capitales), con tipo de cambio flexible:",
+      "opciones": {
+        "A": "La política fiscal es muy eficaz y la monetaria no.",
+        "B": "Ninguna de las dos políticas afecta la producción.",
+        "C": "La política monetaria es muy eficaz y la fiscal poco eficaz."
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: eso ocurre con tipo de cambio fijo.",
+        "B": "Incorrecta: con tipo flexible, la política monetaria sí es eficaz.",
+        "C": "Correcta: una baja de r saca capitales, deprecia la moneda y eleva las exportaciones netas; en cambio, la expansión fiscal sube r, aprecia la moneda y reduce las exportaciones netas."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, política económica con tipo de cambio fijo o flexible"
+    },
+    {
+      "id": "MAC-2.3-030",
+      "subarea": "2.3",
+      "tema": "economia-abierta",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Según Mundell-Fleming, ¿por qué la política monetaria no es eficaz con tipo de cambio fijo?",
+      "opciones": {
+        "A": "Porque el banco central debe usarla para defender el tipo de cambio.",
+        "B": "Porque con tipo fijo no hay movilidad de capitales.",
+        "C": "Porque con tipo fijo la tasa de interés no existe."
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: si intenta bajar r, salen capitales y presiona la moneda; para sostener la paridad tiene que revertir la expansión.",
+        "B": "Incorrecta: el modelo supone libre movilidad de capitales en ambos regímenes.",
+        "C": "Incorrecta: la tasa de interés existe, pero queda atada a la tasa internacional."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, política económica con tipo de cambio fijo o flexible"
+    },
+    {
+      "id": "MAC-2.3-031",
+      "subarea": "2.3",
+      "tema": "economia-abierta",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Entre 1954 y 1976 México tuvo un tipo de cambio fijo de $12.50 por dólar. Según Mundell-Fleming, ¿cuál era la herramienta de política más eficaz?",
+      "opciones": {
+        "A": "La política fiscal",
+        "B": "La política monetaria",
+        "C": "Ninguna"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: con tipo de cambio fijo la política fiscal es muy eficaz; por eso fue la herramienta principal (aunque la movilidad de capitales era menor que hoy).",
+        "B": "Incorrecta: con tipo fijo, la política monetaria se dedica a defender la paridad.",
+        "C": "Incorrecta: el modelo indica que la política fiscal sí es eficaz con tipo fijo."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, política económica con tipo de cambio fijo o flexible"
+    },
+    {
+      "id": "MAC-2.3-032",
+      "subarea": "2.3",
+      "tema": "banxico",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cuál es el objetivo prioritario del Banco de México según su mandato constitucional?",
+      "opciones": {
+        "A": "Maximizar el empleo",
+        "B": "Fijar el tipo de cambio",
+        "C": "Procurar la estabilidad del poder adquisitivo de la moneda (inflación baja y estable)"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: Banxico no tiene un mandato dual de empleo como el de otros bancos centrales.",
+        "B": "Incorrecta: desde 1994 el tipo de cambio es flexible.",
+        "C": "Correcta: es su objetivo prioritario; también promueve el sano desarrollo del sistema financiero y de los sistemas de pagos."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, el Banco de México"
+    },
+    {
+      "id": "MAC-2.3-033",
+      "subarea": "2.3",
+      "tema": "banxico",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cuál es la meta de inflación del Banco de México?",
+      "opciones": {
+        "A": "3 % anual, con un intervalo de ±1 punto",
+        "B": "5 % anual exacto",
+        "C": "0 %, para eliminar la inflación"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la meta es 3 % con un intervalo de variabilidad de ±1 punto porcentual.",
+        "B": "Incorrecta: 5 % no es la meta.",
+        "C": "Incorrecta: la meta no es cero."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, el Banco de México"
+    },
+    {
+      "id": "MAC-2.3-034",
+      "subarea": "2.3",
+      "tema": "banxico",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué cambió con la autonomía del Banco de México en 1994?",
+      "opciones": {
+        "A": "Ninguna autoridad puede ordenarle conceder financiamiento.",
+        "B": "Empezó a fijar el tipo de cambio en $12.50.",
+        "C": "Comenzó a dirigir el crédito mediante el encaje legal."
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: antes de 1994 dependía del gobierno y podía financiar el gasto público; la autonomía lo impide.",
+        "B": "Incorrecta: el tipo de cambio fijo de $12.50 fue de 1954 a 1976.",
+        "C": "Incorrecta: el crédito dirigido mediante encaje legal era característico de antes de la autonomía."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, el Banco de México"
+    },
+    {
+      "id": "MAC-2.3-035",
+      "subarea": "2.3",
+      "tema": "banxico",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál es el principal instrumento operativo de la política monetaria de Banxico desde 2008?",
+      "opciones": {
+        "A": "El encaje legal",
+        "B": "La tasa de interés objetivo",
+        "C": "El tipo de cambio fijo"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el encaje legal se usaba antes para dirigir el crédito.",
+        "B": "Correcta: Banxico anuncia una tasa objetivo y opera para que la tasa interbancaria se mantenga en ese nivel.",
+        "C": "Incorrecta: el tipo de cambio es flexible."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, el Banco de México"
+    },
+    {
+      "id": "MAC-2.3-036",
+      "subarea": "2.3",
+      "tema": "mexico-modelos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué rasgo caracterizó al modelo desarrollista en México (1934–1982)?",
+      "opciones": {
+        "A": "La apertura comercial y las privatizaciones.",
+        "B": "El Estado como motor del desarrollo: protegía a la industria, invertía directamente y dirigía el crédito.",
+        "C": "Un banco central autónomo con meta de inflación."
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: eso caracteriza al modelo de libre mercado (desde 1983).",
+        "B": "Correcta: incluyó la sustitución de importaciones, la inversión pública y la banca de desarrollo (Nafin).",
+        "C": "Incorrecta: la autonomía de Banxico es de 1994."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, 1934–1982: el modelo desarrollista"
+    },
+    {
+      "id": "MAC-2.3-037",
+      "subarea": "2.3",
+      "tema": "mexico-modelos",
+      "tipo": "conceptual",
+      "formato": "dos_correctas",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Selecciona las DOS características del modelo de libre mercado en México (1983–2020).",
+      "opciones": {
+        "A": "Apertura comercial: GATT (1986) y TLCAN (1994)",
+        "B": "Tipo de cambio fijo de $12.50 por dólar",
+        "C": "Disciplina fiscal y privatización de empresas públicas"
+      },
+      "correcta": [
+        "A",
+        "C"
+      ],
+      "explicacion": {
+        "A": "Correcta: México se abrió al comercio internacional.",
+        "B": "Incorrecta: el tipo fijo de $12.50 fue de 1954 a 1976, en el modelo desarrollista.",
+        "C": "Correcta: se redujeron el déficit y la deuda, y el Estado vendió empresas."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, 1983–2020: el modelo de libre mercado"
+    },
+    {
+      "id": "MAC-2.3-038",
+      "subarea": "2.3",
+      "tema": "mexico-modelos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué etapa del modelo desarrollista se caracterizó por tipo de cambio fijo e inflación baja?",
+      "opciones": {
+        "A": "El desarrollo compartido (1970–1982)",
+        "B": "El desarrollo estabilizador (1954–1970)",
+        "C": "La sustitución de importaciones (1940–1954)"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: en el desarrollo compartido crecieron el gasto público, la deuda externa y la inflación.",
+        "B": "Correcta: combinó tipo de cambio fijo de $12.50, disciplina fiscal e inflación baja.",
+        "C": "Incorrecta: fue la etapa inicial de industrialización; la estabilidad cambiaria llegó después de 1954."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, dos modelos de desarrollo en México"
+    },
+    {
+      "id": "MAC-2.3-039",
+      "subarea": "2.3",
+      "tema": "mexico-modelos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Qué argumento es una crítica frecuente al modelo de libre mercado en México?",
+      "opciones": {
+        "A": "Una inflación muy alta",
+        "B": "Un crecimiento bajo y volátil, rezago del salario real e informalidad",
+        "C": "La falta de un banco central creíble"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: la inflación bajó de 159 % (1987) a niveles cercanos a la meta de 3 %; es un argumento a favor del modelo.",
+        "B": "Correcta: el crecimiento promedio fue mucho menor que en 1934–1982, y el salario real y la informalidad son críticas comunes.",
+        "C": "Incorrecta: un Banxico autónomo y creíble es un argumento a favor del modelo."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, el debate: argumentos de cada postura"
+    },
+    {
+      "id": "MAC-2.3-040",
+      "subarea": "2.3",
+      "tema": "mexico-modelos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Qué argumento se usa en contra del modelo desarrollista?",
+      "opciones": {
+        "A": "Que tuvo un crecimiento promedio bajo",
+        "B": "Una industria poco competitiva, dependencia de la deuda externa y del petróleo, e inflación y crisis al final del periodo",
+        "C": "Que eliminó la industria nacional"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el crecimiento promedio del periodo fue alto (alrededor de 6 % anual).",
+        "B": "Correcta: son las críticas principales, sobre todo por las crisis de 1976 y 1982.",
+        "C": "Incorrecta: al contrario, impulsó la industrialización."
+      },
+      "formula": null,
+      "fuente": "Presentación Semana 4, el debate: argumentos de cada postura"
     }
   ],
   "formulas": [
-    { "id": "F-MAC-01", "subarea": "2.1", "nombre": "PIB por el lado del gasto", "expresion": "Y = C + I + G + (X − M)",
+    {
+      "id": "F-MAC-01",
+      "subarea": "2.1",
+      "nombre": "PIB por el lado del gasto",
+      "expresion": "Y = C + I + G + (X − M)",
       "variables": "C: consumo; I: inversión; G: gasto de gobierno; X: exportaciones; M: importaciones",
-      "ejemplo": "C = 700, I = 200, G = 150, X = 120, M = 170 → Y = 1,000." },
-    { "id": "F-MAC-02", "subarea": "2.1", "nombre": "PIB real y deflactor", "expresion": "PIB real = Σ Q_t × P_base;  Deflactor = (PIB nominal / PIB real) × 100",
+      "ejemplo": "C = 700, I = 200, G = 150, X = 120, M = 170 → Y = 1,000."
+    },
+    {
+      "id": "F-MAC-02",
+      "subarea": "2.1",
+      "nombre": "PIB real y deflactor",
+      "expresion": "PIB real = Σ Q_t × P_base;  Deflactor = (PIB nominal / PIB real) × 100",
       "variables": "Q_t: cantidades del año; P_base: precios del año base",
-      "ejemplo": "Nominal 2,530 y real 2,200 → deflactor = 115." },
-    { "id": "F-MAC-03", "subarea": "2.1", "nombre": "Tasa de crecimiento", "expresion": "g = (X_t − X_t−1) / X_t−1 × 100",
+      "ejemplo": "Nominal 2,530 y real 2,200 → deflactor = 115."
+    },
+    {
+      "id": "F-MAC-03",
+      "subarea": "2.1",
+      "nombre": "Tasa de crecimiento",
+      "expresion": "g = (X_t − X_t−1) / X_t−1 × 100",
       "variables": "X: PIB real, INPC (inflación) o cualquier variable",
-      "ejemplo": "PIB real de 100 a 103 → g = 3 %. Per cápita ≈ g del PIB − g de la población." },
-    { "id": "F-MAC-04", "subarea": "2.1", "nombre": "Inflación y desempleo", "expresion": "π = (INPC_t − INPC_t−1)/INPC_t−1 × 100;  u = Desocupados / PEA × 100",
+      "ejemplo": "PIB real de 100 a 103 → g = 3 %. Per cápita ≈ g del PIB − g de la población."
+    },
+    {
+      "id": "F-MAC-04",
+      "subarea": "2.1",
+      "nombre": "Inflación y desempleo",
+      "expresion": "π = (INPC_t − INPC_t−1)/INPC_t−1 × 100;  u = Desocupados / PEA × 100",
       "variables": "INPC: Índice Nacional de Precios al Consumidor (INEGI); PEA: población económicamente activa (ENOE)",
-      "ejemplo": "Desocupados = 1.8 millones, PEA = 60 millones → u = 3 %." },
-    { "id": "F-MAC-05", "subarea": "2.2", "nombre": "Multiplicador del gasto", "expresion": "k = 1 / (1 − PMC);  ΔY = k × ΔG",
+      "ejemplo": "Desocupados = 1.8 millones, PEA = 60 millones → u = 3 %."
+    },
+    {
+      "id": "F-MAC-05",
+      "subarea": "2.2",
+      "nombre": "Multiplicador del gasto",
+      "expresion": "k = 1 / (1 − PMC);  ΔY = k × ΔG",
       "variables": "PMC: propensión marginal a consumir",
-      "ejemplo": "PMC = 0.8 → k = 5; ΔG = 100 → ΔY = 500." },
-    { "id": "F-MAC-06", "subarea": "2.3", "nombre": "Regla del 70", "expresion": "Años para duplicarse ≈ 70 / g (%)",
+      "ejemplo": "PMC = 0.8 → k = 5; ΔG = 100 → ΔY = 500."
+    },
+    {
+      "id": "F-MAC-06",
+      "subarea": "2.3",
+      "nombre": "Regla del 70",
+      "expresion": "Años para duplicarse ≈ 70 / g (%)",
       "variables": "g: tasa de crecimiento anual en porcentaje",
-      "ejemplo": "g = 2 % → 35 años; g = 7 % → 10 años." },
-    { "id": "F-MAC-07", "subarea": "2.3", "nombre": "Modelo de Solow", "expresion": "Δk = s·f(k) − δk;  estado estacionario: s·f(k*) = δk*;  con población: s·f(k*) = (δ + n)k*",
+      "ejemplo": "g = 2 % → 35 años; g = 7 % → 10 años."
+    },
+    {
+      "id": "F-MAC-07",
+      "subarea": "2.3",
+      "nombre": "Modelo de Solow",
+      "expresion": "Δk = s·f(k) − δk;  estado estacionario: s·f(k*) = δk*;  con población: s·f(k*) = (δ + n)k*",
       "variables": "s: tasa de ahorro; δ: depreciación; n: crecimiento de la población; k: capital por trabajador",
-      "ejemplo": "f(k) = √k, s = 0.3, δ = 0.1 → k* = 9, y* = 3." }
+      "ejemplo": "f(k) = √k, s = 0.3, δ = 0.1 → k* = 9, y* = 3."
+    }
   ]
 }
