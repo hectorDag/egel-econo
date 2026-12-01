@@ -27,7 +27,7 @@ const Progreso = {
     } catch { this.e = this.porDefecto(); }
     return this.e;
   },
-  guardar() { localStorage.setItem(this.CLAVE, JSON.stringify(this.e)); },
+  guardar() { try { localStorage.setItem(this.CLAVE, JSON.stringify(this.e)); } catch {} },
 
   dia(fecha = U.hoy()) {
     if (!this.e.dias[fecha]) this.e.dias[fecha] = { preguntas: 0, aciertos: 0, tarjetas: 0, fallos: [], xp: 0, mision: false, sesion: {} };

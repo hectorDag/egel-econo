@@ -1,0 +1,343 @@
+{
+  "clasifica": [
+    {
+      "id": "pol-fiscal-monetaria",
+      "examen": "econo",
+      "titulo": "Política fiscal o monetaria",
+      "instruccion": "Clasifica cada medida según quién la aplica y con qué instrumento.",
+      "categorias": [
+        {
+          "nombre": "Política fiscal",
+          "items": [
+            "Bajar el ISR a las empresas",
+            "Aumentar el gasto en infraestructura",
+            "Dar transferencias a los hogares",
+            "Subir la tasa del IVA"
+          ]
+        },
+        {
+          "nombre": "Política monetaria",
+          "items": [
+            "Subir la tasa de interés objetivo",
+            "Comprar bonos en el mercado abierto",
+            "Cambiar el encaje legal",
+            "Inyectar liquidez al sistema bancario"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "curvas",
+      "examen": "econo",
+      "titulo": "¿Qué se mueve en la gráfica?",
+      "instruccion": "Decide si el hecho causa un movimiento sobre la curva o desplaza la demanda o la oferta del bien.",
+      "categorias": [
+        {
+          "nombre": "Movimiento sobre la curva",
+          "items": [
+            "Cambia el precio del propio bien"
+          ]
+        },
+        {
+          "nombre": "Desplaza la demanda",
+          "items": [
+            "Aumenta el ingreso de los consumidores",
+            "Sube el precio de un bien sustituto",
+            "Cambian los gustos a favor del bien",
+            "Se espera que el precio suba el próximo mes"
+          ]
+        },
+        {
+          "nombre": "Desplaza la oferta",
+          "items": [
+            "Mejora la tecnología de producción",
+            "Sube el costo de los insumos",
+            "Entran nuevos productores al mercado"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pib-gasto",
+      "examen": "econo",
+      "titulo": "El PIB por el lado del gasto",
+      "instruccion": "¿En qué componente del PIB se registra cada operación? Ojo: algunas no se cuentan.",
+      "categorias": [
+        {
+          "nombre": "Consumo",
+          "items": [
+            "Una familia compra su despensa",
+            "Pago de una colegiatura privada"
+          ]
+        },
+        {
+          "nombre": "Inversión",
+          "items": [
+            "Una empresa compra maquinaria nueva",
+            "Se construye una casa nueva",
+            "Aumentan los inventarios de una tienda"
+          ]
+        },
+        {
+          "nombre": "Gasto de gobierno",
+          "items": [
+            "Sueldos de maestros de escuelas públicas",
+            "Construcción de una carretera federal"
+          ]
+        },
+        {
+          "nombre": "No se cuenta en el PIB",
+          "items": [
+            "Pensión pagada a un jubilado",
+            "Compra de un auto usado",
+            "Compra de acciones en la bolsa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mercados",
+      "examen": "econo",
+      "titulo": "Estructuras de mercado",
+      "instruccion": "Relaciona cada descripción con la estructura de mercado que le corresponde.",
+      "categorias": [
+        {
+          "nombre": "Competencia perfecta",
+          "items": [
+            "Miles de productores de un grano idéntico que aceptan el precio"
+          ]
+        },
+        {
+          "nombre": "Competencia monopolística",
+          "items": [
+            "Muchas cafeterías con productos diferenciados",
+            "Libre entrada y productos parecidos pero no iguales"
+          ]
+        },
+        {
+          "nombre": "Oligopolio",
+          "items": [
+            "Pocas empresas que vigilan las decisiones de las otras",
+            "Tres compañías concentran la telefonía móvil"
+          ]
+        },
+        {
+          "nombre": "Monopolio",
+          "items": [
+            "Un solo vendedor sin sustitutos cercanos",
+            "Una empresa con barreras legales que impiden la entrada"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flujo-efectivo",
+      "examen": "finanzas",
+      "titulo": "Estado de flujos de efectivo",
+      "instruccion": "Clasifica cada movimiento en su actividad.",
+      "categorias": [
+        {
+          "nombre": "Operación",
+          "items": [
+            "Cobro a clientes",
+            "Pago a proveedores",
+            "Pago de sueldos"
+          ]
+        },
+        {
+          "nombre": "Inversión",
+          "items": [
+            "Compra de maquinaria",
+            "Venta de un terreno",
+            "Compra de equipo de transporte"
+          ]
+        },
+        {
+          "nombre": "Financiamiento",
+          "items": [
+            "Préstamo bancario recibido",
+            "Pago de dividendos",
+            "Emisión de acciones"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "balance",
+      "examen": "finanzas",
+      "titulo": "Arma el balance general",
+      "instruccion": "Ubica cada cuenta en el estado de situación financiera.",
+      "categorias": [
+        {
+          "nombre": "Activo circulante",
+          "items": [
+            "Efectivo",
+            "Clientes",
+            "Inventarios"
+          ]
+        },
+        {
+          "nombre": "Activo no circulante",
+          "items": [
+            "Maquinaria y equipo",
+            "Patentes y marcas"
+          ]
+        },
+        {
+          "nombre": "Pasivo",
+          "items": [
+            "Proveedores",
+            "Préstamo bancario",
+            "Impuestos por pagar"
+          ]
+        },
+        {
+          "nombre": "Capital contable",
+          "items": [
+            "Capital social",
+            "Utilidades retenidas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "autoridades",
+      "examen": "finanzas",
+      "titulo": "¿Quién supervisa a quién?",
+      "instruccion": "Asigna cada entidad o trámite a la autoridad que le corresponde.",
+      "categorias": [
+        {
+          "nombre": "CNBV",
+          "items": [
+            "Bancos múltiples",
+            "Casas de bolsa",
+            "Fondos de inversión"
+          ]
+        },
+        {
+          "nombre": "CNSF",
+          "items": [
+            "Aseguradoras",
+            "Afianzadoras"
+          ]
+        },
+        {
+          "nombre": "Consar",
+          "items": [
+            "Afores",
+            "Siefores"
+          ]
+        },
+        {
+          "nombre": "Condusef",
+          "items": [
+            "Queja por un cargo no reconocido",
+            "Conciliación entre un usuario y su banco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "riesgo",
+      "examen": "finanzas",
+      "titulo": "Riesgo sistemático o no sistemático",
+      "instruccion": "¿Se puede eliminar diversificando?",
+      "categorias": [
+        {
+          "nombre": "Sistemático (no diversificable)",
+          "items": [
+            "Banxico sube la tasa de interés",
+            "Recesión en la economía",
+            "Depreciación general del peso"
+          ]
+        },
+        {
+          "nombre": "No sistemático (diversificable)",
+          "items": [
+            "Huelga en una empresa",
+            "Falla de un producto de una marca",
+            "Renuncia del director de una emisora"
+          ]
+        }
+      ]
+    }
+  ],
+  "linea": [
+    {
+      "anio": 1925,
+      "evento": "Se funda el Banco de México"
+    },
+    {
+      "anio": 1938,
+      "evento": "Expropiación petrolera"
+    },
+    {
+      "anio": 1954,
+      "evento": "El peso se devalúa a 12.50 por dólar"
+    },
+    {
+      "anio": 1965,
+      "evento": "Arranca el programa de maquiladoras en la frontera norte"
+    },
+    {
+      "anio": 1976,
+      "evento": "Fin del tipo de cambio fijo de 12.50 pesos por dólar"
+    },
+    {
+      "anio": 1978,
+      "evento": "Primera emisión de Cetes"
+    },
+    {
+      "anio": 1982,
+      "evento": "Nacionalización de la banca"
+    },
+    {
+      "anio": 1986,
+      "evento": "México ingresa al GATT"
+    },
+    {
+      "anio": 1993,
+      "evento": "Entra en circulación el nuevo peso (se quitan tres ceros)"
+    },
+    {
+      "anio": 1994,
+      "evento": "Entra en vigor el TLCAN"
+    },
+    {
+      "anio": 1995,
+      "evento": "Se crean las Unidades de Inversión (UDIS)"
+    },
+    {
+      "anio": 1997,
+      "evento": "Comienzan a operar las Afores"
+    },
+    {
+      "anio": 1998,
+      "evento": "Inicia operaciones MexDer, la bolsa de derivados"
+    },
+    {
+      "anio": 1999,
+      "evento": "Se crea el IPAB"
+    },
+    {
+      "anio": 2001,
+      "evento": "Banxico adopta formalmente el esquema de objetivos de inflación"
+    },
+    {
+      "anio": 2008,
+      "evento": "Crisis financiera global"
+    },
+    {
+      "anio": 2014,
+      "evento": "Se promulga la reforma financiera"
+    },
+    {
+      "anio": 2018,
+      "evento": "Se publica la Ley Fintech"
+    },
+    {
+      "anio": 2020,
+      "evento": "Entra en vigor el T-MEC"
+    }
+  ]
+}
