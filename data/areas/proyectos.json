@@ -1,0 +1,3064 @@
+{
+  "area": "PRO",
+  "version": 1,
+  "casos": [
+    {
+      "id": "PRO-3.1-C01",
+      "subarea": "3.1",
+      "titulo": "Balance general de Comercializadora del Bajío",
+      "texto": "Cifras al 31 de diciembre, en miles de pesos.",
+      "tabla": {
+        "encabezados": [
+          "Cuenta",
+          "Monto"
+        ],
+        "filas": [
+          [
+            "Efectivo",
+            "120"
+          ],
+          [
+            "Clientes (cuentas por cobrar)",
+            "280"
+          ],
+          [
+            "Inventarios",
+            "400"
+          ],
+          [
+            "Activo fijo neto",
+            "1,200"
+          ],
+          [
+            "Proveedores",
+            "300"
+          ],
+          [
+            "Préstamo bancario a corto plazo",
+            "100"
+          ],
+          [
+            "Deuda a largo plazo",
+            "600"
+          ],
+          [
+            "Capital contable",
+            "1,000"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "PRO-3.1-C02",
+      "subarea": "3.1",
+      "titulo": "Estado de resultados de Muebles Sierra",
+      "texto": "Cifras anuales, en miles de pesos. Los gastos de operación incluyen 200 de depreciación. El activo total es de 4,900 y el capital contable de 2,450.",
+      "tabla": {
+        "encabezados": [
+          "Concepto",
+          "Monto"
+        ],
+        "filas": [
+          [
+            "Ventas netas",
+            "5,000"
+          ],
+          [
+            "Costo de ventas",
+            "3,000"
+          ],
+          [
+            "Gastos de operación",
+            "1,200"
+          ],
+          [
+            "Gastos financieros (intereses)",
+            "100"
+          ],
+          [
+            "Tasa de ISR",
+            "30 %"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "PRO-3.2-C01",
+      "subarea": "3.2",
+      "titulo": "El crédito de equipo de una cafetería",
+      "texto": "Una cafetería pide un préstamo de **100,000 pesos** para comprar una cafetera industrial. Lo pagará en **3 pagos anuales iguales** (al final de cada año) con una tasa de **12 % anual**."
+    },
+    {
+      "id": "PRO-3.3-C01",
+      "subarea": "3.3",
+      "titulo": "Evaluación social de un libramiento",
+      "texto": "Un municipio evalúa construir un libramiento. La inversión inicial es de **500 millones de pesos** (año 0) y generará beneficios sociales netos de **150 millones al año durante 5 años**. La tasa social de descuento es **10 %**."
+    },
+    {
+      "id": "PRO-3.3-C02",
+      "subarea": "3.3",
+      "titulo": "Dos alternativas para abastecer de agua a una comunidad",
+      "texto": "Ambas alternativas dan el mismo servicio y duran 10 años. La tasa social de descuento es 10 %. El factor de recuperación de capital a 10 años y 10 % es **0.16275**.",
+      "tabla": {
+        "encabezados": [
+          "Alternativa",
+          "Inversión inicial",
+          "Costo de operación anual"
+        ],
+        "filas": [
+          [
+            "A. Pozo con planta de bombeo",
+            "1,000",
+            "100"
+          ],
+          [
+            "B. Pipas y tanques",
+            "600",
+            "180"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "PRO-3.4-C01",
+      "subarea": "3.4",
+      "titulo": "Una planta de envasado de agua purificada",
+      "texto": "Un grupo de inversionistas evalúa una planta. Su tasa de rendimiento mínima aceptable (TREMA) es **12 %**. Los flujos netos de efectivo esperados (miles de pesos) son:",
+      "tabla": {
+        "encabezados": [
+          "Año",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "filas": [
+          [
+            "Flujo neto",
+            "−1,000",
+            "300",
+            "400",
+            "500",
+            "300"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "PRO-3.4-C02",
+      "subarea": "3.4",
+      "titulo": "Pronóstico de la demanda con un modelo econométrico",
+      "texto": "Para el estudio de mercado de un producto, se estimó por mínimos cuadrados ordinarios:\n**Q = 120 − 4.5P + 0.8Y**\ndonde Q es la cantidad demandada (miles de unidades), P el precio (pesos) e Y el ingreso promedio (miles de pesos). R² = 0.86; todos los coeficientes son significativos al 5 %."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "PRO-3.1-001",
+      "subarea": "3.1",
+      "tema": "razones",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": "PRO-3.1-C01",
+      "enunciado": "¿Cuál es la razón circulante de la empresa?",
+      "opciones": {
+        "A": "1.0",
+        "B": "2.0",
+        "C": "0.5"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 1.0 es la prueba ácida, que excluye los inventarios.",
+        "B": "Correcta: activo circulante / pasivo circulante = (120 + 280 + 400)/(300 + 100) = 800/400 = 2.0.",
+        "C": "Incorrecta: 0.5 invierte el cociente (pasivo circulante / activo circulante)."
+      },
+      "formula": "F-PRO-03",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-002",
+      "subarea": "3.1",
+      "tema": "razones",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.1-C01",
+      "enunciado": "¿Cuál es la prueba ácida?",
+      "opciones": {
+        "A": "2.0",
+        "B": "1.0",
+        "C": "0.3"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 2.0 es la razón circulante; incluye inventarios.",
+        "B": "Correcta: (activo circulante − inventarios)/pasivo circulante = (800 − 400)/400 = 1.0.",
+        "C": "Incorrecta: 0.3 = 120/400 solo considera el efectivo (razón de efectivo)."
+      },
+      "formula": "F-PRO-03",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-003",
+      "subarea": "3.1",
+      "tema": "razones",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": "PRO-3.1-C01",
+      "enunciado": "¿Qué proporción de los activos está financiada con pasivos (razón de endeudamiento)?",
+      "opciones": {
+        "A": "50 %",
+        "B": "100 %",
+        "C": "30 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: pasivo total / activo total = 1,000/2,000 = 50 %.",
+        "B": "Incorrecta: 100 % es la razón pasivo/capital (1,000/1,000), no pasivo/activo.",
+        "C": "Incorrecta: 30 % = 600/2,000 solo considera la deuda de largo plazo."
+      },
+      "formula": "F-PRO-03",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-004",
+      "subarea": "3.1",
+      "tema": "balance",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.1-C01",
+      "enunciado": "¿Cuál es el capital de trabajo neto de la empresa?",
+      "opciones": {
+        "A": "800 mil pesos",
+        "B": "400 mil pesos",
+        "C": "1,000 mil pesos"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 800 es el activo circulante total.",
+        "B": "Correcta: capital de trabajo = activo circulante − pasivo circulante = 800 − 400 = 400.",
+        "C": "Incorrecta: 1,000 es el capital contable, que es otro concepto."
+      },
+      "formula": "F-PRO-01",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-005",
+      "subarea": "3.1",
+      "tema": "resultados",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.1-C02",
+      "enunciado": "¿Cuál es la utilidad neta?",
+      "opciones": {
+        "A": "490",
+        "B": "700",
+        "C": "560"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: utilidad bruta 2,000; UAII = 2,000 − 1,200 = 800; UAI = 800 − 100 = 700; utilidad neta = 700 × (1 − 0.30) = 490.",
+        "B": "Incorrecta: 700 es la utilidad antes de impuestos.",
+        "C": "Incorrecta: 560 = 800 × 0.7 aplica el impuesto antes de restar los intereses."
+      },
+      "formula": "F-PRO-02",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-006",
+      "subarea": "3.1",
+      "tema": "razones",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": "PRO-3.1-C02",
+      "enunciado": "¿Cuál es el margen bruto?",
+      "opciones": {
+        "A": "16 %",
+        "B": "40 %",
+        "C": "9.8 %"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 16 % = 800/5,000 es el margen de operación.",
+        "B": "Correcta: utilidad bruta / ventas = 2,000/5,000 = 40 %.",
+        "C": "Incorrecta: 9.8 % = 490/5,000 es el margen neto."
+      },
+      "formula": "F-PRO-03",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-007",
+      "subarea": "3.1",
+      "tema": "razones",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": "PRO-3.1-C02",
+      "enunciado": "Según el método DuPont, ¿cuál es el rendimiento sobre el capital (ROE) y de qué se compone?",
+      "opciones": {
+        "A": "10 %: margen neto × rotación de activos",
+        "B": "9.8 %: utilidad neta / ventas",
+        "C": "20 %: margen neto (9.8 %) × rotación de activos (≈1.02) × multiplicador de capital (2)"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 10 % es el ROA (490/4,900); falta el apalancamiento.",
+        "B": "Incorrecta: 9.8 % es el margen neto, solo uno de los tres componentes del ROE.",
+        "C": "Correcta: ROE = 490/2,450 = 20 %, y DuPont lo descompone en 0.098 × 1.0204 × 2 ≈ 0.20."
+      },
+      "formula": "F-PRO-03",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-008",
+      "subarea": "3.1",
+      "tema": "flujo-efectivo",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": "PRO-3.1-C02",
+      "enunciado": "Por el método indirecto, ¿cuál es el flujo de efectivo de la operación, si el capital de trabajo no cambió?",
+      "opciones": {
+        "A": "490",
+        "B": "290",
+        "C": "690"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la utilidad neta no es igual al flujo de efectivo; la depreciación se restó pero no salió dinero.",
+        "B": "Incorrecta: 290 resta la depreciación por segunda vez en lugar de sumarla.",
+        "C": "Correcta: utilidad neta + depreciación = 490 + 200 = 690."
+      },
+      "formula": "F-PRO-02",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-009",
+      "subarea": "3.1",
+      "tema": "estados-financieros",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué estado financiero muestra los recursos de la empresa (activos), sus obligaciones (pasivos) y su capital en una fecha determinada?",
+      "opciones": {
+        "A": "Estado de situación financiera (balance general)",
+        "B": "Estado de resultados",
+        "C": "Estado de flujo de efectivo"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: es una \"fotografía\" a una fecha: activo = pasivo + capital.",
+        "B": "Incorrecta: el estado de resultados muestra ingresos y gastos de un periodo.",
+        "C": "Incorrecta: el flujo de efectivo muestra entradas y salidas de dinero en un periodo."
+      },
+      "formula": "F-PRO-01",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-010",
+      "subarea": "3.1",
+      "tema": "estados-financieros",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cuál es la ecuación contable fundamental?",
+      "opciones": {
+        "A": "Activo = Ingresos − Gastos",
+        "B": "Activo = Pasivo + Capital contable",
+        "C": "Capital = Activo + Pasivo"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: ingresos menos gastos es la utilidad.",
+        "B": "Correcta: todo lo que tiene la empresa se financia con recursos de terceros (pasivo) o de los dueños (capital).",
+        "C": "Incorrecta: el capital es el activo menos el pasivo."
+      },
+      "formula": "F-PRO-01",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-011",
+      "subarea": "3.1",
+      "tema": "estados-financieros",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué organismo emite en México las Normas de Información Financiera (NIF)?",
+      "opciones": {
+        "A": "El SAT",
+        "B": "El CINIF (Consejo Mexicano de Normas de Información Financiera)",
+        "C": "La Bolsa Mexicana de Valores"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el SAT aplica las leyes fiscales, no emite normas contables.",
+        "B": "Correcta: el CINIF emite las NIF que rigen la preparación de los estados financieros.",
+        "C": "Incorrecta: la BMV pide información financiera a las emisoras, pero no emite las NIF."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-012",
+      "subarea": "3.1",
+      "tema": "estados-financieros",
+      "tipo": "conceptual",
+      "formato": "dos_correctas",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Selecciona las DOS cuentas que pertenecen al activo.",
+      "opciones": {
+        "A": "Inventarios",
+        "B": "Proveedores",
+        "C": "Maquinaria y equipo"
+      },
+      "correcta": [
+        "A",
+        "C"
+      ],
+      "explicacion": {
+        "A": "Correcta: son bienes de la empresa que se espera vender; es activo circulante.",
+        "B": "Incorrecta: es una obligación de pago con terceros; es pasivo.",
+        "C": "Correcta: es un bien de uso duradero; es activo no circulante (fijo)."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-013",
+      "subarea": "3.1",
+      "tema": "balance",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Una empresa tiene activos por 3,500 y pasivos por 2,100. ¿Cuál es su capital contable?",
+      "opciones": {
+        "A": "5,600",
+        "B": "1,400",
+        "C": "0.6"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 5,600 suma activos y pasivos.",
+        "B": "Correcta: capital = activo − pasivo = 3,500 − 2,100 = 1,400.",
+        "C": "Incorrecta: 0.6 = 2,100/3,500 es la razón de endeudamiento."
+      },
+      "formula": "F-PRO-01",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-014",
+      "subarea": "3.1",
+      "tema": "balance",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cómo se clasifica un préstamo bancario que la empresa debe pagar en 18 meses?",
+      "opciones": {
+        "A": "Pasivo no circulante (largo plazo)",
+        "B": "Pasivo circulante (corto plazo)",
+        "C": "Capital contable"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: vence en más de un año, así que es de largo plazo (salvo la porción que venza dentro de los próximos 12 meses).",
+        "B": "Incorrecta: el pasivo circulante vence en 12 meses o menos (o en el ciclo de operación).",
+        "C": "Incorrecta: es una deuda con un tercero, no aportación de los dueños."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-015",
+      "subarea": "3.1",
+      "tema": "balance",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué representan las utilidades retenidas dentro del capital contable?",
+      "opciones": {
+        "A": "Las deudas con los accionistas",
+        "B": "El efectivo que la empresa tiene en el banco",
+        "C": "Las ganancias acumuladas que no se han repartido como dividendos"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no son un pasivo.",
+        "B": "Incorrecta: las utilidades retenidas no son necesariamente efectivo; pueden estar invertidas en otros activos.",
+        "C": "Correcta: son utilidades reinvertidas en la empresa; son una fuente interna de financiamiento."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-016",
+      "subarea": "3.1",
+      "tema": "resultados",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué mide el estado de resultados?",
+      "opciones": {
+        "A": "La posición de activos y pasivos en una fecha",
+        "B": "Los ingresos, costos y gastos de un periodo, y la utilidad o pérdida que resulta",
+        "C": "Las aportaciones de los socios"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: eso lo muestra el balance general.",
+        "B": "Correcta: muestra el desempeño de la empresa durante un periodo.",
+        "C": "Incorrecta: eso se ve en el estado de cambios en el capital contable."
+      },
+      "formula": "F-PRO-02",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-017",
+      "subarea": "3.1",
+      "tema": "resultados",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una empresa vende 800, su costo de ventas es 500, sus gastos de operación son 150 y paga 30 de intereses. ¿Cuál es su utilidad de operación (UAII)?",
+      "opciones": {
+        "A": "300",
+        "B": "120",
+        "C": "150"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 300 es la utilidad bruta (800 − 500).",
+        "B": "Incorrecta: 120 ya resta los intereses; es la utilidad antes de impuestos.",
+        "C": "Correcta: UAII = 800 − 500 − 150 = 150; los intereses se restan después."
+      },
+      "formula": "F-PRO-02",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-018",
+      "subarea": "3.1",
+      "tema": "resultados",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Por qué la depreciación aparece como gasto en el estado de resultados aunque no implique una salida de efectivo en el periodo?",
+      "opciones": {
+        "A": "Porque distribuye el costo de un activo fijo a lo largo de su vida útil",
+        "B": "Porque es un pago que se hace al SAT",
+        "C": "Porque representa la compra de maquinaria nueva"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: reconoce el desgaste del activo en cada periodo; el desembolso ocurrió al comprarlo.",
+        "B": "Incorrecta: no es un pago de impuestos, aunque sí reduce la base gravable.",
+        "C": "Incorrecta: la compra de maquinaria es inversión, no gasto del periodo."
+      },
+      "formula": "F-PRO-04",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-019",
+      "subarea": "3.1",
+      "tema": "flujo-efectivo",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿En qué sección del estado de flujo de efectivo se registra la compra de maquinaria?",
+      "opciones": {
+        "A": "Actividades de operación",
+        "B": "Actividades de financiamiento",
+        "C": "Actividades de inversión"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: operación incluye cobros a clientes y pagos a proveedores y empleados.",
+        "B": "Incorrecta: financiamiento registra préstamos, aportaciones y dividendos.",
+        "C": "Correcta: adquirir activos de largo plazo es una actividad de inversión."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-020",
+      "subarea": "3.1",
+      "tema": "flujo-efectivo",
+      "tipo": "conceptual",
+      "formato": "dos_correctas",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Selecciona las DOS operaciones que son actividades de financiamiento.",
+      "opciones": {
+        "A": "Obtener un préstamo bancario",
+        "B": "Cobrar a clientes",
+        "C": "Pagar dividendos a los accionistas"
+      },
+      "correcta": [
+        "A",
+        "C"
+      ],
+      "explicacion": {
+        "A": "Correcta: es una fuente de recursos de terceros.",
+        "B": "Incorrecta: es una actividad de operación.",
+        "C": "Correcta: es un pago a los dueños; se clasifica como financiamiento."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-021",
+      "subarea": "3.1",
+      "tema": "flujo-efectivo",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una empresa reporta utilidades, pero tiene problemas para pagar a sus proveedores. ¿Cuál es la explicación más probable?",
+      "opciones": {
+        "A": "Sus ventas son a crédito y aún no cobra a sus clientes, o ha acumulado inventarios",
+        "B": "Su depreciación es muy alta",
+        "C": "Tiene demasiado capital contable"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la utilidad contable no es efectivo; si el dinero está en cuentas por cobrar o inventarios, falta liquidez.",
+        "B": "Incorrecta: la depreciación no consume efectivo; al contrario, se suma en el flujo de operación.",
+        "C": "Incorrecta: tener mucho capital no causa falta de liquidez."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-022",
+      "subarea": "3.1",
+      "tema": "razones",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué mide la razón circulante?",
+      "opciones": {
+        "A": "La rentabilidad sobre la inversión de los accionistas",
+        "B": "La liquidez: capacidad de pagar las deudas de corto plazo con los activos de corto plazo",
+        "C": "El nivel de endeudamiento de largo plazo"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: eso es el ROE.",
+        "B": "Correcta: compara el activo circulante con el pasivo circulante.",
+        "C": "Incorrecta: el endeudamiento se mide con pasivo/activo o pasivo/capital."
+      },
+      "formula": "F-PRO-03",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-023",
+      "subarea": "3.1",
+      "tema": "razones",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "El costo de ventas anual es 6,000 y el inventario promedio es 1,500. ¿Cuál es la rotación de inventarios y cuántos días tarda en venderse el inventario?",
+      "opciones": {
+        "A": "4 veces; 4 días",
+        "B": "0.25 veces; 1,460 días",
+        "C": "4 veces; unos 91 días"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la rotación es correcta, pero los días se obtienen dividiendo 365 entre la rotación.",
+        "B": "Incorrecta: invierte el cociente.",
+        "C": "Correcta: rotación = 6,000/1,500 = 4 veces al año; días = 365/4 ≈ 91."
+      },
+      "formula": "F-PRO-03",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-024",
+      "subarea": "3.1",
+      "tema": "razones",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "El análisis vertical de los estados financieros consiste en:",
+      "opciones": {
+        "A": "Expresar cada cuenta como porcentaje de una cifra base del mismo periodo (activo total o ventas)",
+        "B": "Comparar una misma cuenta a lo largo de varios años",
+        "C": "Calcular el valor presente de los flujos"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: por ejemplo, cada gasto como % de las ventas o cada activo como % del activo total.",
+        "B": "Incorrecta: eso es el análisis horizontal.",
+        "C": "Incorrecta: eso es evaluación de proyectos, no análisis de estados financieros."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-025",
+      "subarea": "3.1",
+      "tema": "razones",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Las ventas de una empresa pasaron de 2,000 en 2024 a 2,300 en 2025. Según el análisis horizontal, ¿cuál fue la variación?",
+      "opciones": {
+        "A": "15 %",
+        "B": "13 %",
+        "C": "300 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: (2,300 − 2,000)/2,000 = 15 %.",
+        "B": "Incorrecta: 13 % = 300/2,300 usa el año final como base.",
+        "C": "Incorrecta: 300 es la variación absoluta, no porcentual."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-026",
+      "subarea": "3.1",
+      "tema": "depreciacion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un equipo cuesta 250,000, tiene un valor de rescate de 50,000 y una vida útil de 5 años. Con el método de línea recta, ¿cuál es la depreciación anual?",
+      "opciones": {
+        "A": "50,000",
+        "B": "40,000",
+        "C": "60,000"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 50,000 = 250,000/5 ignora el valor de rescate.",
+        "B": "Correcta: (250,000 − 50,000)/5 = 40,000 por año.",
+        "C": "Incorrecta: 60,000 = (250,000 + 50,000)/5 suma el valor de rescate."
+      },
+      "formula": "F-PRO-04",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-027",
+      "subarea": "3.1",
+      "tema": "depreciacion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Con los datos anteriores (costo 250,000, rescate 50,000, 5 años, línea recta), ¿cuál es el valor en libros del equipo al final del segundo año?",
+      "opciones": {
+        "A": "80,000",
+        "B": "200,000",
+        "C": "170,000"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 80,000 es la depreciación acumulada, no el valor en libros.",
+        "B": "Incorrecta: 200,000 es el monto depreciable total (costo − rescate).",
+        "C": "Correcta: 250,000 − 2 × 40,000 = 170,000."
+      },
+      "formula": "F-PRO-04",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-028",
+      "subarea": "3.1",
+      "tema": "depreciacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué diferencia hay entre depreciación y amortización?",
+      "opciones": {
+        "A": "La depreciación se aplica a activos fijos tangibles; la amortización, a activos intangibles o cargos diferidos",
+        "B": "Son lo mismo con otro nombre",
+        "C": "La depreciación es para terrenos y la amortización para edificios"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: por ejemplo, se deprecia una máquina y se amortiza una patente o los gastos de instalación.",
+        "B": "Incorrecta: se aplican a tipos de activos distintos.",
+        "C": "Incorrecta: los terrenos no se deprecian, porque no se desgastan."
+      },
+      "formula": "F-PRO-04",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-029",
+      "subarea": "3.1",
+      "tema": "foda",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "En un análisis FODA, ¿qué elementos son internos a la organización?",
+      "opciones": {
+        "A": "Oportunidades y amenazas",
+        "B": "Fortalezas y oportunidades",
+        "C": "Fortalezas y debilidades"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: oportunidades y amenazas son factores externos del entorno.",
+        "B": "Incorrecta: mezcla un factor interno (fortalezas) con uno externo (oportunidades).",
+        "C": "Correcta: fortalezas y debilidades dependen de la propia organización."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-030",
+      "subarea": "3.1",
+      "tema": "foda",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una empresa de alimentos detecta que una nueva norma de etiquetado puede reducir la demanda de sus productos. En el FODA, esto es:",
+      "opciones": {
+        "A": "Una debilidad",
+        "B": "Una fortaleza",
+        "C": "Una amenaza"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no es una carencia interna de la empresa, sino un cambio del entorno.",
+        "B": "Incorrecta: no favorece a la empresa.",
+        "C": "Correcta: es un factor externo que puede perjudicarla."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.1-031",
+      "subarea": "3.1",
+      "tema": "foda",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una estrategia que usa las fortalezas de la empresa para aprovechar las oportunidades del entorno se llama:",
+      "opciones": {
+        "A": "Estrategia FO (ofensiva)",
+        "B": "Estrategia DA (defensiva o de supervivencia)",
+        "C": "Estrategia DO (adaptativa)"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: combina fortalezas internas con oportunidades externas.",
+        "B": "Incorrecta: DA busca minimizar debilidades y evitar amenazas.",
+        "C": "Incorrecta: DO busca superar debilidades aprovechando oportunidades."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida"
+    },
+    {
+      "id": "PRO-3.2-001",
+      "subarea": "3.2",
+      "tema": "interes-simple",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Se invierten 10,000 pesos a una tasa de interés simple de 12 % anual durante 3 años. ¿Cuál es el monto al final?",
+      "opciones": {
+        "A": "13,600",
+        "B": "14,049.28",
+        "C": "3,600"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: M = C(1 + i·n) = 10,000(1 + 0.12 × 3) = 13,600.",
+        "B": "Incorrecta: 14,049.28 es el monto con interés compuesto, 10,000(1.12)³.",
+        "C": "Incorrecta: 3,600 es solo el interés, no el monto."
+      },
+      "formula": "F-PRO-05",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-002",
+      "subarea": "3.2",
+      "tema": "interes-simple",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuántos años se necesitan para que 5,000 pesos generen 1,500 de interés a una tasa simple de 10 % anual?",
+      "opciones": {
+        "A": "30 años",
+        "B": "0.3 años",
+        "C": "3 años"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 30 = 1,500/50 usa la tasa como 1 % en lugar de 10 %.",
+        "B": "Incorrecta: 0.3 = 1,500/5,000 es la proporción del interés sobre el capital, no el tiempo.",
+        "C": "Correcta: I = C·i·n → n = 1,500/(5,000 × 0.10) = 3 años."
+      },
+      "formula": "F-PRO-05",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-003",
+      "subarea": "3.2",
+      "tema": "interes-compuesto",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Se invierten 10,000 pesos a 10 % anual compuesto durante 3 años. ¿Cuál es el valor futuro?",
+      "opciones": {
+        "A": "13,310",
+        "B": "13,000",
+        "C": "3,310"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: VF = 10,000(1.10)³ = 13,310.",
+        "B": "Incorrecta: 13,000 es el monto con interés simple.",
+        "C": "Incorrecta: 3,310 es solo el interés ganado."
+      },
+      "formula": "F-PRO-05",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-004",
+      "subarea": "3.2",
+      "tema": "interes-compuesto",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Se depositan 20,000 pesos a una tasa nominal de 12 % anual capitalizable mensualmente durante 2 años. ¿Cuál es el monto final?",
+      "opciones": {
+        "A": "25,088.00",
+        "B": "25,394.69",
+        "C": "24,800.00"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 25,088 = 20,000(1.12)² capitaliza anualmente e ignora la capitalización mensual.",
+        "B": "Correcta: tasa mensual 1 %, 24 periodos: 20,000(1.01)²⁴ ≈ 25,394.69.",
+        "C": "Incorrecta: 24,800 = 20,000(1 + 0.12 × 2) es interés simple."
+      },
+      "formula": "F-PRO-05",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-005",
+      "subarea": "3.2",
+      "tema": "interes-compuesto",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Aproximadamente cuántos años tarda en duplicarse un capital invertido a 8 % anual compuesto?",
+      "opciones": {
+        "A": "9 años",
+        "B": "12.5 años",
+        "C": "16 años"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: (1.08)ⁿ = 2 → n = ln 2 / ln 1.08 ≈ 9.0 años (la \"regla del 72\" da 72/8 = 9).",
+        "B": "Incorrecta: 12.5 = 100/8 es el tiempo con interés simple.",
+        "C": "Incorrecta: no corresponde al cálculo; con interés compuesto el capital se duplica antes que con interés simple."
+      },
+      "formula": "F-PRO-05",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-006",
+      "subarea": "3.2",
+      "tema": "interes-compuesto",
+      "tipo": "conceptual",
+      "formato": "dos_correctas",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Selecciona las DOS condiciones que aumentan el valor futuro de una inversión, todo lo demás constante.",
+      "opciones": {
+        "A": "Una tasa de interés mayor",
+        "B": "Un plazo más corto",
+        "C": "Una capitalización más frecuente (por ejemplo, mensual en vez de anual)"
+      },
+      "correcta": [
+        "A",
+        "C"
+      ],
+      "explicacion": {
+        "A": "Correcta: VF = VP(1 + i)ⁿ crece con i.",
+        "B": "Incorrecta: con menos periodos el capital crece menos.",
+        "C": "Correcta: los intereses empiezan a generar intereses antes."
+      },
+      "formula": "F-PRO-05",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-007",
+      "subarea": "3.2",
+      "tema": "valor-presente",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cuál es el valor presente de 50,000 pesos que se recibirán dentro de 4 años, si la tasa de descuento es 8 % anual?",
+      "opciones": {
+        "A": "46,296.30",
+        "B": "36,751.49",
+        "C": "34,000.00"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 46,296.30 = 50,000/1.08 descuenta un solo año.",
+        "B": "Correcta: VP = 50,000/(1.08)⁴ ≈ 36,751.49.",
+        "C": "Incorrecta: 34,000 = 50,000(1 − 0.08 × 4) usa descuento simple."
+      },
+      "formula": "F-PRO-05",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-008",
+      "subarea": "3.2",
+      "tema": "valor-presente",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué ocurre con el valor presente de un flujo futuro si aumenta la tasa de descuento?",
+      "opciones": {
+        "A": "Aumenta",
+        "B": "No cambia",
+        "C": "Disminuye"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la tasa está en el denominador, VP = VF/(1 + i)ⁿ.",
+        "B": "Incorrecta: el VP depende de la tasa.",
+        "C": "Correcta: a mayor costo de oportunidad, un peso futuro vale menos hoy."
+      },
+      "formula": "F-PRO-05",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-009",
+      "subarea": "3.2",
+      "tema": "valor-presente",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Te ofrecen 100,000 pesos hoy o 120,000 dentro de 2 años. Si tu tasa de oportunidad es 8 % anual, ¿qué te conviene?",
+      "opciones": {
+        "A": "Los 100,000 hoy, porque el dinero de hoy siempre vale más",
+        "B": "Los 120,000 en 2 años, porque su valor presente (≈102,880.66) es mayor que 100,000",
+        "C": "Es indiferente, porque 120,000 − 100,000 = 20,000 es menor que el interés"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el dinero de hoy vale más, pero hay que comparar los valores presentes.",
+        "B": "Correcta: VP = 120,000/(1.08)² ≈ 102,880.66 > 100,000.",
+        "C": "Incorrecta: 100,000 invertidos al 8 % darían 116,640, menos que 120,000."
+      },
+      "formula": "F-PRO-05",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-010",
+      "subarea": "3.2",
+      "tema": "valor-presente",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Si la inflación es de 4 % anual durante 3 años, ¿cuál será el poder adquisitivo, en pesos de hoy, de 10,000 pesos guardados sin intereses?",
+      "opciones": {
+        "A": "8,800.00",
+        "B": "11,248.64",
+        "C": "8,889.96"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 8,800 = 10,000(1 − 0.04 × 3) descuenta de forma simple.",
+        "B": "Incorrecta: 11,248.64 = 10,000(1.04)³ es lo que costarían en 3 años los bienes que hoy cuestan 10,000.",
+        "C": "Correcta: 10,000/(1.04)³ ≈ 8,889.96 pesos de hoy."
+      },
+      "formula": "F-PRO-05",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-011",
+      "subarea": "3.2",
+      "tema": "valor-presente",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Por qué un peso hoy vale más que un peso dentro de un año?",
+      "opciones": {
+        "A": "Porque las monedas se desgastan",
+        "B": "Porque hoy se puede invertir y ganar intereses (costo de oportunidad), además del riesgo y la inflación",
+        "C": "Porque los bancos cobran comisiones"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: no tiene que ver con el desgaste físico.",
+        "B": "Correcta: es el principio del valor del dinero en el tiempo.",
+        "C": "Incorrecta: las comisiones no explican el principio."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-012",
+      "subarea": "3.2",
+      "tema": "tasas",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una tarjeta de crédito cobra una tasa nominal de 12 % anual capitalizable mensualmente. ¿Cuál es la tasa efectiva anual?",
+      "opciones": {
+        "A": "12.68 %",
+        "B": "12 %",
+        "C": "1 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: (1 + 0.12/12)¹² − 1 ≈ 12.68 %.",
+        "B": "Incorrecta: 12 % es la tasa nominal; no considera la capitalización mensual.",
+        "C": "Incorrecta: 1 % es la tasa mensual."
+      },
+      "formula": "F-PRO-06",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-013",
+      "subarea": "3.2",
+      "tema": "tasas",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un pagaré ofrece una tasa nominal de 11 % anual y la inflación esperada es 4 %. ¿Cuál es la tasa real (ecuación de Fisher)?",
+      "opciones": {
+        "A": "2.75 %",
+        "B": "15 %",
+        "C": "6.73 %"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 2.75 = 11/4 divide las tasas.",
+        "B": "Incorrecta: 15 % suma la inflación en lugar de descontarla.",
+        "C": "Correcta: (1.11/1.04) − 1 ≈ 6.73 % (la aproximación 11 − 4 = 7 % es cercana)."
+      },
+      "formula": "F-PRO-06",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-014",
+      "subarea": "3.2",
+      "tema": "tasas",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "El banco A paga 10 % anual capitalizable trimestralmente y el banco B paga 10.3 % anual efectivo. ¿Cuál conviene a un ahorrador?",
+      "opciones": {
+        "A": "El banco A, porque su tasa efectiva es ≈10.38 %",
+        "B": "Son iguales",
+        "C": "El banco B, porque 10.3 % > 10 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: (1 + 0.10/4)⁴ − 1 ≈ 10.38 % > 10.3 %.",
+        "B": "Incorrecta: las tasas efectivas son distintas.",
+        "C": "Incorrecta: compara una tasa nominal con una efectiva."
+      },
+      "formula": "F-PRO-06",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-015",
+      "subarea": "3.2",
+      "tema": "tasas",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Qué tasa mensual equivale a una tasa efectiva anual de 12 %?",
+      "opciones": {
+        "A": "0.949 %",
+        "B": "1 %",
+        "C": "1.12 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: (1.12)^(1/12) − 1 ≈ 0.949 % mensual.",
+        "B": "Incorrecta: 12/12 = 1 % mensual da una efectiva anual de 12.68 %, mayor que 12 %.",
+        "C": "Incorrecta: no corresponde a ninguna conversión válida."
+      },
+      "formula": "F-PRO-06",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-016",
+      "subarea": "3.2",
+      "tema": "anualidades",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una persona deposita 2,000 pesos al final de cada año durante 5 años en una cuenta que paga 6 % anual. ¿Cuánto tendrá al final?",
+      "opciones": {
+        "A": "10,000.00",
+        "B": "11,274.19",
+        "C": "8,424.73"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 10,000 es la suma de los depósitos sin intereses.",
+        "B": "Correcta: VF = 2,000 × [(1.06)⁵ − 1]/0.06 ≈ 11,274.19.",
+        "C": "Incorrecta: 8,424.73 es el valor presente de esa anualidad, no su valor futuro."
+      },
+      "formula": "F-PRO-07",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-017",
+      "subarea": "3.2",
+      "tema": "anualidades",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál es el valor presente de recibir 5,000 pesos al final de cada año durante 4 años, con una tasa de 10 %?",
+      "opciones": {
+        "A": "15,849.33",
+        "B": "13,660.27",
+        "C": "20,000.00"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: VP = 5,000 × [1 − (1.10)⁻⁴]/0.10 ≈ 15,849.33.",
+        "B": "Incorrecta: 13,660.27 = 20,000/(1.10)⁴ descuenta todo como si llegara en el año 4.",
+        "C": "Incorrecta: 20,000 es la suma sin descontar."
+      },
+      "formula": "F-PRO-07",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-018",
+      "subarea": "3.2",
+      "tema": "anualidades",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Cuál es el valor presente de tres pagos de 1,000 pesos que se hacen al INICIO de cada año (anualidad anticipada), con tasa de 10 %?",
+      "opciones": {
+        "A": "2,735.54",
+        "B": "2,486.85",
+        "C": "3,000.00"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: el primer pago no se descuenta: 1,000 + 1,000/1.1 + 1,000/1.1² ≈ 2,735.54.",
+        "B": "Incorrecta: 2,486.85 es el valor de una anualidad vencida (pagos al final del año).",
+        "C": "Incorrecta: 3,000 suma sin descontar."
+      },
+      "formula": "F-PRO-07",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-019",
+      "subarea": "3.2",
+      "tema": "anualidades",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un bono a perpetuidad paga 6,000 pesos al año. Si la tasa de descuento es 8 %, ¿cuánto vale hoy?",
+      "opciones": {
+        "A": "6,480",
+        "B": "480",
+        "C": "75,000"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 6,480 = 6,000 × 1.08 es el pago más un año de interés.",
+        "B": "Incorrecta: 480 = 6,000 × 0.08 multiplica en lugar de dividir.",
+        "C": "Correcta: VP de una perpetuidad = pago/i = 6,000/0.08 = 75,000."
+      },
+      "formula": "F-PRO-07",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-020",
+      "subarea": "3.2",
+      "tema": "anualidades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué es una anualidad?",
+      "opciones": {
+        "A": "Un pago único que se hace una vez al año",
+        "B": "Una serie de pagos iguales hechos a intervalos regulares",
+        "C": "La tasa de interés anual de un préstamo"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: una anualidad implica varios pagos, no necesariamente anuales.",
+        "B": "Correcta: por ejemplo, rentas, mensualidades de un crédito o aportaciones periódicas de ahorro.",
+        "C": "Incorrecta: es una serie de pagos, no una tasa."
+      },
+      "formula": "F-PRO-07",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-021",
+      "subarea": "3.2",
+      "tema": "amortizacion",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.2-C01",
+      "enunciado": "¿De cuánto es cada pago anual?",
+      "opciones": {
+        "A": "33,333.33",
+        "B": "41,634.90",
+        "C": "45,333.33"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 33,333.33 = 100,000/3 ignora los intereses.",
+        "B": "Correcta: A = 100,000 × 0.12 / [1 − (1.12)⁻³] ≈ 41,634.90.",
+        "C": "Incorrecta: 45,333.33 = 100,000(1 + 0.12 × 3)/3 usa interés simple sobre todo el capital."
+      },
+      "formula": "F-PRO-07",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-022",
+      "subarea": "3.2",
+      "tema": "amortizacion",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.2-C01",
+      "enunciado": "Del primer pago, ¿cuánto corresponde a abono a capital?",
+      "opciones": {
+        "A": "12,000.00",
+        "B": "29,634.90",
+        "C": "41,634.90"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 12,000 = 100,000 × 0.12 es la parte de intereses del primer pago.",
+        "B": "Correcta: abono a capital = 41,634.90 − 12,000 = 29,634.90.",
+        "C": "Incorrecta: es el pago completo, que incluye intereses."
+      },
+      "formula": "F-PRO-07",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-023",
+      "subarea": "3.2",
+      "tema": "amortizacion",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": "PRO-3.2-C01",
+      "enunciado": "¿Cuántos intereses se pagan en el segundo año?",
+      "opciones": {
+        "A": "8,443.81",
+        "B": "12,000.00",
+        "C": "4,460.88"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: saldo tras el año 1 = 100,000 − 29,634.90 = 70,365.10; interés = 70,365.10 × 0.12 ≈ 8,443.81.",
+        "B": "Incorrecta: el interés se calcula sobre el saldo insoluto, que ya bajó.",
+        "C": "Incorrecta: 4,460.88 es aproximadamente el interés del tercer año."
+      },
+      "formula": "F-PRO-07",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-024",
+      "subarea": "3.2",
+      "tema": "amortizacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En una tabla de amortización con pagos iguales (sistema francés), ¿cómo cambian los componentes del pago con el tiempo?",
+      "opciones": {
+        "A": "Ambos permanecen constantes.",
+        "B": "Los intereses aumentan y el abono a capital disminuye.",
+        "C": "Los intereses disminuyen y el abono a capital aumenta."
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: solo el pago total es constante.",
+        "B": "Incorrecta: es al revés.",
+        "C": "Correcta: el interés se calcula sobre un saldo cada vez menor, así que una parte mayor del pago va a capital."
+      },
+      "formula": "F-PRO-07",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-025",
+      "subarea": "3.2",
+      "tema": "valuacion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Una acción acaba de pagar un dividendo de 5 pesos (D0), que crecerá 4 % al año de forma constante. Si el rendimiento requerido es 12 %, ¿cuánto vale según el modelo de Gordon?",
+      "opciones": {
+        "A": "65.00",
+        "B": "62.50",
+        "C": "43.33"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: D1 = 5 × 1.04 = 5.20; P0 = D1/(k − g) = 5.20/(0.12 − 0.04) = 65.",
+        "B": "Incorrecta: 62.50 = 5/0.08 usa D0 en lugar del dividendo del próximo año.",
+        "C": "Incorrecta: 43.33 = 5.20/0.12 olvida restar la tasa de crecimiento."
+      },
+      "formula": "F-PRO-08",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-026",
+      "subarea": "3.2",
+      "tema": "valuacion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Un bono con valor nominal de 1,000 paga un cupón anual de 8 % y vence en 3 años. Si el rendimiento de mercado es 10 %, ¿cuál es su precio?",
+      "opciones": {
+        "A": "1,000.00",
+        "B": "950.26",
+        "C": "1,053.46"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el bono cotiza a la par solo si la tasa cupón es igual al rendimiento de mercado.",
+        "B": "Correcta: 80 × [1 − (1.1)⁻³]/0.1 + 1,000/(1.1)³ ≈ 198.95 + 751.31 = 950.26 (bajo la par).",
+        "C": "Incorrecta: 1,053.46 sería el precio con un rendimiento de mercado de 6 % (bajo la tasa cupón)."
+      },
+      "formula": "F-PRO-08",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-027",
+      "subarea": "3.2",
+      "tema": "valuacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué relación hay entre el precio de un bono y las tasas de interés del mercado?",
+      "opciones": {
+        "A": "No hay relación",
+        "B": "Directa: si suben las tasas, sube el precio",
+        "C": "Inversa: si suben las tasas, baja el precio del bono"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el precio es el valor presente de los flujos, que depende de la tasa.",
+        "B": "Incorrecta: es al revés.",
+        "C": "Correcta: los flujos fijos del bono se descuentan a una tasa mayor, así que su valor presente baja."
+      },
+      "formula": "F-PRO-08",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-028",
+      "subarea": "3.2",
+      "tema": "valuacion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un bono cupón cero con valor nominal de 1,000 vence en 2 años. Si el rendimiento requerido es 9 % anual, ¿cuál es su precio?",
+      "opciones": {
+        "A": "820.00",
+        "B": "841.68",
+        "C": "917.43"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 820 = 1,000(1 − 0.09 × 2) usa descuento simple.",
+        "B": "Correcta: 1,000/(1.09)² ≈ 841.68.",
+        "C": "Incorrecta: 917.43 = 1,000/1.09 descuenta un solo año."
+      },
+      "formula": "F-PRO-08",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-029",
+      "subarea": "3.2",
+      "tema": "valuacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un bono cuya tasa cupón es mayor que el rendimiento de mercado cotiza:",
+      "opciones": {
+        "A": "Con descuento (bajo la par)",
+        "B": "Exactamente a la par",
+        "C": "Con prima (sobre la par)"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: cotiza bajo la par cuando la tasa cupón es menor que el rendimiento.",
+        "B": "Incorrecta: a la par solo si las tasas son iguales.",
+        "C": "Correcta: paga cupones más atractivos que el mercado, así que los inversionistas pagan más que su valor nominal."
+      },
+      "formula": "F-PRO-08",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.2-030",
+      "subarea": "3.2",
+      "tema": "interes-simple",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cuál es la diferencia entre el interés simple y el compuesto?",
+      "opciones": {
+        "A": "En el simple la tasa es mayor.",
+        "B": "El simple se usa solo para préstamos y el compuesto para inversiones.",
+        "C": "En el compuesto, los intereses se suman al capital y generan nuevos intereses."
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la diferencia no está en el nivel de la tasa.",
+        "B": "Incorrecta: ambos pueden usarse en préstamos e inversiones.",
+        "C": "Correcta: el simple se calcula siempre sobre el capital inicial; el compuesto capitaliza los intereses."
+      },
+      "formula": "F-PRO-05",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Gitman, Baca)"
+    },
+    {
+      "id": "PRO-3.3-001",
+      "subarea": "3.3",
+      "tema": "ciclo-proyecto",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cuál es el orden correcto de las etapas de preinversión de un proyecto?",
+      "opciones": {
+        "A": "Perfil → prefactibilidad → factibilidad",
+        "B": "Factibilidad → perfil → prefactibilidad",
+        "C": "Prefactibilidad → factibilidad → perfil"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: el estudio se profundiza y se vuelve más costoso y preciso en cada etapa, reduciendo la incertidumbre.",
+        "B": "Incorrecta: la factibilidad es la etapa más detallada y va al final.",
+        "C": "Incorrecta: el perfil es el primer nivel de estudio."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-002",
+      "subarea": "3.3",
+      "tema": "ciclo-proyecto",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué caracteriza al estudio a nivel de perfil?",
+      "opciones": {
+        "A": "Se hace después de construir el proyecto",
+        "B": "Requiere ingeniería de detalle y cotizaciones firmes",
+        "C": "Usa información secundaria y estimaciones gruesas para descartar alternativas poco viables"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: eso sería una evaluación ex post.",
+        "B": "Incorrecta: eso corresponde a la factibilidad.",
+        "C": "Correcta: es la primera aproximación, barata y rápida, para decidir si vale la pena profundizar."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-003",
+      "subarea": "3.3",
+      "tema": "ciclo-proyecto",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es la evaluación ex post de un proyecto?",
+      "opciones": {
+        "A": "La revisión de los resultados e impactos reales una vez que el proyecto opera",
+        "B": "La evaluación que se hace antes de decidir la inversión",
+        "C": "El cálculo del VPN en la etapa de perfil"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: compara lo logrado con lo planeado para aprender y rendir cuentas.",
+        "B": "Incorrecta: esa es la evaluación ex ante.",
+        "C": "Incorrecta: el VPN en preinversión es evaluación ex ante."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-004",
+      "subarea": "3.3",
+      "tema": "evaluacion-social",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿En qué se diferencia la evaluación social de la evaluación privada de un proyecto?",
+      "opciones": {
+        "A": "La social mide el efecto sobre el bienestar de toda la sociedad; la privada, la rentabilidad para el inversionista",
+        "B": "La social solo se aplica a empresas privadas",
+        "C": "No hay diferencia; usan los mismos precios y flujos"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la social usa precios sociales e incluye externalidades; la privada usa precios de mercado y flujos del inversionista.",
+        "B": "Incorrecta: la evaluación social se usa sobre todo en proyectos públicos.",
+        "C": "Incorrecta: difieren en los precios, los flujos y la tasa de descuento."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-005",
+      "subarea": "3.3",
+      "tema": "evaluacion-social",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En la evaluación social de un proyecto, ¿cómo se tratan los impuestos y subsidios que paga o recibe el proyecto?",
+      "opciones": {
+        "A": "Se suman como beneficios sociales",
+        "B": "Se excluyen, porque son transferencias entre agentes de la sociedad y no usan recursos reales",
+        "C": "Se cuentan dos veces para reflejar su importancia"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: un impuesto no crea riqueza para la sociedad; solo la cambia de manos.",
+        "B": "Correcta: lo que paga el proyecto lo recibe el gobierno; para la sociedad en conjunto se compensan.",
+        "C": "Incorrecta: contarlas dos veces sería un error."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-006",
+      "subarea": "3.3",
+      "tema": "evaluacion-social",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un proyecto tiene un VPN privado negativo, pero un VPN social positivo. ¿Qué indica esto?",
+      "opciones": {
+        "A": "Que el proyecto no conviene a nadie",
+        "B": "Que hay un error de cálculo, porque ambos deben coincidir",
+        "C": "Que es socialmente deseable, pero un inversionista privado no lo haría sin apoyo; puede justificar la participación del Estado"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: genera bienestar para la sociedad aunque no sea rentable para un privado.",
+        "B": "Incorrecta: pueden diferir porque usan precios y flujos distintos.",
+        "C": "Correcta: es el caso típico de bienes públicos o proyectos con externalidades positivas."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-007",
+      "subarea": "3.3",
+      "tema": "precios-sociales",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En una región con alto desempleo, ¿cómo suele ser el precio social (precio sombra) de la mano de obra no calificada respecto al salario de mercado?",
+      "opciones": {
+        "A": "Menor que el salario de mercado",
+        "B": "Mayor que el salario de mercado",
+        "C": "Igual al salario mínimo por ley"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: si el trabajador estaba desempleado, la sociedad sacrifica poca producción al contratarlo.",
+        "B": "Incorrecta: el costo de oportunidad de un trabajador desempleado es bajo.",
+        "C": "Incorrecta: el precio social se basa en el costo de oportunidad, no en la ley."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-008",
+      "subarea": "3.3",
+      "tema": "precios-sociales",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué es una externalidad positiva de un proyecto?",
+      "opciones": {
+        "A": "Un beneficio que reciben terceros sin pagar por él, como la reducción de contaminación de un nuevo transporte público",
+        "B": "Una ganancia del inversionista",
+        "C": "Un costo que paga el gobierno"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: no se refleja en los precios de mercado, pero sí en la evaluación social.",
+        "B": "Incorrecta: la ganancia del inversionista es un beneficio privado.",
+        "C": "Incorrecta: un costo para el gobierno no es una externalidad positiva."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-009",
+      "subarea": "3.3",
+      "tema": "precios-sociales",
+      "tipo": "conceptual",
+      "formato": "dos_correctas",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Selecciona los DOS beneficios que son típicos de un proyecto de carretera en la evaluación social.",
+      "opciones": {
+        "A": "Ahorro en tiempo de viaje de los usuarios",
+        "B": "Pago de impuestos de la constructora",
+        "C": "Ahorro en costos de operación de los vehículos"
+      },
+      "correcta": [
+        "A",
+        "C"
+      ],
+      "explicacion": {
+        "A": "Correcta: el tiempo tiene un valor social.",
+        "B": "Incorrecta: los impuestos son transferencias; no son beneficio social.",
+        "C": "Correcta: menos combustible, llantas y mantenimiento son recursos reales liberados."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-010",
+      "subarea": "3.3",
+      "tema": "precios-sociales",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Qué es la tasa social de descuento?",
+      "opciones": {
+        "A": "La tasa que cobran los bancos comerciales por créditos a proyectos públicos",
+        "B": "La tasa de inflación anual",
+        "C": "La tasa con la que se descuentan los flujos de los proyectos públicos, que refleja el costo de oportunidad para la sociedad de los recursos"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no es una tasa de mercado de un banco en particular.",
+        "B": "Incorrecta: la inflación no es la tasa de descuento.",
+        "C": "Correcta: en México la establece la SHCP para la evaluación socioeconómica de los programas y proyectos de inversión."
+      },
+      "formula": "F-PRO-09",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-011",
+      "subarea": "3.3",
+      "tema": "indicadores-sociales",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.3-C01",
+      "enunciado": "¿Cuál es el valor presente neto social (VPNS) del libramiento?",
+      "opciones": {
+        "A": "250.00 millones",
+        "B": "568.62 millones",
+        "C": "68.62 millones"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 250 = 150 × 5 − 500 no descuenta los beneficios.",
+        "B": "Incorrecta: 568.62 es el valor presente de los beneficios sin restar la inversión.",
+        "C": "Correcta: VP de beneficios = 150 × [1 − (1.1)⁻⁵]/0.1 ≈ 568.62; VPNS = 568.62 − 500 = 68.62."
+      },
+      "formula": "F-PRO-09",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-012",
+      "subarea": "3.3",
+      "tema": "indicadores-sociales",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": "PRO-3.3-C01",
+      "enunciado": "Con base en el VPNS, ¿qué se recomienda?",
+      "opciones": {
+        "A": "Rechazar el proyecto, porque los beneficios anuales (150) son menores que la inversión (500)",
+        "B": "Posponer la decisión hasta tener la TIR privada",
+        "C": "Aceptar el proyecto, porque el VPNS es positivo: aumenta el bienestar social"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: hay que comparar valores presentes de todos los años, no un solo año.",
+        "B": "Incorrecta: la decisión social no depende de la rentabilidad privada.",
+        "C": "Correcta: un VPNS mayor que cero indica que los beneficios sociales superan los costos."
+      },
+      "formula": "F-PRO-09",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-013",
+      "subarea": "3.3",
+      "tema": "indicadores-sociales",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.3-C01",
+      "enunciado": "¿Cuál es la relación beneficio-costo del libramiento?",
+      "opciones": {
+        "A": "1.50",
+        "B": "1.14",
+        "C": "0.88"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 1.50 = 750/500 no descuenta los beneficios.",
+        "B": "Correcta: B/C = VP de beneficios / VP de costos = 568.62/500 ≈ 1.14 > 1.",
+        "C": "Incorrecta: 0.88 invierte el cociente (costos/beneficios)."
+      },
+      "formula": "F-PRO-09",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-014",
+      "subarea": "3.3",
+      "tema": "indicadores-sociales",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": "PRO-3.3-C01",
+      "enunciado": "La TIR social del libramiento es aproximadamente 15.2 %. ¿Cómo se interpreta?",
+      "opciones": {
+        "A": "El proyecto se acepta, porque su TIR social supera la tasa social de descuento (10 %)",
+        "B": "El proyecto se rechaza, porque la TIR es mayor que 10 %",
+        "C": "La TIR no sirve para proyectos públicos"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: si TIR > tasa de descuento, el VPN a esa tasa es positivo; ambos criterios coinciden.",
+        "B": "Incorrecta: una TIR mayor que la tasa de descuento es favorable.",
+        "C": "Incorrecta: la TIR social es un indicador habitual en la evaluación socioeconómica."
+      },
+      "formula": "F-PRO-09",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-015",
+      "subarea": "3.3",
+      "tema": "indicadores-sociales",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál es la regla de decisión con la relación beneficio-costo (B/C)?",
+      "opciones": {
+        "A": "Aceptar si B/C < 1",
+        "B": "Aceptar si B/C > 1",
+        "C": "Aceptar si B/C = 0"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: con B/C < 1 los costos superan a los beneficios.",
+        "B": "Correcta: los beneficios descontados superan los costos descontados.",
+        "C": "Incorrecta: B/C = 0 significa que no hay beneficios."
+      },
+      "formula": "F-PRO-09",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-016",
+      "subarea": "3.3",
+      "tema": "costo-eficiencia",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.3-C02",
+      "enunciado": "¿Cuál es el costo anual equivalente (CAE) de la alternativa A?",
+      "opciones": {
+        "A": "200.00",
+        "B": "262.75",
+        "C": "1,100.00"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 200 = 1,000/10 + 100 reparte la inversión sin considerar el costo del capital.",
+        "B": "Correcta: CAE = 1,000 × 0.16275 + 100 = 262.75.",
+        "C": "Incorrecta: 1,100 suma la inversión y un año de operación."
+      },
+      "formula": "F-PRO-09",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-017",
+      "subarea": "3.3",
+      "tema": "costo-eficiencia",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.3-C02",
+      "enunciado": "¿Qué alternativa es más costo-eficiente?",
+      "opciones": {
+        "A": "B, porque su inversión es menor",
+        "B": "A, porque su CAE (262.75) es menor que el de B (277.65)",
+        "C": "Son iguales, porque dan el mismo servicio"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: hay que considerar también los costos de operación de todos los años.",
+        "B": "Correcta: CAE de B = 600 × 0.16275 + 180 = 277.65; A cuesta menos por año equivalente.",
+        "C": "Incorrecta: dar el mismo servicio es justo lo que permite compararlas por costo."
+      },
+      "formula": "F-PRO-09",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-018",
+      "subarea": "3.3",
+      "tema": "costo-eficiencia",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuándo se usa el análisis costo-eficiencia en lugar del costo-beneficio?",
+      "opciones": {
+        "A": "Cuando los beneficios son difíciles de valorar en dinero, pero las alternativas logran el mismo objetivo",
+        "B": "Cuando el proyecto es privado",
+        "C": "Cuando no se conocen los costos"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: por ejemplo, en salud o educación se elige la alternativa de menor costo por unidad de resultado.",
+        "B": "Incorrecta: es una herramienta típica de proyectos públicos y sociales.",
+        "C": "Incorrecta: el método se basa precisamente en comparar costos."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-019",
+      "subarea": "3.3",
+      "tema": "costo-eficiencia",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un programa de vacunación A cuesta 2 millones y vacuna a 10,000 niños; el programa B cuesta 3 millones y vacuna a 20,000. ¿Cuál es más costo-eficiente?",
+      "opciones": {
+        "A": "A, porque cuesta menos en total",
+        "B": "B, porque su costo por niño vacunado es 150 pesos frente a 200 de A",
+        "C": "Son iguales"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el costo total no considera cuántos resultados se obtienen.",
+        "B": "Correcta: A = 2,000,000/10,000 = 200 por niño; B = 3,000,000/20,000 = 150.",
+        "C": "Incorrecta: el costo por niño es distinto."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-020",
+      "subarea": "3.3",
+      "tema": "marco-logico",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cuáles son los niveles de objetivos de la Matriz de Indicadores para Resultados (MIR) en la metodología de marco lógico, de mayor a menor?",
+      "opciones": {
+        "A": "Fin, propósito, componentes y actividades",
+        "B": "Actividades, componentes, propósito y fin",
+        "C": "Diagnóstico, presupuesto, ejecución y auditoría"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: el fin es el objetivo superior; el propósito, el efecto directo en la población; los componentes, los bienes y servicios; las actividades, las tareas para producirlos.",
+        "B": "Incorrecta: es el orden inverso (de menor a mayor).",
+        "C": "Incorrecta: no son los niveles de la MIR."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-021",
+      "subarea": "3.3",
+      "tema": "marco-logico",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En la metodología de marco lógico, ¿cómo se construye el árbol de objetivos?",
+      "opciones": {
+        "A": "Copiando los indicadores de otros programas",
+        "B": "Listando los recursos disponibles",
+        "C": "Convirtiendo las causas y efectos negativos del árbol de problemas en medios y fines positivos"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el árbol se construye a partir del problema específico.",
+        "B": "Incorrecta: los recursos se definen después.",
+        "C": "Correcta: el problema central se convierte en el propósito; las causas, en medios; los efectos, en fines."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-022",
+      "subarea": "3.3",
+      "tema": "marco-logico",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En la MIR de un programa de becas, \"Becas entregadas a estudiantes de bajos ingresos\" corresponde al nivel de:",
+      "opciones": {
+        "A": "Fin",
+        "B": "Componente",
+        "C": "Actividad"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el fin sería algo como \"contribuir a elevar la escolaridad de la población\".",
+        "B": "Correcta: es el bien o servicio que el programa entrega.",
+        "C": "Incorrecta: una actividad sería, por ejemplo, \"validar las solicitudes de beca\"."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-023",
+      "subarea": "3.3",
+      "tema": "marco-logico",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En la MIR, ¿qué son los supuestos?",
+      "opciones": {
+        "A": "Los montos del presupuesto",
+        "B": "Factores externos, fuera del control del programa, que deben cumplirse para lograr los objetivos",
+        "C": "Los indicadores de cada nivel"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el presupuesto no es un supuesto.",
+        "B": "Correcta: por ejemplo, \"las familias permiten que sus hijos asistan a la escuela\".",
+        "C": "Incorrecta: los indicadores son otra columna de la matriz."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-024",
+      "subarea": "3.3",
+      "tema": "indicadores-desempeno",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un indicador que mide el grado en que un programa cumple sus metas (por ejemplo, porcentaje de viviendas conectadas a la red de agua respecto a la meta) es de:",
+      "opciones": {
+        "A": "Economía",
+        "B": "Eficiencia",
+        "C": "Eficacia"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la economía mide la capacidad de movilizar y administrar recursos financieros.",
+        "B": "Incorrecta: la eficiencia relaciona productos con insumos o costos.",
+        "C": "Correcta: la eficacia mide el logro de objetivos."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-025",
+      "subarea": "3.3",
+      "tema": "indicadores-desempeno",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "\"Costo promedio por consulta médica otorgada\" es un indicador de:",
+      "opciones": {
+        "A": "Eficacia",
+        "B": "Eficiencia",
+        "C": "Calidad"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: no mide si se cumplió una meta.",
+        "B": "Correcta: relaciona los recursos usados con los productos entregados.",
+        "C": "Incorrecta: la calidad mide atributos del servicio, como la satisfacción o el tiempo de espera."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-026",
+      "subarea": "3.3",
+      "tema": "indicadores-desempeno",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "\"Porcentaje de usuarios satisfechos con la atención\" es un indicador de:",
+      "opciones": {
+        "A": "Economía",
+        "B": "Eficiencia",
+        "C": "Calidad"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la economía se refiere al manejo de recursos financieros.",
+        "B": "Incorrecta: no relaciona insumos con productos.",
+        "C": "Correcta: mide la capacidad de responder a las necesidades de los usuarios."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-027",
+      "subarea": "3.3",
+      "tema": "evaluacion-social",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En la evaluación de un proyecto, ¿qué es la situación \"sin proyecto\" optimizada?",
+      "opciones": {
+        "A": "La situación cuando el proyecto ya fue construido",
+        "B": "Lo que ocurriría sin el proyecto, considerando mejoras de bajo costo que podrían hacerse de todos modos",
+        "C": "Un escenario donde el gobierno no gasta nada"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: esa es la situación con proyecto.",
+        "B": "Correcta: así se atribuyen al proyecto solo los beneficios que realmente genera.",
+        "C": "Incorrecta: es un escenario de referencia, no la ausencia total de gasto."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-028",
+      "subarea": "3.3",
+      "tema": "precios-sociales",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Para un bien que se importa, ¿cómo se aproxima su precio social en la evaluación de proyectos?",
+      "opciones": {
+        "A": "Con su precio internacional (CIF) convertido a pesos con el tipo de cambio social, sin aranceles",
+        "B": "Con el precio de mercado nacional, incluyendo aranceles e IVA",
+        "C": "Con el costo de producirlo en el país, aunque no se produzca"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: los aranceles e impuestos son transferencias; el costo real para el país es el precio en frontera.",
+        "B": "Incorrecta: incluir impuestos y aranceles sobreestima el costo social.",
+        "C": "Incorrecta: si no se produce en el país, el costo relevante es el de importarlo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-029",
+      "subarea": "3.3",
+      "tema": "evaluacion-social",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Un proyecto de presa genera electricidad, pero desplaza a una comunidad y afecta un ecosistema. En la evaluación social, estos efectos:",
+      "opciones": {
+        "A": "Se ignoran, porque no tienen precio de mercado",
+        "B": "Solo se incluyen si la comunidad presenta una demanda judicial",
+        "C": "Se incluyen como costos sociales (externalidades), aunque haya que valorarlos con métodos indirectos"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la evaluación social debe considerar todos los efectos sobre el bienestar.",
+        "B": "Incorrecta: se incluyen por su efecto sobre el bienestar, no por un proceso legal.",
+        "C": "Correcta: los costos de reubicación y ambientales reducen el beneficio neto social."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.3-030",
+      "subarea": "3.3",
+      "tema": "indicadores-sociales",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Dos proyectos públicos mutuamente excluyentes tienen VPN social de 80 y 120 millones, con TIR social de 25 % y 18 %. ¿Cuál debe elegirse?",
+      "opciones": {
+        "A": "El de VPN de 120, porque aporta más bienestar neto",
+        "B": "El de VPN de 80, porque su TIR es mayor",
+        "C": "Ninguno"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: el VPN mide directamente el aumento de bienestar; es el criterio preferido.",
+        "B": "Incorrecta: entre excluyentes, la TIR puede dar una ordenación equivocada por diferencias de escala.",
+        "C": "Incorrecta: ambos tienen VPN positivo."
+      },
+      "formula": "F-PRO-09",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Fontaine, Ortegón et al., CEPEP, Armijo)"
+    },
+    {
+      "id": "PRO-3.4-001",
+      "subarea": "3.4",
+      "tema": "vpn-tir",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.4-C01",
+      "enunciado": "¿Cuál es el VPN del proyecto a la TREMA de 12 %?",
+      "opciones": {
+        "A": "500.00",
+        "B": "133.28",
+        "C": "1,133.28"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 500 = 1,500 − 1,000 suma los flujos sin descontarlos.",
+        "B": "Correcta: 300/1.12 + 400/1.12² + 500/1.12³ + 300/1.12⁴ − 1,000 ≈ 1,133.28 − 1,000 = 133.28.",
+        "C": "Incorrecta: 1,133.28 es el valor presente de los flujos, sin restar la inversión."
+      },
+      "formula": "F-PRO-10",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-002",
+      "subarea": "3.4",
+      "tema": "vpn-tir",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.4-C01",
+      "enunciado": "La TIR del proyecto es aproximadamente 18.0 %. ¿Qué decisión se toma y por qué?",
+      "opciones": {
+        "A": "Rechazar, porque la TIR es menor que 20 %",
+        "B": "Aceptar solo si la TIR fuera igual a la TREMA",
+        "C": "Aceptar, porque la TIR (18.0 %) supera la TREMA (12 %), lo que coincide con un VPN positivo"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la referencia es la TREMA de los inversionistas, no un 20 % arbitrario.",
+        "B": "Incorrecta: con TIR = TREMA el VPN sería cero (indiferencia).",
+        "C": "Correcta: si TIR > TREMA, el proyecto rinde más que el mínimo exigido."
+      },
+      "formula": "F-PRO-10",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-003",
+      "subarea": "3.4",
+      "tema": "pri-ir",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": "PRO-3.4-C01",
+      "enunciado": "¿Cuál es el periodo de recuperación simple (sin descontar) de la inversión?",
+      "opciones": {
+        "A": "2 años",
+        "B": "3.3 años",
+        "C": "2.6 años"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: al final del año 2 solo se han recuperado 700 de 1,000.",
+        "B": "Incorrecta: no corresponde a la acumulación de los flujos.",
+        "C": "Correcta: en 2 años se recuperan 700; faltan 300 de los 500 del año 3: 2 + 300/500 = 2.6 años."
+      },
+      "formula": "F-PRO-11",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-004",
+      "subarea": "3.4",
+      "tema": "pri-ir",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.4-C01",
+      "enunciado": "¿Cuál es el índice de rentabilidad (VP de los flujos / inversión)?",
+      "opciones": {
+        "A": "0.13",
+        "B": "1.13",
+        "C": "1.50"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 0.13 = VPN/inversión; al índice le falta sumar 1.",
+        "B": "Correcta: IR = 1,133.28/1,000 ≈ 1.13 > 1, coherente con el VPN positivo.",
+        "C": "Incorrecta: 1.50 = 1,500/1,000 no descuenta los flujos."
+      },
+      "formula": "F-PRO-11",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-005",
+      "subarea": "3.4",
+      "tema": "vpn-tir",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué significa que un proyecto tenga un VPN igual a cero?",
+      "opciones": {
+        "A": "Que rinde exactamente la tasa de descuento (TREMA): recupera la inversión y el costo de oportunidad, sin excedente",
+        "B": "Que no genera ningún flujo de efectivo",
+        "C": "Que pierde dinero"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: con VPN = 0, la TIR es igual a la tasa de descuento.",
+        "B": "Incorrecta: sí genera flujos, pero solo alcanzan para cubrir la inversión y la tasa exigida.",
+        "C": "Incorrecta: no pierde dinero; gana exactamente lo mínimo exigido."
+      },
+      "formula": "F-PRO-10",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-006",
+      "subarea": "3.4",
+      "tema": "vpn-tir",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es la TIR de un proyecto?",
+      "opciones": {
+        "A": "La tasa de descuento que hace que el VPN sea igual a cero",
+        "B": "La tasa de interés que cobra el banco",
+        "C": "La utilidad neta dividida entre las ventas"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: es el rendimiento que genera el propio proyecto.",
+        "B": "Incorrecta: la tasa del banco es un costo de financiamiento.",
+        "C": "Incorrecta: eso es el margen neto."
+      },
+      "formula": "F-PRO-10",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-007",
+      "subarea": "3.4",
+      "tema": "vpn-tir",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Al aumentar la tasa de descuento, el VPN de un proyecto convencional (inversión inicial y luego flujos positivos):",
+      "opciones": {
+        "A": "Aumenta",
+        "B": "No cambia",
+        "C": "Disminuye"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: los flujos futuros valen menos hoy con una tasa mayor.",
+        "B": "Incorrecta: el VPN depende de la tasa.",
+        "C": "Correcta: por eso el VPN cruza el cero justo en la TIR."
+      },
+      "formula": "F-PRO-10",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-008",
+      "subarea": "3.4",
+      "tema": "vpn-tir",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un proyecto requiere 500 hoy y genera 200 al final de cada uno de los siguientes 3 años. Con una TREMA de 10 %, ¿cuál es su VPN y qué se decide?",
+      "opciones": {
+        "A": "100.00: aceptar",
+        "B": "−2.63: rechazar, porque no alcanza a cubrir la TREMA",
+        "C": "497.37: aceptar"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 100 = 600 − 500 no descuenta los flujos.",
+        "B": "Correcta: 200 × [1 − (1.1)⁻³]/0.1 ≈ 497.37; VPN = 497.37 − 500 ≈ −2.63 < 0.",
+        "C": "Incorrecta: 497.37 es el VP de los flujos, sin restar la inversión."
+      },
+      "formula": "F-PRO-10",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-009",
+      "subarea": "3.4",
+      "tema": "vpn-tir",
+      "tipo": "conceptual",
+      "formato": "dos_correctas",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Selecciona las DOS limitaciones conocidas de la TIR.",
+      "opciones": {
+        "A": "Puede haber varias TIR si los flujos cambian de signo más de una vez.",
+        "B": "No considera el valor del dinero en el tiempo.",
+        "C": "Puede ordenar mal proyectos mutuamente excluyentes de distinta escala."
+      },
+      "correcta": [
+        "A",
+        "C"
+      ],
+      "explicacion": {
+        "A": "Correcta: con flujos no convencionales puede haber más de una tasa que anule el VPN.",
+        "B": "Incorrecta: la TIR sí descuenta los flujos.",
+        "C": "Correcta: por eso, entre excluyentes, se prefiere el VPN."
+      },
+      "formula": "F-PRO-10",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-010",
+      "subarea": "3.4",
+      "tema": "pri-ir",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál es la principal debilidad del periodo de recuperación simple (PRI)?",
+      "opciones": {
+        "A": "Siempre da el mismo resultado que el VPN",
+        "B": "Es muy difícil de calcular",
+        "C": "Ignora el valor del dinero en el tiempo y los flujos posteriores a la recuperación"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: puede contradecir al VPN.",
+        "B": "Incorrecta: es el indicador más sencillo.",
+        "C": "Correcta: un proyecto puede recuperarse rápido y generar poco después, o al revés."
+      },
+      "formula": "F-PRO-11",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-011",
+      "subarea": "3.4",
+      "tema": "pri-ir",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Una inversión de 90,000 genera flujos constantes de 30,000 al año. ¿Cuál es su periodo de recuperación simple?",
+      "opciones": {
+        "A": "3 años",
+        "B": "0.33 años",
+        "C": "2.7 años"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 90,000/30,000 = 3 años.",
+        "B": "Incorrecta: invierte el cociente.",
+        "C": "Incorrecta: no corresponde a los datos."
+      },
+      "formula": "F-PRO-11",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-012",
+      "subarea": "3.4",
+      "tema": "estudios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué estudio de un proyecto de inversión determina la demanda, la oferta, el precio y la comercialización del producto?",
+      "opciones": {
+        "A": "Estudio técnico",
+        "B": "Estudio financiero",
+        "C": "Estudio de mercado"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el técnico define tamaño, localización, proceso e ingeniería.",
+        "B": "Incorrecta: el financiero ordena los costos e ingresos y calcula la rentabilidad.",
+        "C": "Correcta: cuantifica cuánto se puede vender y a qué precio."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-013",
+      "subarea": "3.4",
+      "tema": "estudios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Definir el tamaño óptimo de la planta, su localización y el proceso productivo corresponde al estudio:",
+      "opciones": {
+        "A": "Organizacional",
+        "B": "De mercado",
+        "C": "Técnico"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el organizacional define la estructura y el personal.",
+        "B": "Incorrecta: el de mercado estima la demanda.",
+        "C": "Correcta: el estudio técnico resuelve dónde, cuánto, cuándo, cómo y con qué producir."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-014",
+      "subarea": "3.4",
+      "tema": "estudios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Por qué el estudio de mercado suele hacerse antes que el técnico y el financiero?",
+      "opciones": {
+        "A": "Porque la demanda estimada determina el tamaño del proyecto y los ingresos esperados",
+        "B": "Porque es el más barato",
+        "C": "Porque la ley lo exige"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: si no hay mercado suficiente, no tiene sentido diseñar la planta ni calcular la rentabilidad.",
+        "B": "Incorrecta: el orden responde a la lógica del proyecto, no a su costo.",
+        "C": "Incorrecta: no es un requisito legal."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-015",
+      "subarea": "3.4",
+      "tema": "estudios",
+      "tipo": "conceptual",
+      "formato": "dos_correctas",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Selecciona los DOS elementos que forman parte del estudio financiero de un proyecto.",
+      "opciones": {
+        "A": "La inversión inicial y el capital de trabajo",
+        "B": "La encuesta a consumidores potenciales",
+        "C": "El estado de resultados proforma y los flujos de efectivo"
+      },
+      "correcta": [
+        "A",
+        "C"
+      ],
+      "explicacion": {
+        "A": "Correcta: el estudio financiero cuantifica la inversión total.",
+        "B": "Incorrecta: la encuesta es parte del estudio de mercado.",
+        "C": "Correcta: con los estados proforma se obtienen los flujos para calcular VPN y TIR."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-016",
+      "subarea": "3.4",
+      "tema": "flujos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Al construir el flujo de efectivo de un proyecto, ¿cómo se trata la depreciación?",
+      "opciones": {
+        "A": "Se resta para calcular el impuesto y luego se suma, porque no es salida de efectivo",
+        "B": "Se ignora por completo",
+        "C": "Se resta dos veces"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la depreciación reduce el ISR (escudo fiscal), pero no es un desembolso.",
+        "B": "Incorrecta: ignorarla haría que se calcularan mal los impuestos.",
+        "C": "Incorrecta: restarla dos veces subestimaría el flujo."
+      },
+      "formula": "F-PRO-10",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-017",
+      "subarea": "3.4",
+      "tema": "flujos",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un proyecto tiene ingresos anuales de 1,000, costos de operación de 600 y depreciación de 100. Con ISR de 30 %, ¿cuál es su flujo neto de efectivo anual?",
+      "opciones": {
+        "A": "300",
+        "B": "310",
+        "C": "210"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 300 = 1,000 − 600 − 100 es la utilidad antes de impuestos.",
+        "B": "Correcta: utilidad neta = (1,000 − 600 − 100)(0.7) = 210; flujo = 210 + 100 = 310.",
+        "C": "Incorrecta: 210 es la utilidad neta; falta sumar la depreciación."
+      },
+      "formula": "F-PRO-10",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-018",
+      "subarea": "3.4",
+      "tema": "flujos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "El año pasado una empresa pagó 50,000 por un estudio de mercado para el proyecto que ahora evalúa. ¿Cómo se trata ese gasto en el flujo del proyecto?",
+      "opciones": {
+        "A": "No se incluye: es un costo hundido que ya se pagó, se haga o no el proyecto",
+        "B": "Se incluye como inversión inicial",
+        "C": "Se incluye como ingreso"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: los costos hundidos son irrelevantes para decidir.",
+        "B": "Incorrecta: solo cuentan los flujos que cambian con la decisión.",
+        "C": "Incorrecta: no es ingreso."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-019",
+      "subarea": "3.4",
+      "tema": "flujos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Al final del horizonte de evaluación, ¿qué se suma al último flujo del proyecto?",
+      "opciones": {
+        "A": "El valor de rescate de los activos y la recuperación del capital de trabajo",
+        "B": "Toda la inversión inicial",
+        "C": "Los costos hundidos"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: los activos conservan valor y el capital de trabajo invertido se recupera.",
+        "B": "Incorrecta: la inversión no se recupera completa, salvo lo que valgan los activos.",
+        "C": "Incorrecta: los costos hundidos no se consideran."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-020",
+      "subarea": "3.4",
+      "tema": "costo-capital",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una empresa se financia con 40 % de deuda a 10 % y 60 % de capital propio con un costo de 15 %. La tasa de ISR es 30 %. ¿Cuál es su costo de capital promedio ponderado (WACC)?",
+      "opciones": {
+        "A": "13.0 %",
+        "B": "11.8 %",
+        "C": "12.5 %"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 13 % = 0.4(10) + 0.6(15) olvida el ahorro fiscal de los intereses.",
+        "B": "Correcta: WACC = 0.4 × 10 % × (1 − 0.3) + 0.6 × 15 % = 2.8 % + 9 % = 11.8 %.",
+        "C": "Incorrecta: 12.5 % es el promedio simple de 10 % y 15 %."
+      },
+      "formula": "F-PRO-12",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-021",
+      "subarea": "3.4",
+      "tema": "costo-capital",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué es la TREMA?",
+      "opciones": {
+        "A": "La tasa mínima de rendimiento que exige el inversionista para aceptar un proyecto",
+        "B": "La tasa de inflación esperada",
+        "C": "La tasa máxima que paga el banco"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: suele construirse con la inflación más un premio al riesgo, o con el costo de capital.",
+        "B": "Incorrecta: la inflación es solo un componente posible.",
+        "C": "Incorrecta: no es una tasa bancaria."
+      },
+      "formula": "F-PRO-12",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-022",
+      "subarea": "3.4",
+      "tema": "costo-capital",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Un inversionista quiere un premio al riesgo de 8 % por encima de una inflación esperada de 4 %. Con la fórmula TREMA = i + f + i·f, ¿cuál es su TREMA?",
+      "opciones": {
+        "A": "12.00 %",
+        "B": "12.32 %",
+        "C": "32.00 %"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 12 % solo suma las tasas y omite el término cruzado.",
+        "B": "Correcta: 0.04 + 0.08 + 0.04 × 0.08 = 0.1232 = 12.32 %.",
+        "C": "Incorrecta: 32 = 4 × 8 multiplica las tasas en porcentaje."
+      },
+      "formula": "F-PRO-12",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-023",
+      "subarea": "3.4",
+      "tema": "costo-capital",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Por qué en el WACC el costo de la deuda se multiplica por (1 − t)?",
+      "opciones": {
+        "A": "Porque así lo exige el banco",
+        "B": "Porque la deuda no tiene riesgo",
+        "C": "Porque los intereses son deducibles de impuestos y reducen el costo efectivo de la deuda"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: es un efecto fiscal, no un requisito bancario.",
+        "B": "Incorrecta: la deuda sí tiene riesgo; el ajuste es por impuestos.",
+        "C": "Correcta: es el escudo fiscal de los intereses."
+      },
+      "formula": "F-PRO-12",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-024",
+      "subarea": "3.4",
+      "tema": "punto-equilibrio",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un proyecto tiene costos fijos anuales de 200,000, precio de venta de 50 y costo variable unitario de 30. ¿Cuál es su punto de equilibrio en unidades?",
+      "opciones": {
+        "A": "4,000",
+        "B": "6,667",
+        "C": "10,000"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 4,000 = 200,000/50 ignora el costo variable.",
+        "B": "Incorrecta: 6,667 = 200,000/30 divide entre el costo variable.",
+        "C": "Correcta: PE = CF/(P − CVu) = 200,000/(50 − 30) = 10,000 unidades."
+      },
+      "formula": "F-PRO-13",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-025",
+      "subarea": "3.4",
+      "tema": "punto-equilibrio",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Con los mismos datos (CF = 200,000, P = 50, CVu = 30), ¿cuántas unidades debe vender para obtener una utilidad de 60,000?",
+      "opciones": {
+        "A": "11,200",
+        "B": "13,000",
+        "C": "12,000"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 11,200 no corresponde a la fórmula.",
+        "B": "Correcta: (200,000 + 60,000)/20 = 13,000 unidades.",
+        "C": "Incorrecta: 12,000 = 10,000 + 2,000 suma unidades sin aplicar el margen de contribución."
+      },
+      "formula": "F-PRO-13",
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-026",
+      "subarea": "3.4",
+      "tema": "punto-equilibrio",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Para qué sirve el análisis de sensibilidad en la evaluación de un proyecto?",
+      "opciones": {
+        "A": "Para elegir el nombre del producto",
+        "B": "Para calcular los impuestos",
+        "C": "Para ver cómo cambian el VPN o la TIR si varían variables clave como el precio, la demanda o los costos"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no tiene que ver con el nombre.",
+        "B": "Incorrecta: los impuestos se calculan en el estudio financiero.",
+        "C": "Correcta: identifica las variables más críticas y el riesgo del proyecto."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-027",
+      "subarea": "3.4",
+      "tema": "punto-equilibrio",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "En el análisis de escenarios, un proyecto tiene VPN de 500 (optimista), 120 (más probable) y −300 (pesimista). ¿Qué conclusión es la más adecuada?",
+      "opciones": {
+        "A": "El proyecto es rentable en todos los casos",
+        "B": "El proyecto es rentable en el escenario más probable, pero tiene riesgo de pérdida; conviene evaluar la probabilidad del escenario pesimista",
+        "C": "El proyecto debe rechazarse porque existe un escenario negativo"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: en el escenario pesimista el VPN es negativo.",
+        "B": "Correcta: los escenarios muestran el rango de resultados y ayudan a medir el riesgo.",
+        "C": "Incorrecta: casi todo proyecto tiene algún escenario negativo; importa su probabilidad."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-028",
+      "subarea": "3.4",
+      "tema": "econometria",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.4-C02",
+      "enunciado": "¿Cómo se interpreta el coeficiente −4.5?",
+      "opciones": {
+        "A": "Si el precio sube 1 peso, la cantidad demandada baja 4.5 mil unidades, manteniendo constante el ingreso",
+        "B": "Si el precio sube 1 %, la demanda baja 4.5 %",
+        "C": "El 4.5 % de la demanda no se explica por el modelo"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: es el efecto marginal del precio sobre la cantidad, ceteris paribus; el signo negativo confirma la ley de la demanda.",
+        "B": "Incorrecta: el modelo está en niveles, no en logaritmos, así que el coeficiente no es una elasticidad.",
+        "C": "Incorrecta: lo que no explica el modelo se ve en el R²."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-029",
+      "subarea": "3.4",
+      "tema": "econometria",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.4-C02",
+      "enunciado": "¿Qué indica el coeficiente positivo del ingreso (0.8)?",
+      "opciones": {
+        "A": "Que el producto es un bien inferior",
+        "B": "Que el producto es un bien normal: al subir el ingreso, sube la demanda",
+        "C": "Que el ingreso no influye en la demanda"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: en un bien inferior el coeficiente del ingreso sería negativo.",
+        "B": "Correcta: por cada mil pesos más de ingreso, la demanda sube 0.8 mil unidades.",
+        "C": "Incorrecta: el coeficiente es significativo y distinto de cero."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    },
+    {
+      "id": "PRO-3.4-030",
+      "subarea": "3.4",
+      "tema": "econometria",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "PRO-3.4-C02",
+      "enunciado": "Si el precio es 10 pesos y el ingreso promedio 50 mil pesos, ¿cuál es la demanda pronosticada? ¿Qué significa R² = 0.86?",
+      "opciones": {
+        "A": "115 mil unidades; el modelo explica el 86 % de la variación de la cantidad demandada",
+        "B": "205 mil unidades; el 86 % de los datos son correctos",
+        "C": "115 mil unidades; la probabilidad de que el pronóstico sea exacto es 86 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: Q = 120 − 45 + 40 = 115. El R² mide la proporción de la variación de Q explicada por P e Y.",
+        "B": "Incorrecta: 205 suma el término del precio en lugar de restarlo; además el R² no mide datos correctos.",
+        "C": "Incorrecta: el pronóstico es correcto, pero el R² no es una probabilidad de acierto."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 3) y bibliografía sugerida (Baca, Gitman, Quintana y Mendoza)"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "F-PRO-01",
+      "subarea": "3.1",
+      "nombre": "Ecuación contable y capital de trabajo",
+      "expresion": "Activo = Pasivo + Capital;  Capital de trabajo = AC − PC",
+      "variables": "AC: activo circulante; PC: pasivo circulante",
+      "ejemplo": "AC = 800, PC = 400 → capital de trabajo = 400."
+    },
+    {
+      "id": "F-PRO-02",
+      "subarea": "3.1",
+      "nombre": "Estado de resultados y flujo de operación",
+      "expresion": "Ventas − Costo de ventas = UB;  UB − Gastos de operación = UAII;  UAII − Intereses = UAI;  UAI − ISR = UN;  Flujo operativo ≈ UN + Depreciación",
+      "variables": "UB: utilidad bruta; UAII: utilidad de operación; UN: utilidad neta",
+      "ejemplo": "5,000 − 3,000 − 1,200 − 100 = 700; × 0.7 = 490."
+    },
+    {
+      "id": "F-PRO-03",
+      "subarea": "3.1",
+      "nombre": "Razones financieras",
+      "expresion": "Circulante = AC/PC;  Prueba ácida = (AC − Inv)/PC;  Endeudamiento = PT/AT;  ROA = UN/AT;  ROE = UN/Capital = Margen neto × Rotación de activos × Multiplicador",
+      "variables": "Inv: inventarios; PT: pasivo total; AT: activo total",
+      "ejemplo": "ROE = 0.098 × 1.02 × 2 ≈ 20 %."
+    },
+    {
+      "id": "F-PRO-04",
+      "subarea": "3.1",
+      "nombre": "Depreciación en línea recta",
+      "expresion": "D = (Costo − Valor de rescate) / Vida útil;  Valor en libros = Costo − D × años",
+      "variables": "D: depreciación anual",
+      "ejemplo": "(250,000 − 50,000)/5 = 40,000."
+    },
+    {
+      "id": "F-PRO-05",
+      "subarea": "3.2",
+      "nombre": "Interés simple y compuesto",
+      "expresion": "Simple: M = C(1 + i·n);  Compuesto: VF = VP(1 + i)ⁿ;  VP = VF/(1 + i)ⁿ",
+      "variables": "C o VP: capital; i: tasa por periodo; n: número de periodos",
+      "ejemplo": "10,000 al 10 % por 3 años → 13,310 (compuesto) vs. 13,000 (simple)."
+    },
+    {
+      "id": "F-PRO-06",
+      "subarea": "3.2",
+      "nombre": "Tasas efectiva y real",
+      "expresion": "Efectiva = (1 + j/m)ᵐ − 1;  Real = (1 + nominal)/(1 + inflación) − 1",
+      "variables": "j: tasa nominal anual; m: capitalizaciones por año",
+      "ejemplo": "12 % mensual → 12.68 % efectiva; 11 % con inflación de 4 % → 6.73 % real."
+    },
+    {
+      "id": "F-PRO-07",
+      "subarea": "3.2",
+      "nombre": "Anualidades y perpetuidades",
+      "expresion": "VF = A[(1 + i)ⁿ − 1]/i;  VP = A[1 − (1 + i)⁻ⁿ]/i;  Pago: A = VP·i/[1 − (1 + i)⁻ⁿ];  Perpetuidad: VP = A/i",
+      "variables": "A: pago periódico",
+      "ejemplo": "Préstamo de 100,000 al 12 % en 3 pagos → A ≈ 41,634.90."
+    },
+    {
+      "id": "F-PRO-08",
+      "subarea": "3.2",
+      "nombre": "Valuación de bonos y acciones",
+      "expresion": "Bono: P = C[1 − (1 + r)⁻ⁿ]/r + VN/(1 + r)ⁿ;  Gordon: P0 = D1/(k − g)",
+      "variables": "C: cupón; VN: valor nominal; r: rendimiento; D1: próximo dividendo; k: rendimiento requerido; g: crecimiento",
+      "ejemplo": "D0 = 5, g = 4 %, k = 12 % → P0 = 65."
+    },
+    {
+      "id": "F-PRO-09",
+      "subarea": "3.3",
+      "nombre": "Indicadores de evaluación social",
+      "expresion": "VPNS = Σ Bt/(1 + r)ᵗ − Σ Ct/(1 + r)ᵗ;  B/C = VP(B)/VP(C);  CAE = Inversión × FRC + Costo anual;  FRC = r/[1 − (1 + r)⁻ⁿ]",
+      "variables": "r: tasa social de descuento; FRC: factor de recuperación de capital",
+      "ejemplo": "Inversión 500 y beneficios de 150 × 5 años al 10 % → VPNS = 68.62; B/C = 1.14."
+    },
+    {
+      "id": "F-PRO-10",
+      "subarea": "3.4",
+      "nombre": "VPN y TIR",
+      "expresion": "VPN = −I0 + Σ FNEt/(1 + i)ᵗ;  TIR: tasa con VPN = 0;  aceptar si VPN > 0 (TIR > TREMA)",
+      "variables": "I0: inversión inicial; FNE: flujo neto de efectivo; i: TREMA",
+      "ejemplo": "−1,000; 300, 400, 500, 300 al 12 % → VPN = 133.28; TIR ≈ 18.0 %."
+    },
+    {
+      "id": "F-PRO-11",
+      "subarea": "3.4",
+      "nombre": "PRI e índice de rentabilidad",
+      "expresion": "PRI: años hasta recuperar I0 con los flujos acumulados;  IR = VP(flujos)/I0",
+      "variables": "IR > 1 ↔ VPN > 0",
+      "ejemplo": "Acumulado 300, 700, 1,200 → PRI = 2 + 300/500 = 2.6 años."
+    },
+    {
+      "id": "F-PRO-12",
+      "subarea": "3.4",
+      "nombre": "WACC y TREMA",
+      "expresion": "WACC = wd·kd(1 − t) + we·ke;  TREMA = i + f + i·f",
+      "variables": "wd, we: pesos de deuda y capital; kd, ke: costos; t: ISR; i: premio al riesgo; f: inflación",
+      "ejemplo": "0.4 × 10 % × 0.7 + 0.6 × 15 % = 11.8 %."
+    },
+    {
+      "id": "F-PRO-13",
+      "subarea": "3.4",
+      "nombre": "Punto de equilibrio",
+      "expresion": "PE (unidades) = CF/(P − CVu);  Unidades para utilidad meta = (CF + U)/(P − CVu)",
+      "variables": "CF: costos fijos; P: precio; CVu: costo variable unitario",
+      "ejemplo": "200,000/(50 − 30) = 10,000 unidades."
+    }
+  ]
+}
