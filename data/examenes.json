@@ -355,19 +355,45 @@
           "nombre": "Lenguaje y comunicación",
           "seccion": "Transversal",
           "archivo": "areas/lenguaje.json",
-          "activa": false,
+          "activa": true,
           "subareas": [
             {
               "id": "CL",
               "nombre": "Comprensión lectora",
               "reactivos": 30,
-              "temas": []
+              "temas": [
+                {
+                  "id": "identificacion",
+                  "nombre": "Identificación de información"
+                },
+                {
+                  "id": "interpretacion",
+                  "nombre": "Interpretación"
+                },
+                {
+                  "id": "evaluacion",
+                  "nombre": "Evaluación de la forma y el contenido"
+                }
+              ]
             },
             {
               "id": "RI",
               "nombre": "Redacción indirecta",
               "reactivos": 30,
-              "temas": []
+              "temas": [
+                {
+                  "id": "comunicativa",
+                  "nombre": "Competencia comunicativa"
+                },
+                {
+                  "id": "gramatical",
+                  "nombre": "Competencia gramatical"
+                },
+                {
+                  "id": "ortografica",
+                  "nombre": "Competencia ortográfica"
+                }
+              ]
             }
           ]
         }
@@ -476,19 +502,45 @@
           "nombre": "Lenguaje y comunicación",
           "seccion": "Transversal",
           "archivo": "areas/lenguaje.json",
-          "activa": false,
+          "activa": true,
           "subareas": [
             {
               "id": "CL",
               "nombre": "Comprensión lectora",
               "reactivos": 30,
-              "temas": []
+              "temas": [
+                {
+                  "id": "identificacion",
+                  "nombre": "Identificación de información"
+                },
+                {
+                  "id": "interpretacion",
+                  "nombre": "Interpretación"
+                },
+                {
+                  "id": "evaluacion",
+                  "nombre": "Evaluación de la forma y el contenido"
+                }
+              ]
             },
             {
               "id": "RI",
               "nombre": "Redacción indirecta",
               "reactivos": 30,
-              "temas": []
+              "temas": [
+                {
+                  "id": "comunicativa",
+                  "nombre": "Competencia comunicativa"
+                },
+                {
+                  "id": "gramatical",
+                  "nombre": "Competencia gramatical"
+                },
+                {
+                  "id": "ortografica",
+                  "nombre": "Competencia ortográfica"
+                }
+              ]
             }
           ]
         }
