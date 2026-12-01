@@ -81,7 +81,7 @@
     {
       "id": "MIC-1.1-001",
       "subarea": "1.1",
-      "tema": "conjunto-presupuestal",
+      "tema": "presupuesto",
       "tipo": "calculo",
       "formato": "unica",
       "dificultad": 1,
@@ -104,21 +104,21 @@
     {
       "id": "MIC-1.1-002",
       "subarea": "1.1",
-      "tema": "impuestos-presupuesto",
+      "tema": "presupuesto",
       "tipo": "calculo",
       "formato": "unica",
       "dificultad": 2,
       "casoId": null,
       "enunciado": "Un consumidor dispone de m = 900 u.m.; los precios son p1 = 5 y p2 = 10. El gobierno aplica un impuesto ad valorem de 20 % al bien 2. ¿Cuál es ahora la cantidad máxima del bien 2 que puede comprar?",
       "opciones": {
-        "A": "90",
-        "B": "75",
+        "A": "75",
+        "B": "90",
         "C": "72"
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: 90 = 900/10 es la cantidad máxima antes del impuesto; ignora que el precio del bien 2 cambió.",
-        "B": "Correcta: con impuesto ad valorem el precio es p2' = p2(1 + τ) = 10(1.2) = 12, así que x2 máx = 900/12 = 75.",
+        "A": "Correcta: con impuesto ad valorem el precio es p2' = p2(1 + τ) = 10(1.2) = 12, así que x2 máx = 900/12 = 75.",
+        "B": "Incorrecta: 90 = 900/10 es la cantidad máxima antes del impuesto; ignora que el precio del bien 2 cambió.",
         "C": "Incorrecta: 72 = (900 × 0.8)/10 trata el impuesto como si fuera directo sobre el ingreso (m − T), cuando en realidad encarece el bien 2."
       },
       "formula": "F-MIC-03",
@@ -127,22 +127,22 @@
     {
       "id": "MIC-1.1-003",
       "subarea": "1.1",
-      "tema": "utilidad",
+      "tema": "preferencias",
       "tipo": "calculo",
       "formato": "unica",
       "dificultad": 1,
       "casoId": null,
       "enunciado": "La utilidad total de una persona al comer rebanadas de pizza es: 1 rebanada = 12, 2 rebanadas = 21, 3 rebanadas = 27, 4 rebanadas = 30. ¿Cuál es la utilidad marginal de la tercera rebanada?",
       "opciones": {
-        "A": "6",
+        "A": "27",
         "B": "9",
-        "C": "27"
+        "C": "6"
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: UMg = ΔUT/ΔQ = (27 − 21)/(3 − 2) = 6. Además confirma la utilidad marginal decreciente (12, 9, 6, 3).",
+        "A": "Incorrecta: 27 es la utilidad total con tres rebanadas, no el cambio que aporta la tercera.",
         "B": "Incorrecta: 9 = 21 − 12 es la utilidad marginal de la segunda rebanada.",
-        "C": "Incorrecta: 27 es la utilidad total con tres rebanadas, no el cambio que aporta la tercera."
+        "C": "Correcta: UMg = ΔUT/ΔQ = (27 − 21)/(3 − 2) = 6. Además confirma la utilidad marginal decreciente (12, 9, 6, 3)."
       },
       "formula": "F-MIC-01",
       "fuente": "Presentación Semana 2, teoría del consumidor: supuestos y utilidad"
@@ -150,7 +150,7 @@
     {
       "id": "MIC-1.1-004",
       "subarea": "1.1",
-      "tema": "costos-beneficio",
+      "tema": "costos",
       "tipo": "calculo",
       "formato": "unica",
       "dificultad": 2,
@@ -158,209 +158,22 @@
       "enunciado": "Una empresa en competencia perfecta vende su producto a P = 40 u.m. Su costo marginal es CMg = 4 + 2q. ¿Qué cantidad maximiza su beneficio?",
       "opciones": {
         "A": "20",
-        "B": "18",
-        "C": "22"
+        "B": "22",
+        "C": "18"
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: 20 = 40/2 ignora el componente fijo del costo marginal (el 4).",
-        "B": "Correcta: en competencia perfecta IMg = P, así que la condición IMg = CMg es 40 = 4 + 2q → 2q = 36 → q = 18.",
-        "C": "Incorrecta: 22 = (40 + 4)/2 suma el 4 en lugar de restarlo al despejar q."
+        "B": "Incorrecta: 22 = (40 + 4)/2 suma el 4 en lugar de restarlo al despejar q.",
+        "C": "Correcta: en competencia perfecta IMg = P, así que la condición IMg = CMg es 40 = 4 + 2q → 2q = 36 → q = 18."
       },
       "formula": "F-MIC-04",
       "fuente": "Presentación Semana 2, costos y maximización del beneficio"
     },
     {
-      "id": "MIC-1.1-005",
-      "subarea": "1.1",
-      "tema": "agentes-flujo",
-      "tipo": "conceptual",
-      "formato": "unica",
-      "dificultad": 1,
-      "casoId": null,
-      "enunciado": "En el modelo del flujo circular, ¿qué papel desempeñan las familias en el mercado de factores de la producción?",
-      "opciones": {
-        "A": "Ofrecen trabajo, capital y tierra, y reciben salarios, rentas, intereses y ganancias.",
-        "B": "Demandan trabajo y capital, y pagan salarios y rentas.",
-        "C": "Ofrecen bienes y servicios, y reciben ingresos por ventas."
-      },
-      "correcta": "A",
-      "explicacion": {
-        "A": "Correcta: las familias son dueñas de los factores; los venden a las empresas y a cambio reciben salarios, rentas, intereses y ganancias.",
-        "B": "Incorrecta: quienes demandan factores y pagan por ellos son las empresas.",
-        "C": "Incorrecta: eso describe a las empresas en el mercado de bienes y servicios."
-      },
-      "formula": null,
-      "fuente": "Presentación Semana 2, agentes económicos y flujo circular"
-    },
-    {
-      "id": "MIC-1.1-006",
-      "subarea": "1.1",
-      "tema": "agentes-flujo",
-      "tipo": "conceptual",
-      "formato": "unica",
-      "dificultad": 1,
-      "casoId": null,
-      "enunciado": "¿Cuál de las siguientes preguntas corresponde al análisis microeconómico?",
-      "opciones": {
-        "A": "¿Por qué aumenta el desempleo nacional durante una recesión?",
-        "B": "¿Cuál será la tasa de inflación de México el próximo año?",
-        "C": "¿Cuántas toneladas de aguacate producirá un huerto de Michoacán si sube el precio del aguacate?"
-      },
-      "correcta": "C",
-      "explicacion": {
-        "A": "Incorrecta: el desempleo nacional y el ciclo económico son agregados macroeconómicos.",
-        "B": "Incorrecta: la inflación es el nivel general de precios de toda la economía; es un tema macroeconómico.",
-        "C": "Correcta: estudia la decisión de un productor individual en un mercado específico, que es la unidad de análisis de la microeconomía."
-      },
-      "formula": null,
-      "fuente": "Presentación Semana 2, ¿qué es la microeconomía?"
-    },
-    {
-      "id": "MIC-1.1-007",
-      "subarea": "1.1",
-      "tema": "agentes-flujo",
-      "tipo": "conceptual",
-      "formato": "unica",
-      "dificultad": 2,
-      "casoId": null,
-      "enunciado": "En el flujo circular, ¿cuál de los siguientes es un flujo monetario que va de las empresas hacia las familias?",
-      "opciones": {
-        "A": "El gasto de consumo en bienes y servicios",
-        "B": "Los bienes y servicios vendidos",
-        "C": "El pago de salarios, rentas, intereses y ganancias"
-      },
-      "correcta": "C",
-      "explicacion": {
-        "A": "Incorrecta: el gasto de consumo es dinero que va de las familias hacia las empresas.",
-        "B": "Incorrecta: los bienes y servicios son un flujo real (no monetario) que va de las empresas a las familias.",
-        "C": "Correcta: es el pago que hacen las empresas por los factores que contratan; es dinero y va hacia las familias."
-      },
-      "formula": null,
-      "fuente": "Presentación Semana 2, agentes económicos y flujo circular"
-    },
-    {
-      "id": "MIC-1.1-008",
-      "subarea": "1.1",
-      "tema": "agentes-flujo",
-      "tipo": "conceptual",
-      "formato": "unica",
-      "dificultad": 2,
-      "casoId": null,
-      "enunciado": "Según el flujo circular, ¿qué buscan maximizar las familias y las empresas, respectivamente?",
-      "opciones": {
-        "A": "Su utilidad y su beneficio",
-        "B": "Su beneficio y su utilidad",
-        "C": "Su ingreso y su producción"
-      },
-      "correcta": "A",
-      "explicacion": {
-        "A": "Correcta: las familias (consumidores) maximizan su utilidad y las empresas (productores) maximizan su beneficio.",
-        "B": "Incorrecta: el orden está invertido; el beneficio es el objetivo de las empresas.",
-        "C": "Incorrecta: el ingreso y la producción son medios, no los objetivos que supone la teoría."
-      },
-      "formula": null,
-      "fuente": "Presentación Semana 2, agentes económicos y flujo circular"
-    },
-    {
-      "id": "MIC-1.1-009",
-      "subarea": "1.1",
-      "tema": "clases-sociales",
-      "tipo": "conceptual",
-      "formato": "unica",
-      "dificultad": 1,
-      "casoId": null,
-      "enunciado": "Desde la economía política clásica (Smith, Ricardo, Marx), ¿qué rasgo distingue a la clase capitalista de la clase trabajadora?",
-      "opciones": {
-        "A": "El monto total de su ingreso anual",
-        "B": "Si participan o no en el mercado de bienes",
-        "C": "La propiedad o no de los medios de producción"
-      },
-      "correcta": "C",
-      "explicacion": {
-        "A": "Incorrecta: el criterio clásico no es cuánto se gana, sino de dónde proviene el ingreso y la posición en la producción.",
-        "B": "Incorrecta: ambas clases compran bienes de consumo, así que eso no las distingue.",
-        "C": "Correcta: la clase capitalista es dueña de fábricas, maquinaria, tierra y capital; la trabajadora solo dispone de su fuerza de trabajo."
-      },
-      "formula": null,
-      "fuente": "Presentación Semana 2, clase capitalista y clase trabajadora"
-    },
-    {
-      "id": "MIC-1.1-010",
-      "subarea": "1.1",
-      "tema": "clases-sociales",
-      "tipo": "conceptual",
-      "formato": "unica",
-      "dificultad": 1,
-      "casoId": null,
-      "enunciado": "Para la economía política clásica, ¿cuál es la fuente de ingreso característica de la clase trabajadora?",
-      "opciones": {
-        "A": "El salario",
-        "B": "La renta de la tierra",
-        "C": "La ganancia y el interés"
-      },
-      "correcta": "A",
-      "explicacion": {
-        "A": "Correcta: la clase trabajadora vende su fuerza de trabajo y recibe a cambio un salario.",
-        "B": "Incorrecta: la renta corresponde a los propietarios de la tierra, parte de la clase propietaria.",
-        "C": "Incorrecta: la ganancia y el interés son ingresos de la clase capitalista."
-      },
-      "formula": null,
-      "fuente": "Presentación Semana 2, clase capitalista y clase trabajadora"
-    },
-    {
-      "id": "MIC-1.1-011",
-      "subarea": "1.1",
-      "tema": "clases-sociales",
-      "tipo": "conceptual",
-      "formato": "dos_correctas",
-      "dificultad": 2,
-      "casoId": null,
-      "enunciado": "Selecciona las DOS afirmaciones que describen a la clase capitalista.",
-      "opciones": {
-        "A": "Es propietaria del capital y organiza y dirige la producción.",
-        "B": "Ofrece su fuerza de trabajo en el mercado de factores a cambio de un salario.",
-        "C": "Obtiene sus ingresos en forma de ganancia, interés y renta."
-      },
-      "correcta": [
-        "A",
-        "C"
-      ],
-      "explicacion": {
-        "A": "Correcta: la propiedad de los medios de producción le permite decidir qué y cuánto producir e invertir.",
-        "B": "Incorrecta: eso describe a la clase trabajadora.",
-        "C": "Correcta: su ingreso proviene de la propiedad (ganancia, interés y renta), no del salario."
-      },
-      "formula": null,
-      "fuente": "Presentación Semana 2, clase capitalista y clase trabajadora"
-    },
-    {
-      "id": "MIC-1.1-012",
-      "subarea": "1.1",
-      "tema": "clases-sociales",
-      "tipo": "conceptual",
-      "formato": "unica",
-      "dificultad": 2,
-      "casoId": null,
-      "enunciado": "En el flujo circular, ¿qué papel desempeña la clase trabajadora con el salario que recibe?",
-      "opciones": {
-        "A": "Ofrece capital a las empresas a cambio de intereses.",
-        "B": "Compra maquinaria y decide la inversión de las empresas.",
-        "C": "Demanda bienes de consumo en el mercado de bienes y servicios."
-      },
-      "correcta": "C",
-      "explicacion": {
-        "A": "Incorrecta: ofrecer capital a cambio de intereses corresponde a los propietarios del capital.",
-        "B": "Incorrecta: decidir la inversión y comprar bienes de capital es función de la clase capitalista.",
-        "C": "Correcta: con su salario la clase trabajadora compra bienes de consumo, lo que cierra el flujo hacia las empresas."
-      },
-      "formula": null,
-      "fuente": "Presentación Semana 2, clase capitalista y clase trabajadora"
-    },
-    {
       "id": "MIC-1.1-013",
       "subarea": "1.1",
-      "tema": "utilidad",
+      "tema": "preferencias",
       "tipo": "conceptual",
       "formato": "unica",
       "dificultad": 1,
@@ -368,14 +181,14 @@
       "enunciado": "Un consumidor prefiere los tacos a las tortas y las tortas a la pizza; por lo tanto, prefiere los tacos a la pizza. ¿Qué supuesto de las preferencias ilustra este caso?",
       "opciones": {
         "A": "No saciedad",
-        "B": "Transitividad",
-        "C": "Completitud"
+        "B": "Completitud",
+        "C": "Transitividad"
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: la no saciedad dice que más es preferido a menos.",
-        "B": "Correcta: transitividad significa que si A se prefiere a B y B a C, entonces A se prefiere a C.",
-        "C": "Incorrecta: la completitud dice que el consumidor puede comparar cualquier par de canastas, no cómo se encadenan sus preferencias."
+        "B": "Incorrecta: la completitud dice que el consumidor puede comparar cualquier par de canastas, no cómo se encadenan sus preferencias.",
+        "C": "Correcta: transitividad significa que si A se prefiere a B y B a C, entonces A se prefiere a C."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, teoría del consumidor: supuestos y utilidad"
@@ -383,22 +196,22 @@
     {
       "id": "MIC-1.1-014",
       "subarea": "1.1",
-      "tema": "utilidad",
+      "tema": "preferencias",
       "tipo": "conceptual",
       "formato": "unica",
       "dificultad": 1,
       "casoId": null,
       "enunciado": "Una persona con mucha sed disfruta enormemente el primer vaso de agua, pero cada vaso adicional le aporta menos satisfacción que el anterior. Esto ilustra:",
       "opciones": {
-        "A": "La ley de la utilidad marginal decreciente",
+        "A": "La ley de los rendimientos decrecientes",
         "B": "Una utilidad total decreciente",
-        "C": "La ley de los rendimientos decrecientes"
+        "C": "La ley de la utilidad marginal decreciente"
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: la utilidad marginal (la satisfacción adicional de cada vaso) disminuye conforme se consume más.",
+        "A": "Incorrecta: los rendimientos decrecientes se refieren a la producción (factores y producto), no a la satisfacción del consumidor.",
         "B": "Incorrecta: la utilidad total sigue aumentando mientras la utilidad marginal sea positiva; lo que baja es lo que aporta cada vaso.",
-        "C": "Incorrecta: los rendimientos decrecientes se refieren a la producción (factores y producto), no a la satisfacción del consumidor."
+        "C": "Correcta: la utilidad marginal (la satisfacción adicional de cada vaso) disminuye conforme se consume más."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, teoría del consumidor: supuestos y utilidad"
@@ -406,7 +219,7 @@
     {
       "id": "MIC-1.1-015",
       "subarea": "1.1",
-      "tema": "utilidad",
+      "tema": "preferencias",
       "tipo": "calculo",
       "formato": "unica",
       "dificultad": 1,
@@ -429,21 +242,21 @@
     {
       "id": "MIC-1.1-016",
       "subarea": "1.1",
-      "tema": "utilidad",
+      "tema": "preferencias",
       "tipo": "conceptual",
       "formato": "unica",
       "dificultad": 2,
       "casoId": null,
       "enunciado": "Cuando la utilidad marginal de un bien llega a cero, la utilidad total de ese bien:",
       "opciones": {
-        "A": "Alcanza su máximo",
-        "B": "Es igual a cero",
+        "A": "Es igual a cero",
+        "B": "Alcanza su máximo",
         "C": "Empieza a crecer más rápido"
       },
-      "correcta": "A",
+      "correcta": "B",
       "explicacion": {
-        "A": "Correcta: mientras la UMg es positiva la UT crece; cuando la UMg es cero, consumir una unidad más ya no agrega satisfacción y la UT está en su punto más alto.",
-        "B": "Incorrecta: la UT es la suma de todas las utilidades marginales anteriores, que fueron positivas; por eso no es cero.",
+        "A": "Incorrecta: la UT es la suma de todas las utilidades marginales anteriores, que fueron positivas; por eso no es cero.",
+        "B": "Correcta: mientras la UMg es positiva la UT crece; cuando la UMg es cero, consumir una unidad más ya no agrega satisfacción y la UT está en su punto más alto.",
         "C": "Incorrecta: si la UMg es cero, la UT deja de crecer."
       },
       "formula": "F-MIC-01",
@@ -459,15 +272,15 @@
       "casoId": null,
       "enunciado": "¿Qué mide la tasa marginal de sustitución (TMS) entre el bien 1 y el bien 2?",
       "opciones": {
-        "A": "Las unidades del bien 2 que el consumidor está dispuesto a ceder por una unidad más del bien 1",
+        "A": "El precio del bien 1 expresado en unidades del bien 2 en el mercado",
         "B": "La utilidad adicional que da una unidad más del bien 1",
-        "C": "El precio del bien 1 expresado en unidades del bien 2 en el mercado"
+        "C": "Las unidades del bien 2 que el consumidor está dispuesto a ceder por una unidad más del bien 1"
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: la TMS refleja la disposición del consumidor a intercambiar un bien por otro manteniendo la misma utilidad.",
+        "A": "Incorrecta: eso es el precio relativo p1/p2, que lo fija el mercado, no las preferencias.",
         "B": "Incorrecta: eso es la utilidad marginal del bien 1.",
-        "C": "Incorrecta: eso es el precio relativo p1/p2, que lo fija el mercado, no las preferencias."
+        "C": "Correcta: la TMS refleja la disposición del consumidor a intercambiar un bien por otro manteniendo la misma utilidad."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, preferencias, curvas de indiferencia y óptimo"
@@ -475,7 +288,7 @@
     {
       "id": "MIC-1.1-018",
       "subarea": "1.1",
-      "tema": "preferencias",
+      "tema": "eleccion",
       "tipo": "conceptual",
       "formato": "unica",
       "dificultad": 3,
@@ -506,14 +319,14 @@
       "enunciado": "Un consumidor tiene tres curvas de indiferencia, U1 < U2 < U3. La canasta R está sobre U3 y la canasta S sobre U1. ¿Qué se puede afirmar?",
       "opciones": {
         "A": "El consumidor es indiferente entre R y S.",
-        "B": "El consumidor prefiere R a S, porque U3 está más lejos del origen.",
-        "C": "El consumidor prefiere S a R, porque está más cerca del origen."
+        "B": "El consumidor prefiere S a R, porque está más cerca del origen.",
+        "C": "El consumidor prefiere R a S, porque U3 está más lejos del origen."
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: solo hay indiferencia entre canastas que están en la misma curva.",
-        "B": "Correcta: las curvas más alejadas del origen representan mayor utilidad.",
-        "C": "Incorrecta: con no saciedad, las curvas cercanas al origen dan menos utilidad."
+        "B": "Incorrecta: con no saciedad, las curvas cercanas al origen dan menos utilidad.",
+        "C": "Correcta: las curvas más alejadas del origen representan mayor utilidad."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, preferencias, curvas de indiferencia y óptimo"
@@ -521,7 +334,7 @@
     {
       "id": "MIC-1.1-020",
       "subarea": "1.1",
-      "tema": "preferencias",
+      "tema": "eleccion",
       "tipo": "calculo",
       "formato": "unica",
       "dificultad": 3,
@@ -544,7 +357,7 @@
     {
       "id": "MIC-1.1-021",
       "subarea": "1.1",
-      "tema": "conjunto-presupuestal",
+      "tema": "presupuesto",
       "tipo": "calculo",
       "formato": "unica",
       "dificultad": 1,
@@ -567,21 +380,21 @@
     {
       "id": "MIC-1.1-022",
       "subarea": "1.1",
-      "tema": "conjunto-presupuestal",
+      "tema": "presupuesto",
       "tipo": "calculo",
       "formato": "unica",
       "dificultad": 1,
       "casoId": null,
       "enunciado": "Si p1 = 8 y p2 = 2, ¿qué indica el precio relativo p1/p2?",
       "opciones": {
-        "A": "Que por cada unidad del bien 2 hay que renunciar a 4 unidades del bien 1",
-        "B": "Que para comprar una unidad más del bien 1 hay que renunciar a 4 unidades del bien 2",
+        "A": "Que para comprar una unidad más del bien 1 hay que renunciar a 4 unidades del bien 2",
+        "B": "Que por cada unidad del bien 2 hay que renunciar a 4 unidades del bien 1",
         "C": "Que el bien 1 cuesta 6 u.m. más que el bien 2, así que el costo de oportunidad es 6"
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: invierte la relación; una unidad del bien 2 cuesta 0.25 unidades del bien 1.",
-        "B": "Correcta: p1/p2 = 8/2 = 4 es el costo de oportunidad del bien 1 en unidades del bien 2 (la pendiente de la recta es −4).",
+        "A": "Correcta: p1/p2 = 8/2 = 4 es el costo de oportunidad del bien 1 en unidades del bien 2 (la pendiente de la recta es −4).",
+        "B": "Incorrecta: invierte la relación; una unidad del bien 2 cuesta 0.25 unidades del bien 1.",
         "C": "Incorrecta: el precio relativo es un cociente, no una diferencia de precios."
       },
       "formula": "F-MIC-02",
@@ -590,7 +403,7 @@
     {
       "id": "MIC-1.1-023",
       "subarea": "1.1",
-      "tema": "conjunto-presupuestal",
+      "tema": "presupuesto",
       "tipo": "calculo",
       "formato": "unica",
       "dificultad": 1,
@@ -613,22 +426,22 @@
     {
       "id": "MIC-1.1-024",
       "subarea": "1.1",
-      "tema": "conjunto-presupuestal",
+      "tema": "presupuesto",
       "tipo": "grafica",
       "formato": "unica",
       "dificultad": 2,
       "casoId": null,
       "enunciado": "Si solo aumenta el precio del bien 2 (eje vertical), ¿qué ocurre con la recta presupuestal?",
       "opciones": {
-        "A": "Solo cambia la intersección con el eje del bien 1.",
+        "A": "Solo baja la intersección con el eje del bien 2 y la recta se vuelve más plana.",
         "B": "Ambas intersecciones bajan y la pendiente no cambia.",
-        "C": "Solo baja la intersección con el eje del bien 2 y la recta se vuelve más plana."
+        "C": "Solo cambia la intersección con el eje del bien 1."
       },
-      "correcta": "C",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: la intersección del bien 1 depende de p1, que no cambió.",
+        "A": "Correcta: x2 máx = m/p2 disminuye, x1 máx = m/p1 no cambia, y la pendiente −p1/p2 se hace menor en valor absoluto.",
         "B": "Incorrecta: eso ocurre cuando baja el ingreso (desplazamiento paralelo).",
-        "C": "Correcta: x2 máx = m/p2 disminuye, x1 máx = m/p1 no cambia, y la pendiente −p1/p2 se hace menor en valor absoluto."
+        "C": "Incorrecta: la intersección del bien 1 depende de p1, que no cambió."
       },
       "formula": "F-MIC-02",
       "fuente": "Presentación Semana 2, actividad de reforzamiento"
@@ -636,7 +449,7 @@
     {
       "id": "MIC-1.1-025",
       "subarea": "1.1",
-      "tema": "conjunto-presupuestal",
+      "tema": "presupuesto",
       "tipo": "conceptual",
       "formato": "unica",
       "dificultad": 2,
@@ -644,14 +457,14 @@
       "enunciado": "Si el ingreso del consumidor y los precios de ambos bienes se duplican al mismo tiempo, el conjunto presupuestal:",
       "opciones": {
         "A": "Se duplica",
-        "B": "No cambia",
-        "C": "Se reduce a la mitad"
+        "B": "Se reduce a la mitad",
+        "C": "No cambia"
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: las intersecciones son m/p1 y m/p2; si se duplican numerador y denominador, los cocientes no cambian.",
-        "B": "Correcta: 2m/2p1 = m/p1 y 2m/2p2 = m/p2, y la pendiente 2p1/2p2 = p1/p2; la recta es exactamente la misma.",
-        "C": "Incorrecta: eso pasaría si se duplicaran los precios sin cambiar el ingreso."
+        "B": "Incorrecta: eso pasaría si se duplicaran los precios sin cambiar el ingreso.",
+        "C": "Correcta: 2m/2p1 = m/p1 y 2m/2p2 = m/p2, y la pendiente 2p1/2p2 = p1/p2; la recta es exactamente la misma."
       },
       "formula": "F-MIC-02",
       "fuente": "Presentación Semana 2, conjunto presupuestal"
@@ -659,7 +472,7 @@
     {
       "id": "MIC-1.1-026",
       "subarea": "1.1",
-      "tema": "conjunto-presupuestal",
+      "tema": "presupuesto",
       "tipo": "caso",
       "formato": "unica",
       "dificultad": 1,
@@ -682,21 +495,21 @@
     {
       "id": "MIC-1.1-027",
       "subarea": "1.1",
-      "tema": "impuestos-presupuesto",
+      "tema": "presupuesto",
       "tipo": "caso",
       "formato": "unica",
       "dificultad": 2,
       "casoId": "MIC-1.1-C01",
       "enunciado": "Con las tres medidas, ¿cuál es la cantidad máxima del bien 1 que Ana puede comprar?",
       "opciones": {
-        "A": "300",
-        "B": "200",
+        "A": "200",
+        "B": "300",
         "C": "250"
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: 300 = 1,500/5 es el máximo sin impuestos.",
-        "B": "Correcta: p1' = 5 + 1 = 6 y m' = 1,500 − 300 = 1,200, así que x1 máx = 1,200/6 = 200.",
+        "A": "Correcta: p1' = 5 + 1 = 6 y m' = 1,500 − 300 = 1,200, así que x1 máx = 1,200/6 = 200.",
+        "B": "Incorrecta: 300 = 1,500/5 es el máximo sin impuestos.",
         "C": "Incorrecta: 250 = 1,500/6 usa el precio con impuesto, pero olvida restar el impuesto directo al ingreso."
       },
       "formula": "F-MIC-03",
@@ -705,21 +518,21 @@
     {
       "id": "MIC-1.1-028",
       "subarea": "1.1",
-      "tema": "impuestos-presupuesto",
+      "tema": "presupuesto",
       "tipo": "caso",
       "formato": "unica",
       "dificultad": 2,
       "casoId": "MIC-1.1-C01",
       "enunciado": "Con las tres medidas, ¿cuál es la cantidad máxima del bien 2 que Ana puede comprar?",
       "opciones": {
-        "A": "96",
-        "B": "34.29",
+        "A": "34.29",
+        "B": "96",
         "C": "120"
       },
-      "correcta": "A",
+      "correcta": "B",
       "explicacion": {
-        "A": "Correcta: p2' = 10(1.25) = 12.5 y m' = 1,200, así que x2 máx = 1,200/12.5 = 96.",
-        "B": "Incorrecta: 34.29 = 1,200/35 suma 25 unidades al precio en lugar de multiplicarlo por 1.25, un error frecuente.",
+        "A": "Incorrecta: 34.29 = 1,200/35 suma 25 unidades al precio en lugar de multiplicarlo por 1.25, un error frecuente.",
+        "B": "Correcta: p2' = 10(1.25) = 12.5 y m' = 1,200, así que x2 máx = 1,200/12.5 = 96.",
         "C": "Incorrecta: 120 = 1,500/12.5 usa el precio con impuesto, pero olvida restar el impuesto directo."
       },
       "formula": "F-MIC-03",
@@ -728,7 +541,7 @@
     {
       "id": "MIC-1.1-029",
       "subarea": "1.1",
-      "tema": "impuestos-presupuesto",
+      "tema": "presupuesto",
       "tipo": "caso",
       "formato": "unica",
       "dificultad": 3,
@@ -751,7 +564,7 @@
     {
       "id": "MIC-1.1-030",
       "subarea": "1.1",
-      "tema": "impuestos-presupuesto",
+      "tema": "presupuesto",
       "tipo": "grafica",
       "formato": "unica",
       "dificultad": 1,
@@ -774,21 +587,21 @@
     {
       "id": "MIC-1.1-031",
       "subarea": "1.1",
-      "tema": "impuestos-presupuesto",
+      "tema": "presupuesto",
       "tipo": "calculo",
       "formato": "unica",
       "dificultad": 2,
       "casoId": null,
       "enunciado": "Con m = 500, p1 = 8 y p2 = 5, se aplica un impuesto a la cantidad de t = 2 u.m. por unidad del bien 1. ¿Cuál es la nueva cantidad máxima del bien 1?",
       "opciones": {
-        "A": "62.5",
-        "B": "50",
+        "A": "50",
+        "B": "62.5",
         "C": "83.33"
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: 62.5 = 500/8 es el máximo antes del impuesto.",
-        "B": "Correcta: p1' = p1 + t = 8 + 2 = 10, así que x1 máx = 500/10 = 50.",
+        "A": "Correcta: p1' = p1 + t = 8 + 2 = 10, así que x1 máx = 500/10 = 50.",
+        "B": "Incorrecta: 62.5 = 500/8 es el máximo antes del impuesto.",
         "C": "Incorrecta: 83.33 = 500/6 resta el impuesto al precio en lugar de sumarlo."
       },
       "formula": "F-MIC-03",
@@ -797,7 +610,7 @@
     {
       "id": "MIC-1.1-032",
       "subarea": "1.1",
-      "tema": "impuestos-presupuesto",
+      "tema": "presupuesto",
       "tipo": "calculo",
       "formato": "unica",
       "dificultad": 2,
@@ -820,22 +633,22 @@
     {
       "id": "MIC-1.1-033",
       "subarea": "1.1",
-      "tema": "impuestos-presupuesto",
+      "tema": "presupuesto",
       "tipo": "calculo",
       "formato": "unica",
       "dificultad": 2,
       "casoId": null,
       "enunciado": "Un consumidor tiene m = 1,000, p1 = 4 y p2 = 5. Si paga un impuesto directo de T = 200, ¿cuál es su nueva cantidad máxima del bien 2?",
       "opciones": {
-        "A": "160",
+        "A": "200",
         "B": "40",
-        "C": "200"
+        "C": "160"
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: m' = 1,000 − 200 = 800, así que x2 máx = 800/5 = 160.",
+        "A": "Incorrecta: 200 = 1,000/5 es el máximo antes del impuesto.",
         "B": "Incorrecta: 40 = 200/5 son las unidades del bien 2 que deja de poder comprar, no su nuevo máximo.",
-        "C": "Incorrecta: 200 = 1,000/5 es el máximo antes del impuesto."
+        "C": "Correcta: m' = 1,000 − 200 = 800, así que x2 máx = 800/5 = 160."
       },
       "formula": "F-MIC-03",
       "fuente": "Presentación Semana 2, impuestos y conjunto presupuestal"
@@ -843,7 +656,7 @@
     {
       "id": "MIC-1.1-034",
       "subarea": "1.1",
-      "tema": "impuestos-presupuesto",
+      "tema": "presupuesto",
       "tipo": "conceptual",
       "formato": "unica",
       "dificultad": 2,
@@ -851,14 +664,14 @@
       "enunciado": "¿Cuál de los siguientes impuestos NO modifica el precio relativo de los bienes?",
       "opciones": {
         "A": "Un impuesto a la cantidad sobre el bien 1",
-        "B": "Un impuesto ad valorem al bien 2",
-        "C": "Un impuesto directo al ingreso"
+        "B": "Un impuesto directo al ingreso",
+        "C": "Un impuesto ad valorem al bien 2"
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: el impuesto a la cantidad eleva p1 a p1 + t, así que p1/p2 sube.",
-        "B": "Incorrecta: el ad valorem eleva p2 a p2(1 + τ), así que el cociente p1/p2 baja.",
-        "C": "Correcta: el impuesto directo solo reduce el ingreso (m − T); los precios y su cociente p1/p2 no cambian."
+        "B": "Correcta: el impuesto directo solo reduce el ingreso (m − T); los precios y su cociente p1/p2 no cambian.",
+        "C": "Incorrecta: el ad valorem eleva p2 a p2(1 + τ), así que el cociente p1/p2 baja."
       },
       "formula": "F-MIC-03",
       "fuente": "Presentación Semana 2, actividad de reforzamiento"
@@ -873,15 +686,15 @@
       "casoId": "MIC-1.1-C02",
       "enunciado": "¿Cuál es el producto marginal del tercer trabajador?",
       "opciones": {
-        "A": "12",
+        "A": "10",
         "B": "30",
-        "C": "10"
+        "C": "12"
       },
-      "correcta": "C",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: 12 = 20 − 8 es el producto marginal del segundo trabajador.",
+        "A": "Correcta: PMg = ΔPT/ΔL = 30 − 20 = 10 prendas.",
         "B": "Incorrecta: 30 es el producto total con tres trabajadores, no lo que aporta el tercero.",
-        "C": "Correcta: PMg = ΔPT/ΔL = 30 − 20 = 10 prendas."
+        "C": "Incorrecta: 12 = 20 − 8 es el producto marginal del segundo trabajador."
       },
       "formula": "F-MIC-06",
       "fuente": "Presentación Semana 2, teoría del productor"
@@ -919,14 +732,14 @@
       "casoId": "MIC-1.1-C02",
       "enunciado": "¿Cuál es el producto medio cuando el taller tiene 5 trabajadores?",
       "opciones": {
-        "A": "2",
-        "B": "7.6",
+        "A": "7.6",
+        "B": "2",
         "C": "38"
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: 2 es el producto marginal del quinto trabajador.",
-        "B": "Correcta: PMe = PT/L = 38/5 = 7.6 prendas por trabajador.",
+        "A": "Correcta: PMe = PT/L = 38/5 = 7.6 prendas por trabajador.",
+        "B": "Incorrecta: 2 es el producto marginal del quinto trabajador.",
         "C": "Incorrecta: 38 es el producto total."
       },
       "formula": "F-MIC-06",
@@ -965,15 +778,15 @@
       "casoId": null,
       "enunciado": "Una empresa produce 50 unidades con 5 trabajadores y 58 unidades con 6 trabajadores (capital fijo). ¿Cuál es el producto marginal del sexto trabajador?",
       "opciones": {
-        "A": "9.67",
+        "A": "8",
         "B": "58",
-        "C": "8"
+        "C": "9.67"
       },
-      "correcta": "C",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: 9.67 = 58/6 es el producto medio con seis trabajadores.",
+        "A": "Correcta: PMg = ΔPT/ΔL = (58 − 50)/(6 − 5) = 8 unidades.",
         "B": "Incorrecta: 58 es el producto total.",
-        "C": "Correcta: PMg = ΔPT/ΔL = (58 − 50)/(6 − 5) = 8 unidades."
+        "C": "Incorrecta: 9.67 = 58/6 es el producto medio con seis trabajadores."
       },
       "formula": "F-MIC-06",
       "fuente": "Presentación Semana 2, teoría del productor"
@@ -988,14 +801,14 @@
       "casoId": null,
       "enunciado": "La ley de los rendimientos marginales decrecientes establece que:",
       "opciones": {
-        "A": "Al aumentar todos los factores en la misma proporción, la producción crece menos que proporcionalmente.",
-        "B": "Si un factor se mantiene fijo, a partir de cierto punto cada unidad adicional del factor variable aporta menos producto que la anterior.",
+        "A": "Si un factor se mantiene fijo, a partir de cierto punto cada unidad adicional del factor variable aporta menos producto que la anterior.",
+        "B": "Al aumentar todos los factores en la misma proporción, la producción crece menos que proporcionalmente.",
         "C": "El producto total disminuye desde el primer trabajador contratado."
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: eso describe los rendimientos decrecientes a escala, que se refieren al largo plazo.",
-        "B": "Correcta: con capital fijo, cada trabajador adicional dispone de menos capital y su aporte marginal termina por disminuir.",
+        "A": "Correcta: con capital fijo, cada trabajador adicional dispone de menos capital y su aporte marginal termina por disminuir.",
+        "B": "Incorrecta: eso describe los rendimientos decrecientes a escala, que se refieren al largo plazo.",
         "C": "Incorrecta: el producto total suele seguir creciendo; lo que disminuye es el producto marginal."
       },
       "formula": null,
@@ -1004,7 +817,7 @@
     {
       "id": "MIC-1.1-041",
       "subarea": "1.1",
-      "tema": "costos-beneficio",
+      "tema": "costos",
       "tipo": "conceptual",
       "formato": "unica",
       "dificultad": 1,
@@ -1012,14 +825,14 @@
       "enunciado": "¿Cuál de los siguientes es un costo fijo para una panadería?",
       "opciones": {
         "A": "La harina que utiliza",
-        "B": "La energía que consumen los hornos por cada lote",
-        "C": "La renta mensual del local"
+        "B": "La renta mensual del local",
+        "C": "La energía que consumen los hornos por cada lote"
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: la harina aumenta con el número de panes; es un costo variable.",
-        "B": "Incorrecta: la energía por lote cambia con la producción; es un costo variable.",
-        "C": "Correcta: la renta se paga igual aunque la panadería produzca poco o mucho."
+        "B": "Correcta: la renta se paga igual aunque la panadería produzca poco o mucho.",
+        "C": "Incorrecta: la energía por lote cambia con la producción; es un costo variable."
       },
       "formula": "F-MIC-04",
       "fuente": "Presentación Semana 2, costos y maximización del beneficio"
@@ -1027,7 +840,7 @@
     {
       "id": "MIC-1.1-042",
       "subarea": "1.1",
-      "tema": "costos-beneficio",
+      "tema": "costos",
       "tipo": "calculo",
       "formato": "unica",
       "dificultad": 1,
@@ -1050,7 +863,7 @@
     {
       "id": "MIC-1.1-043",
       "subarea": "1.1",
-      "tema": "costos-beneficio",
+      "tema": "costos",
       "tipo": "calculo",
       "formato": "unica",
       "dificultad": 2,
@@ -1058,14 +871,14 @@
       "enunciado": "Una empresa vende 100 unidades a P = 25. Su costo fijo es 800 y su costo variable es 1,200. ¿Cuál es su beneficio?",
       "opciones": {
         "A": "1,300",
-        "B": "1,700",
-        "C": "500"
+        "B": "500",
+        "C": "1,700"
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: 1,300 = IT − CV; falta restar el costo fijo.",
-        "B": "Incorrecta: 1,700 = IT − CF; falta restar el costo variable.",
-        "C": "Correcta: IT = 25 × 100 = 2,500; CT = 800 + 1,200 = 2,000; π = 2,500 − 2,000 = 500."
+        "B": "Correcta: IT = 25 × 100 = 2,500; CT = 800 + 1,200 = 2,000; π = 2,500 − 2,000 = 500.",
+        "C": "Incorrecta: 1,700 = IT − CF; falta restar el costo variable."
       },
       "formula": "F-MIC-04",
       "fuente": "Presentación Semana 2, costos y maximización del beneficio"
@@ -1073,22 +886,22 @@
     {
       "id": "MIC-1.1-044",
       "subarea": "1.1",
-      "tema": "costos-beneficio",
+      "tema": "costos",
       "tipo": "conceptual",
       "formato": "unica",
       "dificultad": 3,
       "casoId": null,
       "enunciado": "Una empresa competitiva enfrenta un precio de 12. Su costo variable medio es 15 y su costo total medio es 20. En el corto plazo le conviene:",
       "opciones": {
-        "A": "Seguir produciendo, porque el precio es positivo",
+        "A": "Cerrar temporalmente, porque el precio no cubre el costo variable medio",
         "B": "Seguir produciendo, porque así cubre al menos sus costos fijos",
-        "C": "Cerrar temporalmente, porque el precio no cubre el costo variable medio"
+        "C": "Seguir produciendo, porque el precio es positivo"
       },
-      "correcta": "C",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: un precio positivo no basta; si no cubre el costo variable, cada unidad producida aumenta la pérdida.",
+        "A": "Correcta: si P < CVMe, al producir pierde los costos fijos y además parte del costo variable; cerrando solo pierde los fijos.",
         "B": "Incorrecta: con P = 12 < CVMe = 15, no le sobra nada para cubrir costos fijos.",
-        "C": "Correcta: si P < CVMe, al producir pierde los costos fijos y además parte del costo variable; cerrando solo pierde los fijos."
+        "C": "Incorrecta: un precio positivo no basta; si no cubre el costo variable, cada unidad producida aumenta la pérdida."
       },
       "formula": "F-MIC-04",
       "fuente": "Presentación Semana 2, costos y maximización del beneficio"
@@ -1096,25 +909,1612 @@
     {
       "id": "MIC-1.1-045",
       "subarea": "1.1",
-      "tema": "costos-beneficio",
+      "tema": "costos",
       "tipo": "conceptual",
       "formato": "unica",
       "dificultad": 1,
       "casoId": null,
       "enunciado": "¿Cuál es la regla general con la que cualquier empresa maximiza su beneficio?",
       "opciones": {
-        "A": "Producir donde el ingreso marginal sea igual al costo marginal",
+        "A": "Producir donde el ingreso total sea máximo",
         "B": "Producir donde el costo medio sea mínimo",
-        "C": "Producir donde el ingreso total sea máximo"
+        "C": "Producir donde el ingreso marginal sea igual al costo marginal"
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: IMg = CMg; en competencia perfecta, como IMg = P, la regla queda P = CMg.",
+        "A": "Incorrecta: maximizar el ingreso no es lo mismo que maximizar el beneficio, porque ignora los costos.",
         "B": "Incorrecta: el costo medio mínimo es la escala más eficiente, pero no necesariamente la de mayor beneficio.",
-        "C": "Incorrecta: maximizar el ingreso no es lo mismo que maximizar el beneficio, porque ignora los costos."
+        "C": "Correcta: IMg = CMg; en competencia perfecta, como IMg = P, la regla queda P = CMg."
       },
       "formula": "F-MIC-04",
       "fuente": "Presentación Semana 2, costos y maximización del beneficio"
+    },
+    {
+      "id": "MIC-1.1-046",
+      "subarea": "1.1",
+      "tema": "preferencias",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué supuesto de las preferencias afirma que el consumidor siempre puede comparar dos canastas cualesquiera?",
+      "opciones": {
+        "A": "Completitud",
+        "B": "Transitividad",
+        "C": "No saciedad"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: ante dos canastas A y B, prefiere A, prefiere B o le son indiferentes.",
+        "B": "Incorrecta: la transitividad pide coherencia entre tres o más canastas.",
+        "C": "Incorrecta: la no saciedad (monotonicidad) dice que más es mejor."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-047",
+      "subarea": "1.1",
+      "tema": "preferencias",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Por qué dos curvas de indiferencia de un mismo consumidor no pueden cortarse?",
+      "opciones": {
+        "A": "Porque el ingreso es limitado",
+        "B": "Porque los precios son positivos",
+        "C": "Porque contradiría la transitividad y el supuesto de que más es mejor"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el ingreso tampoco forma parte de las preferencias.",
+        "B": "Incorrecta: los precios pertenecen a la restricción presupuestaria, no a las preferencias.",
+        "C": "Correcta: en el punto de cruce una canasta tendría dos niveles de utilidad distintos al mismo tiempo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-048",
+      "subarea": "1.1",
+      "tema": "preferencias",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Por qué las curvas de indiferencia de bienes \"buenos\" tienen pendiente negativa?",
+      "opciones": {
+        "A": "Porque los bienes son inferiores",
+        "B": "Porque para tener más de un bien sin cambiar la utilidad hay que renunciar a algo del otro",
+        "C": "Porque la utilidad marginal es negativa"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: la pendiente no depende de si el bien es normal o inferior.",
+        "B": "Correcta: si ambos bienes dan utilidad, ganar de uno exige perder del otro para seguir en la misma curva.",
+        "C": "Incorrecta: en bienes deseables la utilidad marginal es positiva."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-049",
+      "subarea": "1.1",
+      "tema": "preferencias",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Las preferencias de un consumidor son U = x1 + 2x2 (sustitutos perfectos). ¿Cuál es su tasa marginal de sustitución (TMS = UMg1/UMg2)?",
+      "opciones": {
+        "A": "2, constante",
+        "B": "1/2, constante",
+        "C": "Depende de la canasta"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 2 invierte la razón (UMg2/UMg1).",
+        "B": "Correcta: UMg1 = 1 y UMg2 = 2, así que TMS = 1/2 en cualquier canasta; las curvas de indiferencia son rectas.",
+        "C": "Incorrecta: con sustitutos perfectos la TMS no cambia."
+      },
+      "formula": "F-MIC-08",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-050",
+      "subarea": "1.1",
+      "tema": "preferencias",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Si un consumidor solo usa zapatos izquierdos y derechos en pares (U = mín{x1, x2}), ¿qué forma tienen sus curvas de indiferencia?",
+      "opciones": {
+        "A": "Rectas con pendiente −1",
+        "B": "Forma de L, con el vértice sobre la recta x1 = x2",
+        "C": "Curvas convexas suaves"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: eso describe sustitutos perfectos.",
+        "B": "Correcta: son complementos perfectos; un zapato extra sin su par no aumenta la utilidad.",
+        "C": "Incorrecta: eso describe preferencias como las Cobb-Douglas."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-051",
+      "subarea": "1.1",
+      "tema": "preferencias",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Con U = x1^0.5 · x2^0.5, la TMS es x2/x1. ¿Cuál es la TMS en la canasta (x1, x2) = (4, 16)?",
+      "opciones": {
+        "A": "1",
+        "B": "0.25",
+        "C": "4"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la TMS es 1 solo cuando x1 = x2.",
+        "B": "Incorrecta: 0.25 invierte la razón (x1/x2).",
+        "C": "Correcta: TMS = 16/4 = 4; el consumidor daría 4 unidades del bien 2 por una más del bien 1."
+      },
+      "formula": "F-MIC-08",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-052",
+      "subarea": "1.1",
+      "tema": "preferencias",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Con U = x1 · x2, ¿cuál es la utilidad marginal del bien 1 en la canasta (3, 5)?",
+      "opciones": {
+        "A": "3",
+        "B": "5",
+        "C": "15"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 3 es la utilidad marginal del bien 2 (∂U/∂x2 = x1).",
+        "B": "Correcta: UMg1 = ∂U/∂x1 = x2 = 5.",
+        "C": "Incorrecta: 15 es la utilidad total."
+      },
+      "formula": "F-MIC-01",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-053",
+      "subarea": "1.1",
+      "tema": "preferencias",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "La utilidad es ordinal. ¿Cuál de estas funciones representa las mismas preferencias que U = x1 · x2?",
+      "opciones": {
+        "A": "V = 2 · x1 · x2 + 10",
+        "B": "V = x1 + x2",
+        "C": "V = −x1 · x2"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: es una transformación creciente de U; ordena las canastas igual.",
+        "B": "Incorrecta: es otra función (sustitutos perfectos) que ordena distinto.",
+        "C": "Incorrecta: invierte el orden de preferencia."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-054",
+      "subarea": "1.1",
+      "tema": "eleccion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "En un óptimo interior con preferencias convexas, ¿qué condición se cumple?",
+      "opciones": {
+        "A": "UMg1 = UMg2",
+        "B": "TMS = p1/p2",
+        "C": "x1 = x2"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: las utilidades marginales se igualan solo si los precios son iguales; la regla es UMg1/p1 = UMg2/p2.",
+        "B": "Correcta: la curva de indiferencia es tangente a la recta presupuestaria; lo que el consumidor está dispuesto a cambiar iguala lo que el mercado le cobra.",
+        "C": "Incorrecta: no hay razón para consumir cantidades iguales."
+      },
+      "formula": "F-MIC-08",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-055",
+      "subarea": "1.1",
+      "tema": "eleccion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Con U = x1^0.3 · x2^0.7, el consumidor gasta 30 % de su ingreso en el bien 1. Si m = 1,000 y p1 = 10, ¿cuánto demanda del bien 1?",
+      "opciones": {
+        "A": "70",
+        "B": "30",
+        "C": "100"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 70 usa la participación del bien 2.",
+        "B": "Correcta: x1* = 0.3 × 1,000/10 = 30.",
+        "C": "Incorrecta: 100 es lo máximo que podría comprar si gastara todo en el bien 1."
+      },
+      "formula": "F-MIC-09",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-056",
+      "subarea": "1.1",
+      "tema": "eleccion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Con la misma U = x1^0.3 · x2^0.7, m = 1,000 y p2 = 20, ¿cuánto demanda del bien 2?",
+      "opciones": {
+        "A": "15",
+        "B": "35",
+        "C": "50"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 15 usa la participación del bien 1 (0.3 × 1,000/20).",
+        "B": "Correcta: x2* = 0.7 × 1,000/20 = 35.",
+        "C": "Incorrecta: 50 es lo máximo que podría comprar del bien 2."
+      },
+      "formula": "F-MIC-09",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-057",
+      "subarea": "1.1",
+      "tema": "eleccion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Con U = mín{x1, x2}, m = 120, p1 = 2 y p2 = 4, ¿cuál es la canasta óptima?",
+      "opciones": {
+        "A": "(30, 15)",
+        "B": "(20, 20)",
+        "C": "(60, 0)"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: gasta todo, pero sobra x1 sin su par y la utilidad sería 15.",
+        "B": "Correcta: con complementos perfectos x1 = x2 = m/(p1 + p2) = 120/6 = 20.",
+        "C": "Incorrecta: sin bien 2 la utilidad es cero."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-058",
+      "subarea": "1.1",
+      "tema": "eleccion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Con U = x1 + x2 (sustitutos perfectos), p1 = 3, p2 = 4 y m = 120, ¿qué compra el consumidor?",
+      "opciones": {
+        "A": "40 del bien 1 y nada del bien 2",
+        "B": "30 del bien 2 y nada del bien 1",
+        "C": "20 de cada bien"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: ambos dan la misma utilidad por unidad y el bien 1 es más barato; 120/3 = 40 unidades.",
+        "B": "Incorrecta: compraría solo el bien más caro.",
+        "C": "Incorrecta: mezclar no conviene con sustitutos perfectos y precios distintos."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-059",
+      "subarea": "1.1",
+      "tema": "eleccion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué es un bien normal?",
+      "opciones": {
+        "A": "Uno que se demanda más cuando sube su precio",
+        "B": "Uno cuya demanda baja cuando sube el ingreso",
+        "C": "Uno cuya cantidad demandada aumenta cuando aumenta el ingreso"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: eso describe un bien Giffen.",
+        "B": "Incorrecta: eso define un bien inferior.",
+        "C": "Correcta: su elasticidad ingreso es positiva."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-060",
+      "subarea": "1.1",
+      "tema": "eleccion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Al subir su ingreso, una familia compra menos frijol a granel y más carne. Para esa familia, el frijol a granel es un bien:",
+      "opciones": {
+        "A": "Complementario de la carne",
+        "B": "Normal de lujo",
+        "C": "Inferior"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el ejemplo trata del ingreso, no del precio de otro bien.",
+        "B": "Incorrecta: un bien de lujo aumenta más que proporcionalmente con el ingreso.",
+        "C": "Correcta: su demanda cae cuando el ingreso aumenta."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-061",
+      "subarea": "1.1",
+      "tema": "eleccion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Cuando sube el precio de un bien, ¿qué signo tiene el efecto sustitución sobre su cantidad demandada?",
+      "opciones": {
+        "A": "Depende de si el bien es normal o inferior",
+        "B": "Siempre positivo",
+        "C": "Siempre negativo: se compra menos de ese bien"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: lo que depende del tipo de bien es el efecto ingreso.",
+        "B": "Incorrecta: nunca es positivo.",
+        "C": "Correcta: el bien se vuelve relativamente más caro y se sustituye por otros, manteniendo la utilidad constante."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-062",
+      "subarea": "1.1",
+      "tema": "eleccion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Qué condición debe cumplir un bien Giffen?",
+      "opciones": {
+        "A": "Ser inferior y que su efecto ingreso supere al efecto sustitución",
+        "B": "Ser normal y de lujo",
+        "C": "Tener elasticidad precio igual a cero"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: solo así la cantidad demandada sube cuando sube el precio.",
+        "B": "Incorrecta: en un bien normal ambos efectos van en el mismo sentido.",
+        "C": "Incorrecta: eso describe demanda perfectamente inelástica."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-063",
+      "subarea": "1.1",
+      "tema": "eleccion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué relación muestra la curva de Engel?",
+      "opciones": {
+        "A": "La cantidad demandada frente al precio del bien",
+        "B": "La cantidad demandada de un bien frente al ingreso, con precios constantes",
+        "C": "Las canastas que dan la misma utilidad"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: esa es la curva de demanda.",
+        "B": "Correcta: se obtiene de la curva ingreso-consumo.",
+        "C": "Incorrecta: esa es una curva de indiferencia."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-064",
+      "subarea": "1.1",
+      "tema": "eleccion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿De dónde se obtiene la curva de demanda individual de un bien?",
+      "opciones": {
+        "A": "De la frontera de posibilidades de producción",
+        "B": "De la curva de Engel",
+        "C": "De la curva precio-consumo, al variar el precio del bien"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la FPP es un concepto de producción.",
+        "B": "Incorrecta: la curva de Engel relaciona cantidad con ingreso.",
+        "C": "Correcta: cada precio genera un óptimo; al graficar precio y cantidad se obtiene la demanda."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-065",
+      "subarea": "1.1",
+      "tema": "eleccion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Baja el precio del bien 1 y su consumo aumenta 10 unidades. El efecto sustitución es +6. ¿Cuánto es el efecto ingreso y qué tipo de bien es?",
+      "opciones": {
+        "A": "+16; bien normal",
+        "B": "+4; bien normal",
+        "C": "−4; bien inferior"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: suma ambos efectos en lugar de restar.",
+        "B": "Correcta: EI = 10 − 6 = +4. Al bajar el precio el poder de compra sube y se consume más, así que es normal.",
+        "C": "Incorrecta: el signo es al revés."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-066",
+      "subarea": "1.1",
+      "tema": "eleccion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Sube el precio del café. ¿Qué ocurre con la demanda de azúcar si ambos son complementarios?",
+      "opciones": {
+        "A": "No cambia",
+        "B": "Aumenta",
+        "C": "Disminuye"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: entre complementarios hay relación.",
+        "B": "Incorrecta: eso pasaría con un sustituto.",
+        "C": "Correcta: se consume menos café y, con él, menos azúcar; la elasticidad cruzada es negativa."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-067",
+      "subarea": "1.1",
+      "tema": "produccion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿En qué etapa de la producción opera una empresa racional en el corto plazo?",
+      "opciones": {
+        "A": "Donde el producto marginal es positivo pero menor que el producto medio",
+        "B": "Donde el producto marginal es negativo",
+        "C": "Donde el producto medio aún crece"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: es la etapa II; antes conviene contratar más y después cada trabajador extra reduce la producción.",
+        "B": "Incorrecta: con PMg negativo se pierde producción (etapa III).",
+        "C": "Incorrecta: mientras el PMe crece, contratar más sigue mejorando la productividad media (etapa I)."
+      },
+      "formula": "F-MIC-06",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-068",
+      "subarea": "1.1",
+      "tema": "produccion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Si el producto marginal del trabajo es mayor que el producto medio, ¿qué ocurre con el producto medio al contratar otro trabajador?",
+      "opciones": {
+        "A": "Aumenta",
+        "B": "Disminuye",
+        "C": "No cambia"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: un valor marginal por encima del promedio lo eleva.",
+        "B": "Incorrecta: baja cuando el PMg es menor que el PMe.",
+        "C": "Incorrecta: solo se mantiene si ambos son iguales, en el máximo del PMe."
+      },
+      "formula": "F-MIC-06",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-069",
+      "subarea": "1.1",
+      "tema": "produccion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué representa una isocuanta?",
+      "opciones": {
+        "A": "Combinaciones de insumos con el mismo costo",
+        "B": "Combinaciones de trabajo y capital que producen la misma cantidad",
+        "C": "La producción máxima de dos bienes"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: esa es la isocosto.",
+        "B": "Correcta: es el equivalente en producción de una curva de indiferencia.",
+        "C": "Incorrecta: esa es la frontera de posibilidades de producción."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-070",
+      "subarea": "1.1",
+      "tema": "produccion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "El producto marginal del trabajo es 10 y el del capital es 5. ¿Cuál es la tasa marginal de sustitución técnica (TMST = PMgL/PMgK)?",
+      "opciones": {
+        "A": "2",
+        "B": "0.5",
+        "C": "15"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 10/5 = 2; un trabajador más permite ahorrar 2 unidades de capital sin cambiar la producción.",
+        "B": "Incorrecta: invierte la razón.",
+        "C": "Incorrecta: suma los productos marginales."
+      },
+      "formula": "F-MIC-10",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-071",
+      "subarea": "1.1",
+      "tema": "produccion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué rendimientos a escala tiene Q = 2K^0.3 · L^0.5?",
+      "opciones": {
+        "A": "Decrecientes",
+        "B": "Constantes",
+        "C": "Crecientes"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la suma de exponentes es 0.8 < 1; al duplicar insumos la producción crece menos del doble.",
+        "B": "Incorrecta: serían constantes si los exponentes sumaran 1.",
+        "C": "Incorrecta: serían crecientes si sumaran más de 1. El 2 no influye."
+      },
+      "formula": "F-MIC-10",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-072",
+      "subarea": "1.1",
+      "tema": "produccion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Una empresa duplica todos sus insumos y su producción se triplica. ¿Qué tiene?",
+      "opciones": {
+        "A": "Rendimientos constantes a escala",
+        "B": "Rendimientos crecientes a escala",
+        "C": "Rendimientos marginales decrecientes"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: con rendimientos constantes la producción solo se duplicaría.",
+        "B": "Correcta: la producción crece más que proporcionalmente.",
+        "C": "Incorrecta: ese concepto es de corto plazo, con un insumo fijo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-073",
+      "subarea": "1.1",
+      "tema": "produccion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "PMgL = 20 con salario w = 10, y PMgK = 30 con renta r = 30. ¿Qué debe hacer la empresa para minimizar costos?",
+      "opciones": {
+        "A": "Usar más trabajo y menos capital",
+        "B": "Usar más capital y menos trabajo",
+        "C": "Nada, ya está en el óptimo"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: el trabajo rinde 20/10 = 2 unidades por peso y el capital 30/30 = 1; conviene moverse hacia el trabajo hasta igualar.",
+        "B": "Incorrecta: el capital rinde menos por peso gastado.",
+        "C": "Incorrecta: el óptimo exige PMgL/w = PMgK/r, y 2 ≠ 1."
+      },
+      "formula": "F-MIC-10",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-074",
+      "subarea": "1.1",
+      "tema": "produccion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Con Q = 10 · L^0.5 · K^0.5, L = 9 y K = 4, ¿cuánto se produce?",
+      "opciones": {
+        "A": "60",
+        "B": "130",
+        "C": "360"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 10 × 3 × 2 = 60.",
+        "B": "Incorrecta: 130 = 10 × (9 + 4) suma los insumos en vez de usar raíces.",
+        "C": "Incorrecta: 360 = 10 × 9 × 4 ignora los exponentes."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-075",
+      "subarea": "1.1",
+      "tema": "produccion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Qué diferencia hay entre los rendimientos marginales decrecientes y los rendimientos decrecientes a escala?",
+      "opciones": {
+        "A": "Son lo mismo",
+        "B": "Los primeros ocurren en el corto plazo al aumentar un solo insumo; los segundos en el largo plazo al aumentar todos",
+        "C": "Los primeros son de largo plazo y los segundos de corto plazo"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: miden cosas distintas.",
+        "B": "Correcta: una empresa puede tener rendimientos marginales decrecientes y, a la vez, rendimientos constantes a escala.",
+        "C": "Incorrecta: es al revés."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-076",
+      "subarea": "1.1",
+      "tema": "costos",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "CT = 200 + 10q + q². ¿Cuál es el costo total medio cuando q = 10?",
+      "opciones": {
+        "A": "30",
+        "B": "20",
+        "C": "40"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 30 es el costo marginal.",
+        "B": "Incorrecta: 20 es el costo variable medio (10 + q) o el costo fijo medio (200/10).",
+        "C": "Correcta: CT = 200 + 100 + 100 = 400; CTMe = 400/10 = 40."
+      },
+      "formula": "F-MIC-07",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-077",
+      "subarea": "1.1",
+      "tema": "costos",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Con CT = 200 + 10q + q², ¿cuál es el costo marginal cuando q = 10?",
+      "opciones": {
+        "A": "20",
+        "B": "40",
+        "C": "30"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 20 es el costo variable medio.",
+        "B": "Incorrecta: 40 es el costo total medio.",
+        "C": "Correcta: CMg = dCT/dq = 10 + 2q = 30."
+      },
+      "formula": "F-MIC-07",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-078",
+      "subarea": "1.1",
+      "tema": "costos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿En qué punto corta la curva de costo marginal a la de costo total medio?",
+      "opciones": {
+        "A": "En el mínimo del costo total medio",
+        "B": "En el máximo del costo total medio",
+        "C": "Donde el costo fijo es cero"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: mientras CMg < CTMe el promedio baja y cuando CMg > CTMe sube; se cruzan en el mínimo.",
+        "B": "Incorrecta: el CTMe tiene forma de U y no tiene máximo en ese cruce.",
+        "C": "Incorrecta: no se relaciona con el costo fijo."
+      },
+      "formula": "F-MIC-07",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-079",
+      "subarea": "1.1",
+      "tema": "costos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En competencia perfecta, ¿cuál es el precio mínimo para que una empresa no tenga pérdidas económicas?",
+      "opciones": {
+        "A": "El mínimo del costo total medio",
+        "B": "El mínimo del costo variable medio",
+        "C": "El costo fijo medio"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: es el umbral de rentabilidad; con ese precio el beneficio económico es cero.",
+        "B": "Incorrecta: ese es el punto de cierre; ahí sí hay pérdidas, iguales al costo fijo.",
+        "C": "Incorrecta: no determina si hay pérdidas."
+      },
+      "formula": "F-MIC-07",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-080",
+      "subarea": "1.1",
+      "tema": "costos",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Una emprendedora ingresa 1,000,000 al año y tiene costos explícitos de 700,000. Dejó un empleo que le pagaba 400,000. ¿Cuáles son sus beneficios contable y económico?",
+      "opciones": {
+        "A": "Contable 300,000; económico 300,000",
+        "B": "Contable 300,000; económico −100,000",
+        "C": "Contable −100,000; económico 300,000"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: omite el costo de oportunidad.",
+        "B": "Correcta: el beneficio económico también resta el costo de oportunidad (300,000 − 400,000).",
+        "C": "Incorrecta: invierte los conceptos."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-081",
+      "subarea": "1.1",
+      "tema": "costos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Por qué un costo hundido no debe influir en la decisión de seguir o no con un proyecto?",
+      "opciones": {
+        "A": "Porque es un costo variable",
+        "B": "Porque siempre es pequeño",
+        "C": "Porque ya se pagó y no se recupera, decida lo que decida"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no es variable; ya está comprometido.",
+        "B": "Incorrecta: puede ser muy grande y aun así es irrelevante.",
+        "C": "Correcta: solo importan los costos y beneficios que la decisión puede cambiar."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-082",
+      "subarea": "1.1",
+      "tema": "costos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué indica que la curva de costo medio de largo plazo sea decreciente?",
+      "opciones": {
+        "A": "Deseconomías de escala",
+        "B": "Economías de escala",
+        "C": "Rendimientos marginales decrecientes"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: con deseconomías el costo medio sube.",
+        "B": "Correcta: producir más reduce el costo por unidad.",
+        "C": "Incorrecta: es un concepto de corto plazo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-083",
+      "subarea": "1.1",
+      "tema": "costos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál es la curva de oferta de corto plazo de una empresa competitiva?",
+      "opciones": {
+        "A": "Toda su curva de costo total medio",
+        "B": "El tramo de su costo marginal por encima del mínimo del costo variable medio",
+        "C": "Su curva de costo fijo medio"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: la oferta sigue al costo marginal.",
+        "B": "Correcta: produce donde P = CMg, siempre que el precio cubra el costo variable medio.",
+        "C": "Incorrecta: el costo fijo no influye en cuánto producir."
+      },
+      "formula": "F-MIC-04",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-084",
+      "subarea": "1.1",
+      "tema": "costos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Según la teoría de la dualidad, minimizar el costo de producir cierta cantidad y maximizar la producción con cierto presupuesto:",
+      "opciones": {
+        "A": "Dan resultados opuestos",
+        "B": "Llevan a la misma combinación óptima de insumos, donde la isocuanta es tangente a la isocosto",
+        "C": "Solo coinciden en el corto plazo"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: son dos caras del mismo problema.",
+        "B": "Correcta: ambos problemas se resuelven con la condición TMST = w/r.",
+        "C": "Incorrecta: se plantea en el largo plazo, con todos los insumos variables."
+      },
+      "formula": "F-MIC-10",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-085",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un juego paga 100 pesos con probabilidad 0.5 y nada con probabilidad 0.5. ¿Cuál es su valor esperado?",
+      "opciones": {
+        "A": "25",
+        "B": "100",
+        "C": "50"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no corresponde al cálculo.",
+        "B": "Incorrecta: es el premio máximo.",
+        "C": "Correcta: VE = 0.5 × 100 + 0.5 × 0 = 50."
+      },
+      "formula": "F-MIC-11",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-086",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Con U(W) = √W, ¿cuál es la utilidad esperada del juego que paga 100 o 0 con probabilidad 0.5 cada uno?",
+      "opciones": {
+        "A": "7.07",
+        "B": "50",
+        "C": "5"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 7.07 = √50 es la utilidad del valor esperado, que es mayor que la utilidad esperada.",
+        "B": "Incorrecta: 50 es el valor esperado en pesos.",
+        "C": "Correcta: UE = 0.5 × √100 + 0.5 × √0 = 5."
+      },
+      "formula": "F-MIC-11",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-087",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Con U(W) = √W y una utilidad esperada de 5, ¿cuál es el equivalente cierto del juego?",
+      "opciones": {
+        "A": "50",
+        "B": "25",
+        "C": "5"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 50 es el valor esperado.",
+        "B": "Correcta: el monto seguro que da la misma utilidad: √EC = 5 → EC = 25.",
+        "C": "Incorrecta: 5 es la utilidad, no un monto en pesos."
+      },
+      "formula": "F-MIC-11",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-088",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Si el juego tiene valor esperado de 50 y equivalente cierto de 25, ¿cuál es la prima de riesgo?",
+      "opciones": {
+        "A": "25",
+        "B": "75",
+        "C": "50"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: prima = VE − EC = 50 − 25 = 25; es lo que la persona sacrificaría para eliminar el riesgo.",
+        "B": "Incorrecta: suma en lugar de restar.",
+        "C": "Incorrecta: es el valor esperado."
+      },
+      "formula": "F-MIC-11",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-089",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué forma tiene la función de utilidad de una persona aversa al riesgo?",
+      "opciones": {
+        "A": "Convexa",
+        "B": "Lineal",
+        "C": "Cóncava: la utilidad marginal de la riqueza disminuye"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la convexa corresponde a quien ama el riesgo.",
+        "B": "Incorrecta: la lineal corresponde a la neutralidad ante el riesgo.",
+        "C": "Correcta: por eso prefiere el valor esperado seguro antes que el juego."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-090",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una persona es indiferente entre recibir 50 seguros o un juego con valor esperado de 50. ¿Cómo es su actitud ante el riesgo?",
+      "opciones": {
+        "A": "Amante del riesgo",
+        "B": "Aversa",
+        "C": "Neutral"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: una amante del riesgo preferiría el juego.",
+        "B": "Incorrecta: una persona aversa preferiría los 50 seguros.",
+        "C": "Correcta: solo le importa el valor esperado; su utilidad es lineal."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-091",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una persona compra un boleto de lotería aunque su valor esperado sea menor que su precio. Con base solo en esa conducta, ¿qué actitud ante el riesgo muestra?",
+      "opciones": {
+        "A": "Neutral",
+        "B": "Aversa al riesgo",
+        "C": "Amante del riesgo"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: una persona neutral también lo rechazaría, porque el valor esperado es menor que el precio.",
+        "B": "Incorrecta: una persona aversa rechazaría un juego así.",
+        "C": "Correcta: acepta un juego desfavorable en valor esperado."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-092",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "La probabilidad de que roben un auto es 10 % y la pérdida sería de 50,000. ¿Cuál es la prima de un seguro actuarialmente justo con cobertura total?",
+      "opciones": {
+        "A": "45,000",
+        "B": "50,000",
+        "C": "5,000"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no corresponde al cálculo.",
+        "B": "Incorrecta: es la pérdida total.",
+        "C": "Correcta: prima justa = pérdida esperada = 0.1 × 50,000 = 5,000."
+      },
+      "formula": "F-MIC-11",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-093",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Si se le ofrece un seguro actuarialmente justo, ¿cuánta cobertura compra una persona aversa al riesgo?",
+      "opciones": {
+        "A": "Ninguna cobertura",
+        "B": "Cobertura total",
+        "C": "Exactamente la mitad"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: eso haría una persona amante del riesgo.",
+        "B": "Correcta: así elimina el riesgo sin cambiar su riqueza esperada, lo que aumenta su utilidad.",
+        "C": "Incorrecta: no hay razón para quedarse con parte del riesgo si la prima es justa."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-094",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un juego paga 100 o 0 con probabilidad 0.5 cada uno. ¿Cuál es su desviación estándar?",
+      "opciones": {
+        "A": "50",
+        "B": "2,500",
+        "C": "100"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: varianza = 0.5(100 − 50)² + 0.5(0 − 50)² = 2,500; σ = 50.",
+        "B": "Incorrecta: 2,500 es la varianza.",
+        "C": "Incorrecta: es el rango completo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-095",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Dos inversiones tienen el mismo rendimiento esperado; A tiene menor varianza que B. ¿Cuál elige una persona aversa al riesgo?",
+      "opciones": {
+        "A": "A",
+        "B": "B",
+        "C": "Le da igual"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: con el mismo valor esperado, prefiere menos riesgo.",
+        "B": "Incorrecta: B solo añade riesgo.",
+        "C": "Incorrecta: eso haría una persona neutral."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-096",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Con U(W) = √W, una inversión deja 0 (prob. 0.25), 36 (prob. 0.5) o 144 (prob. 0.25). ¿Cuál es su utilidad esperada?",
+      "opciones": {
+        "A": "6",
+        "B": "54",
+        "C": "7.35"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: UE = 0.25(0) + 0.5(6) + 0.25(12) = 6.",
+        "B": "Incorrecta: 54 es el valor esperado en pesos.",
+        "C": "Incorrecta: 7.35 ≈ √54 es la utilidad del valor esperado."
+      },
+      "formula": "F-MIC-11",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-097",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "En la inversión anterior (VE = 54, UE = 6 con U = √W), ¿cuál es la prima de riesgo?",
+      "opciones": {
+        "A": "18",
+        "B": "48",
+        "C": "36"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: EC = 6² = 36; prima = 54 − 36 = 18.",
+        "B": "Incorrecta: 48 = 54 − 6 resta la utilidad en lugar del equivalente cierto.",
+        "C": "Incorrecta: 36 es el equivalente cierto."
+      },
+      "formula": "F-MIC-11",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-098",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Por qué diversificar entre varios activos reduce el riesgo?",
+      "opciones": {
+        "A": "Porque las pérdidas de unos se compensan con las ganancias de otros si no se mueven igual",
+        "B": "Porque aumenta el valor esperado de cada activo",
+        "C": "Porque elimina todo el riesgo"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: mientras menos correlacionados estén, más se reduce el riesgo total.",
+        "B": "Incorrecta: no cambia el valor esperado de cada activo.",
+        "C": "Incorrecta: el riesgo común a todos (sistemático) permanece."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-099",
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Qué sostiene la teoría de la utilidad esperada (von Neumann-Morgenstern)?",
+      "opciones": {
+        "A": "Que el individuo elige la opción con mayor promedio ponderado de la utilidad de sus resultados",
+        "B": "Que el individuo siempre elige la opción con mayor valor esperado en pesos",
+        "C": "Que el riesgo no influye en las decisiones"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: pondera la utilidad de cada resultado por su probabilidad.",
+        "B": "Incorrecta: eso solo vale para personas neutrales al riesgo.",
+        "C": "Incorrecta: la forma de la función de utilidad incorpora la actitud ante el riesgo."
+      },
+      "formula": "F-MIC-11",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-100",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Una empresa competitiva vende a P = 5 y el sexto trabajador tiene un producto marginal de 8. ¿Cuál es el valor del producto marginal de ese trabajador?",
+      "opciones": {
+        "A": "1.6",
+        "B": "13",
+        "C": "40"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: divide en lugar de multiplicar.",
+        "B": "Incorrecta: suma precio y producto.",
+        "C": "Correcta: VPMg = P × PMg = 5 × 8 = 40."
+      },
+      "formula": "F-MIC-12",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-101",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "El producto marginal de cada trabajador es 20, 16, 12, 8 y 4 unidades. El precio del producto es 10 y el salario 100. ¿Cuántos trabajadores contrata una empresa competitiva?",
+      "opciones": {
+        "A": "4",
+        "B": "3",
+        "C": "5"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el cuarto aporta 80, menos de lo que cuesta.",
+        "B": "Correcta: VPMg = 200, 160, 120, 80, 40; contrata mientras VPMg ≥ 100, es decir, 3.",
+        "C": "Incorrecta: el quinto aporta solo 40."
+      },
+      "formula": "F-MIC-12",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-102",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Con los mismos datos (PMg 20, 16, 12, 8, 4; P = 10), el salario baja a 70. ¿Cuántos trabajadores contrata ahora?",
+      "opciones": {
+        "A": "3",
+        "B": "4",
+        "C": "5"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: con el salario más bajo conviene contratar uno más.",
+        "B": "Correcta: el cuarto trabajador aporta 80 ≥ 70; el quinto, 40 < 70.",
+        "C": "Incorrecta: el quinto aporta menos de lo que cuesta."
+      },
+      "formula": "F-MIC-12",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-103",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Por qué se dice que la demanda de trabajo es una demanda derivada?",
+      "opciones": {
+        "A": "Porque se deriva del salario mínimo",
+        "B": "Porque la fijan los sindicatos",
+        "C": "Porque depende de la demanda del bien que ese trabajo produce"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el salario mínimo es una regulación, no el origen de la demanda.",
+        "B": "Incorrecta: los sindicatos influyen en salarios, pero no definen el concepto.",
+        "C": "Correcta: las empresas contratan para producir y vender."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-104",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Sube el precio del producto que fabrica una empresa competitiva. ¿Qué pasa con su demanda de trabajo?",
+      "opciones": {
+        "A": "Se desplaza a la izquierda",
+        "B": "Se desplaza a la derecha",
+        "C": "No cambia"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: eso ocurriría si bajara el precio.",
+        "B": "Correcta: sube el VPMg de cada trabajador.",
+        "C": "Incorrecta: el VPMg depende del precio."
+      },
+      "formula": "F-MIC-12",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-105",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Por qué la curva de oferta de trabajo individual puede doblarse hacia atrás con salarios altos?",
+      "opciones": {
+        "A": "Porque el efecto ingreso (más demanda de ocio) supera al efecto sustitución",
+        "B": "Porque el ocio es un bien inferior",
+        "C": "Porque las empresas contratan menos"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: con un salario muy alto, la persona prefiere trabajar menos horas y disfrutar más tiempo libre.",
+        "B": "Incorrecta: se supone que el ocio es un bien normal.",
+        "C": "Incorrecta: la oferta de trabajo es una decisión del trabajador."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-106",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "En el modelo ocio-consumo, ¿cuál es el costo de oportunidad de una hora de ocio?",
+      "opciones": {
+        "A": "Cero",
+        "B": "El precio de los bienes",
+        "C": "El salario por hora"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el ocio sí tiene costo de oportunidad.",
+        "B": "Incorrecta: los precios afectan el poder de compra, pero el costo del ocio es el salario.",
+        "C": "Correcta: cada hora de ocio es una hora de salario que se deja de ganar."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-107",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una persona dispone de 16 horas al día, gana 50 por hora y no tiene otros ingresos. Si elige 6 horas de ocio, ¿cuánto puede gastar en consumo?",
+      "opciones": {
+        "A": "800",
+        "B": "300",
+        "C": "500"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 800 supone que trabaja las 16 horas.",
+        "B": "Incorrecta: 300 multiplica las horas de ocio por el salario.",
+        "C": "Correcta: trabaja 16 − 6 = 10 horas; 10 × 50 = 500."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-108",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En un mercado laboral competitivo se fija un salario mínimo por encima del de equilibrio. ¿Qué predice el modelo?",
+      "opciones": {
+        "A": "Exceso de oferta de trabajo (desempleo)",
+        "B": "Exceso de demanda de trabajo",
+        "C": "Ningún efecto"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: más personas quieren trabajar a ese salario y las empresas contratan menos.",
+        "B": "Incorrecta: eso pasaría con un salario por debajo del equilibrio.",
+        "C": "Incorrecta: un precio mínimo obligatorio por encima del equilibrio sí tiene efecto."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-109",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Comparado con un mercado competitivo, ¿qué hace un monopsonio en el mercado de trabajo?",
+      "opciones": {
+        "A": "Contrata lo mismo y paga más",
+        "B": "Contrata más y paga más",
+        "C": "Contrata menos trabajadores y paga un salario menor"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no corresponde al modelo.",
+        "B": "Incorrecta: es lo contrario.",
+        "C": "Correcta: el único comprador de trabajo usa su poder de mercado para pagar menos."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-110",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué es el capital humano?",
+      "opciones": {
+        "A": "El dinero que ahorran los hogares",
+        "B": "La maquinaria de una empresa",
+        "C": "Los conocimientos y habilidades que aumentan la productividad de una persona"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: eso es ahorro o capital financiero.",
+        "B": "Incorrecta: eso es capital físico.",
+        "C": "Correcta: se acumula con educación, capacitación y experiencia."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-111",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Por qué un trabajo peligroso o nocturno suele pagar más que otro de habilidad similar?",
+      "opciones": {
+        "A": "Por el salario mínimo",
+        "B": "Por las diferencias salariales compensatorias",
+        "C": "Porque hay más oferta de trabajadores"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el salario mínimo es igual para ambos puestos.",
+        "B": "Correcta: el salario extra compensa las características desagradables del puesto.",
+        "C": "Incorrecta: más oferta bajaría el salario."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-112",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Una empresa con poder de mercado en su producto contrata hasta que el ingreso del producto marginal (IMg × PMg) iguala el salario. Comparado con el VPMg (P × PMg), el ingreso del producto marginal es:",
+      "opciones": {
+        "A": "Mayor, porque IMg > P",
+        "B": "Menor, porque IMg < P",
+        "C": "Igual"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: con demanda decreciente el IMg es menor que el precio.",
+        "B": "Correcta: para vender más debe bajar el precio; por eso contrata menos que una empresa competitiva.",
+        "C": "Incorrecta: solo son iguales en competencia perfecta."
+      },
+      "formula": "F-MIC-12",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-113",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Hasta qué punto renta máquinas una empresa competitiva?",
+      "opciones": {
+        "A": "Hasta agotar su presupuesto",
+        "B": "Hasta que el producto marginal del capital es cero",
+        "C": "Hasta que el valor del producto marginal del capital iguala la renta de una máquina"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el criterio es marginal, no presupuestal.",
+        "B": "Incorrecta: con PMgK = 0 ya habría rentado demasiadas, porque cada una cuesta.",
+        "C": "Correcta: VPMgK = r, la misma lógica que con el trabajo."
+      },
+      "formula": "F-MIC-12",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
+    },
+    {
+      "id": "MIC-1.1-114",
+      "subarea": "1.1",
+      "tema": "factores",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "El precio del producto es 4 y el producto marginal de una máquina más es 25. Si rentarla cuesta 120, ¿qué conviene?",
+      "opciones": {
+        "A": "Rentarla: aporta 120",
+        "B": "No rentarla: aporta 100 y cuesta 120",
+        "C": "Rentarla: aporta 145"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el VPMgK es 100.",
+        "B": "Correcta: VPMgK = 4 × 25 = 100 < 120.",
+        "C": "Incorrecta: suma en lugar de multiplicar."
+      },
+      "formula": "F-MIC-12",
+      "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Varian; Pindyck y Rubinfeld; Mankiw)"
     },
     {
       "id": "MIC-1.2-001",
@@ -1126,15 +2526,15 @@
       "casoId": null,
       "enunciado": "En el mercado de jitomate, la demanda es Qd = 120 − 4P y la oferta es Qs = 20 + 6P. ¿Cuáles son el precio y la cantidad de equilibrio?",
       "opciones": {
-        "A": "P = 20 y Q = 40",
+        "A": "P = 10 y Q = 80",
         "B": "P = 10 y Q = 100",
-        "C": "P = 10 y Q = 80"
+        "C": "P = 20 y Q = 40"
       },
-      "correcta": "C",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: P = 20 resulta de dividir 100 entre 5 en lugar de 10. Con P = 20, Qd = 40 pero Qs = 140: habría un excedente, no equilibrio.",
+        "A": "Correcta: Qd = Qs → 120 − 4P = 20 + 6P → 100 = 10P → P = 10. Sustituyendo: Qd = 120 − 40 = 80 y Qs = 20 + 60 = 80.",
         "B": "Incorrecta: el precio es correcto, pero Q = 100 no sale de sustituir P = 10 en ninguna de las dos funciones (es solo 120 − 20).",
-        "C": "Correcta: Qd = Qs → 120 − 4P = 20 + 6P → 100 = 10P → P = 10. Sustituyendo: Qd = 120 − 40 = 80 y Qs = 20 + 60 = 80."
+        "C": "Incorrecta: P = 20 resulta de dividir 100 entre 5 en lugar de 10. Con P = 20, Qd = 40 pero Qs = 140: habría un excedente, no equilibrio."
       },
       "formula": "F-MIC-05",
       "fuente": "Presentación Semana 2, equilibrio de mercado"
@@ -1222,14 +2622,14 @@
       "enunciado": "El aumento en el precio de la gasolina reduce la demanda de autos grandes. ¿Qué relación hay entre la gasolina y esos autos?",
       "opciones": {
         "A": "Son bienes sustitutos.",
-        "B": "Son bienes complementarios.",
-        "C": "Ambos son bienes inferiores."
+        "B": "Ambos son bienes inferiores.",
+        "C": "Son bienes complementarios."
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: si fueran sustitutos, el alza de la gasolina aumentaría la demanda de autos.",
-        "B": "Correcta: se consumen juntos; si uno se encarece, cae la demanda del otro.",
-        "C": "Incorrecta: un bien inferior se define por su respuesta al ingreso, no al precio de otro bien."
+        "B": "Incorrecta: un bien inferior se define por su respuesta al ingreso, no al precio de otro bien.",
+        "C": "Correcta: se consumen juntos; si uno se encarece, cae la demanda del otro."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, demanda y sus determinantes"
@@ -1268,14 +2668,14 @@
       "enunciado": "Los consumidores esperan que el precio de los boletos de avión suba el próximo mes. ¿Qué ocurre hoy con la demanda de boletos?",
       "opciones": {
         "A": "No cambia, porque el precio actual es el mismo.",
-        "B": "Disminuye: la curva se desplaza a la izquierda.",
-        "C": "Aumenta: la curva se desplaza a la derecha."
+        "B": "Aumenta: la curva se desplaza a la derecha.",
+        "C": "Disminuye: la curva se desplaza a la izquierda."
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: las expectativas son un determinante de la demanda aunque el precio actual no cambie.",
-        "B": "Incorrecta: eso pasaría si se esperara que el precio bajara.",
-        "C": "Correcta: si se espera que el precio suba, conviene comprar hoy; las expectativas desplazan la demanda actual."
+        "B": "Correcta: si se espera que el precio suba, conviene comprar hoy; las expectativas desplazan la demanda actual.",
+        "C": "Incorrecta: eso pasaría si se esperara que el precio bajara."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, demanda y sus determinantes"
@@ -1339,14 +2739,14 @@
       "casoId": null,
       "enunciado": "Suben los salarios de los trabajadores de la industria textil. ¿Qué pasa con la oferta de ropa?",
       "opciones": {
-        "A": "Aumenta, porque los trabajadores ganan más y compran más ropa.",
-        "B": "Disminuye: la curva de oferta se desplaza a la izquierda.",
+        "A": "Disminuye: la curva de oferta se desplaza a la izquierda.",
+        "B": "Aumenta, porque los trabajadores ganan más y compran más ropa.",
         "C": "Solo baja la cantidad ofrecida, por un movimiento sobre la curva."
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: confunde oferta con demanda; el salario es un costo para el productor.",
-        "B": "Correcta: al subir el costo de los factores, a cada precio se ofrece menos.",
+        "A": "Correcta: al subir el costo de los factores, a cada precio se ofrece menos.",
+        "B": "Incorrecta: confunde oferta con demanda; el salario es un costo para el productor.",
         "C": "Incorrecta: el salario no es el precio de la ropa; por eso desplaza la curva completa."
       },
       "formula": null,
@@ -1362,15 +2762,15 @@
       "casoId": null,
       "enunciado": "El gobierno otorga un subsidio por unidad a los productores de maíz. ¿Qué efecto tiene sobre la oferta de maíz?",
       "opciones": {
-        "A": "La oferta disminuye.",
+        "A": "La oferta aumenta: la curva se desplaza a la derecha.",
         "B": "Solo aumenta la demanda de maíz.",
-        "C": "La oferta aumenta: la curva se desplaza a la derecha."
+        "C": "La oferta disminuye."
       },
-      "correcta": "C",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: eso es lo que hace un impuesto a los productores.",
+        "A": "Correcta: el subsidio reduce el costo neto de producir y permite ofrecer más a cada precio.",
         "B": "Incorrecta: el subsidio se paga al productor y afecta su costo, no a los compradores.",
-        "C": "Correcta: el subsidio reduce el costo neto de producir y permite ofrecer más a cada precio."
+        "C": "Incorrecta: eso es lo que hace un impuesto a los productores."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, la oferta"
@@ -1385,14 +2785,14 @@
       "casoId": null,
       "enunciado": "Los productores de aguacate esperan que el precio suba mucho el próximo mes. ¿Qué tiende a pasar hoy con la oferta?",
       "opciones": {
-        "A": "Aumenta hoy, porque quieren vender todo antes de que suba el precio.",
-        "B": "Disminuye hoy, porque guardan parte del producto para venderlo más caro después.",
+        "A": "Disminuye hoy, porque guardan parte del producto para venderlo más caro después.",
+        "B": "Aumenta hoy, porque quieren vender todo antes de que suba el precio.",
         "C": "No cambia, porque la oferta solo depende del precio actual."
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: si esperan un precio más alto, les conviene esperar, no vender todo hoy.",
-        "B": "Correcta: las expectativas de un precio mayor reducen la oferta presente.",
+        "A": "Correcta: las expectativas de un precio mayor reducen la oferta presente.",
+        "B": "Incorrecta: si esperan un precio más alto, les conviene esperar, no vender todo hoy.",
         "C": "Incorrecta: las expectativas son un determinante de la oferta."
       },
       "formula": null,
@@ -1431,14 +2831,14 @@
       "casoId": "MIC-1.2-C01",
       "enunciado": "Si el precio fuera de 25 pesos por caja, ¿qué ocurriría en el mercado?",
       "opciones": {
-        "A": "Excedente de 60 mil cajas; el precio tendería a bajar.",
-        "B": "Escasez de 60 mil cajas; el precio tendería a subir.",
+        "A": "Escasez de 60 mil cajas; el precio tendería a subir.",
+        "B": "Excedente de 60 mil cajas; el precio tendería a bajar.",
         "C": "Equilibrio, porque el precio es mayor que el costo."
       },
-      "correcta": "A",
+      "correcta": "B",
       "explicacion": {
-        "A": "Correcta: Qd = 200 − 125 = 75 y Qs = −40 + 175 = 135; el excedente es 135 − 75 = 60 y presiona el precio a la baja.",
-        "B": "Incorrecta: con P = 25 se ofrece más de lo que se demanda, así que no hay escasez.",
+        "A": "Incorrecta: con P = 25 se ofrece más de lo que se demanda, así que no hay escasez.",
+        "B": "Correcta: Qd = 200 − 125 = 75 y Qs = −40 + 175 = 135; el excedente es 135 − 75 = 60 y presiona el precio a la baja.",
         "C": "Incorrecta: el equilibrio solo ocurre en P = 20, donde Qd = Qs."
       },
       "formula": "F-MIC-05",
@@ -1455,14 +2855,14 @@
       "enunciado": "Una ola de contagios cambia la demanda a Qd = 236 − 5P (la oferta no cambia). ¿Cuál es el nuevo equilibrio?",
       "opciones": {
         "A": "P = 20 y Q = 136",
-        "B": "P = 23 y Q = 121",
-        "C": "P = 17 y Q = 79"
+        "B": "P = 17 y Q = 79",
+        "C": "P = 23 y Q = 121"
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: mantiene el precio anterior; con P = 20 habría escasez (Qd = 136 y Qs = 100), así que el precio debe subir.",
-        "B": "Correcta: 236 − 5P = −40 + 7P → 276 = 12P → P = 23; Q = 236 − 115 = 121. Al aumentar la demanda suben el precio y la cantidad.",
-        "C": "Incorrecta: un aumento de la demanda no puede bajar el precio y la cantidad de equilibrio."
+        "B": "Incorrecta: un aumento de la demanda no puede bajar el precio y la cantidad de equilibrio.",
+        "C": "Correcta: 236 − 5P = −40 + 7P → 276 = 12P → P = 23; Q = 236 − 115 = 121. Al aumentar la demanda suben el precio y la cantidad."
       },
       "formula": "F-MIC-05",
       "fuente": "Presentación Semana 2, movimientos y desplazamientos"
@@ -1477,14 +2877,14 @@
       "casoId": "MIC-1.2-C01",
       "enunciado": "Con las funciones originales, el gobierno fija un precio máximo de 15 pesos por caja. ¿Qué consecuencia tiene?",
       "opciones": {
-        "A": "Una escasez de 60 mil cajas",
-        "B": "Ninguna, porque el precio máximo es menor que el de equilibrio",
+        "A": "Ninguna, porque el precio máximo es menor que el de equilibrio",
+        "B": "Una escasez de 60 mil cajas",
         "C": "Un excedente de 60 mil cajas"
       },
-      "correcta": "A",
+      "correcta": "B",
       "explicacion": {
-        "A": "Correcta: con P = 15, Qd = 200 − 75 = 125 y Qs = −40 + 105 = 65; faltan 125 − 65 = 60 mil cajas.",
-        "B": "Incorrecta: precisamente porque está por debajo del equilibrio, el precio máximo es efectivo y altera el mercado.",
+        "A": "Incorrecta: precisamente porque está por debajo del equilibrio, el precio máximo es efectivo y altera el mercado.",
+        "B": "Correcta: con P = 15, Qd = 200 − 75 = 125 y Qs = −40 + 105 = 65; faltan 125 − 65 = 60 mil cajas.",
         "C": "Incorrecta: habría excedente si el precio estuviera por arriba del equilibrio."
       },
       "formula": "F-MIC-05",
@@ -1523,14 +2923,14 @@
       "casoId": null,
       "enunciado": "La demanda de un bien es Qd = 90 − 3P y la oferta es Qs = 2P − 10. ¿Cuál es la cantidad de equilibrio?",
       "opciones": {
-        "A": "30",
-        "B": "20",
+        "A": "20",
+        "B": "30",
         "C": "50"
       },
-      "correcta": "A",
+      "correcta": "B",
       "explicacion": {
-        "A": "Correcta: 90 − 3P = 2P − 10 → 100 = 5P → P = 20; Q = 90 − 60 = 30.",
-        "B": "Incorrecta: 20 es el precio de equilibrio, no la cantidad.",
+        "A": "Incorrecta: 20 es el precio de equilibrio, no la cantidad.",
+        "B": "Correcta: 90 − 3P = 2P − 10 → 100 = 5P → P = 20; Q = 90 − 60 = 30.",
         "C": "Incorrecta: 50 resulta de sustituir mal el precio (90 − 2(20)), mezclando las dos funciones."
       },
       "formula": "F-MIC-05",
@@ -1570,14 +2970,14 @@
       "enunciado": "Si disminuye la oferta de un bien (y la demanda no cambia), ¿qué ocurre con el equilibrio?",
       "opciones": {
         "A": "Baja el precio y sube la cantidad.",
-        "B": "Sube el precio y baja la cantidad.",
-        "C": "Suben el precio y la cantidad."
+        "B": "Suben el precio y la cantidad.",
+        "C": "Sube el precio y baja la cantidad."
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: ese es el efecto de un aumento de la oferta.",
-        "B": "Correcta: la curva de oferta se desplaza a la izquierda; se mueve sobre la demanda hacia un precio mayor y una cantidad menor.",
-        "C": "Incorrecta: ese es el efecto de un aumento de la demanda."
+        "B": "Incorrecta: ese es el efecto de un aumento de la demanda.",
+        "C": "Correcta: la curva de oferta se desplaza a la izquierda; se mueve sobre la demanda hacia un precio mayor y una cantidad menor."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, movimientos y desplazamientos"
@@ -1593,14 +2993,14 @@
       "enunciado": "Una sequía destruye parte de la cosecha de frijol. Al mismo tiempo no cambia nada del lado de los consumidores. ¿Qué pasa en el mercado de frijol?",
       "opciones": {
         "A": "Baja la demanda de frijol y su precio.",
-        "B": "Baja la oferta de frijol; el precio sube y la cantidad intercambiada baja.",
-        "C": "Sube la cantidad ofrecida porque el frijol es más escaso."
+        "B": "Sube la cantidad ofrecida porque el frijol es más escaso.",
+        "C": "Baja la oferta de frijol; el precio sube y la cantidad intercambiada baja."
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: la sequía afecta a los productores, no a los consumidores.",
-        "B": "Correcta: la oferta se desplaza a la izquierda; con la misma demanda, el nuevo equilibrio tiene precio mayor y cantidad menor.",
-        "C": "Incorrecta: la cantidad ofrecida solo aumentaría si subiera el precio con la misma curva; aquí la curva completa se mueve a la izquierda."
+        "B": "Incorrecta: la cantidad ofrecida solo aumentaría si subiera el precio con la misma curva; aquí la curva completa se mueve a la izquierda.",
+        "C": "Correcta: la oferta se desplaza a la izquierda; con la misma demanda, el nuevo equilibrio tiene precio mayor y cantidad menor."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, movimientos y desplazamientos"
@@ -1661,15 +3061,15 @@
       "casoId": null,
       "enunciado": "En competencia perfecta, cada empresa es \"precio-aceptante\". Esto significa que:",
       "opciones": {
-        "A": "Acepta cobrar un precio por debajo de su costo para ganar clientes.",
+        "A": "Toma el precio del mercado como dado, porque es demasiado pequeña para influir en él.",
         "B": "Acepta el precio que le fija el gobierno.",
-        "C": "Toma el precio del mercado como dado, porque es demasiado pequeña para influir en él."
+        "C": "Acepta cobrar un precio por debajo de su costo para ganar clientes."
       },
-      "correcta": "C",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: no se trata de vender con pérdidas, sino de no tener poder para fijar el precio.",
+        "A": "Correcta: con muchas empresas y producto homogéneo, ninguna puede cobrar más que el precio de mercado sin perder a todos sus clientes.",
         "B": "Incorrecta: el precio lo determina el mercado (oferta y demanda), no el gobierno.",
-        "C": "Correcta: con muchas empresas y producto homogéneo, ninguna puede cobrar más que el precio de mercado sin perder a todos sus clientes."
+        "C": "Incorrecta: no se trata de vender con pérdidas, sino de no tener poder para fijar el precio."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, estructuras de mercado"
@@ -1684,15 +3084,15 @@
       "casoId": null,
       "enunciado": "En comparación con la competencia perfecta, un monopolio:",
       "opciones": {
-        "A": "Produce menos y cobra un precio mayor que el costo marginal (P > CMg).",
+        "A": "Produce más y cobra menos, gracias a sus economías de escala.",
         "B": "Produce lo mismo, pero con mayor calidad.",
-        "C": "Produce más y cobra menos, gracias a sus economías de escala."
+        "C": "Produce menos y cobra un precio mayor que el costo marginal (P > CMg)."
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: al ser la única empresa, fija el precio por arriba del costo marginal y vende menos que un mercado competitivo.",
+        "A": "Incorrecta: aunque existan economías de escala, el monopolista restringe la producción para cobrar más.",
         "B": "Incorrecta: la diferencia central está en cantidad y precio, no en calidad.",
-        "C": "Incorrecta: aunque existan economías de escala, el monopolista restringe la producción para cobrar más."
+        "C": "Correcta: al ser la única empresa, fija el precio por arriba del costo marginal y vende menos que un mercado competitivo."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, monopolio y oligopolio"
@@ -1756,15 +3156,15 @@
       "casoId": null,
       "enunciado": "En un mercado de competencia perfecta, las empresas obtienen beneficios extraordinarios. ¿Qué ocurre a largo plazo?",
       "opciones": {
-        "A": "Los beneficios extraordinarios se mantienen, porque las empresas son precio-aceptantes.",
+        "A": "Entran nuevas empresas, aumenta la oferta, baja el precio y el beneficio extraordinario desaparece.",
         "B": "El gobierno fija un precio menor para eliminar los beneficios.",
-        "C": "Entran nuevas empresas, aumenta la oferta, baja el precio y el beneficio extraordinario desaparece."
+        "C": "Los beneficios extraordinarios se mantienen, porque las empresas son precio-aceptantes."
       },
-      "correcta": "C",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: sin barreras de entrada, los beneficios atraen competidores.",
+        "A": "Correcta: la libre entrada desplaza la oferta a la derecha hasta que el precio solo cubre los costos (beneficio económico cero).",
         "B": "Incorrecta: el ajuste lo hace el propio mercado mediante la entrada de empresas.",
-        "C": "Correcta: la libre entrada desplaza la oferta a la derecha hasta que el precio solo cubre los costos (beneficio económico cero)."
+        "C": "Incorrecta: sin barreras de entrada, los beneficios atraen competidores."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, monopolio y oligopolio"
@@ -1780,14 +3180,14 @@
       "enunciado": "Según la idea de la \"mano invisible\" de Adam Smith, ¿qué coordina las decisiones de productores y consumidores en una economía de libre mercado?",
       "opciones": {
         "A": "Un plan central elaborado por el gobierno",
-        "B": "Los acuerdos entre las empresas más grandes",
-        "C": "Los precios que surgen de la competencia entre oferentes y demandantes"
+        "B": "Los precios que surgen de la competencia entre oferentes y demandantes",
+        "C": "Los acuerdos entre las empresas más grandes"
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: en el libre mercado no hay un planificador central.",
-        "B": "Incorrecta: los acuerdos entre empresas son colusión, una práctica contraria a la competencia.",
-        "C": "Correcta: los precios funcionan como señales de qué es escaso y qué abunda, y guían el uso de los recursos."
+        "B": "Correcta: los precios funcionan como señales de qué es escaso y qué abunda, y guían el uso de los recursos.",
+        "C": "Incorrecta: los acuerdos entre empresas son colusión, una práctica contraria a la competencia."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, el mecanismo de la competencia"
@@ -1803,14 +3203,14 @@
       "enunciado": "Un sector registra ganancias muy altas durante varios años. Según el mecanismo de la competencia, ¿qué debería ocurrir?",
       "opciones": {
         "A": "Los trabajadores se alejan del sector porque las ganancias son para los dueños.",
-        "B": "Las empresas existentes salen del mercado.",
-        "C": "Las ganancias atraen nuevas empresas, lo que aumenta la oferta y modera los precios."
+        "B": "Las ganancias atraen nuevas empresas, lo que aumenta la oferta y modera los precios.",
+        "C": "Las empresas existentes salen del mercado."
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: el trabajo y el capital tienden a moverse hacia las actividades más demandadas y rentables.",
-        "B": "Incorrecta: salen las empresas que tienen pérdidas, no las que ganan.",
-        "C": "Correcta: la entrada y salida de empresas responde a las ganancias y pérdidas; así los recursos se mueven a donde son más valorados."
+        "B": "Correcta: la entrada y salida de empresas responde a las ganancias y pérdidas; así los recursos se mueven a donde son más valorados.",
+        "C": "Incorrecta: salen las empresas que tienen pérdidas, no las que ganan."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, el mecanismo de la competencia"
@@ -1872,14 +3272,14 @@
       "enunciado": "Los vecinos de una colonia se benefician de la vigilancia que paga la junta vecinal, pero muchos se niegan a cooperar porque igual reciben el servicio. Este es el problema:",
       "opciones": {
         "A": "del riesgo moral",
-        "B": "del polizón (free rider)",
-        "C": "de la selección adversa"
+        "B": "de la selección adversa",
+        "C": "del polizón (free rider)"
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: el riesgo moral es un cambio de conducta después de un contrato, por información oculta.",
-        "B": "Correcta: como no se puede excluir a quien no paga, cada vecino tiene incentivo a no pagar y aprovechar lo que pagan otros.",
-        "C": "Incorrecta: la selección adversa surge antes de un trato, cuando una parte oculta características."
+        "B": "Incorrecta: la selección adversa surge antes de un trato, cuando una parte oculta características.",
+        "C": "Correcta: como no se puede excluir a quien no paga, cada vecino tiene incentivo a no pagar y aprovechar lo que pagan otros."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, fallas de mercado: bienes públicos"
@@ -1894,14 +3294,14 @@
       "casoId": null,
       "enunciado": "Después de contratar un seguro de auto con cobertura total, un conductor deja de cuidar su vehículo y lo estaciona en cualquier lugar. Este es un caso de:",
       "opciones": {
-        "A": "Riesgo moral",
-        "B": "Selección adversa",
+        "A": "Selección adversa",
+        "B": "Riesgo moral",
         "C": "Bien público"
       },
-      "correcta": "A",
+      "correcta": "B",
       "explicacion": {
-        "A": "Correcta: el riesgo moral surge después del trato, cuando una parte cambia su comportamiento porque la otra no puede vigilarla.",
-        "B": "Incorrecta: la selección adversa ocurre antes del trato (quién decide contratar), no por un cambio de conducta posterior.",
+        "A": "Incorrecta: la selección adversa ocurre antes del trato (quién decide contratar), no por un cambio de conducta posterior.",
+        "B": "Correcta: el riesgo moral surge después del trato, cuando una parte cambia su comportamiento porque la otra no puede vigilarla.",
         "C": "Incorrecta: no tiene que ver con bienes no rivales ni no excluibles."
       },
       "formula": null,
@@ -1917,15 +3317,15 @@
       "casoId": null,
       "enunciado": "En el mercado de autos usados, los compradores desconfían y ofrecen poco, por lo que los dueños de autos en buen estado ya no venden. ¿Qué medida ayuda más a corregir esta selección adversa?",
       "opciones": {
-        "A": "Prohibir la venta de autos usados",
+        "A": "Ofrecer garantías o certificaciones del estado del auto",
         "B": "Fijar un precio máximo para los autos usados",
-        "C": "Ofrecer garantías o certificaciones del estado del auto"
+        "C": "Prohibir la venta de autos usados"
       },
-      "correcta": "C",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: eliminaría el mercado en lugar de corregir la falla.",
+        "A": "Correcta: las garantías y certificaciones reducen la asimetría de información, así el comprador puede distinguir los autos buenos.",
         "B": "Incorrecta: un precio máximo expulsaría aún más a los autos buenos.",
-        "C": "Correcta: las garantías y certificaciones reducen la asimetría de información, así el comprador puede distinguir los autos buenos."
+        "C": "Incorrecta: eliminaría el mercado en lugar de corregir la falla."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, fallas de mercado: información asimétrica"
@@ -1940,15 +3340,15 @@
       "casoId": null,
       "enunciado": "Las aseguradoras de gastos médicos observan que las personas con mayor riesgo de enfermarse son las más interesadas en contratar un seguro. Para reducir este problema, ¿qué medida es más adecuada?",
       "opciones": {
-        "A": "Pedir un examen o cuestionario médico antes de contratar",
+        "A": "Supervisar la conducta del asegurado después de contratar",
         "B": "Cobrar un deducible después de un siniestro",
-        "C": "Supervisar la conducta del asegurado después de contratar"
+        "C": "Pedir un examen o cuestionario médico antes de contratar"
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: es selección adversa (antes del trato); obtener información previa permite tarifas acordes al riesgo.",
+        "A": "Incorrecta: la supervisión también atiende el riesgo moral, no la selección adversa.",
         "B": "Incorrecta: el deducible combate el riesgo moral (conducta posterior al contrato).",
-        "C": "Incorrecta: la supervisión también atiende el riesgo moral, no la selección adversa."
+        "C": "Correcta: es selección adversa (antes del trato); obtener información previa permite tarifas acordes al riesgo."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, fallas de mercado: información asimétrica"
@@ -1963,15 +3363,15 @@
       "casoId": null,
       "enunciado": "¿En qué fase del ciclo económico suele ser más alto el desempleo?",
       "opciones": {
-        "A": "Depresión (fondo)",
+        "A": "Auge",
         "B": "Recuperación",
-        "C": "Auge"
+        "C": "Depresión (fondo)"
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: es el punto más bajo del ciclo, con alto desempleo y capacidad ociosa.",
+        "A": "Incorrecta: en el auge la producción y el empleo están en su punto más alto.",
         "B": "Incorrecta: en la recuperación la actividad ya vuelve a crecer y el desempleo empieza a bajar.",
-        "C": "Incorrecta: en el auge la producción y el empleo están en su punto más alto."
+        "C": "Correcta: es el punto más bajo del ciclo, con alto desempleo y capacidad ociosa."
       },
       "formula": null,
       "fuente": "Presentación Semana 2, el ciclo económico"
@@ -2136,6 +3536,282 @@
       "expresion": "TMS = p1/p2  y  p1x1 + p2x2 = m",
       "variables": "TMS: tasa marginal de sustitución; p1/p2: precio relativo",
       "ejemplo": "TMS = x2/x1, p1 = 4, p2 = 2, m = 80 → x1 = 10, x2 = 20."
+    },
+    {
+      "id": "F-MIC-09",
+      "subarea": "1.1",
+      "nombre": "Demanda con preferencias Cobb-Douglas",
+      "expresion": "U = x1^a · x2^(1−a)  →  x1* = a·m/p1;  x2* = (1−a)·m/p2",
+      "variables": "a: participación del gasto en el bien 1; m: ingreso",
+      "ejemplo": "a = 0.3, m = 1,000, p1 = 10 → x1* = 30"
+    },
+    {
+      "id": "F-MIC-10",
+      "subarea": "1.1",
+      "nombre": "Producción y combinación óptima de insumos",
+      "expresion": "TMST = PMgL/PMgK;  óptimo: PMgL/w = PMgK/r;  rendimientos a escala con Q = A·K^α·L^β: α + β",
+      "variables": "w: salario; r: renta del capital",
+      "ejemplo": "α + β = 0.8 → rendimientos decrecientes"
+    },
+    {
+      "id": "F-MIC-11",
+      "subarea": "1.1",
+      "nombre": "Utilidad esperada y prima de riesgo",
+      "expresion": "VE = Σ pᵢWᵢ;  UE = Σ pᵢU(Wᵢ);  U(EC) = UE;  prima = VE − EC",
+      "variables": "EC: equivalente cierto",
+      "ejemplo": "U = √W, 100 o 0 al 50 %: UE = 5, EC = 25, prima = 25"
+    },
+    {
+      "id": "F-MIC-12",
+      "subarea": "1.1",
+      "nombre": "Demanda de factores",
+      "expresion": "VPMgL = P·PMgL = w;  VPMgK = P·PMgK = r;  con poder de mercado: IMg·PMg = w",
+      "variables": "",
+      "ejemplo": "P = 10, PMg = 12 → VPMg = 120"
+    }
+  ],
+  "lecciones": [
+    {
+      "subarea": "1.1",
+      "tema": "preferencias",
+      "titulo": "Preferencias, utilidad y curvas de indiferencia",
+      "objetivo": "Identificar cómo se representan los gustos del consumidor con funciones de utilidad y curvas de indiferencia, y calcular la utilidad marginal y la tasa marginal de sustitución.",
+      "secciones": [
+        {
+          "titulo": "Supuestos sobre las preferencias",
+          "texto": "La teoría del consumidor parte de tres supuestos:\n• **Completitud:** el consumidor puede comparar cualquier par de canastas.\n• **Transitividad:** si prefiere A a B y B a C, entonces prefiere A a C.\n• **No saciedad (monotonicidad):** más de un bien deseable es mejor que menos.\nCon ellos, las preferencias se pueden representar con una **función de utilidad** U(x1, x2), que asigna un número más alto a las canastas preferidas."
+        },
+        {
+          "titulo": "Utilidad ordinal y utilidad marginal",
+          "texto": "La utilidad es **ordinal**: solo importa el orden, no el número. Por eso cualquier transformación creciente (por ejemplo 2U + 10 o ln U) representa las mismas preferencias.\nLa **utilidad marginal** es lo que agrega una unidad más de un bien: UMg = ΔUT/ΔQ, o la derivada parcial ∂U/∂x. Suele ser **decreciente**: la primera rebanada de pizza da más satisfacción que la cuarta."
+        },
+        {
+          "titulo": "Curvas de indiferencia y TMS",
+          "texto": "Una **curva de indiferencia** reúne las canastas que dan la misma utilidad. Con bienes deseables tiene pendiente negativa, las más alejadas del origen son mejores y dos curvas nunca se cortan.\nSu pendiente es la **tasa marginal de sustitución**: TMS = UMg1/UMg2, cuánto del bien 2 está dispuesto a dar el consumidor por una unidad más del bien 1.\nCasos típicos:\n• **Sustitutos perfectos** (U = a·x1 + b·x2): rectas, TMS constante.\n• **Complementos perfectos** (U = mín{x1, x2}): forma de L.\n• **Cobb-Douglas** (U = x1^a·x2^b): curvas convexas; la TMS disminuye al avanzar sobre la curva."
+        }
+      ],
+      "clave": [
+        "Completitud, transitividad y no saciedad permiten usar funciones de utilidad.",
+        "La utilidad es ordinal.",
+        "TMS = UMg1/UMg2 es la pendiente (en valor absoluto) de la curva de indiferencia."
+      ],
+      "ejemplo": {
+        "enunciado": "Con U = x1 · x2, calcula la TMS en la canasta (2, 8).",
+        "solucion": "UMg1 = x2 = 8 y UMg2 = x1 = 2. TMS = 8/2 = 4: el consumidor daría 4 unidades del bien 2 por una más del bien 1."
+      },
+      "errores": [
+        "Confundir utilidad total con utilidad marginal.",
+        "Invertir la TMS (calcular UMg2/UMg1).",
+        "Creer que la utilidad de 20 \"vale el doble\" que la de 10: es solo un orden."
+      ]
+    },
+    {
+      "subarea": "1.1",
+      "tema": "presupuesto",
+      "titulo": "Restricción presupuestaria e impuestos",
+      "objetivo": "Calcular y graficar el conjunto presupuestario e interpretar cómo lo modifican los cambios en ingreso, precios, impuestos y subsidios.",
+      "secciones": [
+        {
+          "titulo": "La recta presupuestaria",
+          "texto": "Con ingreso m y precios p1 y p2, el consumidor puede comprar las canastas que cumplen **p1·x1 + p2·x2 ≤ m**. La recta presupuestaria es p1·x1 + p2·x2 = m.\n• Cortes con los ejes: x1 máx = m/p1 y x2 máx = m/p2.\n• Pendiente: −p1/p2, el **precio relativo** o costo de oportunidad del bien 1 en unidades del bien 2."
+        },
+        {
+          "titulo": "Cambios en ingreso y precios",
+          "texto": "• Si sube el ingreso, la recta se desplaza **en paralelo** hacia afuera.\n• Si sube un precio, la recta **gira** sobre el corte del otro bien y se vuelve más empinada o más plana.\n• Si el ingreso y todos los precios se multiplican por el mismo número, el conjunto **no cambia**."
+        },
+        {
+          "titulo": "Impuestos y subsidios",
+          "texto": "• **Impuesto a la cantidad** (t por unidad del bien 1): el precio pasa a p1 + t.\n• **Impuesto ad valorem** (tasa τ): el precio pasa a p1(1 + τ).\n• **Impuesto de suma fija** T: el ingreso pasa a m − T; la recta se mueve en paralelo y **no cambia el precio relativo**.\n• Un **subsidio** funciona al revés: reduce el precio o aumenta el ingreso."
+        }
+      ],
+      "clave": [
+        "x máx = m/p.",
+        "La pendiente es −p1/p2.",
+        "Los impuestos a un bien giran la recta; el de suma fija la desplaza en paralelo."
+      ],
+      "ejemplo": {
+        "enunciado": "m = 600, p1 = 10 y p2 = 20. Se aplica un impuesto ad valorem de 20 % al bien 1. ¿Cuál es la nueva cantidad máxima del bien 1?",
+        "solucion": "Nuevo p1 = 10 × 1.2 = 12. x1 máx = 600/12 = 50 (antes eran 60). El corte del bien 2 sigue en 600/20 = 30."
+      },
+      "errores": [
+        "Restar el impuesto del ingreso cuando grava un solo bien.",
+        "Creer que un impuesto de suma fija cambia el precio relativo.",
+        "Olvidar que la pendiente usa p1/p2, no p2/p1."
+      ]
+    },
+    {
+      "subarea": "1.1",
+      "tema": "eleccion",
+      "titulo": "Elección óptima y demanda individual",
+      "objetivo": "Determinar la canasta óptima del consumidor y analizar cómo responde su demanda a cambios en precios e ingreso.",
+      "secciones": [
+        {
+          "titulo": "La canasta óptima",
+          "texto": "El consumidor elige la canasta que le da la mayor utilidad dentro de su presupuesto. Con preferencias convexas y una solución interior, el óptimo está donde la curva de indiferencia es **tangente** a la recta presupuestaria:\n**TMS = p1/p2**, o lo que es lo mismo, **UMg1/p1 = UMg2/p2** (la última unidad de dinero rinde lo mismo en ambos bienes).\nCasos especiales:\n• **Cobb-Douglas** U = x1^a·x2^(1−a): se gasta una fracción fija del ingreso en cada bien: x1* = a·m/p1.\n• **Complementos perfectos:** se compran en la proporción fija; con U = mín{x1, x2}, x1 = x2 = m/(p1 + p2).\n• **Sustitutos perfectos:** solución de esquina; se compra solo el bien que da más utilidad por peso."
+        },
+        {
+          "titulo": "Ingreso y tipos de bienes",
+          "texto": "Al cambiar el ingreso se traza la **curva ingreso-consumo** y, con ella, la **curva de Engel** (cantidad frente a ingreso).\n• **Bien normal:** la demanda sube con el ingreso.\n• **Bien inferior:** la demanda baja con el ingreso."
+        },
+        {
+          "titulo": "Efecto sustitución y efecto ingreso",
+          "texto": "Cuando cambia un precio, el cambio total en la cantidad se divide en dos:\n• **Efecto sustitución:** el bien se vuelve relativamente más caro o barato. Siempre va en contra del precio.\n• **Efecto ingreso:** cambia el poder de compra. Su signo depende de si el bien es normal o inferior.\nUn **bien Giffen** es inferior y su efecto ingreso es tan fuerte que la demanda sube cuando sube el precio.\nAl variar el precio se traza la curva precio-consumo, de la que sale la **curva de demanda individual**."
+        }
+      ],
+      "clave": [
+        "Óptimo interior: TMS = p1/p2.",
+        "Cobb-Douglas: x1* = a·m/p1.",
+        "Efecto total = efecto sustitución + efecto ingreso."
+      ],
+      "ejemplo": {
+        "enunciado": "U = x1^0.5·x2^0.5, m = 200, p1 = 5 y p2 = 10. Encuentra la canasta óptima.",
+        "solucion": "Con Cobb-Douglas se gasta la mitad del ingreso en cada bien: x1* = 0.5 × 200/5 = 20 y x2* = 0.5 × 200/10 = 10. Comprobación: TMS = x2/x1 = 0.5 = p1/p2."
+      },
+      "errores": [
+        "Igualar las utilidades marginales en lugar de las utilidades marginales por peso.",
+        "Pensar que todo bien inferior es Giffen.",
+        "Usar la tangencia con sustitutos o complementos perfectos."
+      ]
+    },
+    {
+      "subarea": "1.1",
+      "tema": "produccion",
+      "titulo": "Producción en el corto y en el largo plazo",
+      "objetivo": "Calcular el producto medio y el marginal, reconocer las etapas de la producción, los rendimientos a escala y la combinación de insumos de mínimo costo.",
+      "secciones": [
+        {
+          "titulo": "Corto plazo: un insumo fijo",
+          "texto": "En el corto plazo al menos un insumo (normalmente el capital) está fijo.\n• **Producto medio:** PMe = Q/L.\n• **Producto marginal:** PMg = ΔQ/ΔL.\nLa **ley de rendimientos marginales decrecientes** dice que, al agregar trabajadores a un capital fijo, llega un punto en que cada uno aporta menos.\nSi PMg > PMe, el promedio sube; si PMg < PMe, baja; se cruzan en el máximo del PMe. Una empresa racional opera en la **etapa II**: PMg positivo pero menor que el PMe."
+        },
+        {
+          "titulo": "Largo plazo: isocuantas y rendimientos a escala",
+          "texto": "En el largo plazo todos los insumos son variables. Una **isocuanta** reúne las combinaciones de K y L que producen lo mismo; su pendiente es la **TMST = PMgL/PMgK**.\nRendimientos a escala con Q = A·K^α·L^β:\n• α + β = 1: constantes.\n• α + β > 1: crecientes (duplicar insumos más que duplica la producción).\n• α + β < 1: decrecientes."
+        },
+        {
+          "titulo": "Combinación de insumos de mínimo costo",
+          "texto": "La empresa minimiza costos donde la isocuanta es tangente a la **isocosto** (wL + rK = C):\n**PMgL/w = PMgK/r**. Si un insumo rinde más por peso, conviene usar más de él."
+        }
+      ],
+      "clave": [
+        "PMg y PMe se cruzan en el máximo del PMe.",
+        "Rendimientos marginales decrecientes: corto plazo. Rendimientos a escala: largo plazo.",
+        "Óptimo: PMgL/w = PMgK/r."
+      ],
+      "ejemplo": {
+        "enunciado": "Con 4 trabajadores se producen 100 unidades y con 5, 115. ¿Cuál es el PMg del quinto y el PMe con 5?",
+        "solucion": "PMg = 115 − 100 = 15. PMe = 115/5 = 23. Como PMg < PMe, el producto medio está bajando."
+      },
+      "errores": [
+        "Confundir rendimientos marginales decrecientes con rendimientos decrecientes a escala.",
+        "Pensar que el multiplicador A cambia los rendimientos a escala.",
+        "Invertir la TMST."
+      ]
+    },
+    {
+      "subarea": "1.1",
+      "tema": "costos",
+      "titulo": "Costos y maximización del beneficio",
+      "objetivo": "Calcular las curvas de costo de corto y largo plazo, distinguir costos contables y económicos, y aplicar la regla de maximización del beneficio.",
+      "secciones": [
+        {
+          "titulo": "Costos de corto plazo",
+          "texto": "• CT = CF + CV.\n• CFMe = CF/q, CVMe = CV/q, CTMe = CT/q.\n• **Costo marginal:** CMg = ΔCT/Δq (o la derivada de CT).\nEl CMg corta al CVMe y al CTMe en sus **mínimos**."
+        },
+        {
+          "titulo": "Costos económicos y decisiones",
+          "texto": "• El **beneficio económico** resta también el **costo de oportunidad** (lo que se deja de ganar en la mejor alternativa). Por eso puede ser negativo aunque el contable sea positivo.\n• Los **costos hundidos** ya se pagaron y no se recuperan, así que no deben influir en las decisiones."
+        },
+        {
+          "titulo": "Maximizar el beneficio",
+          "texto": "Toda empresa produce donde **IMg = CMg**. En competencia perfecta IMg = P, así que produce donde **P = CMg**.\n• Si P < mín CVMe, conviene **cerrar** en el corto plazo (punto de cierre).\n• Si P = mín CTMe, el beneficio económico es cero (umbral de rentabilidad).\n• La **oferta de corto plazo** es el tramo del CMg por encima del mínimo del CVMe."
+        },
+        {
+          "titulo": "Largo plazo y dualidad",
+          "texto": "El costo medio de largo plazo baja con **economías de escala** y sube con **deseconomías**. Por **dualidad**, minimizar el costo de producir una cantidad y maximizar la producción con un presupuesto llevan a la misma condición: TMST = w/r."
+        }
+      ],
+      "clave": [
+        "IMg = CMg; en competencia, P = CMg.",
+        "Cierre si P < mín CVMe.",
+        "El CMg corta a las curvas de costo medio en su mínimo."
+      ],
+      "ejemplo": {
+        "enunciado": "CT = 100 + 4q + q² y la empresa es competitiva con P = 24. ¿Cuánto produce y cuál es su beneficio?",
+        "solucion": "CMg = 4 + 2q = 24 → q = 10. IT = 240; CT = 100 + 40 + 100 = 240. Beneficio = 0: está en el umbral de rentabilidad."
+      },
+      "errores": [
+        "Producir donde el CTMe es mínimo en lugar de donde P = CMg.",
+        "Incluir el costo fijo en la decisión de cierre de corto plazo.",
+        "Olvidar el costo de oportunidad en el beneficio económico."
+      ]
+    },
+    {
+      "subarea": "1.1",
+      "tema": "incertidumbre",
+      "titulo": "Elección en condiciones de riesgo",
+      "objetivo": "Evaluar decisiones con incertidumbre usando el valor esperado, la utilidad esperada, el equivalente cierto y la prima de riesgo.",
+      "secciones": [
+        {
+          "titulo": "Valor esperado y utilidad esperada",
+          "texto": "• **Valor esperado:** VE = Σ pᵢ·Wᵢ.\n• **Utilidad esperada:** UE = Σ pᵢ·U(Wᵢ). Según von Neumann y Morgenstern, la persona elige la opción con mayor UE.\nLa medida de la dispersión es la **varianza** o la **desviación estándar**."
+        },
+        {
+          "titulo": "Actitudes ante el riesgo",
+          "texto": "• **Aversión:** U cóncava; prefiere el VE seguro antes que el juego.\n• **Neutralidad:** U lineal; solo le importa el VE.\n• **Amor al riesgo:** U convexa; prefiere el juego."
+        },
+        {
+          "titulo": "Equivalente cierto, prima de riesgo y seguros",
+          "texto": "• **Equivalente cierto (EC):** monto seguro que da la misma utilidad que el juego: U(EC) = UE.\n• **Prima de riesgo** = VE − EC: lo que la persona aversa sacrifica para eliminar el riesgo.\n• Un seguro es **actuarialmente justo** si la prima es igual a la pérdida esperada. Con un seguro justo, una persona aversa compra **cobertura total**.\n• **Diversificar** reduce el riesgo cuando los resultados no se mueven igual."
+        }
+      ],
+      "clave": [
+        "UE = Σ p·U(W).",
+        "U(EC) = UE; prima = VE − EC.",
+        "Aversa = cóncava; neutral = lineal; amante = convexa."
+      ],
+      "ejemplo": {
+        "enunciado": "U(W) = √W. Una inversión deja 400 o 0 con probabilidad 0.5. Calcula VE, UE, EC y la prima de riesgo.",
+        "solucion": "VE = 200. UE = 0.5 × 20 + 0.5 × 0 = 10. EC = 10² = 100. Prima = 200 − 100 = 100."
+      },
+      "errores": [
+        "Confundir utilidad esperada con la utilidad del valor esperado.",
+        "Dar el EC en \"útiles\" en vez de pesos.",
+        "Pensar que una persona aversa nunca acepta riesgos: los acepta si el pago compensa."
+      ]
+    },
+    {
+      "subarea": "1.1",
+      "tema": "factores",
+      "titulo": "Mercados de factores: trabajo y capital",
+      "objetivo": "Determinar la demanda de trabajo y capital de la empresa, analizar la oferta de trabajo y el efecto de intervenciones como el salario mínimo.",
+      "secciones": [
+        {
+          "titulo": "Demanda de factores",
+          "texto": "Una empresa competitiva contrata trabajadores hasta que el **valor del producto marginal** iguala el salario: **VPMgL = P·PMgL = w**. Con el capital es igual: VPMgK = r.\nLa demanda de trabajo es **derivada**: depende de la demanda del producto. Si sube el precio del producto o la productividad, la demanda de trabajo se desplaza a la derecha.\nUna empresa con poder de mercado usa el **ingreso del producto marginal** (IMg·PMg), menor que el VPMg, y contrata menos."
+        },
+        {
+          "titulo": "Oferta de trabajo",
+          "texto": "La persona reparte su tiempo entre **ocio** y **trabajo**; el costo de oportunidad del ocio es el salario. Ante un salario más alto:\n• El **efecto sustitución** lleva a trabajar más (el ocio sale más caro).\n• El **efecto ingreso** lleva a trabajar menos (con más ingreso se quiere más ocio).\nSi domina el efecto ingreso, la oferta se **dobla hacia atrás**."
+        },
+        {
+          "titulo": "Equilibrio y diferencias salariales",
+          "texto": "• Un **salario mínimo** por encima del equilibrio genera exceso de oferta (desempleo) en un mercado competitivo.\n• Un **monopsonio** (único empleador) contrata menos y paga menos que el mercado competitivo.\n• Los salarios difieren por **capital humano** (educación y experiencia) y por **diferencias compensatorias** (trabajos peligrosos o nocturnos)."
+        }
+      ],
+      "clave": [
+        "Contrata hasta VPMgL = w.",
+        "La demanda de trabajo es derivada.",
+        "Oferta que se dobla hacia atrás: domina el efecto ingreso."
+      ],
+      "ejemplo": {
+        "enunciado": "P = 8 y el PMg de cada trabajador es 15, 12, 9 y 6. Con salario de 80, ¿cuántos contrata?",
+        "solucion": "VPMg = 120, 96, 72 y 48. Contrata mientras VPMg ≥ 80: 2 trabajadores."
+      },
+      "errores": [
+        "Comparar el PMg con el salario sin multiplicarlo por el precio.",
+        "Creer que la oferta de trabajo siempre tiene pendiente positiva.",
+        "Usar el VPMg en lugar del ingreso del producto marginal cuando la empresa tiene poder de mercado."
+      ]
     }
   ]
 }

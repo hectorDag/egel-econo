@@ -77,7 +77,10 @@ const Plan = {
 
   asegurar() {
     const p = Progreso.e.plan;
-    if (!p || p.examen !== Datos.examen.id || p.fechaMeta !== Progreso.e.config.fechaMeta || !p.dias.some(d => d.fecha >= U.hoy())) this.generar();
+    const hoy = U.hoy();
+    const temaInvalido = p && (p.dias || []).some(d => d.fecha >= hoy && d.tipo === 'estudio' && d.tema && d.activa &&
+      !((Datos.subarea(d.clave) || {}).sub || { temas: [] }).temas.some(t => t.id === d.tema));
+    if (!p || p.examen !== Datos.examen.id || p.fechaMeta !== Progreso.e.config.fechaMeta || !p.dias.some(d => d.fecha >= hoy) || temaInvalido) this.generar();
     return Progreso.e.plan;
   },
   deHoy() { return (this.asegurar().dias || []).find(d => d.fecha === U.hoy()) || null; },

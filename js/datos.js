@@ -1,7 +1,7 @@
 /* Carga del catálogo de exámenes y de los archivos de cada área. */
 const Datos = {
   catalogo: null, examen: null,
-  preguntas: [], porId: {}, casos: {}, formulas: [], formulaPorId: {},
+  preguntas: [], porId: {}, casos: {}, formulas: [], formulaPorId: {}, lecciones: {},
   estadoAreas: {}, advertencias: [],
 
   async cargar(examenId) {
@@ -9,7 +9,7 @@ const Datos = {
     if (!r.ok) throw new Error('No se pudo leer data/examenes.json');
     this.catalogo = await r.json();
     this.examen = this.catalogo.examenes.find(e => e.id === examenId) || this.catalogo.examenes[0];
-    this.preguntas = []; this.porId = {}; this.casos = {}; this.formulas = []; this.formulaPorId = {};
+    this.preguntas = []; this.porId = {}; this.casos = {}; this.formulas = []; this.formulaPorId = {}; this.lecciones = {};
     this.estadoAreas = {}; this.advertencias = [];
 
     for (const area of this.examen.areas) {
@@ -29,6 +29,7 @@ const Datos = {
   registrarArea(area, datos) {
     const subs = Object.fromEntries(area.subareas.map(s => [s.id, s]));
     for (const c of datos.casos || []) this.casos[c.id] = c;
+    for (const l of datos.lecciones || []) this.lecciones[area.id + '|' + l.subarea + '|' + l.tema] = l;
     for (const f of datos.formulas || []) {
       f.area = area.id; f.clave = area.id + '|' + f.subarea;
       this.formulas.push(f); this.formulaPorId[f.id] = f;

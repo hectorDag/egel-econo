@@ -235,3 +235,19 @@ h3 { font-size: 1rem; margin: 0 0 8px; }
   .juego-barra { flex-wrap: wrap; }
 }
 .juego-repasar { text-align: left; max-width: 760px; margin: 0 auto; }
+
+/* Lecciones */
+.lista-lecciones { list-style: none; margin: 0; padding: 0; }
+.lista-lecciones li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--borde); }
+.lista-lecciones li:first-child { border-top: 0; }
+.leccion .tarjeta p { margin: 0 0 8px; }
+.leccion .tarjeta ul { margin: 0; padding-left: 20px; }
+.leccion .tarjeta li { margin-bottom: 6px; }
+.lec-objetivo { border-left: 4px solid var(--acento); background: var(--acento-suave); }
+.lec-ejemplo { border-left: 4px solid var(--verde); }
+.lec-sol { background: var(--verde-suave); padding: 10px 14px; border-radius: 8px; }
+.lec-errores { border-left: 4px solid var(--ambar); }
+.lec-formula { padding: 8px 0; border-top: 1px solid var(--borde); }
+.lec-formula:first-of-type { border-top: 0; }
+.lec-formula .expr { display: block; margin: 4px 0; }
+.lec-fin { justify-content: center; margin: 8px 0 24px; }

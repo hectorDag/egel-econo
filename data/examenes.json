@@ -22,36 +22,32 @@
               "reactivos": 24,
               "temas": [
                 {
-                  "id": "agentes-flujo",
-                  "nombre": "Micro vs. macro, agentes y flujo circular"
-                },
-                {
-                  "id": "clases-sociales",
-                  "nombre": "Clase capitalista y clase trabajadora"
-                },
-                {
-                  "id": "utilidad",
-                  "nombre": "Supuestos del consumidor y utilidad"
-                },
-                {
                   "id": "preferencias",
-                  "nombre": "Preferencias, curvas de indiferencia y TMS"
+                  "nombre": "Preferencias, utilidad y curvas de indiferencia"
                 },
                 {
-                  "id": "conjunto-presupuestal",
-                  "nombre": "Conjunto presupuestal"
+                  "id": "presupuesto",
+                  "nombre": "Restricción presupuestaria e impuestos"
                 },
                 {
-                  "id": "impuestos-presupuesto",
-                  "nombre": "Impuestos y conjunto presupuestal"
+                  "id": "eleccion",
+                  "nombre": "Elección óptima y demanda individual"
                 },
                 {
                   "id": "produccion",
-                  "nombre": "Función de producción y rendimientos"
+                  "nombre": "Producción en el corto y largo plazo"
                 },
                 {
-                  "id": "costos-beneficio",
+                  "id": "costos",
                   "nombre": "Costos y maximización del beneficio"
+                },
+                {
+                  "id": "incertidumbre",
+                  "nombre": "Elección en condiciones de riesgo"
+                },
+                {
+                  "id": "factores",
+                  "nombre": "Mercados de factores: trabajo y capital"
                 }
               ]
             },
