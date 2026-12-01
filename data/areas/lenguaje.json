@@ -108,15 +108,15 @@
       "casoId": "LYC-CL-T01",
       "enunciado": "¿Cuál es la idea principal del texto?",
       "opciones": {
-        "A": "El trabajo a distancia es la única solución al tráfico.",
-        "B": "Los traslados largos son un costo económico y social importante, y su solución requiere más que construir calles.",
-        "C": "Las estadísticas oficiales de transporte son incorrectas."
+        "A": "Las estadísticas oficiales de transporte urbano son incorrectas.",
+        "B": "El trabajo a distancia es la única solución real al problema del tráfico.",
+        "C": "Los traslados largos son un costo importante que exige soluciones integrales."
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
-        "A": "Incorrecta: es solo una de varias propuestas.",
-        "B": "Correcta: el texto expone el costo de los traslados y propone varias soluciones integrales.",
-        "C": "Incorrecta: el texto dice que el costo casi no aparece en las estadísticas, pero no las califica de incorrectas."
+        "A": "Incorrecta: el texto dice que el costo casi no aparece en las estadísticas, pero no las califica de incorrectas.",
+        "B": "Incorrecta: es solo una de varias propuestas.",
+        "C": "Correcta: el texto expone el costo de los traslados y propone varias soluciones integrales."
       },
       "formula": null,
       "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y comunicación)"
@@ -154,14 +154,14 @@
       "casoId": "LYC-CL-T02",
       "enunciado": "¿Qué fuentes de información combina la autora del libro reseñado?",
       "opciones": {
-        "A": "Encuestas de uso del tiempo y entrevistas a familias",
-        "B": "Registros del PIB y estados financieros",
+        "A": "Registros del PIB y estados financieros",
+        "B": "Encuestas de uso del tiempo y entrevistas a familias",
         "C": "Censos agrícolas y reportes de empresas"
       },
-      "correcta": "A",
+      "correcta": "B",
       "explicacion": {
-        "A": "Correcta: el primer párrafo lo indica.",
-        "B": "Incorrecta: el PIB se menciona como lo que no registra el trabajo de cuidados.",
+        "A": "Incorrecta: el PIB se menciona como lo que no registra el trabajo de cuidados.",
+        "B": "Correcta: el primer párrafo lo indica.",
         "C": "Incorrecta: el texto no las menciona."
       },
       "formula": null,
@@ -178,14 +178,14 @@
       "enunciado": "Según el reseñista, ¿cuál es una limitación del libro?",
       "opciones": {
         "A": "Usa un lenguaje demasiado técnico",
-        "B": "Sus entrevistas se concentran en zonas urbanas",
-        "C": "No incluye cifras nacionales"
+        "B": "No incluye cifras nacionales",
+        "C": "Sus entrevistas se concentran en zonas urbanas"
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: al contrario, elogia su claridad.",
-        "B": "Correcta: por eso sus conclusiones no se pueden extender al ámbito rural.",
-        "C": "Incorrecta: el reseñista destaca que contrasta cifras nacionales con testimonios."
+        "B": "Incorrecta: el reseñista destaca que contrasta cifras nacionales con testimonios.",
+        "C": "Correcta: por eso sus conclusiones no se pueden extender al ámbito rural."
       },
       "formula": null,
       "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y comunicación)"
@@ -200,15 +200,15 @@
       "casoId": "LYC-CL-T02",
       "enunciado": "¿Qué postura general tiene el autor de la reseña sobre el libro?",
       "opciones": {
-        "A": "Lo valora positivamente, aunque señala algunas limitaciones",
-        "B": "Lo rechaza por sus errores metodológicos",
-        "C": "Se limita a resumirlo sin opinar"
+        "A": "Lo rechaza por sus errores metodológicos",
+        "B": "Se limita a resumirlo sin opinar",
+        "C": "Lo valora positivamente, aunque señala algunas limitaciones"
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: reconoce aciertos, apunta debilidades y lo recomienda.",
-        "B": "Incorrecta: señala limitaciones, pero concluye que es recomendable.",
-        "C": "Incorrecta: emite juicios explícitos (\"principal acierto\", \"limitación\")."
+        "A": "Incorrecta: señala limitaciones, pero concluye que es recomendable.",
+        "B": "Incorrecta: emite juicios explícitos (\"principal acierto\", \"limitación\").",
+        "C": "Correcta: reconoce aciertos, apunta debilidades y lo recomienda."
       },
       "formula": null,
       "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y comunicación)"
@@ -247,14 +247,14 @@
       "enunciado": "¿Qué le pidió Don Aurelio a Lucía durante el primer mes?",
       "opciones": {
         "A": "Que limpiara los resortes",
-        "B": "Que escuchara los relojes",
-        "C": "Que atendiera a los clientes en la banqueta"
+        "B": "Que atendiera a los clientes en la banqueta",
+        "C": "Que escuchara los relojes"
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: eso es lo que ella creía que aprendería.",
-        "B": "Correcta: \"el viejo solo le pidió que escuchara\".",
-        "C": "Incorrecta: el texto solo dice que los clientes esperaban afuera."
+        "B": "Incorrecta: el texto solo dice que los clientes esperaban afuera.",
+        "C": "Correcta: \"el viejo solo le pidió que escuchara\"."
       },
       "formula": null,
       "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y comunicación)"
@@ -269,15 +269,15 @@
       "casoId": "LYC-CL-T03",
       "enunciado": "¿Qué significa, en el cuento, que Don Aurelio le dejara las llaves a Lucía?",
       "opciones": {
-        "A": "Que estaba enojado y quería irse",
-        "B": "Que el local iba a cerrar",
-        "C": "Que reconocía que ella había aprendido y le daba su confianza"
+        "A": "Que estaba enojado y quería dejar el oficio",
+        "B": "Que reconocía su aprendizaje y confiaba en ella",
+        "C": "Que el local iba a cerrar por falta de clientes"
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: nada en el texto indica enojo.",
-        "B": "Incorrecta: el texto no sugiere el cierre del taller.",
-        "C": "Correcta: ocurre justo después de que ella detecta la falla escuchando; es un gesto de confianza."
+        "B": "Correcta: ocurre justo después de que ella detecta la falla escuchando; es un gesto de confianza.",
+        "C": "Incorrecta: el texto no sugiere el cierre del taller."
       },
       "formula": null,
       "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y comunicación)"
@@ -292,9 +292,9 @@
       "casoId": "LYC-CL-T03",
       "enunciado": "La comparación \"como quien cojea\" sirve para:",
       "opciones": {
-        "A": "Describir de manera expresiva una irregularidad en el sonido del reloj",
-        "B": "Indicar que Lucía estaba lastimada",
-        "C": "Explicar por qué llovía"
+        "A": "Describir una irregularidad en el sonido del reloj",
+        "B": "Indicar que Lucía estaba lastimada de una pierna",
+        "C": "Explicar por qué llovía esa tarde"
       },
       "correcta": "A",
       "explicacion": {
@@ -316,14 +316,14 @@
       "enunciado": "¿Qué enseñanza transmite el cuento de manera implícita?",
       "opciones": {
         "A": "Que la técnica se aprende rápido si se lee un manual",
-        "B": "Que la paciencia y la atención son la base del oficio",
-        "C": "Que los relojes antiguos son mejores que los modernos"
+        "B": "Que los relojes antiguos son mejores que los modernos",
+        "C": "Que la paciencia y la atención son la base del oficio"
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: el aprendizaje de Lucía es lento y basado en la práctica.",
-        "B": "Correcta: Lucía solo descubre la falla después de un mes de escuchar con atención.",
-        "C": "Incorrecta: el cuento no compara épocas de relojes."
+        "B": "Incorrecta: el cuento no compara épocas de relojes.",
+        "C": "Correcta: Lucía solo descubre la falla después de un mes de escuchar con atención."
       },
       "formula": null,
       "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y comunicación)"
@@ -338,14 +338,14 @@
       "casoId": "LYC-CL-T04",
       "enunciado": "Según el autor, ¿de qué depende la ganancia de las aplicaciones?",
       "opciones": {
-        "A": "Del tiempo que nos ahorran",
-        "B": "Del tiempo que nos retienen",
+        "A": "Del tiempo que nos retienen",
+        "B": "Del tiempo que nos ahorran",
         "C": "Del precio que cobran a los usuarios"
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: el autor niega explícitamente esa idea.",
-        "B": "Correcta: \"no ganan por el tiempo que nos ahorran, sino por el tiempo que nos retienen\".",
+        "A": "Correcta: \"no ganan por el tiempo que nos ahorran, sino por el tiempo que nos retienen\".",
+        "B": "Incorrecta: el autor niega explícitamente esa idea.",
         "C": "Incorrecta: el texto no habla de precios."
       },
       "formula": null,
@@ -361,14 +361,14 @@
       "casoId": "LYC-CL-T04",
       "enunciado": "¿Qué quiere decir el autor con que \"el usuario deja de ser cliente para convertirse en producto\"?",
       "opciones": {
-        "A": "Que la atención del usuario es lo que la industria comercializa",
-        "B": "Que los usuarios venden artículos en las aplicaciones",
+        "A": "Que los usuarios venden artículos en las aplicaciones",
+        "B": "Que la atención del usuario es lo que la industria comercializa",
         "C": "Que las aplicaciones son gratuitas por generosidad"
       },
-      "correcta": "A",
+      "correcta": "B",
       "explicacion": {
-        "A": "Correcta: la atención capturada es lo que genera ganancias, por eso el usuario es \"el producto\".",
-        "B": "Incorrecta: no se refiere a ventas de los usuarios.",
+        "A": "Incorrecta: no se refiere a ventas de los usuarios.",
+        "B": "Correcta: la atención capturada es lo que genera ganancias, por eso el usuario es \"el producto\".",
         "C": "Incorrecta: el autor sugiere lo contrario, un interés económico."
       },
       "formula": null,
@@ -430,15 +430,15 @@
       "casoId": "LYC-CL-T05",
       "enunciado": "¿Quiénes pueden participar en la convocatoria?",
       "opciones": {
-        "A": "Cualquier persona mayor de edad del estado",
-        "B": "Empresas con más de seis meses de operación, sin importar la edad de sus dueños",
-        "C": "Personas de 18 a 29 años que residan en el municipio"
+        "A": "Personas de 18 a 29 años que residan en el municipio",
+        "B": "Cualquier persona mayor de edad del estado",
+        "C": "Empresas con más de seis meses de operación, sin importar la edad de sus dueños"
       },
-      "correcta": "C",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: se limita a un rango de edad y al municipio.",
-        "B": "Incorrecta: los seis meses son un requisito del proyecto, pero la edad también cuenta.",
-        "C": "Correcta: la convocatoria lo establece en su encabezado."
+        "A": "Correcta: la convocatoria lo establece en su encabezado.",
+        "B": "Incorrecta: se limita a un rango de edad y al municipio.",
+        "C": "Incorrecta: los seis meses son un requisito del proyecto, pero la edad también cuenta."
       },
       "formula": null,
       "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y comunicación)"
@@ -453,14 +453,14 @@
       "casoId": "LYC-CL-T05",
       "enunciado": "¿Qué documento NO se pide en el registro?",
       "opciones": {
-        "A": "Comprobante de domicilio",
-        "B": "Carta de recomendación",
+        "A": "Carta de recomendación",
+        "B": "Comprobante de domicilio",
         "C": "Plan de negocio"
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: sí se pide en la base 4.",
-        "B": "Correcta: la base 4 no la incluye.",
+        "A": "Correcta: la base 4 no la incluye.",
+        "B": "Incorrecta: sí se pide en la base 4.",
         "C": "Incorrecta: sí se pide, con un máximo de diez cuartillas."
       },
       "formula": null,
@@ -476,15 +476,15 @@
       "casoId": "LYC-CL-T05",
       "enunciado": "Un equipo de cuatro amigos de 22 años con un negocio de ocho meses quiere participar. Según las bases, ¿pueden hacerlo así?",
       "opciones": {
-        "A": "Sí, porque cumplen la edad y la antigüedad",
-        "B": "No, porque el negocio debe tener al menos un año",
-        "C": "No, porque los equipos pueden tener como máximo tres integrantes"
+        "A": "No, porque los equipos pueden tener como máximo tres integrantes",
+        "B": "Sí, porque cumplen la edad y la antigüedad",
+        "C": "No, porque el negocio debe tener al menos un año"
       },
-      "correcta": "C",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: no cumplen el número de integrantes.",
-        "B": "Incorrecta: se piden seis meses, y tienen ocho.",
-        "C": "Correcta: la base 1 limita los equipos a tres personas."
+        "A": "Correcta: la base 1 limita los equipos a tres personas.",
+        "B": "Incorrecta: no cumplen el número de integrantes.",
+        "C": "Incorrecta: se piden seis meses, y tienen ocho."
       },
       "formula": null,
       "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y comunicación)"
@@ -499,14 +499,14 @@
       "casoId": "LYC-CL-T05",
       "enunciado": "¿Qué rasgo del texto es propio del género convocatoria?",
       "opciones": {
-        "A": "El uso de bases numeradas con requisitos, fechas y premios",
-        "B": "La narración de una historia con personajes",
+        "A": "La narración de una historia con personajes",
+        "B": "El uso de bases numeradas con requisitos, fechas y premios",
         "C": "La opinión personal del autor sobre el emprendimiento"
       },
-      "correcta": "A",
+      "correcta": "B",
       "explicacion": {
-        "A": "Correcta: la convocatoria informa de manera ordenada quién, cómo y cuándo participar.",
-        "B": "Incorrecta: eso es propio del cuento.",
+        "A": "Incorrecta: eso es propio del cuento.",
+        "B": "Correcta: la convocatoria informa de manera ordenada quién, cómo y cuándo participar.",
         "C": "Incorrecta: la convocatoria es un texto informativo, no de opinión."
       },
       "formula": null,
@@ -523,14 +523,14 @@
       "enunciado": "¿Cuántas estaciones tiene el sistema de bicicletas al iniciar?",
       "opciones": {
         "A": "600",
-        "B": "45",
-        "C": "40"
+        "B": "40",
+        "C": "45"
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: 600 es el número de bicicletas.",
-        "B": "Incorrecta: 45 son los minutos permitidos por viaje.",
-        "C": "Correcta: se mencionan 40 estaciones."
+        "B": "Correcta: se mencionan 40 estaciones.",
+        "C": "Incorrecta: 45 son los minutos permitidos por viaje."
       },
       "formula": null,
       "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y comunicación)"
@@ -545,8 +545,8 @@
       "casoId": "LYC-CL-T06",
       "enunciado": "¿Qué preocupación expresaron algunos comerciantes?",
       "opciones": {
-        "A": "El costo de la inscripción",
-        "B": "La falta de bicicletas",
+        "A": "El costo de la inscripción anual",
+        "B": "La falta de bicicletas en las estaciones",
         "C": "La eliminación de cajones de estacionamiento"
       },
       "correcta": "C",
@@ -568,14 +568,14 @@
       "casoId": "LYC-CL-T06",
       "enunciado": "¿Qué se puede inferir del dato de que los traslados cortos en auto son un tercio de los viajes del centro?",
       "opciones": {
-        "A": "Que los autos ya no circularán en el centro",
-        "B": "Que el programa busca sustituir una parte importante de esos viajes",
+        "A": "Que el programa busca sustituir una parte importante de esos viajes",
+        "B": "Que los autos ya no circularán en el centro",
         "C": "Que la mayoría de los viajes son en bicicleta"
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: el texto no habla de prohibir autos.",
-        "B": "Correcta: el dato justifica el objetivo de reducir esos traslados.",
+        "A": "Correcta: el dato justifica el objetivo de reducir esos traslados.",
+        "B": "Incorrecta: el texto no habla de prohibir autos.",
         "C": "Incorrecta: el texto no lo afirma."
       },
       "formula": null,
@@ -615,14 +615,14 @@
       "enunciado": "¿Cuántas mujeres formaron el grupo de comparación?",
       "opciones": {
         "A": "420",
-        "B": "210",
-        "C": "18"
+        "B": "18",
+        "C": "210"
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: 420 es el total de negocios estudiados.",
-        "B": "Correcta: se compararon 210 beneficiarias con 210 no beneficiarias.",
-        "C": "Incorrecta: 18 es el porcentaje de aumento de ingresos."
+        "B": "Incorrecta: 18 es el porcentaje de aumento de ingresos.",
+        "C": "Correcta: se compararon 210 beneficiarias con 210 no beneficiarias."
       },
       "formula": null,
       "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y comunicación)"
@@ -637,15 +637,15 @@
       "casoId": "LYC-CL-T07",
       "enunciado": "¿Por qué los autores recomiendan complementar el crédito con capacitación?",
       "opciones": {
-        "A": "Porque el crédito no tuvo ningún efecto",
-        "B": "Porque el crédito redujo el empleo",
-        "C": "Porque el efecto fue menor en los negocios con menos experiencia"
+        "A": "Porque el crédito no tuvo efecto en los ingresos",
+        "B": "Porque el efecto fue menor en negocios nuevos",
+        "C": "Porque el crédito redujo el empleo de la región"
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: sí aumentó los ingresos.",
-        "B": "Incorrecta: no hubo diferencias significativas en empleo.",
-        "C": "Correcta: el impacto fue mayor en negocios con al menos un año; la capacitación ayudaría a las que inician."
+        "B": "Correcta: el impacto fue mayor en negocios con al menos un año; la capacitación ayudaría a las que inician.",
+        "C": "Incorrecta: no hubo diferencias significativas en empleo."
       },
       "formula": null,
       "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y comunicación)"
@@ -660,15 +660,15 @@
       "casoId": "LYC-CL-T07",
       "enunciado": "¿Qué elementos propios de un resumen de investigación contiene el texto?",
       "opciones": {
-        "A": "Objetivo, método, resultados y conclusión",
+        "A": "Requisitos, fechas y premios",
         "B": "Personajes, conflicto y desenlace",
-        "C": "Requisitos, fechas y premios"
+        "C": "Objetivo, método, resultados y conclusión"
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: presenta qué se estudió, cómo, qué se encontró y qué se concluye.",
+        "A": "Incorrecta: son elementos de una convocatoria.",
         "B": "Incorrecta: son elementos de un cuento.",
-        "C": "Incorrecta: son elementos de una convocatoria."
+        "C": "Correcta: presenta qué se estudió, cómo, qué se encontró y qué se concluye."
       },
       "formula": null,
       "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y comunicación)"
@@ -683,15 +683,15 @@
       "casoId": "LYC-CL-T08",
       "enunciado": "Según el texto, ¿qué beneficios atribuyen los defensores a la eliminación del efectivo?",
       "opciones": {
-        "A": "Mayor acceso a internet",
-        "B": "Menores comisiones bancarias",
-        "C": "Menor evasión fiscal y más dificultad para cometer delitos"
+        "A": "Menores comisiones bancarias para todos",
+        "B": "Menor evasión fiscal y menos delitos",
+        "C": "Mayor acceso a internet en zonas rurales"
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
-        "A": "Incorrecta: el acceso a internet aparece como una carencia, no como un beneficio.",
-        "B": "Incorrecta: reducir comisiones es una propuesta del autor, no un beneficio que señalen los defensores.",
-        "C": "Correcta: el primer párrafo menciona ambos beneficios."
+        "A": "Incorrecta: reducir comisiones es una propuesta del autor, no un beneficio que señalen los defensores.",
+        "B": "Correcta: el primer párrafo menciona ambos beneficios.",
+        "C": "Incorrecta: el acceso a internet aparece como una carencia, no como un beneficio."
       },
       "formula": null,
       "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y comunicación)"
@@ -706,15 +706,15 @@
       "casoId": "LYC-CL-T08",
       "enunciado": "¿Cuál es la tesis del autor?",
       "opciones": {
-        "A": "El efectivo debe eliminarse cuanto antes",
-        "B": "Los pagos electrónicos son inseguros y deben evitarse",
-        "C": "Eliminar el efectivo sería precipitado mientras no exista inclusión financiera para todos"
+        "A": "Eliminar el efectivo sería precipitado sin inclusión financiera",
+        "B": "El efectivo debe eliminarse cuanto antes para reducir delitos",
+        "C": "Los pagos electrónicos son inseguros y deben evitarse siempre"
       },
-      "correcta": "C",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: el autor se opone a eliminarlo de golpe.",
-        "B": "Incorrecta: propone enseñar a usarlos con seguridad, no evitarlos.",
-        "C": "Correcta: reconoce los beneficios, pero condiciona la medida a ampliar la inclusión financiera."
+        "A": "Correcta: reconoce los beneficios, pero condiciona la medida a ampliar la inclusión financiera.",
+        "B": "Incorrecta: el autor se opone a eliminarlo de golpe.",
+        "C": "Incorrecta: propone enseñar a usarlos con seguridad, no evitarlos."
       },
       "formula": null,
       "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y comunicación)"
@@ -729,14 +729,14 @@
       "casoId": "LYC-CL-T08",
       "enunciado": "¿Qué estrategia argumentativa usa el autor en la frase \"Reconozco que esos beneficios son reales. Sin embargo, …\"?",
       "opciones": {
-        "A": "Concesión: admite un argumento contrario antes de refutarlo",
-        "B": "Cita de autoridad: apoya su idea en un experto",
+        "A": "Cita de autoridad: apoya su idea en un experto",
+        "B": "Concesión: admite un argumento contrario antes de refutarlo",
         "C": "Ejemplificación: narra un caso concreto"
       },
-      "correcta": "A",
+      "correcta": "B",
       "explicacion": {
-        "A": "Correcta: concede un punto a la postura contraria y luego introduce su objeción con \"sin embargo\".",
-        "B": "Incorrecta: no cita a ningún experto.",
+        "A": "Incorrecta: no cita a ningún experto.",
+        "B": "Correcta: concede un punto a la postura contraria y luego introduce su objeción con \"sin embargo\".",
         "C": "Incorrecta: no narra un caso particular."
       },
       "formula": null,
@@ -752,15 +752,15 @@
       "casoId": null,
       "enunciado": "Vas a escribir un correo a la directora de tu facultad para solicitar una constancia de estudios. ¿Qué saludo es el más adecuado?",
       "opciones": {
-        "A": "Estimada Dra. Hernández:",
-        "B": "¡Qué onda, directora!",
-        "C": "Hola, ¿cómo te va?"
+        "A": "¡Qué onda, directora!",
+        "B": "Hola, ¿cómo te va?",
+        "C": "Estimada Dra. Hernández:"
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: usa un registro formal, el título de la destinataria y los dos puntos que corresponden al saludo de una carta o correo.",
-        "B": "Incorrecta: es un registro coloquial, inapropiado para una solicitud formal.",
-        "C": "Incorrecta: el tuteo y el tono informal no corresponden a la situación."
+        "A": "Incorrecta: es un registro coloquial, inapropiado para una solicitud formal.",
+        "B": "Incorrecta: el tuteo y el tono informal no corresponden a la situación.",
+        "C": "Correcta: usa un registro formal, el título de la destinataria y los dos puntos que corresponden al saludo de una carta o correo."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -776,14 +776,14 @@
       "enunciado": "En un informe para el consejo de una empresa, ¿cuál enunciado tiene el registro más adecuado?",
       "opciones": {
         "A": "Las ventas se fueron a pique en marzo, la neta.",
-        "B": "Pues, este, las ventas bajaron muchísimo.",
-        "C": "Las ventas disminuyeron 12 % en marzo respecto a febrero."
+        "B": "Las ventas disminuyeron 12 % en marzo respecto a febrero.",
+        "C": "Pues, este, las ventas bajaron muchísimo."
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: usa expresiones coloquiales y no da datos precisos.",
-        "B": "Incorrecta: incluye muletillas propias de la oralidad y es impreciso.",
-        "C": "Correcta: es preciso, objetivo y formal, como exige un informe."
+        "B": "Correcta: es preciso, objetivo y formal, como exige un informe.",
+        "C": "Incorrecta: incluye muletillas propias de la oralidad y es impreciso."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -798,14 +798,14 @@
       "casoId": null,
       "enunciado": "¿Cuál es la intención comunicativa principal del enunciado \"Inscríbete antes del viernes y obtén 20 % de descuento\"?",
       "opciones": {
-        "A": "Persuadir o apelar a la acción",
-        "B": "Informar",
-        "C": "Expresar emociones"
+        "A": "Referencial (informar)",
+        "B": "Apelativa (persuadir)",
+        "C": "Emotiva (expresar emociones)"
       },
-      "correcta": "A",
+      "correcta": "B",
       "explicacion": {
-        "A": "Correcta: el imperativo y la oferta buscan que el lector se inscriba (función apelativa).",
-        "B": "Incorrecta: contiene información, pero su fin es que el lector actúe.",
+        "A": "Incorrecta: contiene información, pero su fin es que el lector actúe.",
+        "B": "Correcta: el imperativo y la oferta buscan que el lector se inscriba (función apelativa).",
         "C": "Incorrecta: no manifiesta sentimientos del emisor."
       },
       "formula": null,
@@ -821,14 +821,14 @@
       "casoId": null,
       "enunciado": "¿Qué función del lenguaje predomina en \"El Banco de México dejó la tasa de interés en 8.5 %\"?",
       "opciones": {
-        "A": "Poética",
-        "B": "Referencial o informativa",
+        "A": "Referencial",
+        "B": "Poética",
         "C": "Fática"
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: no busca un efecto estético con la forma del mensaje.",
-        "B": "Correcta: transmite un dato objetivo sobre la realidad.",
+        "A": "Correcta: transmite un dato objetivo sobre la realidad.",
+        "B": "Incorrecta: no busca un efecto estético con la forma del mensaje.",
         "C": "Incorrecta: la función fática sirve para abrir o mantener el contacto (\"¿Me escuchas?\")."
       },
       "formula": null,
@@ -844,15 +844,15 @@
       "casoId": null,
       "enunciado": "¿Qué texto es más adecuado para pedir a tus compañeros de equipo que entreguen su parte del trabajo?",
       "opciones": {
-        "A": "Les recuerdo que el jueves vence el plazo para enviar su sección; por favor súbanla a la carpeta compartida.",
+        "A": "Se informa que la sección deberá ser entregada conforme a la normatividad vigente aplicable al caso.",
         "B": "Envíen ya lo suyo o los saco del equipo.",
-        "C": "Se informa que la sección deberá ser entregada conforme a la normatividad vigente aplicable al caso."
+        "C": "Les recuerdo que el jueves vence el plazo para enviar su sección; por favor súbanla a la carpeta compartida."
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: es claro, cortés y dice qué, cuándo y dónde.",
+        "A": "Incorrecta: es excesivamente burocrático y no precisa la fecha ni el lugar de entrega.",
         "B": "Incorrecta: el tono amenazante daña la comunicación.",
-        "C": "Incorrecta: es excesivamente burocrático y no precisa la fecha ni el lugar de entrega."
+        "C": "Correcta: es claro, cortés y dice qué, cuándo y dónde."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -890,15 +890,15 @@
       "casoId": null,
       "enunciado": "¿Qué palabra sustituye mejor a \"cosa\" en \"La inflación es una cosa que afecta el poder adquisitivo\", para un texto académico?",
       "opciones": {
-        "A": "situación",
-        "B": "onda",
-        "C": "fenómeno"
+        "A": "fenómeno",
+        "B": "situación",
+        "C": "onda"
       },
-      "correcta": "C",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: es más precisa que \"cosa\", pero sigue siendo vaga.",
-        "B": "Incorrecta: es un coloquialismo.",
-        "C": "Correcta: \"fenómeno\" es el término preciso para un hecho económico observable."
+        "A": "Correcta: \"fenómeno\" es el término preciso para un hecho económico observable.",
+        "B": "Incorrecta: es más precisa que \"cosa\", pero sigue siendo vaga.",
+        "C": "Incorrecta: es un coloquialismo."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -913,14 +913,14 @@
       "casoId": null,
       "enunciado": "¿Cuál es el orden más lógico de estas ideas para un párrafo?\n1. Por ello, el banco central subió la tasa de interés.\n2. En el último trimestre, la inflación superó la meta.\n3. Se espera que la medida reduzca la demanda y modere los precios.",
       "opciones": {
-        "A": "1, 2, 3",
-        "B": "2, 1, 3",
+        "A": "2, 1, 3",
+        "B": "1, 2, 3",
         "C": "3, 2, 1"
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: \"por ello\" requiere una causa previa.",
-        "B": "Correcta: primero la causa (inflación), luego la decisión (\"por ello\") y al final el efecto esperado.",
+        "A": "Correcta: primero la causa (inflación), luego la decisión (\"por ello\") y al final el efecto esperado.",
+        "B": "Incorrecta: \"por ello\" requiere una causa previa.",
         "C": "Incorrecta: \"la medida\" se menciona antes de saber cuál es."
       },
       "formula": null,
@@ -937,14 +937,14 @@
       "enunciado": "¿Qué enunciado evita la redundancia?",
       "opciones": {
         "A": "Subió arriba al tercer piso.",
-        "B": "Es un hecho real que lo volvió a repetir de nuevo.",
-        "C": "Los asistentes coincidieron en que el proyecto es viable."
+        "B": "Los asistentes coincidieron en que el proyecto es viable.",
+        "C": "Es un hecho real que lo volvió a repetir de nuevo."
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: \"subir arriba\" es redundante.",
-        "B": "Incorrecta: \"hecho real\" y \"volvió a repetir de nuevo\" son redundantes.",
-        "C": "Correcta: no contiene palabras innecesarias."
+        "B": "Correcta: no contiene palabras innecesarias.",
+        "C": "Incorrecta: \"hecho real\" y \"volvió a repetir de nuevo\" son redundantes."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -960,14 +960,14 @@
       "enunciado": "En un ensayo académico, ¿cuál es la manera adecuada de introducir una idea de otro autor?",
       "opciones": {
         "A": "Como dice todo el mundo, la desigualdad frena el crecimiento.",
-        "B": "De acuerdo con Pérez (2021), la desigualdad puede frenar el crecimiento.",
-        "C": "Yo leí en algún lado que la desigualdad frena el crecimiento."
+        "B": "Yo leí en algún lado que la desigualdad frena el crecimiento.",
+        "C": "De acuerdo con Pérez (2021), la desigualdad puede frenar el crecimiento."
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: es una generalización sin fuente.",
-        "B": "Correcta: atribuye la idea a su autor y año, como exige el registro académico.",
-        "C": "Incorrecta: es vago y no identifica la fuente."
+        "B": "Incorrecta: es vago y no identifica la fuente.",
+        "C": "Correcta: atribuye la idea a su autor y año, como exige el registro académico."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -1006,14 +1006,14 @@
       "enunciado": "¿Cuál oración es correcta?",
       "opciones": {
         "A": "Hubieron muchos problemas en la junta.",
-        "B": "Habían muchos problemas en la junta.",
-        "C": "Hubo muchos problemas en la junta."
+        "B": "Hubo muchos problemas en la junta.",
+        "C": "Habían muchos problemas en la junta."
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: \"haber\" impersonal no se pluraliza.",
-        "B": "Incorrecta: debe ser \"había\", en singular.",
-        "C": "Correcta: con el sentido de \"existir\", \"haber\" se usa solo en singular."
+        "B": "Correcta: con el sentido de \"existir\", \"haber\" se usa solo en singular.",
+        "C": "Incorrecta: debe ser \"había\", en singular."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -1051,15 +1051,15 @@
       "casoId": null,
       "enunciado": "¿Cuál oración usa correctamente la preposición «de» antes de «que»?",
       "opciones": {
-        "A": "Me di cuenta de que faltaba un dato.",
-        "B": "Pienso de que la propuesta es buena.",
-        "C": "Me dijeron de que llegarían tarde."
+        "A": "Pienso de que la propuesta es buena.",
+        "B": "Me dijeron de que llegarían tarde.",
+        "C": "Me di cuenta de que faltaba un dato."
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: \"darse cuenta de algo\" exige la preposición \"de\".",
-        "B": "Incorrecta: \"pensar\" no lleva \"de\" ante \"que\" (dequeísmo).",
-        "C": "Incorrecta: \"decir algo\" no lleva \"de\" (dequeísmo)."
+        "A": "Incorrecta: \"pensar\" no lleva \"de\" ante \"que\" (dequeísmo).",
+        "B": "Incorrecta: \"decir algo\" no lleva \"de\" (dequeísmo).",
+        "C": "Correcta: \"darse cuenta de algo\" exige la preposición \"de\"."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -1074,14 +1074,14 @@
       "casoId": null,
       "enunciado": "¿Cuál es el conector más adecuado? \"La empresa aumentó sus ventas; ______, sus utilidades disminuyeron por el alza de costos.\"",
       "opciones": {
-        "A": "por lo tanto",
-        "B": "sin embargo",
+        "A": "sin embargo",
+        "B": "por lo tanto",
         "C": "es decir"
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: indica consecuencia, pero la idea es opuesta.",
-        "B": "Correcta: introduce un contraste entre más ventas y menos utilidades.",
+        "A": "Correcta: introduce un contraste entre más ventas y menos utilidades.",
+        "B": "Incorrecta: indica consecuencia, pero la idea es opuesta.",
         "C": "Incorrecta: indica explicación o reformulación."
       },
       "formula": null,
@@ -1097,14 +1097,14 @@
       "casoId": null,
       "enunciado": "¿Cuál es el conector más adecuado? \"El peso se depreció frente al dólar; ______, los productos importados se encarecieron.\"",
       "opciones": {
-        "A": "en consecuencia",
-        "B": "no obstante",
+        "A": "no obstante",
+        "B": "en consecuencia",
         "C": "en cambio"
       },
-      "correcta": "A",
+      "correcta": "B",
       "explicacion": {
-        "A": "Correcta: el encarecimiento de las importaciones es consecuencia de la depreciación.",
-        "B": "Incorrecta: marca oposición.",
+        "A": "Incorrecta: marca oposición.",
+        "B": "Correcta: el encarecimiento de las importaciones es consecuencia de la depreciación.",
         "C": "Incorrecta: marca contraste."
       },
       "formula": null,
@@ -1143,15 +1143,15 @@
       "casoId": null,
       "enunciado": "¿Cuál oración tiene concordancia correcta de género y número?",
       "opciones": {
-        "A": "El agua estaba fría.",
-        "B": "La mayoría de los datos son confiable.",
-        "C": "Las agua del río están contaminadas."
+        "A": "La mayoría de los datos son confiable.",
+        "B": "Las agua del río están contaminadas.",
+        "C": "El agua estaba fría."
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: \"agua\" es femenino; usa \"el\" solo por empezar con a tónica, y el adjetivo va en femenino.",
-        "B": "Incorrecta: el adjetivo \"confiable\" debe ir en plural.",
-        "C": "Incorrecta: el plural es \"las aguas\"."
+        "A": "Incorrecta: el adjetivo \"confiable\" debe ir en plural.",
+        "B": "Incorrecta: el plural es \"las aguas\".",
+        "C": "Correcta: \"agua\" es femenino; usa \"el\" solo por empezar con a tónica, y el adjetivo va en femenino."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -1166,14 +1166,14 @@
       "casoId": null,
       "enunciado": "¿Qué palabra evita mejor la repetición? \"El banco aprobó el crédito. El banco cobrará una tasa de 14 %.\"",
       "opciones": {
-        "A": "\"Ellos cobrarán una tasa de 14 %.\"",
-        "B": "\"La institución cobrará una tasa de 14 %.\"",
+        "A": "\"La institución cobrará una tasa de 14 %.\"",
+        "B": "\"Ellos cobrarán una tasa de 14 %.\"",
         "C": "\"El crédito cobrará una tasa de 14 %.\""
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: \"ellos\" no concuerda con \"el banco\" (singular).",
-        "B": "Correcta: \"la institución\" es un sinónimo contextual que mantiene la cohesión.",
+        "A": "Correcta: \"la institución\" es un sinónimo contextual que mantiene la cohesión.",
+        "B": "Incorrecta: \"ellos\" no concuerda con \"el banco\" (singular).",
         "C": "Incorrecta: cambia el sentido: el crédito no cobra, el banco sí."
       },
       "formula": null,
@@ -1190,14 +1190,14 @@
       "enunciado": "¿Qué oración tiene una construcción correcta?",
       "opciones": {
         "A": "En base a los resultados, decidimos invertir.",
-        "B": "Con base en los resultados, decidimos invertir.",
-        "C": "A base de los resultados, decidimos invertir."
+        "B": "A base de los resultados, decidimos invertir.",
+        "C": "Con base en los resultados, decidimos invertir."
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
         "A": "Incorrecta: la norma recomienda evitar \"en base a\".",
-        "B": "Correcta: \"con base en\" es la forma recomendada.",
-        "C": "Incorrecta: \"a base de\" significa \"usando como ingrediente o medio principal\"."
+        "B": "Incorrecta: \"a base de\" significa \"usando como ingrediente o medio principal\".",
+        "C": "Correcta: \"con base en\" es la forma recomendada."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -1213,14 +1213,14 @@
       "enunciado": "¿Qué palabra está escrita correctamente?",
       "opciones": {
         "A": "Exhorbitante",
-        "B": "Exsorbitante",
-        "C": "Exorbitante"
+        "B": "Exorbitante",
+        "C": "Exsorbitante"
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: no lleva h.",
-        "B": "Incorrecta: no lleva s después de la x.",
-        "C": "Correcta: se escribe sin h (de \"órbita\")."
+        "B": "Correcta: se escribe sin h (de \"órbita\").",
+        "C": "Incorrecta: no lleva s después de la x."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -1235,15 +1235,15 @@
       "casoId": null,
       "enunciado": "¿En qué oración están bien escritas todas las palabras?",
       "opciones": {
-        "A": "Ay que balorar si la inversión es viable.",
-        "B": "Hay que valorar si la inversión es viable.",
-        "C": "Hay que valorar si la inbersión es viable."
+        "A": "Hay que valorar si la inbersión es viable.",
+        "B": "Ay que balorar si la inversión es viable.",
+        "C": "Hay que valorar si la inversión es viable."
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
-        "A": "Incorrecta: \"ay\" es una interjección y \"valorar\" se escribe con v.",
-        "B": "Correcta: \"hay\" (verbo haber), \"valorar\" e \"inversión\" están bien escritas.",
-        "C": "Incorrecta: \"inversión\" se escribe con v."
+        "A": "Incorrecta: \"inversión\" se escribe con v.",
+        "B": "Incorrecta: \"ay\" es una interjección y \"valorar\" se escribe con v.",
+        "C": "Correcta: \"hay\" (verbo haber), \"valorar\" e \"inversión\" están bien escritas."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -1259,14 +1259,14 @@
       "enunciado": "¿Cuál oración usa correctamente \"porque\", \"por qué\", \"porqué\" o \"por que\"?",
       "opciones": {
         "A": "No sé porque subieron los precios.",
-        "B": "No sé porqué subieron los precios.",
-        "C": "No sé por qué subieron los precios."
+        "B": "No sé por qué subieron los precios.",
+        "C": "No sé porqué subieron los precios."
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: en una pregunta indirecta se escribe \"por qué\", separado y con tilde.",
-        "B": "Incorrecta: \"porqué\" es un sustantivo (\"el porqué\").",
-        "C": "Correcta: es una interrogativa indirecta."
+        "B": "Correcta: es una interrogativa indirecta.",
+        "C": "Incorrecta: \"porqué\" es un sustantivo (\"el porqué\")."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -1281,15 +1281,15 @@
       "casoId": null,
       "enunciado": "¿En qué oración la tilde diacrítica está bien usada?",
       "opciones": {
-        "A": "Él dijo que te enviaría el informe.",
+        "A": "Él dijo que té enviaría el informe.",
         "B": "El dijo que té enviaría el informe.",
-        "C": "Él dijo que té enviaría el informe."
+        "C": "Él dijo que te enviaría el informe."
       },
-      "correcta": "A",
+      "correcta": "C",
       "explicacion": {
-        "A": "Correcta: \"él\" (pronombre) lleva tilde y \"te\" (pronombre) no.",
+        "A": "Incorrecta: \"té\" es la bebida; aquí debe ser \"te\".",
         "B": "Incorrecta: el pronombre \"él\" lleva tilde y \"té\" (bebida) no corresponde.",
-        "C": "Incorrecta: \"té\" es la bebida; aquí debe ser \"te\"."
+        "C": "Correcta: \"él\" (pronombre) lleva tilde y \"te\" (pronombre) no."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -1304,15 +1304,15 @@
       "casoId": null,
       "enunciado": "¿Cuál grupo de palabras está acentuado correctamente?",
       "opciones": {
-        "A": "analisis, económico, credito",
-        "B": "análisis, económico, crédito",
-        "C": "análisis, ecónomico, crédito"
+        "A": "análisis, ecónomico, crédito",
+        "B": "analisis, económico, credito",
+        "C": "análisis, económico, crédito"
       },
-      "correcta": "B",
+      "correcta": "C",
       "explicacion": {
-        "A": "Incorrecta: \"análisis\" y \"crédito\" son esdrújulas y deben llevar tilde.",
-        "B": "Correcta: las tres son esdrújulas y llevan tilde en la sílaba tónica.",
-        "C": "Incorrecta: la sílaba tónica de \"económico\" es \"nó\"."
+        "A": "Incorrecta: la sílaba tónica de \"económico\" es \"nó\".",
+        "B": "Incorrecta: \"análisis\" y \"crédito\" son esdrújulas y deben llevar tilde.",
+        "C": "Correcta: las tres son esdrújulas y llevan tilde en la sílaba tónica."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -1327,15 +1327,15 @@
       "casoId": null,
       "enunciado": "¿Cuál grupo de palabras está acentuado correctamente?",
       "opciones": {
-        "A": "examen, examenes, inversion",
-        "B": "exámen, exámenes, inversión",
-        "C": "examen, exámenes, inversión"
+        "A": "exámen, exámenes, inversión",
+        "B": "examen, exámenes, inversión",
+        "C": "examen, examenes, inversion"
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
-        "A": "Incorrecta: \"exámenes\" e \"inversión\" sí llevan tilde.",
-        "B": "Incorrecta: \"examen\" es llana terminada en n y no lleva tilde.",
-        "C": "Correcta: \"examen\" es llana terminada en n (sin tilde); \"exámenes\" es esdrújula; \"inversión\" es aguda terminada en n."
+        "A": "Incorrecta: \"examen\" es llana terminada en n y no lleva tilde.",
+        "B": "Correcta: \"examen\" es llana terminada en n (sin tilde); \"exámenes\" es esdrújula; \"inversión\" es aguda terminada en n.",
+        "C": "Incorrecta: \"exámenes\" e \"inversión\" sí llevan tilde."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -1351,14 +1351,14 @@
       "enunciado": "¿Qué oración está bien puntuada?",
       "opciones": {
         "A": "Los socios, aprobaron el presupuesto.",
-        "B": "Los socios aprobaron, el presupuesto.",
-        "C": "Los socios aprobaron el presupuesto."
+        "B": "Los socios aprobaron el presupuesto.",
+        "C": "Los socios aprobaron, el presupuesto."
       },
-      "correcta": "C",
+      "correcta": "B",
       "explicacion": {
         "A": "Incorrecta: no se escribe coma entre sujeto y verbo.",
-        "B": "Incorrecta: no se separa con coma el verbo de su complemento directo.",
-        "C": "Correcta: no se separa con coma el sujeto del verbo ni el verbo de su complemento."
+        "B": "Correcta: no se separa con coma el sujeto del verbo ni el verbo de su complemento.",
+        "C": "Incorrecta: no se separa con coma el verbo de su complemento directo."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"
@@ -1373,14 +1373,14 @@
       "casoId": null,
       "enunciado": "¿Qué oración usa correctamente los dos puntos?",
       "opciones": {
-        "A": "El plan tiene: tres etapas, diagnóstico, diseño y evaluación.",
-        "B": "El plan tiene tres etapas: diagnóstico, diseño y evaluación.",
+        "A": "El plan tiene tres etapas: diagnóstico, diseño y evaluación.",
+        "B": "El plan tiene: tres etapas, diagnóstico, diseño y evaluación.",
         "C": "Las etapas del plan son: diagnóstico diseño y evaluación."
       },
-      "correcta": "B",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: no se escriben dos puntos entre el verbo y su complemento.",
-        "B": "Correcta: los dos puntos anuncian una enumeración después de una palabra que la anticipa.",
+        "A": "Correcta: los dos puntos anuncian una enumeración después de una palabra que la anticipa.",
+        "B": "Incorrecta: no se escriben dos puntos entre el verbo y su complemento.",
         "C": "Incorrecta: no deben ir dos puntos tras \"son\" y faltan comas en la enumeración."
       },
       "formula": null,
@@ -1419,15 +1419,15 @@
       "casoId": null,
       "enunciado": "¿Qué palabra se escribe con mayúscula inicial en un texto corrido?",
       "opciones": {
-        "A": "los nombres de los meses, como \"Enero\"",
-        "B": "los días de la semana, como \"Lunes\"",
-        "C": "los nombres de instituciones, como \"Secretaría de Hacienda y Crédito Público\""
+        "A": "Los nombres de instituciones, como \"Secretaría de Hacienda\"",
+        "B": "Los nombres de los meses del año, como \"Enero\"",
+        "C": "Los días de la semana, como \"Lunes\" o \"Martes\""
       },
-      "correcta": "C",
+      "correcta": "A",
       "explicacion": {
-        "A": "Incorrecta: en español los meses se escriben con minúscula.",
-        "B": "Incorrecta: los días de la semana se escriben con minúscula.",
-        "C": "Correcta: los nombres propios de instituciones llevan mayúscula en sus palabras significativas."
+        "A": "Correcta: los nombres propios de instituciones llevan mayúscula en sus palabras significativas.",
+        "B": "Incorrecta: en español los meses se escriben con minúscula.",
+        "C": "Incorrecta: los días de la semana se escriben con minúscula."
       },
       "formula": null,
       "fuente": "Reactivo original; normas de la RAE (Ortografía 2010) y guía Ceneval de Lenguaje y comunicación"

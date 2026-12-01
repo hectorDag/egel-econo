@@ -649,25 +649,104 @@
           "nombre": "Marco legal y responsabilidad social",
           "seccion": "Disciplinar",
           "archivo": "areas/fin_marco_legal.json",
-          "activa": false,
+          "activa": true,
           "subareas": [
             {
               "id": "3.1",
               "nombre": "Sistema financiero mexicano",
               "reactivos": 15,
-              "temas": []
+              "temas": [
+                {
+                  "id": "autoridades",
+                  "nombre": "Autoridades financieras y sus funciones"
+                },
+                {
+                  "id": "entidades",
+                  "nombre": "Entidades del sistema financiero"
+                },
+                {
+                  "id": "auxiliares",
+                  "nombre": "Organizaciones auxiliares de crédito y Sofomes"
+                },
+                {
+                  "id": "autorregulacion",
+                  "nombre": "Autorregulación y prestadores de servicios"
+                },
+                {
+                  "id": "banca",
+                  "nombre": "Banca comercial y banca de desarrollo"
+                },
+                {
+                  "id": "basilea",
+                  "nombre": "Capitalización bancaria (ICAP) y Basilea"
+                },
+                {
+                  "id": "fintech",
+                  "nombre": "Ecosistema Fintech"
+                },
+                {
+                  "id": "politica",
+                  "nombre": "Política macroeconómica y decisiones financieras"
+                }
+              ]
             },
             {
               "id": "3.2",
               "nombre": "Código de Ética Profesional de la Comunidad Bursátil Mexicana y Normas de Responsabilidad Social",
               "reactivos": 14,
-              "temas": []
+              "temas": [
+                {
+                  "id": "principios",
+                  "nombre": "Principios de ética profesional bursátil"
+                },
+                {
+                  "id": "dilemas",
+                  "nombre": "Dilemas éticos en la práctica"
+                },
+                {
+                  "id": "informacion",
+                  "nombre": "Información privilegiada y conflicto de interés"
+                },
+                {
+                  "id": "esg",
+                  "nombre": "Criterios ESG y reporte de sustentabilidad"
+                },
+                {
+                  "id": "verdes",
+                  "nombre": "Bonos verdes, sociales y sustentables"
+                }
+              ]
             },
             {
               "id": "3.3",
               "nombre": "Principales regulaciones para el análisis financiero y operaciones de mercado",
               "reactivos": 12,
-              "temas": []
+              "temas": [
+                {
+                  "id": "valores",
+                  "nombre": "Ley del Mercado de Valores y emisoras"
+                },
+                {
+                  "id": "pld",
+                  "nombre": "Prevención de lavado de dinero y financiamiento al terrorismo"
+                },
+                {
+                  "id": "titulos",
+                  "nombre": "Títulos y operaciones de crédito"
+                },
+                {
+                  "id": "sociedades",
+                  "nombre": "Sociedades mercantiles y gobierno corporativo"
+                },
+                {
+                  "id": "nif",
+                  "nombre": "Normas de Información Financiera y transparencia"
+                },
+                {
+                  "id": "usuarios",
+                  "nombre": "Protección al usuario y transparencia de servicios"
+                }
+              ]
             }
           ]
         },

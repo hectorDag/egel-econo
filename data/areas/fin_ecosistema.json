@@ -778,9 +778,9 @@
       "casoId": null,
       "enunciado": "Una empresa capitaliza utilidades retenidas mediante un dividendo en acciones. ¿Qué ocurre con su capital contable total?",
       "opciones": {
-        "A": "No cambia; solo se reclasifica de utilidades retenidas a capital social",
-        "B": "Disminuye",
-        "C": "Aumenta"
+        "A": "No cambia; solo se reclasifica",
+        "B": "Disminuye por el reparto",
+        "C": "Aumenta por la emisión"
       },
       "correcta": "A",
       "explicacion": {
@@ -1491,9 +1491,9 @@
       "casoId": null,
       "enunciado": "¿Qué distingue al presupuesto de capital de los presupuestos operativos?",
       "opciones": {
-        "A": "Registra únicamente el capital social aportado",
+        "A": "Registra únicamente el capital social aportado por los socios",
         "B": "Proyecta las ventas y gastos del próximo mes",
-        "C": "Evalúa inversiones de largo plazo, como maquinaria o plantas, con técnicas como el VPN"
+        "C": "Evalúa inversiones de largo plazo con técnicas como el VPN"
       },
       "correcta": "C",
       "explicacion": {
@@ -1652,9 +1652,9 @@
       "casoId": null,
       "enunciado": "¿Por qué las utilidades retenidas tienen un costo para la empresa aunque no se pague interés por ellas?",
       "opciones": {
-        "A": "No tienen costo; son la fuente más barata y gratuita",
+        "A": "No tienen costo; son una fuente gratuita",
         "B": "Porque generan intereses bancarios",
-        "C": "Porque los accionistas podrían haber invertido ese dinero y exigen un rendimiento (costo de oportunidad)"
+        "C": "Por el costo de oportunidad de los accionistas"
       },
       "correcta": "C",
       "explicacion": {
@@ -1744,9 +1744,9 @@
       "casoId": null,
       "enunciado": "¿Para qué se usa el WACC en la evaluación de proyectos?",
       "opciones": {
-        "A": "Como tasa de descuento mínima para proyectos de riesgo similar al de la empresa",
-        "B": "Como tasa de inflación esperada",
-        "C": "Como tasa de impuestos efectiva"
+        "A": "Como tasa mínima de descuento de los proyectos",
+        "B": "Como tasa de inflación esperada del proyecto",
+        "C": "Como tasa de impuestos efectiva de la empresa"
       },
       "correcta": "A",
       "explicacion": {
@@ -1790,9 +1790,9 @@
       "casoId": null,
       "enunciado": "¿Qué mide el índice de Bonos de Mercados Emergentes (EMBI)?",
       "opciones": {
-        "A": "El precio promedio de las acciones de un país",
-        "B": "El diferencial de rendimiento de los bonos soberanos de un país emergente sobre los bonos del Tesoro de EU",
-        "C": "La inflación de los países emergentes"
+        "A": "El precio promedio de las acciones de los países emergentes",
+        "B": "El diferencial de sus bonos soberanos sobre los del Tesoro de EU",
+        "C": "La inflación promedio de los países emergentes"
       },
       "correcta": "B",
       "explicacion": {
@@ -1813,9 +1813,9 @@
       "casoId": null,
       "enunciado": "Una acción tiene beta de 1.5. ¿Qué significa?",
       "opciones": {
-        "A": "Es más sensible que el mercado: si el mercado sube 10 %, se espera que suba 15 %",
+        "A": "Es más sensible que el mercado",
         "B": "Es menos riesgosa que el mercado",
-        "C": "Su rendimiento siempre es 1.5 %"
+        "C": "Su rendimiento esperado es 1.5 %"
       },
       "correcta": "A",
       "explicacion": {
@@ -1859,7 +1859,7 @@
       "casoId": null,
       "enunciado": "Según Modigliani y Miller sin impuestos, ¿qué efecto tiene la estructura de capital sobre el valor de la empresa?",
       "opciones": {
-        "A": "Ninguno: el valor depende de sus activos y flujos, no de cómo se financia",
+        "A": "Ninguno; la estructura es irrelevante",
         "B": "El valor aumenta siempre con más deuda",
         "C": "El valor disminuye siempre con más deuda"
       },
@@ -1928,9 +1928,9 @@
       "casoId": null,
       "enunciado": "¿Qué plantea la teoría del equilibrio (trade-off) de la estructura de capital?",
       "opciones": {
-        "A": "Las empresas prefieren financiarse primero con acciones",
-        "B": "La estructura óptima equilibra el beneficio fiscal de la deuda con los costos de dificultades financieras",
-        "C": "La deuda nunca aporta valor"
+        "A": "Financiarse primero con acciones y luego con deuda",
+        "B": "Equilibrar el escudo fiscal con los costos de quiebra",
+        "C": "Evitar la deuda porque nunca aporta valor"
       },
       "correcta": "B",
       "explicacion": {
@@ -1998,8 +1998,8 @@
       "enunciado": "¿Qué sostiene la teoría de la irrelevancia de los dividendos de Modigliani y Miller?",
       "opciones": {
         "A": "Los inversionistas siempre prefieren dividendos hoy",
-        "B": "El valor de la empresa depende de su capacidad de generar utilidades, no de cómo las reparte",
-        "C": "Pagar dividendos siempre aumenta el precio de la acción"
+        "B": "El valor depende de las utilidades, no de su reparto",
+        "C": "Pagar dividendos siempre aumenta el precio"
       },
       "correcta": "B",
       "explicacion": {
@@ -2045,7 +2045,7 @@
       "opciones": {
         "A": "Crédito de proveedores",
         "B": "Papel comercial",
-        "C": "Emisión de obligaciones (bonos corporativos)"
+        "C": "Emisión de obligaciones"
       },
       "correcta": "C",
       "explicacion": {
