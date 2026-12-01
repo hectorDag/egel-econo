@@ -84,6 +84,26 @@ Vistas.practica = {
       base = this.filtrar(q);
     }
     let lista = this.ordenar(base, prior);
+    // Sesión por tiempo (plan diario): al acabarse las preguntas del tema se sigue con el resto
+    // de la subárea, luego del área y luego del examen, para llenar todos los minutos.
+    const tramos = [];
+    if (q.min && !q.debiles && q.clave && !q.clave.startsWith('area:')) {
+      const ya = new Set(lista.map(p => p.id));
+      const agregar = (filtro, msg) => {
+        const extra = this.ordenar(Datos.preguntas.filter(p => !ya.has(p.id) && filtro(p)), prior);
+        if (!extra.length) return;
+        tramos.push({ desde: lista.length, msg });
+        extra.forEach(p => ya.add(p.id)); lista = lista.concat(extra);
+      };
+      const area = q.clave.split('|')[0];
+      if (q.tema) agregar(p => p.clave === q.clave, `Terminaste las preguntas de este tema. Seguimos con el resto de ${Datos.etiquetaSub(q.clave)}.`);
+      agregar(p => p.area === area, 'Terminaste la subárea. Seguimos con otras subáreas de la misma área.');
+      agregar(() => true, 'Terminaste el área. Seguimos con preguntas de todo el examen.');
+    } else if (q.min && q.debiles) {
+      const ya = new Set(lista.map(p => p.id));
+      const extra = this.ordenar(Datos.preguntas.filter(p => !ya.has(p.id)), prior);
+      if (extra.length) { tramos.push({ desde: lista.length, msg: 'Terminaste tus temas débiles. Seguimos con preguntas de todo el examen.' }); lista = lista.concat(extra); }
+    }
     const limite = q.n === undefined ? (q.min ? 0 : 20) : Number(q.n);
     if (limite) {
       // No cortar un caso a la mitad
@@ -116,9 +136,11 @@ Vistas.practica = {
       marcador();
       if (i >= lista.length) return terminar();
       const p = lista[i];
+      const tramo = tramos.find(t => t.desde === i);
+      if (tramo) U.aviso(tramo.msg);
       U.el('#ps-acc').innerHTML = '';
       ctl = Pregunta.montar(U.el('#ps-preg'), p, {
-        modo: 'practica', numero: i + 1, total: lista.length,
+        modo: 'practica', numero: i + 1, total: q.min ? null : lista.length,
         alResponder: (sel, bien) => {
           hechas++; if (bien) ok++; else fallidas.push(p.id);
           Progreso.registrarRespuesta(p, bien, 'practica');
