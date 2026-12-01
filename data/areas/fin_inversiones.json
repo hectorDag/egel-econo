@@ -1,0 +1,2975 @@
+{
+  "area": "IYF",
+  "version": 1,
+  "casos": [
+    {
+      "id": "IYF-2.1-C01",
+      "subarea": "2.1",
+      "titulo": "Escenarios para la acción de Grupo Andino (empresa ficticia)",
+      "texto": "Un analista estima los siguientes rendimientos para el próximo año.",
+      "tabla": {
+        "encabezados": [
+          "Escenario",
+          "Probabilidad",
+          "Rendimiento"
+        ],
+        "filas": [
+          [
+            "Auge",
+            "30 %",
+            "20 %"
+          ],
+          [
+            "Normal",
+            "50 %",
+            "10 %"
+          ],
+          [
+            "Recesión",
+            "20 %",
+            "−5 %"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "IYF-2.3-C01",
+      "subarea": "2.3",
+      "titulo": "Un índice con dos acciones (ejemplo didáctico)",
+      "texto": "Un índice incluye solo dos emisoras.",
+      "tabla": {
+        "encabezados": [
+          "Emisora",
+          "Precio",
+          "Acciones en circulación"
+        ],
+        "filas": [
+          [
+            "A",
+            "100",
+            "1,000"
+          ],
+          [
+            "B",
+            "50",
+            "4,000"
+          ]
+        ]
+      }
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "IYF-2.1-001",
+      "subarea": "2.1",
+      "tema": "rendimiento",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Compraste una acción en 100 pesos, recibiste un dividendo de 2 pesos y la vendiste en 110 al cabo de un año. ¿Cuál fue tu rendimiento?",
+      "opciones": {
+        "A": "10 %",
+        "B": "12 %",
+        "C": "2 %"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 10 % solo considera la ganancia de capital.",
+        "B": "Correcta: (110 − 100 + 2)/100 = 12 %.",
+        "C": "Incorrecta: 2 % solo considera el dividendo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-002",
+      "subarea": "2.1",
+      "tema": "rendimiento",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": "IYF-2.1-C01",
+      "enunciado": "¿Cuál es el rendimiento esperado de la acción?",
+      "opciones": {
+        "A": "8.33 %",
+        "B": "12 %",
+        "C": "10 %"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 8.33 % es el promedio simple de los tres rendimientos, sin ponderar por probabilidad.",
+        "B": "Incorrecta: 12 % ignora el signo negativo de la recesión (6 + 5 + 1).",
+        "C": "Correcta: 0.3 × 20 % + 0.5 × 10 % + 0.2 × (−5 %) = 6 % + 5 % − 1 % = 10 %."
+      },
+      "formula": "F-IYF-2.1-01",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-003",
+      "subarea": "2.1",
+      "tema": "riesgo",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": "IYF-2.1-C01",
+      "enunciado": "¿Cuál es la desviación estándar del rendimiento?",
+      "opciones": {
+        "A": "75 %",
+        "B": "8.66 %",
+        "C": "12.5 %"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 75 es la varianza (en %²), no la desviación estándar.",
+        "B": "Correcta: σ² = 0.3(10)² + 0.5(0)² + 0.2(−15)² = 30 + 0 + 45 = 75; σ = √75 ≈ 8.66 %.",
+        "C": "Incorrecta: 12.5 % es la mitad del rango (20 − (−5))/2, no la desviación estándar ponderada."
+      },
+      "formula": "F-IYF-2.1-01",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-004",
+      "subarea": "2.1",
+      "tema": "riesgo",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": "IYF-2.1-C01",
+      "enunciado": "¿Cuál es el coeficiente de variación de la acción?",
+      "opciones": {
+        "A": "0.87",
+        "B": "1.15",
+        "C": "7.5"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: CV = 8.66/10 ≈ 0.87.",
+        "B": "Incorrecta: 1.15 invierte la razón (10/8.66).",
+        "C": "Incorrecta: 7.5 = 75/10 usa la varianza."
+      },
+      "formula": "F-IYF-2.1-01",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-005",
+      "subarea": "2.1",
+      "tema": "riesgo",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "La inversión A rinde 10 % con σ = 8 %; la B rinde 15 % con σ = 15 %. ¿Cuál tiene menor riesgo por unidad de rendimiento?",
+      "opciones": {
+        "A": "A, con CV de 0.8",
+        "B": "B, con CV de 1.0",
+        "C": "Son iguales"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: CV(A) = 8/10 = 0.8 y CV(B) = 15/15 = 1.0; A tiene menos riesgo por unidad de rendimiento.",
+        "B": "Incorrecta: el CV de B es mayor.",
+        "C": "Incorrecta: sus CV son distintos."
+      },
+      "formula": "F-IYF-2.1-01",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-006",
+      "subarea": "2.1",
+      "tema": "riesgo",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Los rendimientos anuales de un fondo fueron 5 %, 10 % y 15 %. ¿Cuál es la desviación estándar muestral?",
+      "opciones": {
+        "A": "4.08 %",
+        "B": "5 %",
+        "C": "25 %"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 4.08 % divide entre n = 3 (desviación poblacional).",
+        "B": "Correcta: media 10 %; s² = (25 + 0 + 25)/(3 − 1) = 25; s = 5 %.",
+        "C": "Incorrecta: 25 es la varianza."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-007",
+      "subarea": "2.1",
+      "tema": "rendimiento",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Una inversión ganó 20 % el primer año y perdió 10 % el segundo. ¿Cuál fue su rendimiento promedio geométrico anual?",
+      "opciones": {
+        "A": "3.92 %",
+        "B": "5.00 %",
+        "C": "10.00 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: √(1.20 × 0.90) − 1 = √1.08 − 1 ≈ 3.92 %.",
+        "B": "Incorrecta: 5 % es el promedio aritmético, que sobrestima el rendimiento compuesto.",
+        "C": "Incorrecta: 10 % = 20 % − 10 % es la suma, no el promedio."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-008",
+      "subarea": "2.1",
+      "tema": "rendimiento",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un instrumento paga 11 % nominal y la inflación es 4 %. ¿Cuál es el rendimiento real exacto (ecuación de Fisher)?",
+      "opciones": {
+        "A": "7.00 %",
+        "B": "6.73 %",
+        "C": "15.44 %"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 7 % es la aproximación (11 − 4).",
+        "B": "Correcta: (1.11/1.04) − 1 ≈ 6.73 %.",
+        "C": "Incorrecta: 15.44 % = 1.11 × 1.04 − 1 multiplica en lugar de dividir."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-009",
+      "subarea": "2.1",
+      "tema": "rendimiento",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Un inversionista estadounidense compra un instrumento en pesos que rinde 10 %. Durante el año, el peso se deprecia 5 % frente al dólar. ¿Cuál es su rendimiento aproximado en dólares?",
+      "opciones": {
+        "A": "15.00 %",
+        "B": "4.76 %",
+        "C": "10.00 %"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: la depreciación del peso reduce el rendimiento en dólares; no lo aumenta.",
+        "B": "Correcta: (1.10/1.05) − 1 ≈ 4.76 %.",
+        "C": "Incorrecta: ignora el efecto del tipo de cambio."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-010",
+      "subarea": "2.1",
+      "tema": "portafolio",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Inviertes 60 % en un activo que rinde 12 % y 40 % en otro que rinde 8 %. ¿Cuál es el rendimiento esperado del portafolio?",
+      "opciones": {
+        "A": "10 %",
+        "B": "20 %",
+        "C": "10.4 %"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 10 % es el promedio simple.",
+        "B": "Incorrecta: suma los rendimientos sin ponderar.",
+        "C": "Correcta: 0.6 × 12 % + 0.4 × 8 % = 7.2 % + 3.2 % = 10.4 %."
+      },
+      "formula": "F-IYF-2.1-02",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-011",
+      "subarea": "2.1",
+      "tema": "portafolio",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Un portafolio tiene 50 % en A (σ = 20 %) y 50 % en B (σ = 10 %), con correlación 0. ¿Cuál es su desviación estándar?",
+      "opciones": {
+        "A": "11.18 %",
+        "B": "15.00 %",
+        "C": "125 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: σp² = 0.25 × 400 + 0.25 × 100 = 125; σp = √125 ≈ 11.18 %.",
+        "B": "Incorrecta: 15 % es el promedio ponderado de las σ, que solo aplica si ρ = 1.",
+        "C": "Incorrecta: 125 es la varianza en %²."
+      },
+      "formula": "F-IYF-2.1-02",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-012",
+      "subarea": "2.1",
+      "tema": "portafolio",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Con qué coeficiente de correlación entre dos activos es posible, en teoría, eliminar por completo el riesgo del portafolio?",
+      "opciones": {
+        "A": "+1",
+        "B": "−1",
+        "C": "0"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: con ρ = +1 no hay beneficio de diversificación.",
+        "B": "Correcta: con correlación perfecta negativa se pueden combinar los pesos para lograr σp = 0.",
+        "C": "Incorrecta: con ρ = 0 el riesgo se reduce, pero no se elimina."
+      },
+      "formula": "F-IYF-2.1-02",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-013",
+      "subarea": "2.1",
+      "tema": "portafolio",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "La correlación entre A y B es 0.5, σA = 20 % y σB = 10 %. ¿Cuál es su covarianza?",
+      "opciones": {
+        "A": "0.02 (200 %²)",
+        "B": "0.01 (100 %²)",
+        "C": "0.005 (50 %²)"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 0.02 = 0.20 × 0.10 omite multiplicar por la correlación.",
+        "B": "Correcta: Cov = 0.5 × 0.20 × 0.10 = 0.01.",
+        "C": "Incorrecta: divide entre 2 innecesariamente."
+      },
+      "formula": "F-IYF-2.1-02",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-014",
+      "subarea": "2.1",
+      "tema": "portafolio",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "La covarianza entre dos activos es 0.006, σA = 0.20 y σB = 0.10. ¿Cuál es su coeficiente de correlación?",
+      "opciones": {
+        "A": "0.3",
+        "B": "0.00012",
+        "C": "3.33"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: ρ = 0.006/(0.20 × 0.10) = 0.3.",
+        "B": "Incorrecta: multiplica en lugar de dividir.",
+        "C": "Incorrecta: invierte la razón; además ρ no puede ser mayor que 1."
+      },
+      "formula": "F-IYF-2.1-02",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-015",
+      "subarea": "2.1",
+      "tema": "portafolio",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Con σA = 20 %, σB = 10 % y correlación 0, ¿qué peso en A minimiza la varianza del portafolio?",
+      "opciones": {
+        "A": "20 %",
+        "B": "50 %",
+        "C": "80 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: wA = σB²/(σA² + σB²) = 100/(400 + 100) = 20 %.",
+        "B": "Incorrecta: con riesgos distintos, la mezcla 50/50 no es la de mínima varianza.",
+        "C": "Incorrecta: 80 % es el peso de B, el activo menos riesgoso."
+      },
+      "formula": "F-IYF-2.1-02",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-016",
+      "subarea": "2.1",
+      "tema": "portafolio",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué tipo de riesgo puede eliminarse mediante la diversificación?",
+      "opciones": {
+        "A": "El riesgo no sistemático o específico de cada empresa",
+        "B": "El riesgo sistemático o de mercado",
+        "C": "Ambos por completo"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: los eventos propios de cada empresa se compensan en un portafolio amplio.",
+        "B": "Incorrecta: el riesgo sistemático afecta a todo el mercado y no se diversifica.",
+        "C": "Incorrecta: el sistemático permanece."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-017",
+      "subarea": "2.1",
+      "tema": "portafolio",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué representa la frontera eficiente de Markowitz?",
+      "opciones": {
+        "A": "Los portafolios con riesgo cero",
+        "B": "Los activos con mayor rendimiento histórico",
+        "C": "Los portafolios con el máximo rendimiento esperado para cada nivel de riesgo"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: con activos riesgosos el riesgo no es cero.",
+        "B": "Incorrecta: considera combinaciones de riesgo y rendimiento, no solo rendimiento.",
+        "C": "Correcta: un inversionista racional solo elegiría portafolios sobre esa curva."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-018",
+      "subarea": "2.1",
+      "tema": "portafolio",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "En una gráfica de riesgo (eje X: desviación estándar) contra rendimiento (eje Y), ¿qué indica que un activo esté más a la derecha que otro con el mismo rendimiento?",
+      "opciones": {
+        "A": "Que es más eficiente",
+        "B": "Que tiene más riesgo por el mismo rendimiento y es menos atractivo",
+        "C": "Que tiene mayor liquidez"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: sería dominado por el activo menos riesgoso.",
+        "B": "Correcta: a igual rendimiento, se prefiere el de menor riesgo.",
+        "C": "Incorrecta: la gráfica no mide liquidez."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-019",
+      "subarea": "2.1",
+      "tema": "capm",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un portafolio tiene 40 % en una acción con beta 1.2 y 60 % en otra con beta 0.8. ¿Cuál es la beta del portafolio?",
+      "opciones": {
+        "A": "1.00",
+        "B": "2.00",
+        "C": "0.96"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 1.00 es el promedio simple de las betas.",
+        "B": "Incorrecta: suma las betas sin ponderar.",
+        "C": "Correcta: 0.4 × 1.2 + 0.6 × 0.8 = 0.48 + 0.48 = 0.96."
+      },
+      "formula": "F-IYF-2.1-03",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-020",
+      "subarea": "2.1",
+      "tema": "capm",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Con rf = 8 %, rm = 14 % y beta del portafolio de 0.96, ¿cuál es su rendimiento requerido según el CAPM?",
+      "opciones": {
+        "A": "13.76 %",
+        "B": "13.44 %",
+        "C": "21.44 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 8 % + 0.96 × (14 % − 8 %) = 13.76 %.",
+        "B": "Incorrecta: 13.44 % = 0.96 × 14 % omite la tasa libre de riesgo y no usa la prima.",
+        "C": "Incorrecta: 21.44 % = 8 % + 0.96 × 14 % usa rm en lugar de la prima."
+      },
+      "formula": "F-IYF-2.1-03",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-021",
+      "subarea": "2.1",
+      "tema": "capm",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "La covarianza entre una acción y el mercado es 0.012 y la varianza del mercado es 0.010. ¿Cuál es la beta de la acción?",
+      "opciones": {
+        "A": "0.83",
+        "B": "0.00012",
+        "C": "1.2"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: invierte la razón.",
+        "B": "Incorrecta: multiplica en lugar de dividir.",
+        "C": "Correcta: β = 0.012/0.010 = 1.2."
+      },
+      "formula": "F-IYF-2.1-03",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-022",
+      "subarea": "2.1",
+      "tema": "capm",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Según el CAPM, una acción debería rendir 16.2 %, pero un analista estima que rendirá 18 %. ¿Cómo se interpreta?",
+      "opciones": {
+        "A": "Está sobrevaluada; conviene venderla",
+        "B": "Está en equilibrio",
+        "C": "Está subvaluada; se ubica por encima de la línea del mercado de valores (SML)"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: si estuviera sobrevaluada, su rendimiento esperado sería menor que el requerido.",
+        "B": "Incorrecta: estaría en equilibrio si ambos rendimientos coincidieran.",
+        "C": "Correcta: ofrece más rendimiento del que exige su riesgo; su precio tendería a subir."
+      },
+      "formula": "F-IYF-2.1-03",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-023",
+      "subarea": "2.1",
+      "tema": "capm",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Con rf = 8 %: el fondo A rinde 12 % con σ = 10 % y el fondo B rinde 15 % con σ = 20 %. ¿Cuál tiene mejor índice de Sharpe?",
+      "opciones": {
+        "A": "B, con 0.35",
+        "B": "A, con 0.40",
+        "C": "B, con 0.75"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 0.35 es menor que 0.40.",
+        "B": "Correcta: Sharpe A = (12 − 8)/10 = 0.40; Sharpe B = (15 − 8)/20 = 0.35.",
+        "C": "Incorrecta: 0.75 = 15/20 omite restar la tasa libre de riesgo."
+      },
+      "formula": "F-IYF-2.1-04",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-024",
+      "subarea": "2.1",
+      "tema": "capm",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un portafolio rindió 14 %, su beta es 1.2 y la tasa libre de riesgo es 8 %. ¿Cuál es su índice de Treynor?",
+      "opciones": {
+        "A": "5",
+        "B": "11.67",
+        "C": "6"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: (14 − 8)/1.2 = 5.",
+        "B": "Incorrecta: 11.67 = 14/1.2 omite restar la tasa libre de riesgo.",
+        "C": "Incorrecta: 6 es la prima sin dividir entre la beta."
+      },
+      "formula": "F-IYF-2.1-04",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-025",
+      "subarea": "2.1",
+      "tema": "capm",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un fondo rindió 15 % y, según el CAPM, debió rendir 13 %. ¿Cuál es su alfa de Jensen?",
+      "opciones": {
+        "A": "−2 %",
+        "B": "+2 %",
+        "C": "28 %"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el signo es al revés.",
+        "B": "Correcta: α = 15 % − 13 % = +2 %; el administrador generó valor por encima de lo esperado por su riesgo.",
+        "C": "Incorrecta: suma los rendimientos."
+      },
+      "formula": "F-IYF-2.1-04",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-026",
+      "subarea": "2.1",
+      "tema": "var",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una cartera vale 1,000,000 de pesos y la desviación estándar diaria de su rendimiento es 2 %. ¿Cuál es el VaR paramétrico a un día con 95 % de confianza (z = 1.645)?",
+      "opciones": {
+        "A": "20,000",
+        "B": "46,600",
+        "C": "32,900"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 20,000 es una desviación estándar, sin el factor z.",
+        "B": "Incorrecta: 46,600 corresponde a 99 % de confianza (z = 2.33).",
+        "C": "Correcta: 1,000,000 × 1.645 × 0.02 = 32,900."
+      },
+      "formula": "F-IYF-2.1-05",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-027",
+      "subarea": "2.1",
+      "tema": "var",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Con un VaR diario al 95 % de 32,900, ¿cuál es el VaR a 10 días, suponiendo rendimientos independientes?",
+      "opciones": {
+        "A": "104,039",
+        "B": "329,000",
+        "C": "32,900"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 32,900 × √10 ≈ 104,039.",
+        "B": "Incorrecta: multiplica por 10; el VaR escala con la raíz del tiempo.",
+        "C": "Incorrecta: es el VaR de un día."
+      },
+      "formula": "F-IYF-2.1-05",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-028",
+      "subarea": "2.1",
+      "tema": "var",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cómo se interpreta un VaR diario de 32,900 pesos con 95 % de confianza?",
+      "opciones": {
+        "A": "La pérdida máxima posible es exactamente 32,900",
+        "B": "La cartera ganará al menos 32,900 al día",
+        "C": "En 95 de cada 100 días, la pérdida no debería superar 32,900"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: en el 5 % de los días la pérdida puede ser mayor.",
+        "B": "Incorrecta: el VaR mide pérdidas, no ganancias.",
+        "C": "Correcta: es la pérdida máxima esperada con ese nivel de confianza."
+      },
+      "formula": "F-IYF-2.1-05",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-029",
+      "subarea": "2.1",
+      "tema": "perfil",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un inversionista con alta aversión al riesgo y horizonte de un año, ¿qué portafolio le conviene más?",
+      "opciones": {
+        "A": "Derivados apalancados",
+        "B": "Mayoría en acciones de empresas pequeñas",
+        "C": "Mayoría en deuda gubernamental de corto plazo"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el apalancamiento amplifica pérdidas.",
+        "B": "Incorrecta: son volátiles y no corresponden a un perfil conservador.",
+        "C": "Correcta: ofrece bajo riesgo y liquidez para un horizonte corto."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-030",
+      "subarea": "2.1",
+      "tema": "perfil",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Por qué un inversionista joven que ahorra para su retiro puede asumir más riesgo que uno próximo a jubilarse?",
+      "opciones": {
+        "A": "Porque las acciones no tienen riesgo a largo plazo",
+        "B": "Porque los jóvenes pagan menos impuestos",
+        "C": "Porque su horizonte largo le permite recuperarse de caídas temporales del mercado"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: las acciones siempre tienen riesgo; solo que se suaviza con el tiempo.",
+        "B": "Incorrecta: la tolerancia no depende de los impuestos.",
+        "C": "Correcta: el horizonte de inversión amplía la tolerancia al riesgo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.1-031",
+      "subarea": "2.1",
+      "tema": "perfil",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál de estos eventos es un riesgo sistemático?",
+      "opciones": {
+        "A": "Un aumento de la tasa de interés de Banxico",
+        "B": "Una huelga en una empresa",
+        "C": "El retiro de un producto defectuoso de una marca"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: afecta a casi todos los activos del mercado.",
+        "B": "Incorrecta: es un riesgo específico de una empresa.",
+        "C": "Incorrecta: es un riesgo específico, diversificable."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Gitman y Joehnk; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.2-001",
+      "subarea": "2.2",
+      "tema": "deuda",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un Cete de 28 días con valor nominal de 10 pesos se coloca a una tasa de descuento de 10 %. ¿Cuál es su precio?",
+      "opciones": {
+        "A": "9.9222",
+        "B": "9.0000",
+        "C": "9.9228"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: P = 10(1 − 0.10 × 28/360) ≈ 9.9222.",
+        "B": "Incorrecta: 9.00 aplica el 10 % completo, como si el plazo fuera de un año.",
+        "C": "Incorrecta: 9.9228 ≈ 10/(1 + 0.10 × 28/360) trata la tasa de descuento como rendimiento."
+      },
+      "formula": "F-IYF-2.2-02",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-002",
+      "subarea": "2.2",
+      "tema": "deuda",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Con el precio de 9.9222 del Cete anterior (VN 10, 28 días), ¿cuál es su rendimiento anualizado?",
+      "opciones": {
+        "A": "10.00 %",
+        "B": "0.78 %",
+        "C": "10.08 %"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 10 % es la tasa de descuento; el rendimiento siempre es mayor.",
+        "B": "Incorrecta: 0.78 % es el rendimiento del periodo de 28 días, sin anualizar.",
+        "C": "Correcta: (10/9.9222 − 1) × 360/28 ≈ 10.08 %."
+      },
+      "formula": "F-IYF-2.2-02",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-003",
+      "subarea": "2.2",
+      "tema": "deuda",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un bono cupón cero con valor nominal de 1,000 vence en 3 años. Si el rendimiento exigido es 8 % anual, ¿cuál es su precio?",
+      "opciones": {
+        "A": "793.83",
+        "B": "760.00",
+        "C": "1,000.00"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 1,000/1.08³ ≈ 793.83.",
+        "B": "Incorrecta: 760 = 1,000(1 − 0.08 × 3) usa descuento simple.",
+        "C": "Incorrecta: un bono sin cupones se vende por debajo de su valor nominal."
+      },
+      "formula": "F-IYF-2.2-03",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-004",
+      "subarea": "2.2",
+      "tema": "deuda",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Un bono con valor nominal de 1,000 paga un cupón anual de 10 % y vence en 3 años. Si el rendimiento de mercado es 8 %, ¿cuál es su precio?",
+      "opciones": {
+        "A": "1,000.00",
+        "B": "1,051.54",
+        "C": "950.26"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: solo valdría 1,000 si el rendimiento de mercado fuera igual a la tasa cupón.",
+        "B": "Correcta: 100/1.08 + 100/1.08² + 1,100/1.08³ ≈ 1,051.54; cotiza sobre la par.",
+        "C": "Incorrecta: un precio bajo la par correspondería a un rendimiento mayor que el cupón."
+      },
+      "formula": "F-IYF-2.2-03",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-005",
+      "subarea": "2.2",
+      "tema": "deuda",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Si las tasas de interés del mercado suben, ¿qué ocurre con el precio de un bono de tasa fija ya emitido?",
+      "opciones": {
+        "A": "Baja",
+        "B": "Sube",
+        "C": "No cambia"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: sus cupones fijos se vuelven menos atractivos, así que su precio baja hasta igualar el nuevo rendimiento.",
+        "B": "Incorrecta: la relación es inversa.",
+        "C": "Incorrecta: el precio de mercado sí cambia, aunque el valor nominal no."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-006",
+      "subarea": "2.2",
+      "tema": "deuda",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un bono paga un cupón anual de 100 pesos y cotiza en 950. ¿Cuál es su rendimiento actual?",
+      "opciones": {
+        "A": "10.00 %",
+        "B": "10.53 %",
+        "C": "9.50 %"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 10 % es la tasa cupón sobre el valor nominal.",
+        "B": "Correcta: 100/950 ≈ 10.53 %.",
+        "C": "Incorrecta: 9.5 % = 950/10,000 no corresponde."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-007",
+      "subarea": "2.2",
+      "tema": "deuda",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué característica distingue a los Udibonos del gobierno federal?",
+      "opciones": {
+        "A": "Se emiten a descuento sin pagar cupones",
+        "B": "Pagan una tasa variable referida a la TIIE de fondeo",
+        "C": "Su valor nominal está indexado a la inflación mediante las UDIS"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: eso describe a los Cetes.",
+        "B": "Incorrecta: eso describe a los Bondes.",
+        "C": "Correcta: protegen el poder adquisitivo del inversionista."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-008",
+      "subarea": "2.2",
+      "tema": "deuda",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un Udibono tiene un valor nominal de 100 UDIS y hoy la UDI vale 8.20 pesos. ¿Cuál es su valor nominal en pesos?",
+      "opciones": {
+        "A": "108.20",
+        "B": "820",
+        "C": "12.20"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: suma en lugar de multiplicar.",
+        "B": "Correcta: 100 × 8.20 = 820 pesos.",
+        "C": "Incorrecta: divide 100 entre 8.20."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-009",
+      "subarea": "2.2",
+      "tema": "deuda",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué diferencia a un bono con calificación AAA de uno con calificación BB?",
+      "opciones": {
+        "A": "No hay diferencia en el riesgo",
+        "B": "El BB siempre paga menos rendimiento",
+        "C": "El AAA es grado de inversión con bajo riesgo de incumplimiento; el BB es grado especulativo"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la calificación refleja precisamente el riesgo de crédito.",
+        "B": "Incorrecta: por su mayor riesgo, suele pagar más rendimiento.",
+        "C": "Correcta: las calificadoras ordenan la calidad crediticia; por debajo de BBB se considera especulativo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-010",
+      "subarea": "2.2",
+      "tema": "deuda",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué mide la duración de un bono?",
+      "opciones": {
+        "A": "El número de cupones que le quedan",
+        "B": "La sensibilidad de su precio a cambios en las tasas de interés",
+        "C": "Su calificación crediticia"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: se relaciona con el plazo, pero no es un conteo de cupones.",
+        "B": "Correcta: a mayor duración, mayor cambio porcentual del precio ante una variación de tasas.",
+        "C": "Incorrecta: la duración no mide riesgo de crédito."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-011",
+      "subarea": "2.2",
+      "tema": "deuda",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Cuál es la duración de Macaulay de un bono cupón cero a 5 años?",
+      "opciones": {
+        "A": "Exactamente 5 años",
+        "B": "Menos de 5 años",
+        "C": "Más de 5 años"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: tiene un único flujo al vencimiento, así que su duración es igual a su plazo.",
+        "B": "Incorrecta: eso ocurre en bonos con cupones, que reciben flujos antes del vencimiento.",
+        "C": "Incorrecta: la duración nunca supera el plazo en un bono sin opciones."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-012",
+      "subarea": "2.2",
+      "tema": "deuda",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué derecho tiene el tenedor de un bono convertible (canjeable)?",
+      "opciones": {
+        "A": "Venderlo al emisor antes de su vencimiento a cualquier precio",
+        "B": "Recibir el doble de cupones",
+        "C": "Cambiarlo por un número determinado de acciones del emisor"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: eso se parecería a un bono con opción de venta (put), y a un precio pactado.",
+        "B": "Incorrecta: no implica cupones adicionales.",
+        "C": "Correcta: combina un bono con una opción de conversión a acciones."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-013",
+      "subarea": "2.2",
+      "tema": "matematicas",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál es el valor presente de 12 pagos mensuales vencidos de 5,000 pesos a una tasa de 1 % mensual?",
+      "opciones": {
+        "A": "56,275.39",
+        "B": "60,000.00",
+        "C": "63,412.52"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 5,000 × [1 − 1.01⁻¹²]/0.01 ≈ 56,275.39.",
+        "B": "Incorrecta: 60,000 suma los pagos sin descontarlos.",
+        "C": "Incorrecta: 63,412.52 es el valor futuro de la anualidad, no el presente."
+      },
+      "formula": "F-IYF-2.2-01",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-014",
+      "subarea": "2.2",
+      "tema": "matematicas",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Depositas 2,000 pesos al final de cada año durante 5 años a 10 % anual. ¿Cuánto acumulas?",
+      "opciones": {
+        "A": "12,210.20",
+        "B": "10,000.00",
+        "C": "7,581.57"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 2,000 × [(1.10)⁵ − 1]/0.10 ≈ 12,210.20.",
+        "B": "Incorrecta: suma los depósitos sin intereses.",
+        "C": "Incorrecta: 7,581.57 es el valor presente de la anualidad."
+      },
+      "formula": "F-IYF-2.2-01",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-015",
+      "subarea": "2.2",
+      "tema": "matematicas",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un instrumento paga 1,200 pesos al año a perpetuidad y la tasa de descuento es 8 %. ¿Cuál es su valor presente?",
+      "opciones": {
+        "A": "96",
+        "B": "15,000",
+        "C": "1,296"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 96 = 1,200 × 0.08 multiplica en lugar de dividir.",
+        "B": "Correcta: 1,200/0.08 = 15,000.",
+        "C": "Incorrecta: 1,296 = 1,200 × 1.08."
+      },
+      "formula": "F-IYF-2.2-01",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-016",
+      "subarea": "2.2",
+      "tema": "matematicas",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una perpetuidad paga 1,000 el próximo año y crece 3 % anual. Si la tasa de descuento es 10 %, ¿cuál es su valor presente?",
+      "opciones": {
+        "A": "14,285.71",
+        "B": "10,000.00",
+        "C": "7,692.31"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 1,000/(0.10 − 0.03) ≈ 14,285.71.",
+        "B": "Incorrecta: ignora el crecimiento.",
+        "C": "Incorrecta: 7,692.31 = 1,000/0.13 suma g a la tasa en lugar de restarla."
+      },
+      "formula": "F-IYF-2.2-01",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-017",
+      "subarea": "2.2",
+      "tema": "matematicas",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Qué tasa mensual es equivalente a una tasa efectiva anual de 18 %?",
+      "opciones": {
+        "A": "1.389 %",
+        "B": "1.500 %",
+        "C": "1.180 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: (1.18)^(1/12) − 1 ≈ 1.389 %.",
+        "B": "Incorrecta: 18/12 = 1.5 % es la proporcional; capitalizada daría más de 18 % anual.",
+        "C": "Incorrecta: no corresponde a ninguna conversión válida."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-018",
+      "subarea": "2.2",
+      "tema": "matematicas",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿En cuántos años, aproximadamente, se duplica un capital invertido a 8 % anual compuesto?",
+      "opciones": {
+        "A": "9 años",
+        "B": "12.5 años",
+        "C": "8 años"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: n = ln 2/ln 1.08 ≈ 9.0 años (regla del 72: 72/8 = 9).",
+        "B": "Incorrecta: 12.5 = 1/0.08 es el tiempo con interés simple.",
+        "C": "Incorrecta: no corresponde al cálculo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-019",
+      "subarea": "2.2",
+      "tema": "acciones",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "El valor intrínseco de una acción, según el modelo de Gordon, es 40 pesos y cotiza en 35. ¿Qué indica?",
+      "opciones": {
+        "A": "Está sobrevaluada; conviene venderla",
+        "B": "Está subvaluada; podría ser una oportunidad de compra",
+        "C": "El mercado está en equilibrio"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el precio está por debajo de su valor estimado.",
+        "B": "Correcta: el mercado la paga en menos de lo que vale según sus fundamentos.",
+        "C": "Incorrecta: habría equilibrio si precio y valor coincidieran."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-020",
+      "subarea": "2.2",
+      "tema": "acciones",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Se espera que una acción pague 3 pesos de dividendo el próximo año, con crecimiento de 5 % y rendimiento exigido de 12 %. Si cotiza en 50, ¿qué se concluye?",
+      "opciones": {
+        "A": "Valor intrínseco 25.00; está sobrevaluada",
+        "B": "Valor intrínseco 42.86; está sobrevaluada",
+        "C": "Valor intrínseco 60.00; está subvaluada"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 25 = 3/0.12 ignora el crecimiento.",
+        "B": "Correcta: 3/(0.12 − 0.05) ≈ 42.86, menor que el precio de 50.",
+        "C": "Incorrecta: 60 = 3/0.05 divide solo entre g."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-021",
+      "subarea": "2.2",
+      "tema": "derivados",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué distingue a un contrato de futuro de un forward?",
+      "opciones": {
+        "A": "El futuro es estandarizado, cotiza en bolsa y se liquida diariamente con márgenes; el forward es un contrato privado a la medida",
+        "B": "El forward cotiza en MexDer y el futuro no",
+        "C": "No hay diferencias"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la cámara de compensación reduce el riesgo de contraparte en los futuros.",
+        "B": "Incorrecta: es al revés; los futuros cotizan en bolsa (en México, MexDer).",
+        "C": "Incorrecta: difieren en estandarización, mercado y riesgo de contraparte."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-022",
+      "subarea": "2.2",
+      "tema": "derivados",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué otorga una opción de compra (call) a quien la adquiere?",
+      "opciones": {
+        "A": "La obligación de comprar el activo",
+        "B": "El derecho de vender el activo",
+        "C": "El derecho, pero no la obligación, de comprar el activo a un precio pactado"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el comprador tiene un derecho; la obligación es del vendedor de la opción.",
+        "B": "Incorrecta: eso es una opción de venta (put).",
+        "C": "Correcta: a cambio, paga una prima."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-023",
+      "subarea": "2.2",
+      "tema": "derivados",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Compraste un call con precio de ejercicio de 20 pesos y pagaste una prima de 2. Al vencimiento, la acción vale 26. ¿Cuál es tu ganancia neta por acción?",
+      "opciones": {
+        "A": "6",
+        "B": "8",
+        "C": "4"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 6 es el valor intrínseco sin restar la prima.",
+        "B": "Incorrecta: suma la prima en lugar de restarla.",
+        "C": "Correcta: (26 − 20) − 2 = 4."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-024",
+      "subarea": "2.2",
+      "tema": "derivados",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Compraste un put con precio de ejercicio de 50 y prima de 1.50. Al vencimiento, la acción vale 44. ¿Cuál es tu ganancia neta por acción?",
+      "opciones": {
+        "A": "4.50",
+        "B": "6.00",
+        "C": "−1.50"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: (50 − 44) − 1.50 = 4.50.",
+        "B": "Incorrecta: 6 es el valor intrínseco sin restar la prima.",
+        "C": "Incorrecta: sí conviene ejercer, porque el precio está por debajo del de ejercicio."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-025",
+      "subarea": "2.2",
+      "tema": "derivados",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál es la pérdida máxima de quien compra una opción?",
+      "opciones": {
+        "A": "Ilimitada",
+        "B": "La prima pagada",
+        "C": "El precio de ejercicio"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: la pérdida ilimitada corresponde al vendedor de un call.",
+        "B": "Correcta: si no le conviene ejercer, solo pierde la prima.",
+        "C": "Incorrecta: no arriesga el precio de ejercicio completo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-026",
+      "subarea": "2.2",
+      "tema": "derivados",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un call con precio de ejercicio de 20 cotiza con prima de 7 cuando la acción vale 26. ¿Cuánto de la prima es valor tiempo?",
+      "opciones": {
+        "A": "6",
+        "B": "7",
+        "C": "1"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 6 es el valor intrínseco (26 − 20).",
+        "B": "Incorrecta: 7 es la prima total.",
+        "C": "Correcta: valor tiempo = 7 − 6 = 1."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-027",
+      "subarea": "2.2",
+      "tema": "derivados",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una empresa tiene un crédito a tasa variable (TIIE + 2 %) y teme que las tasas suban. ¿Qué swap de tasas le conviene?",
+      "opciones": {
+        "A": "No le conviene ningún swap",
+        "B": "Pagar tasa variable y recibir tasa fija",
+        "C": "Pagar tasa fija y recibir tasa variable"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el swap es la herramienta típica para esta cobertura.",
+        "B": "Incorrecta: aumentaría su exposición a la tasa variable.",
+        "C": "Correcta: la tasa variable que recibe compensa la de su crédito y queda pagando una tasa fija."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-028",
+      "subarea": "2.2",
+      "tema": "derivados",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "El tipo de cambio spot es 17.00 pesos por dólar, la tasa en pesos es 10 % y en dólares 5 % (anuales, base 360). ¿Cuál es el tipo de cambio forward a 90 días?",
+      "opciones": {
+        "A": "17.8500",
+        "B": "17.2099",
+        "C": "16.7927"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 17.85 aplica el diferencial anual completo (5 %) sin ajustar al plazo.",
+        "B": "Correcta: 17 × (1 + 0.10 × 90/360)/(1 + 0.05 × 90/360) = 17 × 1.025/1.0125 ≈ 17.2099.",
+        "C": "Incorrecta: invierte las tasas; la moneda con mayor tasa cotiza con descuento a plazo."
+      },
+      "formula": "F-IYF-2.2-04",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-029",
+      "subarea": "2.2",
+      "tema": "derivados",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una empresa importadora pagará 100,000 dólares dentro de tres meses. ¿Cómo puede cubrirse del riesgo cambiario?",
+      "opciones": {
+        "A": "Vendiendo dólares a plazo",
+        "B": "Comprando dólares a plazo con un forward o futuro",
+        "C": "Comprando acciones de exportadoras"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: vender dólares a plazo cubre a quien recibirá dólares (un exportador).",
+        "B": "Correcta: fija hoy el tipo de cambio al que comprará los dólares que necesita.",
+        "C": "Incorrecta: no es una cobertura directa de su obligación."
+      },
+      "formula": "F-IYF-2.2-04",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-030",
+      "subarea": "2.2",
+      "tema": "deuda",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cuándo cotiza a la par (a su valor nominal) un bono de tasa fija?",
+      "opciones": {
+        "A": "Solo el día de su vencimiento",
+        "B": "Cuando la tasa cupón es mayor que el rendimiento de mercado",
+        "C": "Cuando la tasa cupón es igual al rendimiento exigido por el mercado"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: también puede cotizar a la par antes del vencimiento.",
+        "B": "Incorrecta: en ese caso cotiza sobre la par.",
+        "C": "Correcta: los cupones pagan exactamente lo que exige el mercado."
+      },
+      "formula": "F-IYF-2.2-03",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.2-031",
+      "subarea": "2.2",
+      "tema": "derivados",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En el mercado de futuros, ¿para qué sirve el margen inicial (aportación inicial mínima)?",
+      "opciones": {
+        "A": "Es la comisión de la casa de bolsa",
+        "B": "Es la prima que se paga por el derecho a comprar",
+        "C": "Es una garantía depositada para cubrir posibles pérdidas diarias"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: es una garantía, no una comisión.",
+        "B": "Incorrecta: la prima corresponde a las opciones.",
+        "C": "Correcta: la cámara de compensación lo exige y se ajusta con la liquidación diaria."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Díaz Mata, Matemáticas financieras; Hull; Banxico, instrumentos)"
+    },
+    {
+      "id": "IYF-2.3-001",
+      "subarea": "2.3",
+      "tema": "estructura",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué distingue al mercado de dinero del mercado de capitales?",
+      "opciones": {
+        "A": "El mercado de capitales solo negocia divisas",
+        "B": "El mercado de dinero solo opera con efectivo",
+        "C": "El mercado de dinero negocia instrumentos de corto plazo (generalmente menos de un año); el de capitales, de largo plazo y acciones"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: las divisas se negocian en el mercado cambiario.",
+        "B": "Incorrecta: negocia títulos de deuda de corto plazo, no efectivo.",
+        "C": "Correcta: por ejemplo, Cetes y papel comercial frente a bonos de largo plazo y acciones."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-002",
+      "subarea": "2.3",
+      "tema": "estructura",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué ocurre en el mercado primario de valores?",
+      "opciones": {
+        "A": "Los inversionistas intercambian títulos ya emitidos",
+        "B": "Solo se negocian derivados",
+        "C": "El emisor coloca títulos nuevos y recibe los recursos"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: eso ocurre en el mercado secundario.",
+        "B": "Incorrecta: los derivados tienen su propio mercado.",
+        "C": "Correcta: es donde la empresa o el gobierno obtienen financiamiento."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-003",
+      "subarea": "2.3",
+      "tema": "estructura",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cuáles son las bolsas de valores que operan actualmente en México?",
+      "opciones": {
+        "A": "BMV y BIVA",
+        "B": "MexDer y Banxico",
+        "C": "CNBV y Condusef"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la Bolsa Mexicana de Valores y la Bolsa Institucional de Valores.",
+        "B": "Incorrecta: MexDer es la bolsa de derivados y Banxico es el banco central.",
+        "C": "Incorrecta: son autoridades, no bolsas."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-004",
+      "subarea": "2.3",
+      "tema": "estructura",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué caracteriza al mercado extrabursátil (OTC)?",
+      "opciones": {
+        "A": "Las operaciones se pactan directamente entre las partes, fuera de una bolsa",
+        "B": "Solo opera en horario nocturno",
+        "C": "Está prohibido en México"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: los contratos pueden ser a la medida, pero con mayor riesgo de contraparte.",
+        "B": "Incorrecta: no depende del horario.",
+        "C": "Incorrecta: opera de forma regulada (por ejemplo, forwards y swaps bancarios)."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-005",
+      "subarea": "2.3",
+      "tema": "colocacion",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un inversionista entrega 1,000,000 de pesos en un reporto a 7 días con un premio de 10 % anual (base 360). ¿Cuánto premio recibe?",
+      "opciones": {
+        "A": "100,000.00",
+        "B": "19,444.44",
+        "C": "1,944.44"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: aplica la tasa anual completa.",
+        "B": "Incorrecta: error de un orden de magnitud (usa 70 días).",
+        "C": "Correcta: 1,000,000 × 0.10 × 7/360 ≈ 1,944.44."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-006",
+      "subarea": "2.3",
+      "tema": "colocacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es una operación de reporto?",
+      "opciones": {
+        "A": "Una opción de compra sobre acciones",
+        "B": "Un reporte financiero trimestral",
+        "C": "Una compra de títulos con el compromiso de revenderlos en una fecha y precio pactados"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: es una operación de crédito garantizada con títulos.",
+        "B": "Incorrecta: no es un informe.",
+        "C": "Correcta: el reportador compra los títulos y el reportado se obliga a recomprarlos más un premio."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-007",
+      "subarea": "2.3",
+      "tema": "colocacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cómo se colocan principalmente los valores gubernamentales como los Cetes en el mercado primario?",
+      "opciones": {
+        "A": "Mediante sorteo entre inversionistas",
+        "B": "Mediante venta directa en tiendas departamentales",
+        "C": "Mediante subastas que realiza Banxico como agente financiero del gobierno"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no existe ese mecanismo.",
+        "B": "Incorrecta: no es el mecanismo de colocación primaria.",
+        "C": "Correcta: los participantes presentan posturas de monto y tasa."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-008",
+      "subarea": "2.3",
+      "tema": "colocacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es una colocación sindicada?",
+      "opciones": {
+        "A": "La colocación de una emisión por un grupo de intermediarios que comparten el riesgo de colocarla",
+        "B": "Una emisión exclusiva para sindicatos",
+        "C": "Un préstamo entre dos personas físicas"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: el sindicato colocador distribuye la emisión entre inversionistas.",
+        "B": "Incorrecta: el término se refiere al grupo de intermediarios.",
+        "C": "Incorrecta: no es un préstamo personal."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-009",
+      "subarea": "2.3",
+      "tema": "colocacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cómo se llama la primera venta de acciones de una empresa al público inversionista?",
+      "opciones": {
+        "A": "Split",
+        "B": "Recompra de acciones",
+        "C": "Oferta pública inicial (OPI)"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: un split divide las acciones existentes.",
+        "B": "Incorrecta: en una recompra la empresa compra sus propias acciones.",
+        "C": "Correcta: con la OPI la empresa empieza a cotizar en bolsa."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-010",
+      "subarea": "2.3",
+      "tema": "colocacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿En qué se diferencia una orden de mercado de una orden limitada?",
+      "opciones": {
+        "A": "La limitada se ejecuta siempre de inmediato",
+        "B": "La de mercado se ejecuta al mejor precio disponible; la limitada solo a un precio igual o mejor que el fijado",
+        "C": "Son iguales"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: la limitada puede no ejecutarse si el precio no se alcanza.",
+        "B": "Correcta: la orden de mercado prioriza la ejecución; la limitada, el precio.",
+        "C": "Incorrecta: difieren en precio y certeza de ejecución."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-011",
+      "subarea": "2.3",
+      "tema": "colocacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿En qué consiste una venta en corto?",
+      "opciones": {
+        "A": "Vender títulos prestados esperando recomprarlos más baratos",
+        "B": "Vender títulos de corto plazo",
+        "C": "Vender rápidamente antes del cierre"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: el vendedor gana si el precio baja y pierde si sube.",
+        "B": "Incorrecta: no se refiere al plazo del instrumento.",
+        "C": "Incorrecta: no se refiere al horario."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-012",
+      "subarea": "2.3",
+      "tema": "indices",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": "IYF-2.3-C01",
+      "enunciado": "Si el índice se pondera por capitalización y la acción A sube 10 % (B no cambia), ¿cuánto varía el índice?",
+      "opciones": {
+        "A": "10.00 %",
+        "B": "6.67 %",
+        "C": "3.33 %"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el índice no sube igual que una sola emisora.",
+        "B": "Incorrecta: 6.67 % es el resultado con ponderación por precio.",
+        "C": "Correcta: capitalización A = 100,000, B = 200,000; A gana 10,000 sobre 300,000 = 3.33 %."
+      },
+      "formula": "F-IYF-2.3-01",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-013",
+      "subarea": "2.3",
+      "tema": "indices",
+      "tipo": "caso",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": "IYF-2.3-C01",
+      "enunciado": "Si el índice se pondera por precio y la acción A sube 10 %, ¿cuánto varía?",
+      "opciones": {
+        "A": "3.33 %",
+        "B": "6.67 %",
+        "C": "5.00 %"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 3.33 % corresponde a la ponderación por capitalización.",
+        "B": "Correcta: suma de precios 150; A sube 10 pesos; 10/150 = 6.67 %.",
+        "C": "Incorrecta: 5 % es el promedio simple de 10 % y 0 %."
+      },
+      "formula": "F-IYF-2.3-01",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-014",
+      "subarea": "2.3",
+      "tema": "indices",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un índice pasa de 50,000 a 52,500 puntos. ¿Cuál fue su rendimiento?",
+      "opciones": {
+        "A": "5 %",
+        "B": "2,500 %",
+        "C": "4.76 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: (52,500 − 50,000)/50,000 = 5 %.",
+        "B": "Incorrecta: 2,500 es la variación en puntos, no en porcentaje.",
+        "C": "Incorrecta: 4.76 % usa el valor final como base."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-015",
+      "subarea": "2.3",
+      "tema": "indices",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué mide el S&P/BMV IPC?",
+      "opciones": {
+        "A": "El índice de precios al consumidor",
+        "B": "El desempeño de una muestra de las emisoras más grandes y bursátiles de la BMV, ponderadas por capitalización flotada",
+        "C": "La inflación de los productos de la canasta básica"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: a pesar de las siglas, no es el INPC del INEGI.",
+        "B": "Correcta: es el principal indicador del mercado accionario mexicano.",
+        "C": "Incorrecta: no mide inflación."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-016",
+      "subarea": "2.3",
+      "tema": "instrumentos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es un ADR (American Depositary Receipt)?",
+      "opciones": {
+        "A": "Un certificado que permite negociar en EU acciones de una empresa extranjera",
+        "B": "Un bono del gobierno de EU",
+        "C": "Un índice de la bolsa de Nueva York"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: un banco depositario emite el ADR respaldado por acciones del emisor extranjero.",
+        "B": "Incorrecta: no es deuda gubernamental.",
+        "C": "Incorrecta: es un título negociable, no un índice."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-017",
+      "subarea": "2.3",
+      "tema": "instrumentos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es un ETF?",
+      "opciones": {
+        "A": "Un crédito bancario empresarial",
+        "B": "Un fondo que replica un índice o canasta de activos y cotiza en bolsa como una acción",
+        "C": "Un contrato de futuro sobre petróleo"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: no es un crédito.",
+        "B": "Correcta: ofrece diversificación con bajo costo y liquidez diaria.",
+        "C": "Incorrecta: aunque algunos replican materias primas, un ETF no es un futuro."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-018",
+      "subarea": "2.3",
+      "tema": "instrumentos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es un CPO (certificado de participación ordinario) en el mercado mexicano?",
+      "opciones": {
+        "A": "Un título emitido por un fideicomiso que representa acciones u otros bienes",
+        "B": "Un certificado de depósito bancario a plazo fijo",
+        "C": "Un bono del gobierno indexado"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: por ejemplo, permite a inversionistas participar en acciones con derechos limitados.",
+        "B": "Incorrecta: no es un pagaré bancario.",
+        "C": "Incorrecta: no es deuda gubernamental."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-019",
+      "subarea": "2.3",
+      "tema": "instrumentos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿En qué invierte principalmente una FIBRA?",
+      "opciones": {
+        "A": "En bonos del gobierno",
+        "B": "En bienes raíces que generan rentas",
+        "C": "En materias primas"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: no es su activo principal.",
+        "B": "Correcta: los fideicomisos de inversión en bienes raíces reparten la mayor parte de su resultado fiscal.",
+        "C": "Incorrecta: no es su activo principal."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-020",
+      "subarea": "2.3",
+      "tema": "analisis",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué distingue al análisis fundamental del técnico?",
+      "opciones": {
+        "A": "El fundamental estima el valor a partir de estados financieros y economía; el técnico estudia patrones de precios y volumen",
+        "B": "El técnico analiza estados financieros",
+        "C": "Son el mismo enfoque"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: el fundamental busca el valor intrínseco; el técnico busca tendencias en el comportamiento del precio.",
+        "B": "Incorrecta: es al revés.",
+        "C": "Incorrecta: tienen supuestos y herramientas diferentes."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-021",
+      "subarea": "2.3",
+      "tema": "analisis",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En el análisis técnico, ¿cómo se interpreta que el precio rompa una resistencia con volumen alto?",
+      "opciones": {
+        "A": "Señal alcista",
+        "B": "Señal bajista",
+        "C": "Indica que la empresa quebrará"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la ruptura confirmada por volumen sugiere continuación al alza.",
+        "B": "Incorrecta: una señal bajista sería romper un soporte a la baja.",
+        "C": "Incorrecta: el análisis técnico no evalúa la solvencia."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-022",
+      "subarea": "2.3",
+      "tema": "analisis",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué se entiende por un mercado bajista (bear market)?",
+      "opciones": {
+        "A": "Un mercado con pocas emisoras",
+        "B": "Una caída sostenida de los precios, típicamente de 20 % o más desde un máximo",
+        "C": "Un mercado en el que solo operan instituciones"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: no se refiere al número de emisoras.",
+        "B": "Correcta: es lo opuesto a un mercado alcista (bull market).",
+        "C": "Incorrecta: no se refiere a los participantes."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-023",
+      "subarea": "2.3",
+      "tema": "analisis",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Banxico sube su tasa de interés objetivo de forma inesperada. ¿Qué efecto de corto plazo es más probable en el mercado?",
+      "opciones": {
+        "A": "Suben los precios de los bonos de tasa fija",
+        "B": "Caen los precios de los bonos de tasa fija y el peso tiende a apreciarse",
+        "C": "El peso se deprecia por la entrada de capitales"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: la relación precio-tasa es inversa.",
+        "B": "Correcta: el mayor rendimiento atrae capitales (aprecia el peso) y reduce el precio de los bonos ya emitidos.",
+        "C": "Incorrecta: la entrada de capitales aprecia el peso."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-024",
+      "subarea": "2.3",
+      "tema": "arbitraje",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué es el arbitraje?",
+      "opciones": {
+        "A": "Resolver conflictos entre inversionistas",
+        "B": "Invertir en acciones de alto riesgo",
+        "C": "Aprovechar diferencias de precio de un mismo activo en distintos mercados para obtener una ganancia sin riesgo"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: en finanzas el término se refiere a diferencias de precio.",
+        "B": "Incorrecta: el arbitraje puro no implica riesgo.",
+        "C": "Correcta: comprar barato en un mercado y vender caro en otro al mismo tiempo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-025",
+      "subarea": "2.3",
+      "tema": "arbitraje",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "El banco A vende dólares a 17.10 y el banco B los compra a 17.25. Si un arbitrajista opera 100,000 dólares, ¿cuál es su ganancia (sin costos)?",
+      "opciones": {
+        "A": "1,725,000",
+        "B": "15,000",
+        "C": "0.15"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: es el monto de la venta, no la ganancia.",
+        "B": "Correcta: (17.25 − 17.10) × 100,000 = 15,000 pesos.",
+        "C": "Incorrecta: es la ganancia por dólar."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-026",
+      "subarea": "2.3",
+      "tema": "arbitraje",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "El tipo de cambio es 17.00 pesos por dólar y 1.10 dólares por euro. ¿Cuál es el tipo de cambio cruzado implícito de pesos por euro?",
+      "opciones": {
+        "A": "15.45",
+        "B": "18.10",
+        "C": "18.70"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 15.45 = 17/1.10 divide en lugar de multiplicar.",
+        "B": "Incorrecta: suma 1.10 al tipo de cambio.",
+        "C": "Correcta: 1.10 × 17.00 = 18.70 pesos por euro."
+      },
+      "formula": "F-IYF-2.3-02",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-027",
+      "subarea": "2.3",
+      "tema": "arbitraje",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "El tipo de cambio cruzado implícito es 18.70 pesos por euro, pero un banco cotiza el euro en 19.00. ¿Qué estrategia de arbitraje es correcta?",
+      "opciones": {
+        "A": "Comprar euros al banco en 19.00 y venderlos en 18.70",
+        "B": "Comprar euros indirectamente (pesos → dólares → euros) y venderlos al banco en 19.00",
+        "C": "No hay oportunidad de arbitraje"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: compraría caro y vendería barato.",
+        "B": "Correcta: se compran a 18.70 por la vía indirecta y se venden a 19.00.",
+        "C": "Incorrecta: la diferencia entre ambas cotizaciones permite arbitrar."
+      },
+      "formula": "F-IYF-2.3-02",
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-028",
+      "subarea": "2.3",
+      "tema": "eficiencia",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Según la hipótesis de mercado eficiente en su forma semifuerte, ¿qué información ya está reflejada en los precios?",
+      "opciones": {
+        "A": "Solo los precios pasados",
+        "B": "Toda la información pública",
+        "C": "Incluso la información privilegiada"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: esa es la forma débil.",
+        "B": "Correcta: incluye estados financieros, noticias y anuncios públicos.",
+        "C": "Incorrecta: esa es la forma fuerte."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-029",
+      "subarea": "2.3",
+      "tema": "eficiencia",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es el \"efecto enero\"?",
+      "opciones": {
+        "A": "El cierre de la bolsa durante enero",
+        "B": "El aumento de impuestos en enero",
+        "C": "La tendencia histórica de algunas acciones, sobre todo de empresas pequeñas, a rendir más en enero"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la bolsa opera normalmente.",
+        "B": "Incorrecta: no se refiere a impuestos nuevos.",
+        "C": "Correcta: es una anomalía de calendario que contradice la eficiencia débil."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.3-030",
+      "subarea": "2.3",
+      "tema": "eficiencia",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Si el mercado es eficiente en su forma débil, ¿qué herramienta no permitiría obtener rendimientos extraordinarios de forma sistemática?",
+      "opciones": {
+        "A": "El análisis técnico basado en precios pasados",
+        "B": "El uso de información privilegiada",
+        "C": "Ninguna herramienta funcionaría jamás"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: los precios pasados ya están incorporados en el precio actual.",
+        "B": "Incorrecta: con eficiencia débil, la información privilegiada aún podría dar ventaja (además de ser ilegal).",
+        "C": "Incorrecta: la forma débil solo descarta el uso de precios pasados."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2) y bibliografía sugerida (Morales Castro, Mercados financieros; Rodríguez Aranday; Bodie, Kane y Marcus)"
+    },
+    {
+      "id": "IYF-2.4-001",
+      "subarea": "2.4",
+      "tema": "banca",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué es el Costo Anual Total (CAT) de un crédito?",
+      "opciones": {
+        "A": "Solo la tasa de interés nominal",
+        "B": "Un indicador que incluye la tasa de interés, comisiones y otros cargos, expresado como porcentaje anual",
+        "C": "El monto total del crédito"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el CAT incluye más que la tasa de interés.",
+        "B": "Correcta: permite comparar el costo real de distintos créditos.",
+        "C": "Incorrecta: es un porcentaje, no un monto."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-002",
+      "subarea": "2.4",
+      "tema": "banca",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Dos bancos ofrecen un crédito personal por el mismo monto y plazo: uno con CAT de 35 % y otro con CAT de 42 %. ¿Cuál conviene?",
+      "opciones": {
+        "A": "Es indiferente",
+        "B": "El de CAT de 42 %",
+        "C": "El de CAT de 35 %"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el costo es distinto.",
+        "B": "Incorrecta: es más caro.",
+        "C": "Correcta: un CAT menor significa un costo total más bajo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-003",
+      "subarea": "2.4",
+      "tema": "banca",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Inviertes 50,000 pesos en un pagaré bancario a 91 días con tasa de 9 % anual (base 360). ¿Cuánto interés bruto recibes?",
+      "opciones": {
+        "A": "1,137.50",
+        "B": "4,500.00",
+        "C": "1,121.92"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 50,000 × 0.09 × 91/360 = 1,137.50.",
+        "B": "Incorrecta: aplica la tasa anual completa.",
+        "C": "Incorrecta: 1,121.92 usa base 365; la convención bancaria en México es base 360."
+      },
+      "formula": "F-IYF-2.4-01",
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-004",
+      "subarea": "2.4",
+      "tema": "banca",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "El saldo de tu tarjeta es de 10,000 pesos y pagas 2,000. Si la tasa es 3 % mensual, ¿cuánto interés (sin IVA) se cobra el siguiente mes sobre el saldo restante?",
+      "opciones": {
+        "A": "240",
+        "B": "300",
+        "C": "60"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: (10,000 − 2,000) × 0.03 = 240.",
+        "B": "Incorrecta: 300 calcula el interés sobre el saldo antes del pago.",
+        "C": "Incorrecta: 60 es el interés sobre el pago realizado."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-005",
+      "subarea": "2.4",
+      "tema": "banca",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué protege el IPAB?",
+      "opciones": {
+        "A": "Las aportaciones a las Afores",
+        "B": "Las inversiones en acciones de la bolsa",
+        "C": "Los depósitos bancarios de cada persona hasta 400,000 UDIS por banco"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: las Afores tienen otro esquema de protección y supervisión (Consar).",
+        "B": "Incorrecta: las acciones no están garantizadas.",
+        "C": "Correcta: el seguro de depósito cubre cuentas de ahorro, cheques y pagarés hasta ese límite."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-006",
+      "subarea": "2.4",
+      "tema": "banca",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es el SPEI?",
+      "opciones": {
+        "A": "Un tipo de bono gubernamental",
+        "B": "Un seguro de depósito",
+        "C": "El sistema de pagos electrónicos interbancarios operado por Banxico para transferencias en tiempo real"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no es un instrumento de inversión.",
+        "B": "Incorrecta: el seguro de depósito lo administra el IPAB.",
+        "C": "Correcta: permite transferencias entre cuentas de distintos bancos en segundos."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-007",
+      "subarea": "2.4",
+      "tema": "banca",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué indicador debe consultar un ahorrador para comparar el rendimiento neto de inflación y comisiones de productos de depósito?",
+      "opciones": {
+        "A": "El tipo de cambio",
+        "B": "El CAT",
+        "C": "La GAT real"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no mide el rendimiento del depósito.",
+        "B": "Incorrecta: el CAT se usa en créditos.",
+        "C": "Correcta: la Ganancia Anual Total real descuenta la inflación estimada y considera las comisiones."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-008",
+      "subarea": "2.4",
+      "tema": "credito",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Un crédito hipotecario de 1,000,000 de pesos se paga en 20 años con pagos mensuales iguales a una tasa de 12 % anual capitalizable mensualmente. ¿Cuál es el pago mensual?",
+      "opciones": {
+        "A": "11,010.86",
+        "B": "4,166.67",
+        "C": "14,166.67"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 1,000,000 × 0.01/[1 − 1.01⁻²⁴⁰] ≈ 11,010.86.",
+        "B": "Incorrecta: 4,166.67 = 1,000,000/240 ignora los intereses.",
+        "C": "Incorrecta: 14,166.67 suma capital fijo e interés del primer mes (4,166.67 + 10,000); sería el primer pago con amortización constante, no un pago igual."
+      },
+      "formula": "F-IYF-2.4-02",
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-009",
+      "subarea": "2.4",
+      "tema": "credito",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En un crédito con pagos iguales, ¿cómo cambia la composición del pago con el tiempo?",
+      "opciones": {
+        "A": "Al principio predomina el capital",
+        "B": "Al principio predomina el interés y al final el abono a capital",
+        "C": "La proporción no cambia"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: es al revés.",
+        "B": "Correcta: el interés se calcula sobre un saldo insoluto que va disminuyendo.",
+        "C": "Incorrecta: cambia en cada periodo."
+      },
+      "formula": "F-IYF-2.4-02",
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-010",
+      "subarea": "2.4",
+      "tema": "credito",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Una empresa cede facturas por 200,000 pesos a una empresa de factoraje con un aforo de 90 % y un descuento de 2 % mensual sobre el anticipo, por 2 meses. ¿Cuánto recibe hoy?",
+      "opciones": {
+        "A": "180,000",
+        "B": "172,800",
+        "C": "192,000"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: 180,000 es el anticipo antes del descuento.",
+        "B": "Correcta: anticipo 200,000 × 0.90 = 180,000; descuento 180,000 × 0.02 × 2 = 7,200; recibe 172,800.",
+        "C": "Incorrecta: 192,000 aplica el descuento a las facturas sin considerar el aforo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-011",
+      "subarea": "2.4",
+      "tema": "credito",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué distingue al arrendamiento financiero del arrendamiento puro?",
+      "opciones": {
+        "A": "No hay diferencia",
+        "B": "El puro siempre incluye la compra del bien",
+        "C": "En el financiero el arrendatario suele tener la opción de adquirir el bien al final y asume sus riesgos; en el puro solo lo usa"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: difieren en propiedad, riesgos y tratamiento fiscal.",
+        "B": "Incorrecta: el arrendamiento puro es solo uso, sin opción de compra obligatoria.",
+        "C": "Correcta: el financiero funciona como una forma de financiar la compra del activo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-012",
+      "subarea": "2.4",
+      "tema": "credito",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué función tienen las sociedades de información crediticia (buró de crédito)?",
+      "opciones": {
+        "A": "Otorgar créditos a personas con mal historial",
+        "B": "Recopilar y proporcionar el historial crediticio de personas y empresas",
+        "C": "Fijar las tasas de interés de los bancos"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: no otorgan créditos.",
+        "B": "Correcta: los otorgantes consultan ese historial para evaluar el riesgo.",
+        "C": "Incorrecta: no fijan tasas."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-013",
+      "subarea": "2.4",
+      "tema": "seguros",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un siniestro cuesta 100,000 pesos. La póliza tiene un deducible de 10,000 y un coaseguro de 10 %. ¿Cuánto paga la aseguradora?",
+      "opciones": {
+        "A": "90,000",
+        "B": "80,000",
+        "C": "81,000"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: 90,000 solo resta el deducible.",
+        "B": "Incorrecta: 80,000 aplica el coaseguro sobre el total y luego resta el deducible.",
+        "C": "Correcta: (100,000 − 10,000) × 0.90 = 81,000."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-014",
+      "subarea": "2.4",
+      "tema": "seguros",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "En un contrato de seguro, ¿qué es la prima?",
+      "opciones": {
+        "A": "El pago que recibe el asegurado tras un siniestro",
+        "B": "El monto que paga el asegurado a la aseguradora por la cobertura",
+        "C": "El límite máximo de la cobertura"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: esa es la indemnización.",
+        "B": "Correcta: es el precio del seguro.",
+        "C": "Incorrecta: esa es la suma asegurada."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-015",
+      "subarea": "2.4",
+      "tema": "seguros",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En un fideicomiso, ¿quién administra los bienes conforme a lo pactado?",
+      "opciones": {
+        "A": "El fideicomitente",
+        "B": "El fiduciario",
+        "C": "El fideicomisario"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el fideicomitente aporta los bienes y define el fin.",
+        "B": "Correcta: el fiduciario, una institución autorizada, administra el patrimonio.",
+        "C": "Incorrecta: el fideicomisario recibe los beneficios."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-016",
+      "subarea": "2.4",
+      "tema": "seguros",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un empresario quiere garantizar el pago de un crédito con un inmueble, sin que el banco tenga que ir a juicio hipotecario si incumple. ¿Qué figura es adecuada?",
+      "opciones": {
+        "A": "Fideicomiso de garantía",
+        "B": "Seguro de gastos médicos",
+        "C": "Cuenta de ahorro"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: el inmueble se aporta al fideicomiso y el fiduciario puede ejecutar la garantía conforme al contrato.",
+        "B": "Incorrecta: no garantiza un crédito.",
+        "C": "Incorrecta: no garantiza un crédito con un inmueble."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-017",
+      "subarea": "2.4",
+      "tema": "seguros",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una persona de 30 años, con dos hijos pequeños y una hipoteca, ¿qué seguro debería priorizar según su perfil?",
+      "opciones": {
+        "A": "Seguro de viaje internacional",
+        "B": "Seguro de mascotas",
+        "C": "Seguro de vida que cubra la hipoteca y los gastos familiares"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no responde a su riesgo principal.",
+        "B": "Incorrecta: no protege la necesidad principal.",
+        "C": "Correcta: protege a sus dependientes económicos si falta su ingreso."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-018",
+      "subarea": "2.4",
+      "tema": "fondos",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un fondo de inversión tiene activos netos de 50,000,000 de pesos y 10,000,000 de acciones en circulación. ¿Cuál es el precio por acción?",
+      "opciones": {
+        "A": "5.00",
+        "B": "0.20",
+        "C": "50.00"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 50,000,000/10,000,000 = 5.00 pesos.",
+        "B": "Incorrecta: invierte la razón.",
+        "C": "Incorrecta: error de un orden de magnitud."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-019",
+      "subarea": "2.4",
+      "tema": "fondos",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "El precio de una acción de un fondo pasó de 5.00 a 5.40 en un año. ¿Cuál fue su rendimiento?",
+      "opciones": {
+        "A": "8 %",
+        "B": "7.4 %",
+        "C": "40 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: (5.40 − 5.00)/5.00 = 8 %.",
+        "B": "Incorrecta: usa el precio final como base.",
+        "C": "Incorrecta: confunde 0.40 pesos con 40 %."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-020",
+      "subarea": "2.4",
+      "tema": "fondos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué diferencia hay entre la gestión activa y la pasiva de un fondo?",
+      "opciones": {
+        "A": "La activa busca superar a un índice seleccionando valores; la pasiva busca replicarlo con menores comisiones",
+        "B": "La pasiva busca superar al índice",
+        "C": "La activa nunca cobra comisiones"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la gestión pasiva suele tener costos más bajos.",
+        "B": "Incorrecta: es al revés.",
+        "C": "Incorrecta: la activa suele cobrar comisiones más altas."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-021",
+      "subarea": "2.4",
+      "tema": "fondos",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un fondo obtuvo un rendimiento bruto de 10 % y cobra una comisión anual de 1.5 % sobre activos. ¿Cuál es el rendimiento neto aproximado para el inversionista?",
+      "opciones": {
+        "A": "8.5 %",
+        "B": "11.5 %",
+        "C": "10 %"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 10 % − 1.5 % ≈ 8.5 %.",
+        "B": "Incorrecta: la comisión se resta, no se suma.",
+        "C": "Incorrecta: ignora la comisión."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-022",
+      "subarea": "2.4",
+      "tema": "fondos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué tipo de fondo es más adecuado para un inversionista conservador que puede necesitar su dinero en cualquier momento?",
+      "opciones": {
+        "A": "Fondo de renta variable de mercados emergentes",
+        "B": "Fondo de deuda de corto plazo con liquidez diaria",
+        "C": "Fondo de capital privado"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: es volátil y no corresponde a su perfil.",
+        "B": "Correcta: combina bajo riesgo con liquidez.",
+        "C": "Incorrecta: es poco líquido y de largo plazo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-023",
+      "subarea": "2.4",
+      "tema": "retiro",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cómo se asigna a un trabajador a una Siefore generacional?",
+      "opciones": {
+        "A": "Según el banco donde cobra su nómina",
+        "B": "Según su salario",
+        "C": "Según su año de nacimiento, para ajustar el riesgo a su horizonte de retiro"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no depende del banco.",
+        "B": "Incorrecta: el salario no determina la Siefore.",
+        "C": "Correcta: a los más jóvenes se les asigna mayor exposición a renta variable y a los próximos al retiro, menor."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-024",
+      "subarea": "2.4",
+      "tema": "retiro",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál es una ventaja de hacer aportaciones voluntarias a la Afore?",
+      "opciones": {
+        "A": "Garantizan un rendimiento fijo",
+        "B": "Pueden ser deducibles de impuestos dentro de los límites de la ley y aumentan el saldo para el retiro",
+        "C": "Se pueden retirar sin restricciones en cualquier momento, siempre"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el rendimiento depende de la Siefore.",
+        "B": "Correcta: ciertas aportaciones complementarias tienen beneficio fiscal.",
+        "C": "Incorrecta: depende del tipo de aportación; las deducibles tienen restricciones de retiro."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-025",
+      "subarea": "2.4",
+      "tema": "retiro",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "En la caja de ahorro de su empresa, un trabajador aporta 1,000 pesos al mes y la empresa aporta la misma cantidad. ¿Cuánto se acumula en un año, sin contar rendimientos?",
+      "opciones": {
+        "A": "12,000",
+        "B": "24,000",
+        "C": "2,000"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: solo cuenta la aportación del trabajador.",
+        "B": "Correcta: (1,000 + 1,000) × 12 = 24,000.",
+        "C": "Incorrecta: 2,000 es lo que se acumula en un solo mes."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-026",
+      "subarea": "2.4",
+      "tema": "retiro",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Por qué los fondos de pensiones suelen invertir en instrumentos de largo plazo?",
+      "opciones": {
+        "A": "Porque no necesitan rendimientos",
+        "B": "Porque la ley les prohíbe invertir en deuda",
+        "C": "Porque sus obligaciones (pagos de pensiones) son de largo plazo y buscan empatar plazos"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: necesitan rendimientos para pagar las pensiones.",
+        "B": "Incorrecta: invierten mucho en deuda.",
+        "C": "Correcta: el calce de activos y pasivos reduce el riesgo de reinversión y de liquidez."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-027",
+      "subarea": "2.4",
+      "tema": "asesoria",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Antes de recomendar un producto de inversión, ¿qué debe hacer un asesor según las disposiciones de servicios de inversión?",
+      "opciones": {
+        "A": "Determinar el perfil de inversión del cliente y verificar que el producto sea razonable para ese perfil",
+        "B": "Recomendar siempre el producto con mayor comisión",
+        "C": "Garantizar un rendimiento mínimo"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: debe conocer objetivos, horizonte, situación financiera y tolerancia al riesgo.",
+        "B": "Incorrecta: sería un conflicto de interés.",
+        "C": "Incorrecta: no se pueden garantizar rendimientos en productos de mercado."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-028",
+      "subarea": "2.4",
+      "tema": "asesoria",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué distingue a un servicio de inversión asesorado de uno no asesorado (solo ejecución)?",
+      "opciones": {
+        "A": "Son iguales",
+        "B": "En el no asesorado el asesor decide por el cliente",
+        "C": "En el asesorado la institución emite recomendaciones personalizadas; en el no asesorado solo ejecuta las instrucciones del cliente"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: tienen obligaciones distintas.",
+        "B": "Incorrecta: eso sería gestión de inversiones.",
+        "C": "Correcta: por eso el asesorado exige evaluar el perfil del cliente."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-029",
+      "subarea": "2.4",
+      "tema": "asesoria",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Un cliente de 65 años, ya jubilado, que vive de sus ahorros y declara baja tolerancia al riesgo, pide invertir todo en acciones de una sola empresa tecnológica. ¿Qué debe hacer el asesor?",
+      "opciones": {
+        "A": "Ejecutar la operación sin comentarios",
+        "B": "Advertirle que el producto no es razonable para su perfil, documentarlo y proponer alternativas diversificadas",
+        "C": "Negarse a atenderlo para siempre"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: en un servicio asesorado debe evaluar la razonabilidad.",
+        "B": "Correcta: la concentración y la volatilidad no corresponden a su perfil; el asesor debe informar y documentar.",
+        "C": "Incorrecta: no es necesario negarle el servicio; debe orientarlo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    },
+    {
+      "id": "IYF-2.4-030",
+      "subarea": "2.4",
+      "tema": "asesoria",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es la gestión de inversiones (mandato discrecional)?",
+      "opciones": {
+        "A": "Un servicio en el que el cliente autoriza a la institución a tomar decisiones de inversión por él, conforme a un perfil pactado",
+        "B": "Un crédito para comprar acciones",
+        "C": "Una cuenta de cheques"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la institución decide dentro de los límites del contrato y el perfil del cliente.",
+        "B": "Incorrecta: eso sería un crédito de margen.",
+        "C": "Incorrecta: no es un producto de depósito."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 2), Condusef, Consar y bibliografía sugerida (Rodríguez Aranday; Villegas y Ortega, Sistema financiero de México)"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "F-IYF-2.1-01",
+      "subarea": "2.1",
+      "nombre": "Rendimiento esperado y riesgo",
+      "expresion": "E(R) = Σ pᵢRᵢ;  σ² = Σ pᵢ(Rᵢ − E(R))²;  CV = σ / E(R)",
+      "variables": "pᵢ: probabilidad del escenario i",
+      "ejemplo": "E(R) = 10 %, σ = 8.66 %"
+    },
+    {
+      "id": "F-IYF-2.1-02",
+      "subarea": "2.1",
+      "nombre": "Riesgo de un portafolio de dos activos",
+      "expresion": "σp² = wA²σA² + wB²σB² + 2wAwBρσAσB;  Cov = ρσAσB",
+      "variables": "w: pesos; ρ: correlación",
+      "ejemplo": "Con ρ = 0, 50/50, σA 20 %, σB 10 % → σp ≈ 11.18 %"
+    },
+    {
+      "id": "F-IYF-2.1-03",
+      "subarea": "2.1",
+      "nombre": "Beta ponderada y CAPM",
+      "expresion": "βp = Σ wᵢβᵢ;  E(R) = rf + β(rm − rf);  β = Cov(i, m) / σm²",
+      "variables": "",
+      "ejemplo": "0.4 × 1.2 + 0.6 × 0.8 = 0.96"
+    },
+    {
+      "id": "F-IYF-2.1-04",
+      "subarea": "2.1",
+      "nombre": "Medidas de desempeño",
+      "expresion": "Sharpe = (Rp − rf)/σp;  Treynor = (Rp − rf)/βp;  Alfa de Jensen = Rp − [rf + β(rm − rf)]",
+      "variables": "",
+      "ejemplo": "Sharpe (12 − 8)/10 = 0.4"
+    },
+    {
+      "id": "F-IYF-2.1-05",
+      "subarea": "2.1",
+      "nombre": "VaR paramétrico",
+      "expresion": "VaR = Valor × z × σ × √t",
+      "variables": "z: 1.645 (95 %) o 2.33 (99 %); t: días",
+      "ejemplo": "1,000,000 × 1.645 × 2 % = 32,900"
+    },
+    {
+      "id": "F-IYF-2.2-01",
+      "subarea": "2.2",
+      "nombre": "Anualidades y perpetuidades",
+      "expresion": "VP = A[1 − (1 + i)⁻ⁿ]/i;  VF = A[(1 + i)ⁿ − 1]/i;  Perpetuidad = A/i;  Creciente = A/(i − g)",
+      "variables": "A: pago periódico; i: tasa por periodo",
+      "ejemplo": "1,200/0.08 = 15,000"
+    },
+    {
+      "id": "F-IYF-2.2-02",
+      "subarea": "2.2",
+      "nombre": "Cetes (instrumento a descuento)",
+      "expresion": "P = VN(1 − d·t/360);  r = (VN/P − 1)·360/t",
+      "variables": "d: tasa de descuento; r: rendimiento; t: días",
+      "ejemplo": "VN 10, d 10 %, 28 días → P = 9.9222"
+    },
+    {
+      "id": "F-IYF-2.2-03",
+      "subarea": "2.2",
+      "nombre": "Precio de un bono",
+      "expresion": "P = Σ C/(1 + y)ᵗ + VN/(1 + y)ⁿ",
+      "variables": "C: cupón; y: rendimiento al vencimiento; VN: valor nominal",
+      "ejemplo": "Cupón 100, y 8 %, 3 años → 1,051.54"
+    },
+    {
+      "id": "F-IYF-2.2-04",
+      "subarea": "2.2",
+      "nombre": "Forward de tipo de cambio",
+      "expresion": "F = S(1 + i_MX·t/360)/(1 + i_US·t/360)",
+      "variables": "S: tipo de cambio spot",
+      "ejemplo": "17 × 1.025/1.0125 ≈ 17.2099"
+    },
+    {
+      "id": "F-IYF-2.3-01",
+      "subarea": "2.3",
+      "nombre": "Índices ponderados",
+      "expresion": "Por capitalización: Σ PᵢNᵢ;  Por precio: Σ Pᵢ",
+      "variables": "P: precio; N: acciones en circulación",
+      "ejemplo": "A sube 10 %: 3.33 % (capitalización) vs 6.67 % (precio)"
+    },
+    {
+      "id": "F-IYF-2.3-02",
+      "subarea": "2.3",
+      "nombre": "Tipo de cambio cruzado",
+      "expresion": "EUR/MXN = (EUR/USD) × (USD/MXN)",
+      "variables": "",
+      "ejemplo": "1.10 × 17.00 = 18.70"
+    },
+    {
+      "id": "F-IYF-2.4-01",
+      "subarea": "2.4",
+      "nombre": "Interés simple en instrumentos bancarios",
+      "expresion": "I = C × i × t/360",
+      "variables": "C: capital; i: tasa anual; t: días",
+      "ejemplo": "50,000 × 0.09 × 91/360 = 1,137.50"
+    },
+    {
+      "id": "F-IYF-2.4-02",
+      "subarea": "2.4",
+      "nombre": "Pago de un crédito con pagos iguales",
+      "expresion": "A = C·i / [1 − (1 + i)⁻ⁿ]",
+      "variables": "i: tasa por periodo; n: número de pagos",
+      "ejemplo": "1,000,000 a 1 % mensual, 240 pagos → 11,010.86"
+    }
+  ]
+}

@@ -519,31 +519,127 @@
           "nombre": "Inversiones y financiamiento",
           "seccion": "Disciplinar",
           "archivo": "areas/fin_inversiones.json",
-          "activa": false,
+          "activa": true,
           "subareas": [
             {
               "id": "2.1",
               "nombre": "Riesgo y rendimiento",
               "reactivos": 12,
-              "temas": []
+              "temas": [
+                {
+                  "id": "rendimiento",
+                  "nombre": "Rendimiento esperado, histórico y real"
+                },
+                {
+                  "id": "riesgo",
+                  "nombre": "Varianza, desviación estándar y coeficiente de variación"
+                },
+                {
+                  "id": "portafolio",
+                  "nombre": "Portafolios, correlación y diversificación"
+                },
+                {
+                  "id": "capm",
+                  "nombre": "Beta, CAPM y medidas de desempeño"
+                },
+                {
+                  "id": "var",
+                  "nombre": "Valor en riesgo (VaR)"
+                },
+                {
+                  "id": "perfil",
+                  "nombre": "Perfil y aversión al riesgo del inversionista"
+                }
+              ]
             },
             {
               "id": "2.2",
               "nombre": "Instrumentos y herramientas financieras",
               "reactivos": 12,
-              "temas": []
+              "temas": [
+                {
+                  "id": "matematicas",
+                  "nombre": "Tasas equivalentes, anualidades y perpetuidades"
+                },
+                {
+                  "id": "deuda",
+                  "nombre": "Instrumentos de deuda: Cetes, bonos e indexados"
+                },
+                {
+                  "id": "acciones",
+                  "nombre": "Valor intrínseco y valor de mercado"
+                },
+                {
+                  "id": "derivados",
+                  "nombre": "Derivados: futuros, forwards, opciones y swaps"
+                }
+              ]
             },
             {
               "id": "2.3",
               "nombre": "Mercados financieros",
               "reactivos": 13,
-              "temas": []
+              "temas": [
+                {
+                  "id": "estructura",
+                  "nombre": "Estructura de los mercados financieros"
+                },
+                {
+                  "id": "colocacion",
+                  "nombre": "Emisión, colocación y operación de valores"
+                },
+                {
+                  "id": "indices",
+                  "nombre": "Índices bursátiles"
+                },
+                {
+                  "id": "instrumentos",
+                  "nombre": "ADR, CPO, ETF y otros vehículos"
+                },
+                {
+                  "id": "analisis",
+                  "nombre": "Análisis fundamental y técnico"
+                },
+                {
+                  "id": "arbitraje",
+                  "nombre": "Arbitraje y tipo de cambio"
+                },
+                {
+                  "id": "eficiencia",
+                  "nombre": "Eficiencia y anomalías del mercado"
+                }
+              ]
             },
             {
               "id": "2.4",
               "nombre": "Gestión de servicios y operaciones financieras",
               "reactivos": 12,
-              "temas": []
+              "temas": [
+                {
+                  "id": "banca",
+                  "nombre": "Productos y servicios bancarios"
+                },
+                {
+                  "id": "credito",
+                  "nombre": "Crédito, factoraje y arrendamiento"
+                },
+                {
+                  "id": "seguros",
+                  "nombre": "Seguros y fideicomisos"
+                },
+                {
+                  "id": "fondos",
+                  "nombre": "Fondos de inversión y gestión activa o pasiva"
+                },
+                {
+                  "id": "retiro",
+                  "nombre": "Afores, cajas de ahorro y fondos de pensiones"
+                },
+                {
+                  "id": "asesoria",
+                  "nombre": "Asesoría de inversiones y perfil del cliente"
+                }
+              ]
             }
           ]
         },
