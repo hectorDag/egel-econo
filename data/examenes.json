@@ -412,25 +412,104 @@
           "nombre": "Ecosistema financiero empresarial",
           "seccion": "Disciplinar",
           "archivo": "areas/fin_ecosistema.json",
-          "activa": false,
+          "activa": true,
           "subareas": [
             {
               "id": "1.1",
               "nombre": "Estados financieros",
               "reactivos": 17,
-              "temas": []
+              "temas": [
+                {
+                  "id": "estados",
+                  "nombre": "Estados financieros básicos y NIF"
+                },
+                {
+                  "id": "analisis",
+                  "nombre": "Análisis vertical y horizontal"
+                },
+                {
+                  "id": "razones",
+                  "nombre": "Razones financieras y DuPont"
+                },
+                {
+                  "id": "depreciacion",
+                  "nombre": "Depreciación y amortización"
+                },
+                {
+                  "id": "flujo",
+                  "nombre": "Flujo de efectivo"
+                },
+                {
+                  "id": "valor",
+                  "nombre": "EVA, Z-Score, dividendos y valor"
+                }
+              ]
             },
             {
               "id": "1.2",
               "nombre": "Presupuestos",
               "reactivos": 17,
-              "temas": []
+              "temas": [
+                {
+                  "id": "maestro",
+                  "nombre": "Presupuesto maestro y operativo"
+                },
+                {
+                  "id": "efectivo",
+                  "nombre": "Presupuesto de efectivo y capital de trabajo"
+                },
+                {
+                  "id": "pronosticos",
+                  "nombre": "Pronósticos y variables exógenas"
+                },
+                {
+                  "id": "inventarios",
+                  "nombre": "Inventarios y cantidad económica de pedido (EOQ)"
+                },
+                {
+                  "id": "apalancamiento",
+                  "nombre": "Punto de equilibrio y apalancamiento"
+                },
+                {
+                  "id": "cambio",
+                  "nombre": "Tipo de cambio en el presupuesto"
+                }
+              ]
             },
             {
               "id": "1.3",
               "nombre": "Estructura y costo de capital",
               "reactivos": 16,
-              "temas": []
+              "temas": [
+                {
+                  "id": "costos",
+                  "nombre": "Costo de la deuda y del capital propio"
+                },
+                {
+                  "id": "wacc",
+                  "nombre": "Costo de capital promedio ponderado (WACC)"
+                },
+                {
+                  "id": "riesgo",
+                  "nombre": "Beta, prima por riesgo y riesgo país"
+                },
+                {
+                  "id": "estructura",
+                  "nombre": "Estructura de capital y Modigliani-Miller"
+                },
+                {
+                  "id": "dividendos",
+                  "nombre": "Política de dividendos y utilidades retenidas"
+                },
+                {
+                  "id": "fuentes",
+                  "nombre": "Fuentes de financiamiento de largo plazo"
+                },
+                {
+                  "id": "evaluacion",
+                  "nombre": "Evaluación de proyectos con el costo de capital"
+                }
+              ]
             }
           ]
         },
