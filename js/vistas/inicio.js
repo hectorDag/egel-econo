@@ -65,7 +65,7 @@ Vistas.sesion = {
       if (plan.activa) paso2 = { texto: `Práctica: ${Plan.describir(plan)}`, hash: `#practica?clave=${encodeURIComponent(plan.clave)}${plan.tema ? '&tema=' + plan.tema : ''}&auto=1&min=40&paso=practica` };
       else paso2 = { texto: 'Práctica de tus temas más débiles (el área del día aún no está en la app)', hash: '#practica?debiles=1&auto=1&min=40&paso=practica' };
     } else if (plan && plan.tipo === 'mini-simulacro') paso2 = { texto: 'Mini simulacro de 20 reactivos', hash: '#simulacros?nuevo=mini&paso=practica' };
-    else if (plan && plan.tipo === 'simulacro-parcial') paso2 = { texto: 'Simulacro parcial (puedes pausarlo y terminarlo en varias sesiones)', hash: '#simulacros?nuevo=parcial&paso=practica' };
+    else if (plan && plan.tipo === 'simulacro-parcial') paso2 = { texto: 'Medio simulacro (puedes pausarlo y terminarlo en varias sesiones)', hash: '#simulacros?nuevo=parcial&paso=practica' };
     else if (plan && plan.tipo === 'repaso-general') paso2 = { texto: 'Repaso general de temas débiles', hash: '#practica?debiles=1&auto=1&min=40&paso=practica' };
     else paso2.hash = '#practica?debiles=1&auto=1&min=40&paso=practica';
 

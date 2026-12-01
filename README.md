@@ -1,9 +1,23 @@
-# Estudio EGEL Plus ECONO
+# Estudio EGEL Plus ECONO y FINANZAS
 
-App web de estudio para el EGEL Plus ECONO de Ceneval. Incluye práctica por tema, repaso espaciado (SM-2), simulacros con cronómetro, tablero de avance, plan diario hasta la fecha meta, misiones, XP y fórmulas.
+App web de estudio para el EGEL Plus ECONO y el EGEL Plus FINANZAS de Ceneval. El examen se elige en **Ajustes**; cada uno guarda su propio plan. Incluye práctica por tema, repaso espaciado (SM-2), simulacros con cronómetro, tablero de avance, plan diario hasta la fecha meta, misiones, XP y fórmulas.
 
 - Sin servidor ni registro. El progreso se guarda en el navegador (localStorage) y se respalda desde **Ajustes → Exportar progreso**.
-- Las preguntas son originales, basadas en el temario del curso. No son reactivos de Ceneval.
+- Las preguntas son originales, basadas en el temario del curso, las guías Ceneval y su bibliografía sugerida. No son reactivos de Ceneval.
+
+## Contenido del banco
+
+| Examen | Área | Subáreas | Preguntas |
+|---|---|---|---|
+| ECONO | Microeconomía | 1.1, 1.2 | 86 |
+| ECONO | Macroeconomía | 2.1, 2.2, 2.3 | 108 |
+| ECONO | Proyectos de inversión | 3.1 a 3.4 | 121 |
+| FINANZAS | Ecosistema financiero empresarial | 1.1 a 1.3 | 93 |
+| FINANZAS | Inversiones y financiamiento | 2.1 a 2.4 | 122 |
+| FINANZAS | Marco legal y responsabilidad social | 3.1 a 3.3 | 90 |
+| Ambos | Lenguaje y comunicación | CL, RI | 60 |
+
+Simulacros: completo (igual que el examen real), medio (la mitad) y mini (20), siempre con la proporción oficial y el tiempo oficial por reactivo de cada examen.
 
 ## Estructura
 
@@ -50,8 +64,9 @@ herramientas/validar.py  revisa el banco antes de publicar
 
 La app la toma sola: aparece en práctica, simulacros (con su proporción oficial), avance y plan. El progreso existente no se pierde.
 
-- **Economía financiera (U4) o FINANZAS:** el catálogo ya trae el examen `finanzas` con sus áreas. Se activan igual, y el examen se cambia en Ajustes. La U4 también puede agregarse como área extra dentro de `econo`.
-- **Lenguaje y comunicación:** usa `data/areas/lenguaje.json`. Las lecturas van como `casos`, con sus preguntas ligadas por `casoId`.
+- **Ambos exámenes** comparten `data/areas/lenguaje.json` (Lenguaje y comunicación). Las lecturas van como `casos`, con sus preguntas ligadas por `casoId`.
+- **FINANZAS** usa `fin_ecosistema.json`, `fin_inversiones.json` y `fin_marco_legal.json`. Sus subáreas se numeran igual que las de ECONO (1.1, 2.1…), pero la app las distingue por el área (`EFE|1.1` frente a `MIC|1.1`), así que no se mezclan.
+- **Un área extra** (por ejemplo, la U4 de Economía financiera) se agrega como un área más dentro del examen que corresponda.
 
 ## Probar en tu computadora
 

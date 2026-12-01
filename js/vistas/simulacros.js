@@ -3,7 +3,7 @@ Vistas.simulacros = {
     const e = Progreso.e;
     if (q.ver !== undefined && e.simulacros[q.ver]) return this.resultado(c, e.simulacros[q.ver], Number(q.ver));
     if (q.nuevo && !e.simEnCurso) {
-      const s = Simulacro.armar(q.nuevo === 'parcial' ? 'parcial' : 'mini');
+      const s = Simulacro.armar(Simulacro.TIPOS.includes(q.nuevo) ? q.nuevo : 'mini');
       if (!s.ids.length) { c.innerHTML = '<div class="tarjeta"><p>No hay preguntas suficientes para armar un simulacro.</p></div>'; return; }
       s.paso = q.paso || null;
       e.simEnCurso = s; Progreso.guardar();
@@ -19,24 +19,26 @@ Vistas.simulacros = {
       const disp = cu.reduce((a, x) => a + Math.min(x.n, Datos.preguntas.filter(p => p.clave === x.clave).length), 0);
       return { n, disp, min: Math.round(n * Simulacro.MIN_POR_REACTIVO), cu };
     };
-    const P = desc('parcial'), M = desc('mini');
     const reparto = d => d.cu.map(x => `${x.clave.split('|')[1]}: ${x.n}`).join(' · ');
-    c.innerHTML = `<header class="cab"><h1>Simulacros</h1><p class="sub">Tiempo oficial: 9 horas para 205 reactivos (≈ 2.6 min por reactivo). Sin retroalimentación hasta terminar.</p></header>
-      <div class="rejilla-2">
-        <section class="tarjeta"><h2>Simulacro parcial</h2>
-          <p>${P.n} reactivos con la proporción oficial de las áreas activas.<br><span class="gris">${reparto(P)}</span></p>
-          <p>⏱ ${U.reloj(P.min * 60)} h · puedes pausarlo y continuar otro día.</p>
-          ${P.disp < P.n ? `<p class="nota">Por ahora el banco solo tiene ${P.disp} de los ${P.n} reactivos necesarios; el simulacro será más corto.</p>` : ''}
-          <a class="btn btn-primario" href="#simulacros?nuevo=parcial">Empezar simulacro parcial</a></section>
-        <section class="tarjeta"><h2>Mini simulacro</h2>
-          <p>20 reactivos repartidos según el peso oficial.<br><span class="gris">${reparto(M)}</span></p>
-          <p>⏱ ${M.min} min.</p>
-          ${M.disp < M.n ? `<p class="nota">El banco tiene ${M.disp} de los ${M.n} reactivos necesarios.</p>` : ''}
-          <a class="btn btn-primario" href="#simulacros?nuevo=mini">Empezar mini simulacro</a></section>
-      </div>
+    const ex = Datos.examen;
+    const textos = {
+      completo: d => `${d.n} reactivos, igual que el examen real, con la proporción oficial.`,
+      parcial: d => `${d.n} reactivos (la mitad del examen) con la proporción oficial.`,
+      mini: d => `${d.n} reactivos repartidos según el peso oficial.`
+    };
+    const tarjeta = tipo => {
+      const d = desc(tipo);
+      return `<section class="tarjeta"><h2>${Simulacro.nombre(tipo)}</h2>
+          <p>${textos[tipo](d)}<br><span class="gris">${reparto(d)}</span></p>
+          <p>⏱ ${d.min >= 60 ? U.reloj(d.min * 60) + ' h' : d.min + ' min'}${tipo === 'mini' ? '' : ' · puedes pausarlo y continuar otro día.'}</p>
+          ${d.disp < d.n ? `<p class="nota">Por ahora el banco solo tiene ${d.disp} de los ${d.n} reactivos necesarios; el simulacro será más corto.</p>` : ''}
+          <a class="btn btn-primario" href="#simulacros?nuevo=${tipo}">Empezar</a></section>`;
+    };
+    c.innerHTML = `<header class="cab"><h1>Simulacros</h1><p class="sub">Tiempo oficial del ${U.esc(ex.nombre)}: ${Math.round(ex.minutosTotales / 60)} horas para ${ex.reactivosTotales} reactivos (≈ ${Simulacro.MIN_POR_REACTIVO.toFixed(1)} min por reactivo). Sin retroalimentación hasta terminar.</p></header>
+      <div class="rejilla-3">${Simulacro.TIPOS.map(tarjeta).join('')}</div>
       <section class="tarjeta"><h2>Historial</h2>
       ${e.simulacros.length ? `<div class="tabla-scroll"><table class="tabla"><thead><tr><th>Fecha</th><th>Tipo</th><th>Reactivos</th><th>Calificación</th><th>Tiempo</th><th></th></tr></thead><tbody>
-        ${e.simulacros.map((s, i) => ({ s, i })).reverse().map(({ s, i }) => `<tr><td>${U.fechaCorta(s.fecha)}</td><td>${s.tipo === 'parcial' ? 'Parcial' : 'Mini'}</td><td>${s.n}</td>
+        ${e.simulacros.map((s, i) => ({ s, i })).reverse().map(({ s, i }) => `<tr><td>${U.fechaCorta(s.fecha)}</td><td>${Simulacro.corto(s.tipo)}</td><td>${s.n}</td>
           <td><b>${U.pct(s.ok, s.n)} %</b> (${s.ok}/${s.n})</td><td>${U.reloj(s.segundos)}</td><td><a href="#simulacros?ver=${i}">Ver</a></td></tr>`).join('')}
         </tbody></table></div>` : '<p class="gris">Todavía no has hecho simulacros.</p>'}</section>`;
   },
@@ -45,7 +47,7 @@ Vistas.simulacros = {
     const s = Progreso.e.simEnCurso;
     const n = s.ids.length;
     s.marcadas = s.marcadas || [];
-    c.innerHTML = `<div class="barra-sesion sim"><div><b>${s.tipo === 'parcial' ? 'Simulacro parcial' : 'Mini simulacro'}</b></div>
+    c.innerHTML = `<div class="barra-sesion sim"><div><b>${Simulacro.nombre(s.tipo)}</b></div>
       <div id="sm-reloj" class="reloj"></div><div id="sm-cont"></div>
       <button class="btn btn-texto" id="sm-pausa">Pausar y salir</button><button class="btn btn-primario" id="sm-fin">Terminar y calificar</button></div>
       ${s.faltantes && s.faltantes.length ? `<p class="nota">Banco incompleto: ${U.esc(s.faltantes.join('; '))}.</p>` : ''}
@@ -125,7 +127,7 @@ Vistas.simulacros = {
       return `<tr><td>${U.esc(Datos.etiquetaSub(clave))}</td><td>${s.ok}/${s.n}</td><td><div class="barra ${p < 60 ? 'baja' : ''}"><span style="width:${p}%"></span></div></td><td><b>${p} %</b></td></tr>`;
     }).join('');
     const calif = U.pct(r.ok, r.n);
-    c.innerHTML = `<header class="cab"><h1>Resultado del simulacro</h1><p class="sub">${U.fechaLarga(r.fecha)} · ${r.tipo === 'parcial' ? 'Simulacro parcial' : 'Mini simulacro'} · tiempo usado ${U.reloj(r.segundos)}</p></header>
+    c.innerHTML = `<header class="cab"><h1>Resultado del simulacro</h1><p class="sub">${U.fechaLarga(r.fecha)} · ${Simulacro.nombre(r.tipo)} · tiempo usado ${U.reloj(r.segundos)}</p></header>
       <div class="kpis"><div class="kpi"><div class="kpi-val ${calif < 60 ? 'rojo' : 'verde'}">${calif} %</div><div class="kpi-etq">${r.ok} de ${r.n} correctas</div></div>
         <div class="kpi"><div class="kpi-val">${r.fallidas.length}</div><div class="kpi-etq">falladas (ya están en tus tarjetas)</div></div></div>
       <section class="tarjeta"><h2>Por subárea</h2><div class="tabla-scroll"><table class="tabla"><thead><tr><th>Subárea</th><th>Aciertos</th><th></th><th>%</th></tr></thead><tbody>${filas}</tbody></table></div></section>

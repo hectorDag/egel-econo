@@ -53,7 +53,7 @@ const Plan = {
       }
     });
 
-    // Reserva final: sábados = simulacro parcial; resto alterna mini simulacro y repaso general.
+    // Reserva final: sábados = medio simulacro (la mitad del examen); resto alterna mini simulacro y repaso general.
     let alterna = 0;
     for (let f = inicioReserva < hoy ? hoy : inicioReserva; f <= meta; f = U.sumarDias(f, 1)) {
       const sabado = U.aFecha(f).getDay() === 6;
@@ -88,6 +88,6 @@ const Plan = {
       const sub = Datos.etiquetaSub(d.clave);
       return d.tema ? `${sub}: ${Datos.nombreTema(d.clave, d.tema)}` : sub;
     }
-    return { 'simulacro-parcial': 'Simulacro parcial (sesión larga)', 'mini-simulacro': 'Mini simulacro de 20 + revisión', 'repaso-general': 'Repaso general de temas débiles' }[d.tipo];
+    return { 'simulacro-parcial': 'Medio simulacro (sesión larga)', 'mini-simulacro': 'Mini simulacro de 20 + revisión', 'repaso-general': 'Repaso general de temas débiles' }[d.tipo];
   }
 };

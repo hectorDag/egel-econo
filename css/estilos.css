@@ -32,6 +32,9 @@ h3 { font-size: 1rem; margin: 0 0 8px; }
 .tarjeta { background: var(--panel); border: 1px solid var(--borde); border-radius: var(--radio); padding: 20px 22px; margin-bottom: 18px; box-shadow: var(--sombra); }
 .tarjeta.error { border-color: var(--rojo); }
 .rejilla-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.rejilla-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.rejilla-3 > .tarjeta { margin-bottom: 18px; display: flex; flex-direction: column; }
+.rejilla-3 > .tarjeta .btn { margin-top: auto; align-self: flex-start; }
 .rejilla-2 > .tarjeta { margin-bottom: 18px; }
 .gris { color: var(--gris); }
 .nota { background: var(--ambar-suave); color: var(--ambar); padding: 8px 12px; border-radius: 8px; font-size: .92rem; }
@@ -173,7 +176,7 @@ h3 { font-size: 1rem; margin: 0 0 8px; }
   #lateral { position: fixed; left: 0; top: 0; z-index: 30; width: 250px; transform: translateX(-100%); transition: transform .2s; }
   body.menu-abierto #lateral { transform: none; box-shadow: 0 0 0 100vmax rgba(0,0,0,.35); }
   main { padding: 18px 14px 50px; }
-  .rejilla-2, .sim-cuerpo { grid-template-columns: 1fr; }
+  .rejilla-2, .rejilla-3, .sim-cuerpo { grid-template-columns: 1fr; }
   .kpis { grid-template-columns: 1fr 1fr; }
   .form .fila { grid-template-columns: 1fr; }
   .sim-mapa { position: static; }

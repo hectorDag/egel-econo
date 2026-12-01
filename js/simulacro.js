@@ -1,11 +1,24 @@
 /* Armado y calificación de simulacros. */
 const Simulacro = {
-  MIN_POR_REACTIVO: 540 / 205,   // ≈ 2.63 min
+  TIPOS: ['completo', 'parcial', 'mini'],
+  // Tiempo oficial por reactivo del examen elegido (ECONO: 540 min / 205 ≈ 2.6 min).
+  get MIN_POR_REACTIVO() {
+    const ex = Datos.examen || {};
+    return (ex.minutosTotales || 540) / (ex.reactivosTotales || 205);
+  },
 
+  nombre(tipo) {
+    return { completo: 'Simulacro completo', parcial: 'Medio simulacro', mini: 'Mini simulacro' }[tipo] || 'Simulacro';
+  },
+  corto(tipo) { return { completo: 'Completo', parcial: 'Medio', mini: 'Mini' }[tipo] || tipo; },
+
+  // Reactivos por subárea: completo = cifras oficiales; medio = la mitad; mini = 20. Siempre con la proporción oficial.
   cuotas(tipo) {
     const subs = Datos.subareas().filter(s => s.activa);
-    if (tipo === 'parcial') return subs.map(s => ({ clave: s.clave, n: s.sub.reactivos }));
-    const reparto = U.repartir(20, subs.map(s => s.sub.reactivos));
+    if (tipo === 'completo') return subs.map(s => ({ clave: s.clave, n: s.sub.reactivos }));
+    const total = subs.reduce((a, s) => a + s.sub.reactivos, 0);
+    const n = tipo === 'parcial' ? Math.round(total / 2) : 20;
+    const reparto = U.repartir(n, subs.map(s => s.sub.reactivos));
     return subs.map((s, i) => ({ clave: s.clave, n: reparto[i] }));
   },
 
