@@ -107,24 +107,28 @@
               "reactivos": 21,
               "temas": [
                 {
-                  "id": "agregados",
-                  "nombre": "Macroeconomía y agentes representativos"
+                  "id": "pib",
+                  "nombre": "El PIB y sus enfoques de medición"
                 },
                 {
-                  "id": "pib-enfoques",
-                  "nombre": "PIB y enfoques de medición"
-                },
-                {
-                  "id": "pib-real-deflactor",
-                  "nombre": "PIB nominal, real y deflactor"
-                },
-                {
-                  "id": "crecimiento-percapita",
-                  "nombre": "Tasa de crecimiento y PIB per cápita"
+                  "id": "pib-real",
+                  "nombre": "PIB real, deflactor y crecimiento"
                 },
                 {
                   "id": "inflacion-desempleo",
-                  "nombre": "Inflación, desempleo y Ley de Okun"
+                  "nombre": "Inflación, empleo y desempleo"
+                },
+                {
+                  "id": "balanza",
+                  "nombre": "Balanza de pagos y tipo de cambio"
+                },
+                {
+                  "id": "insumo-producto",
+                  "nombre": "Matriz insumo-producto"
+                },
+                {
+                  "id": "bienestar",
+                  "nombre": "Bienestar y distribución del ingreso"
                 }
               ]
             },
@@ -134,28 +138,28 @@
               "reactivos": 17,
               "temas": [
                 {
-                  "id": "fluctuaciones",
-                  "nombre": "Fluctuaciones y choques"
-                },
-                {
-                  "id": "desequilibrios",
-                  "nombre": "Desequilibrios macroeconómicos"
-                },
-                {
-                  "id": "horizontes",
-                  "nombre": "Corto, mediano y largo plazo"
-                },
-                {
                   "id": "oa-da",
                   "nombre": "Oferta y demanda agregadas"
                 },
                 {
-                  "id": "cruz-keynesiana",
-                  "nombre": "Cruz keynesiana y multiplicador"
+                  "id": "keynesiano",
+                  "nombre": "Modelo keynesiano y multiplicador del gasto"
                 },
                 {
                   "id": "is-lm",
-                  "nombre": "Modelo IS-LM y política económica"
+                  "nombre": "Modelo IS-LM: política fiscal y monetaria"
+                },
+                {
+                  "id": "dinero",
+                  "nombre": "Dinero, banca central y multiplicador monetario"
+                },
+                {
+                  "id": "abierta",
+                  "nombre": "Economía abierta: tipo de cambio y Mundell-Fleming"
+                },
+                {
+                  "id": "politica",
+                  "nombre": "Política fiscal, déficit y deuda"
                 }
               ]
             },
@@ -165,32 +169,24 @@
               "reactivos": 12,
               "temas": [
                 {
-                  "id": "crecimiento-regla70",
-                  "nombre": "Crecimiento y regla del 70"
-                },
-                {
-                  "id": "funcion-agregada",
-                  "nombre": "Función de producción agregada"
+                  "id": "crecimiento",
+                  "nombre": "Medición del crecimiento y función de producción"
                 },
                 {
                   "id": "solow",
-                  "nombre": "Modelo de Solow y regla de oro"
+                  "nombre": "Modelo de Solow"
                 },
                 {
-                  "id": "politicas-crecimiento",
-                  "nombre": "Políticas de crecimiento y policy mix"
+                  "id": "ramsey",
+                  "nombre": "Modelo de Ramsey"
                 },
                 {
-                  "id": "economia-abierta",
-                  "nombre": "Economía abierta y Mundell-Fleming"
+                  "id": "romer",
+                  "nombre": "Crecimiento endógeno: modelo de Romer"
                 },
                 {
-                  "id": "banxico",
-                  "nombre": "Banco de México"
-                },
-                {
-                  "id": "mexico-modelos",
-                  "nombre": "Modelo desarrollista vs. libre mercado"
+                  "id": "convergencia",
+                  "nombre": "Convergencia entre economías"
                 }
               ]
             }
