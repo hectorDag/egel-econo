@@ -8,7 +8,7 @@ Vistas.repaso = {
         <section class="tarjeta"><h2>No tienes tarjetas pendientes hoy ✔</h2>
         <p>Tarjetas en total: <b>${r.total}</b> · mañana tocan: <b>${r.manana}</b> · dominadas (intervalo de 21 días o más): <b>${r.dominadas}</b>.</p>
         <p class="gris">Cada pregunta que fallas en práctica o simulacro se convierte en tarjeta y vuelve al día siguiente. Si la aciertas, regresa en 3 días, luego en 7 y después cada vez más tarde.</p>
-        <div class="botones">${q.paso ? '<a class="btn btn-primario" href="#sesion">Volver a la sesión de hoy</a>' : ''}<a class="btn" href="#practica">Ir a practicar</a></div></section>`;
+        <div class="botones">${q.paso ? '<a class="btn btn-primario" href="#sesion">Volver a la sesión de hoy</a>' : ''}<a class="btn" href="#guia">Ir a la guía</a></div></section>`;
       Progreso.revisarMision();
       return;
     }

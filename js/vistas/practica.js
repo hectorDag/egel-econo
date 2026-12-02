@@ -1,7 +1,7 @@
 Vistas.practica = {
   render(c, q) {
     if (q.auto || q.clave || q.debiles) return this.sesion(c, q);
-    this.formulario(c);
+    App.ir('#guia');
   },
 
   formulario(c) {
@@ -92,7 +92,7 @@ Vistas.practica = {
       lista = lista.slice(0, k);
     }
     if (!lista.length) {
-      c.innerHTML = `<div class="tarjeta"><h2>No hay preguntas con esos filtros</h2><p>Prueba con otra subárea o quita filtros.</p><a class="btn" href="#practica">Volver</a></div>`;
+      c.innerHTML = `<div class="tarjeta"><h2>No hay preguntas con esos filtros</h2><p>Prueba con otra subárea o quita filtros.</p><a class="btn" href="#guia">Volver a la guía</a></div>`;
       return;
     }
     const titulo = q.debiles ? 'Temas débiles' : q.tema ? Datos.nombreTema(q.clave, q.tema) : q.clave ? (q.clave.startsWith('area:') ? Datos.examen.areas.find(a => a.id === q.clave.slice(5)).nombre : Datos.etiquetaSub(q.clave)) : 'Todas las áreas';
@@ -137,7 +137,7 @@ Vistas.practica = {
     const terminar = () => {
       clearInterval(reloj); App.tecla = null;
       if (q.paso) Vistas.sesion.marcar(q.paso);
-      const volver = q.paso ? '<a class="btn btn-primario" href="#sesion">Volver a la sesión de hoy</a>' : '<a class="btn btn-primario" href="#practica">Nueva práctica</a>';
+      const volver = q.paso ? '<a class="btn btn-primario" href="#sesion">Volver a la sesión de hoy</a>' : '<a class="btn btn-primario" href="#guia">Volver a la guía</a>';
       c.innerHTML = `<section class="tarjeta"><h2>Resultado</h2>
         <p class="grande">${ok} / ${hechas} <span class="gris">(${hechas ? U.pct(ok, hechas) : 0} %)</span></p>
         <p>Tiempo: ${U.reloj((Date.now() - inicio) / 1000)} · ${fallidas.length ? `${fallidas.length} preguntas pasaron a tus tarjetas de repaso.` : '¡Sin errores!'}</p>

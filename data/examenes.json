@@ -1,800 +1,403 @@
 {
-  "version": 1,
-  "examenes": [
+ "version": 1,
+ "examenes": [
+  {
+   "id": "econo",
+   "nombre": "EGEL Plus ECONO",
+   "descripcion": "Examen General para el Egreso de la Licenciatura en Economía (guía Ceneval, diciembre de 2026)",
+   "reactivosTotales": 205,
+   "minutosTotales": 540,
+   "areas": [
     {
-      "id": "econo",
-      "nombre": "EGEL Plus ECONO",
-      "descripcion": "Examen General para el Egreso de la Licenciatura en Economía (guía Ceneval, diciembre de 2026)",
-      "reactivosTotales": 205,
-      "minutosTotales": 540,
-      "areas": [
+     "id": "MIC",
+     "numero": "1",
+     "nombre": "Microeconomía",
+     "seccion": "Disciplinar",
+     "archivo": "areas/micro.json",
+     "activa": true,
+     "subareas": [
+      {
+       "id": "1.1",
+       "nombre": "Teoría del consumidor y del productor",
+       "reactivos": 24,
+       "temas": [
         {
-          "id": "MIC",
-          "numero": "1",
-          "nombre": "Microeconomía",
-          "seccion": "Disciplinar",
-          "archivo": "areas/micro.json",
-          "activa": true,
-          "subareas": [
-            {
-              "id": "1.1",
-              "nombre": "Teoría del consumidor y del productor",
-              "reactivos": 24,
-              "temas": [
-                {
-                  "id": "preferencias",
-                  "nombre": "Preferencias, utilidad y curvas de indiferencia"
-                },
-                {
-                  "id": "presupuesto",
-                  "nombre": "Restricción presupuestaria e impuestos"
-                },
-                {
-                  "id": "eleccion",
-                  "nombre": "Elección óptima y demanda individual"
-                },
-                {
-                  "id": "produccion",
-                  "nombre": "Producción en el corto y largo plazo"
-                },
-                {
-                  "id": "costos",
-                  "nombre": "Costos y maximización del beneficio"
-                },
-                {
-                  "id": "incertidumbre",
-                  "nombre": "Elección en condiciones de riesgo"
-                },
-                {
-                  "id": "factores",
-                  "nombre": "Mercados de factores: trabajo y capital"
-                }
-              ]
-            },
-            {
-              "id": "1.2",
-              "nombre": "Análisis del mercado",
-              "reactivos": 26,
-              "temas": [
-                {
-                  "id": "demanda",
-                  "nombre": "Demanda y sus determinantes"
-                },
-                {
-                  "id": "oferta",
-                  "nombre": "Oferta y sus determinantes"
-                },
-                {
-                  "id": "equilibrio",
-                  "nombre": "Equilibrio, excedente y escasez"
-                },
-                {
-                  "id": "movimientos-desplazamientos",
-                  "nombre": "Movimientos vs. desplazamientos"
-                },
-                {
-                  "id": "estructuras-mercado",
-                  "nombre": "Estructuras de mercado"
-                },
-                {
-                  "id": "mano-invisible",
-                  "nombre": "Mecanismo de la competencia"
-                },
-                {
-                  "id": "fallas-mercado",
-                  "nombre": "Bienes públicos e información asimétrica"
-                },
-                {
-                  "id": "ciclo-poblacion",
-                  "nombre": "Ciclo económico y población"
-                }
-              ]
-            }
-          ]
+         "id": "preferencias",
+         "nombre": "Preferencias, utilidad y curvas de indiferencia"
         },
         {
-          "id": "MAC",
-          "numero": "2",
-          "nombre": "Macroeconomía",
-          "seccion": "Disciplinar",
-          "archivo": "areas/macro.json",
-          "activa": true,
-          "subareas": [
-            {
-              "id": "2.1",
-              "nombre": "Contabilidad nacional",
-              "reactivos": 21,
-              "temas": [
-                {
-                  "id": "agregados",
-                  "nombre": "Macroeconomía y agentes representativos"
-                },
-                {
-                  "id": "pib-enfoques",
-                  "nombre": "PIB y enfoques de medición"
-                },
-                {
-                  "id": "pib-real-deflactor",
-                  "nombre": "PIB nominal, real y deflactor"
-                },
-                {
-                  "id": "crecimiento-percapita",
-                  "nombre": "Tasa de crecimiento y PIB per cápita"
-                },
-                {
-                  "id": "inflacion-desempleo",
-                  "nombre": "Inflación, desempleo y Ley de Okun"
-                }
-              ]
-            },
-            {
-              "id": "2.2",
-              "nombre": "Modelos macroeconómicos de corto plazo",
-              "reactivos": 17,
-              "temas": [
-                {
-                  "id": "fluctuaciones",
-                  "nombre": "Fluctuaciones y choques"
-                },
-                {
-                  "id": "desequilibrios",
-                  "nombre": "Desequilibrios macroeconómicos"
-                },
-                {
-                  "id": "horizontes",
-                  "nombre": "Corto, mediano y largo plazo"
-                },
-                {
-                  "id": "oa-da",
-                  "nombre": "Oferta y demanda agregadas"
-                },
-                {
-                  "id": "cruz-keynesiana",
-                  "nombre": "Cruz keynesiana y multiplicador"
-                },
-                {
-                  "id": "is-lm",
-                  "nombre": "Modelo IS-LM y política económica"
-                }
-              ]
-            },
-            {
-              "id": "2.3",
-              "nombre": "Modelos macroeconómicos de largo plazo",
-              "reactivos": 12,
-              "temas": [
-                {
-                  "id": "crecimiento-regla70",
-                  "nombre": "Crecimiento y regla del 70"
-                },
-                {
-                  "id": "funcion-agregada",
-                  "nombre": "Función de producción agregada"
-                },
-                {
-                  "id": "solow",
-                  "nombre": "Modelo de Solow y regla de oro"
-                },
-                {
-                  "id": "politicas-crecimiento",
-                  "nombre": "Políticas de crecimiento y policy mix"
-                },
-                {
-                  "id": "economia-abierta",
-                  "nombre": "Economía abierta y Mundell-Fleming"
-                },
-                {
-                  "id": "banxico",
-                  "nombre": "Banco de México"
-                },
-                {
-                  "id": "mexico-modelos",
-                  "nombre": "Modelo desarrollista vs. libre mercado"
-                }
-              ]
-            }
-          ]
+         "id": "presupuesto",
+         "nombre": "Restricción presupuestaria e impuestos"
         },
         {
-          "id": "PRO",
-          "numero": "3",
-          "nombre": "Proyectos de inversión",
-          "seccion": "Disciplinar",
-          "archivo": "areas/proyectos.json",
-          "activa": true,
-          "subareas": [
-            {
-              "id": "3.1",
-              "nombre": "Fundamentos contables",
-              "reactivos": 10,
-              "temas": [
-                {
-                  "id": "estados-financieros",
-                  "nombre": "Estados financieros y sus elementos"
-                },
-                {
-                  "id": "balance",
-                  "nombre": "Balance general (estado de situación financiera)"
-                },
-                {
-                  "id": "resultados",
-                  "nombre": "Estado de resultados"
-                },
-                {
-                  "id": "flujo-efectivo",
-                  "nombre": "Estado de flujo de efectivo"
-                },
-                {
-                  "id": "razones",
-                  "nombre": "Razones financieras y DuPont"
-                },
-                {
-                  "id": "depreciacion",
-                  "nombre": "Depreciación y amortización"
-                },
-                {
-                  "id": "foda",
-                  "nombre": "Diagnóstico FODA"
-                }
-              ]
-            },
-            {
-              "id": "3.2",
-              "nombre": "Valor del dinero en el tiempo",
-              "reactivos": 12,
-              "temas": [
-                {
-                  "id": "interes-simple",
-                  "nombre": "Interés simple"
-                },
-                {
-                  "id": "interes-compuesto",
-                  "nombre": "Interés compuesto y valor futuro"
-                },
-                {
-                  "id": "valor-presente",
-                  "nombre": "Valor presente y descuento"
-                },
-                {
-                  "id": "tasas",
-                  "nombre": "Tasas nominal, efectiva y real"
-                },
-                {
-                  "id": "anualidades",
-                  "nombre": "Anualidades y perpetuidades"
-                },
-                {
-                  "id": "amortizacion",
-                  "nombre": "Amortización de créditos"
-                },
-                {
-                  "id": "valuacion",
-                  "nombre": "Valuación de bonos y acciones"
-                }
-              ]
-            },
-            {
-              "id": "3.3",
-              "nombre": "Inversión pública",
-              "reactivos": 10,
-              "temas": [
-                {
-                  "id": "ciclo-proyecto",
-                  "nombre": "Ciclo de vida del proyecto"
-                },
-                {
-                  "id": "evaluacion-social",
-                  "nombre": "Evaluación social vs. privada"
-                },
-                {
-                  "id": "precios-sociales",
-                  "nombre": "Precios sociales y externalidades"
-                },
-                {
-                  "id": "indicadores-sociales",
-                  "nombre": "VPN social, TIR social y B/C"
-                },
-                {
-                  "id": "costo-eficiencia",
-                  "nombre": "Costo-eficiencia y CAE"
-                },
-                {
-                  "id": "marco-logico",
-                  "nombre": "Marco lógico y MIR"
-                },
-                {
-                  "id": "indicadores-desempeno",
-                  "nombre": "Indicadores de desempeño en el sector público"
-                }
-              ]
-            },
-            {
-              "id": "3.4",
-              "nombre": "Inversión privada",
-              "reactivos": 13,
-              "temas": [
-                {
-                  "id": "estudios",
-                  "nombre": "Estudios de mercado, técnico, organizacional y financiero"
-                },
-                {
-                  "id": "flujos",
-                  "nombre": "Flujo de efectivo del proyecto"
-                },
-                {
-                  "id": "vpn-tir",
-                  "nombre": "VPN y TIR"
-                },
-                {
-                  "id": "pri-ir",
-                  "nombre": "Periodo de recuperación e índice de rentabilidad"
-                },
-                {
-                  "id": "costo-capital",
-                  "nombre": "TREMA y costo de capital (WACC)"
-                },
-                {
-                  "id": "punto-equilibrio",
-                  "nombre": "Punto de equilibrio y sensibilidad"
-                },
-                {
-                  "id": "econometria",
-                  "nombre": "Interpretación de modelos econométricos"
-                }
-              ]
-            }
-          ]
+         "id": "eleccion",
+         "nombre": "Elección óptima y demanda individual"
         },
         {
-          "id": "LYC",
-          "numero": "T",
-          "nombre": "Lenguaje y comunicación",
-          "seccion": "Transversal",
-          "archivo": "areas/lenguaje.json",
-          "activa": true,
-          "subareas": [
-            {
-              "id": "CL",
-              "nombre": "Comprensión lectora",
-              "reactivos": 30,
-              "temas": [
-                {
-                  "id": "identificacion",
-                  "nombre": "Identificación de información"
-                },
-                {
-                  "id": "interpretacion",
-                  "nombre": "Interpretación"
-                },
-                {
-                  "id": "evaluacion",
-                  "nombre": "Evaluación de la forma y el contenido"
-                }
-              ]
-            },
-            {
-              "id": "RI",
-              "nombre": "Redacción indirecta",
-              "reactivos": 30,
-              "temas": [
-                {
-                  "id": "comunicativa",
-                  "nombre": "Competencia comunicativa"
-                },
-                {
-                  "id": "gramatical",
-                  "nombre": "Competencia gramatical"
-                },
-                {
-                  "id": "ortografica",
-                  "nombre": "Competencia ortográfica"
-                }
-              ]
-            }
-          ]
+         "id": "produccion",
+         "nombre": "Producción en el corto y largo plazo"
+        },
+        {
+         "id": "costos",
+         "nombre": "Costos y maximización del beneficio"
+        },
+        {
+         "id": "incertidumbre",
+         "nombre": "Elección en condiciones de riesgo"
+        },
+        {
+         "id": "factores",
+         "nombre": "Mercados de factores: trabajo y capital"
         }
-      ]
+       ]
+      },
+      {
+       "id": "1.2",
+       "nombre": "Análisis del mercado",
+       "reactivos": 26,
+       "temas": [
+        {
+         "id": "demanda",
+         "nombre": "Demanda y sus determinantes"
+        },
+        {
+         "id": "oferta",
+         "nombre": "Oferta y sus determinantes"
+        },
+        {
+         "id": "equilibrio",
+         "nombre": "Equilibrio, excedente y escasez"
+        },
+        {
+         "id": "movimientos-desplazamientos",
+         "nombre": "Movimientos vs. desplazamientos"
+        },
+        {
+         "id": "estructuras-mercado",
+         "nombre": "Estructuras de mercado"
+        },
+        {
+         "id": "mano-invisible",
+         "nombre": "Mecanismo de la competencia"
+        },
+        {
+         "id": "fallas-mercado",
+         "nombre": "Bienes públicos e información asimétrica"
+        },
+        {
+         "id": "ciclo-poblacion",
+         "nombre": "Ciclo económico y población"
+        }
+       ]
+      }
+     ],
+     "descripcion": "Elecciones de individuos, familias, empresas y gobierno, y sus relaciones en los mercados de bienes y de factores: teoría del consumidor y del productor, estructuras de mercado, bienes públicos, información asimétrica y riesgo."
     },
     {
-      "id": "finanzas",
-      "nombre": "EGEL Plus FINANZAS",
-      "descripcion": "Examen General para el Egreso de la Licenciatura en Finanzas (guía Ceneval, diciembre de 2026)",
-      "reactivosTotales": 200,
-      "minutosTotales": 540,
-      "areas": [
+     "id": "MAC",
+     "numero": "2",
+     "nombre": "Macroeconomía",
+     "seccion": "Disciplinar",
+     "archivo": "areas/macro.json",
+     "activa": true,
+     "subareas": [
+      {
+       "id": "2.1",
+       "nombre": "Contabilidad nacional",
+       "reactivos": 21,
+       "temas": [
         {
-          "id": "EFE",
-          "numero": "1",
-          "nombre": "Ecosistema financiero empresarial",
-          "seccion": "Disciplinar",
-          "archivo": "areas/fin_ecosistema.json",
-          "activa": true,
-          "subareas": [
-            {
-              "id": "1.1",
-              "nombre": "Estados financieros",
-              "reactivos": 17,
-              "temas": [
-                {
-                  "id": "estados",
-                  "nombre": "Estados financieros básicos y NIF"
-                },
-                {
-                  "id": "analisis",
-                  "nombre": "Análisis vertical y horizontal"
-                },
-                {
-                  "id": "razones",
-                  "nombre": "Razones financieras y DuPont"
-                },
-                {
-                  "id": "depreciacion",
-                  "nombre": "Depreciación y amortización"
-                },
-                {
-                  "id": "flujo",
-                  "nombre": "Flujo de efectivo"
-                },
-                {
-                  "id": "valor",
-                  "nombre": "EVA, Z-Score, dividendos y valor"
-                }
-              ]
-            },
-            {
-              "id": "1.2",
-              "nombre": "Presupuestos",
-              "reactivos": 17,
-              "temas": [
-                {
-                  "id": "maestro",
-                  "nombre": "Presupuesto maestro y operativo"
-                },
-                {
-                  "id": "efectivo",
-                  "nombre": "Presupuesto de efectivo y capital de trabajo"
-                },
-                {
-                  "id": "pronosticos",
-                  "nombre": "Pronósticos y variables exógenas"
-                },
-                {
-                  "id": "inventarios",
-                  "nombre": "Inventarios y cantidad económica de pedido (EOQ)"
-                },
-                {
-                  "id": "apalancamiento",
-                  "nombre": "Punto de equilibrio y apalancamiento"
-                },
-                {
-                  "id": "cambio",
-                  "nombre": "Tipo de cambio en el presupuesto"
-                }
-              ]
-            },
-            {
-              "id": "1.3",
-              "nombre": "Estructura y costo de capital",
-              "reactivos": 16,
-              "temas": [
-                {
-                  "id": "costos",
-                  "nombre": "Costo de la deuda y del capital propio"
-                },
-                {
-                  "id": "wacc",
-                  "nombre": "Costo de capital promedio ponderado (WACC)"
-                },
-                {
-                  "id": "riesgo",
-                  "nombre": "Beta, prima por riesgo y riesgo país"
-                },
-                {
-                  "id": "estructura",
-                  "nombre": "Estructura de capital y Modigliani-Miller"
-                },
-                {
-                  "id": "dividendos",
-                  "nombre": "Política de dividendos y utilidades retenidas"
-                },
-                {
-                  "id": "fuentes",
-                  "nombre": "Fuentes de financiamiento de largo plazo"
-                },
-                {
-                  "id": "evaluacion",
-                  "nombre": "Evaluación de proyectos con el costo de capital"
-                }
-              ]
-            }
-          ]
+         "id": "agregados",
+         "nombre": "Macroeconomía y agentes representativos"
         },
         {
-          "id": "IYF",
-          "numero": "2",
-          "nombre": "Inversiones y financiamiento",
-          "seccion": "Disciplinar",
-          "archivo": "areas/fin_inversiones.json",
-          "activa": true,
-          "subareas": [
-            {
-              "id": "2.1",
-              "nombre": "Riesgo y rendimiento",
-              "reactivos": 12,
-              "temas": [
-                {
-                  "id": "rendimiento",
-                  "nombre": "Rendimiento esperado, histórico y real"
-                },
-                {
-                  "id": "riesgo",
-                  "nombre": "Varianza, desviación estándar y coeficiente de variación"
-                },
-                {
-                  "id": "portafolio",
-                  "nombre": "Portafolios, correlación y diversificación"
-                },
-                {
-                  "id": "capm",
-                  "nombre": "Beta, CAPM y medidas de desempeño"
-                },
-                {
-                  "id": "var",
-                  "nombre": "Valor en riesgo (VaR)"
-                },
-                {
-                  "id": "perfil",
-                  "nombre": "Perfil y aversión al riesgo del inversionista"
-                }
-              ]
-            },
-            {
-              "id": "2.2",
-              "nombre": "Instrumentos y herramientas financieras",
-              "reactivos": 12,
-              "temas": [
-                {
-                  "id": "matematicas",
-                  "nombre": "Tasas equivalentes, anualidades y perpetuidades"
-                },
-                {
-                  "id": "deuda",
-                  "nombre": "Instrumentos de deuda: Cetes, bonos e indexados"
-                },
-                {
-                  "id": "acciones",
-                  "nombre": "Valor intrínseco y valor de mercado"
-                },
-                {
-                  "id": "derivados",
-                  "nombre": "Derivados: futuros, forwards, opciones y swaps"
-                }
-              ]
-            },
-            {
-              "id": "2.3",
-              "nombre": "Mercados financieros",
-              "reactivos": 13,
-              "temas": [
-                {
-                  "id": "estructura",
-                  "nombre": "Estructura de los mercados financieros"
-                },
-                {
-                  "id": "colocacion",
-                  "nombre": "Emisión, colocación y operación de valores"
-                },
-                {
-                  "id": "indices",
-                  "nombre": "Índices bursátiles"
-                },
-                {
-                  "id": "instrumentos",
-                  "nombre": "ADR, CPO, ETF y otros vehículos"
-                },
-                {
-                  "id": "analisis",
-                  "nombre": "Análisis fundamental y técnico"
-                },
-                {
-                  "id": "arbitraje",
-                  "nombre": "Arbitraje y tipo de cambio"
-                },
-                {
-                  "id": "eficiencia",
-                  "nombre": "Eficiencia y anomalías del mercado"
-                }
-              ]
-            },
-            {
-              "id": "2.4",
-              "nombre": "Gestión de servicios y operaciones financieras",
-              "reactivos": 12,
-              "temas": [
-                {
-                  "id": "banca",
-                  "nombre": "Productos y servicios bancarios"
-                },
-                {
-                  "id": "credito",
-                  "nombre": "Crédito, factoraje y arrendamiento"
-                },
-                {
-                  "id": "seguros",
-                  "nombre": "Seguros y fideicomisos"
-                },
-                {
-                  "id": "fondos",
-                  "nombre": "Fondos de inversión y gestión activa o pasiva"
-                },
-                {
-                  "id": "retiro",
-                  "nombre": "Afores, cajas de ahorro y fondos de pensiones"
-                },
-                {
-                  "id": "asesoria",
-                  "nombre": "Asesoría de inversiones y perfil del cliente"
-                }
-              ]
-            }
-          ]
+         "id": "pib-enfoques",
+         "nombre": "PIB y enfoques de medición"
         },
         {
-          "id": "MLR",
-          "numero": "3",
-          "nombre": "Marco legal y responsabilidad social",
-          "seccion": "Disciplinar",
-          "archivo": "areas/fin_marco_legal.json",
-          "activa": true,
-          "subareas": [
-            {
-              "id": "3.1",
-              "nombre": "Sistema financiero mexicano",
-              "reactivos": 15,
-              "temas": [
-                {
-                  "id": "autoridades",
-                  "nombre": "Autoridades financieras y sus funciones"
-                },
-                {
-                  "id": "entidades",
-                  "nombre": "Entidades del sistema financiero"
-                },
-                {
-                  "id": "auxiliares",
-                  "nombre": "Organizaciones auxiliares de crédito y Sofomes"
-                },
-                {
-                  "id": "autorregulacion",
-                  "nombre": "Autorregulación y prestadores de servicios"
-                },
-                {
-                  "id": "banca",
-                  "nombre": "Banca comercial y banca de desarrollo"
-                },
-                {
-                  "id": "basilea",
-                  "nombre": "Capitalización bancaria (ICAP) y Basilea"
-                },
-                {
-                  "id": "fintech",
-                  "nombre": "Ecosistema Fintech"
-                },
-                {
-                  "id": "politica",
-                  "nombre": "Política macroeconómica y decisiones financieras"
-                }
-              ]
-            },
-            {
-              "id": "3.2",
-              "nombre": "Código de Ética Profesional de la Comunidad Bursátil Mexicana y Normas de Responsabilidad Social",
-              "reactivos": 14,
-              "temas": [
-                {
-                  "id": "principios",
-                  "nombre": "Principios de ética profesional bursátil"
-                },
-                {
-                  "id": "dilemas",
-                  "nombre": "Dilemas éticos en la práctica"
-                },
-                {
-                  "id": "informacion",
-                  "nombre": "Información privilegiada y conflicto de interés"
-                },
-                {
-                  "id": "esg",
-                  "nombre": "Criterios ESG y reporte de sustentabilidad"
-                },
-                {
-                  "id": "verdes",
-                  "nombre": "Bonos verdes, sociales y sustentables"
-                }
-              ]
-            },
-            {
-              "id": "3.3",
-              "nombre": "Principales regulaciones para el análisis financiero y operaciones de mercado",
-              "reactivos": 12,
-              "temas": [
-                {
-                  "id": "valores",
-                  "nombre": "Ley del Mercado de Valores y emisoras"
-                },
-                {
-                  "id": "pld",
-                  "nombre": "Prevención de lavado de dinero y financiamiento al terrorismo"
-                },
-                {
-                  "id": "titulos",
-                  "nombre": "Títulos y operaciones de crédito"
-                },
-                {
-                  "id": "sociedades",
-                  "nombre": "Sociedades mercantiles y gobierno corporativo"
-                },
-                {
-                  "id": "nif",
-                  "nombre": "Normas de Información Financiera y transparencia"
-                },
-                {
-                  "id": "usuarios",
-                  "nombre": "Protección al usuario y transparencia de servicios"
-                }
-              ]
-            }
-          ]
+         "id": "pib-real-deflactor",
+         "nombre": "PIB nominal, real y deflactor"
         },
         {
-          "id": "LYC",
-          "numero": "T",
-          "nombre": "Lenguaje y comunicación",
-          "seccion": "Transversal",
-          "archivo": "areas/lenguaje.json",
-          "activa": true,
-          "subareas": [
-            {
-              "id": "CL",
-              "nombre": "Comprensión lectora",
-              "reactivos": 30,
-              "temas": [
-                {
-                  "id": "identificacion",
-                  "nombre": "Identificación de información"
-                },
-                {
-                  "id": "interpretacion",
-                  "nombre": "Interpretación"
-                },
-                {
-                  "id": "evaluacion",
-                  "nombre": "Evaluación de la forma y el contenido"
-                }
-              ]
-            },
-            {
-              "id": "RI",
-              "nombre": "Redacción indirecta",
-              "reactivos": 30,
-              "temas": [
-                {
-                  "id": "comunicativa",
-                  "nombre": "Competencia comunicativa"
-                },
-                {
-                  "id": "gramatical",
-                  "nombre": "Competencia gramatical"
-                },
-                {
-                  "id": "ortografica",
-                  "nombre": "Competencia ortográfica"
-                }
-              ]
-            }
-          ]
+         "id": "crecimiento-percapita",
+         "nombre": "Tasa de crecimiento y PIB per cápita"
+        },
+        {
+         "id": "inflacion-desempleo",
+         "nombre": "Inflación, desempleo y Ley de Okun"
         }
-      ]
+       ]
+      },
+      {
+       "id": "2.2",
+       "nombre": "Modelos macroeconómicos de corto plazo",
+       "reactivos": 17,
+       "temas": [
+        {
+         "id": "fluctuaciones",
+         "nombre": "Fluctuaciones y choques"
+        },
+        {
+         "id": "desequilibrios",
+         "nombre": "Desequilibrios macroeconómicos"
+        },
+        {
+         "id": "horizontes",
+         "nombre": "Corto, mediano y largo plazo"
+        },
+        {
+         "id": "oa-da",
+         "nombre": "Oferta y demanda agregadas"
+        },
+        {
+         "id": "cruz-keynesiana",
+         "nombre": "Cruz keynesiana y multiplicador"
+        },
+        {
+         "id": "is-lm",
+         "nombre": "Modelo IS-LM y política económica"
+        }
+       ]
+      },
+      {
+       "id": "2.3",
+       "nombre": "Modelos macroeconómicos de largo plazo",
+       "reactivos": 12,
+       "temas": [
+        {
+         "id": "crecimiento-regla70",
+         "nombre": "Crecimiento y regla del 70"
+        },
+        {
+         "id": "funcion-agregada",
+         "nombre": "Función de producción agregada"
+        },
+        {
+         "id": "solow",
+         "nombre": "Modelo de Solow y regla de oro"
+        },
+        {
+         "id": "politicas-crecimiento",
+         "nombre": "Políticas de crecimiento y policy mix"
+        },
+        {
+         "id": "economia-abierta",
+         "nombre": "Economía abierta y Mundell-Fleming"
+        },
+        {
+         "id": "banxico",
+         "nombre": "Banco de México"
+        },
+        {
+         "id": "mexico-modelos",
+         "nombre": "Modelo desarrollista vs. libre mercado"
+        }
+       ]
+      }
+     ],
+     "descripcion": "Grandes agregados nacionales e internacionales, modelos de oferta y demanda agregada en distintos horizontes, políticas monetaria y fiscal para estabilizar el corto plazo y políticas de crecimiento de largo plazo."
+    },
+    {
+     "id": "PRO",
+     "numero": "3",
+     "nombre": "Proyectos de inversión",
+     "seccion": "Disciplinar",
+     "archivo": "areas/proyectos.json",
+     "activa": true,
+     "subareas": [
+      {
+       "id": "3.1",
+       "nombre": "Fundamentos contables",
+       "reactivos": 10,
+       "temas": [
+        {
+         "id": "estados-financieros",
+         "nombre": "Estados financieros y sus elementos"
+        },
+        {
+         "id": "balance",
+         "nombre": "Balance general (estado de situación financiera)"
+        },
+        {
+         "id": "resultados",
+         "nombre": "Estado de resultados"
+        },
+        {
+         "id": "flujo-efectivo",
+         "nombre": "Estado de flujo de efectivo"
+        },
+        {
+         "id": "razones",
+         "nombre": "Razones financieras y DuPont"
+        },
+        {
+         "id": "depreciacion",
+         "nombre": "Depreciación y amortización"
+        },
+        {
+         "id": "foda",
+         "nombre": "Diagnóstico FODA"
+        }
+       ]
+      },
+      {
+       "id": "3.2",
+       "nombre": "Valor del dinero en el tiempo",
+       "reactivos": 12,
+       "temas": [
+        {
+         "id": "interes-simple",
+         "nombre": "Interés simple"
+        },
+        {
+         "id": "interes-compuesto",
+         "nombre": "Interés compuesto y valor futuro"
+        },
+        {
+         "id": "valor-presente",
+         "nombre": "Valor presente y descuento"
+        },
+        {
+         "id": "tasas",
+         "nombre": "Tasas nominal, efectiva y real"
+        },
+        {
+         "id": "anualidades",
+         "nombre": "Anualidades y perpetuidades"
+        },
+        {
+         "id": "amortizacion",
+         "nombre": "Amortización de créditos"
+        },
+        {
+         "id": "valuacion",
+         "nombre": "Valuación de bonos y acciones"
+        }
+       ]
+      },
+      {
+       "id": "3.3",
+       "nombre": "Inversión pública",
+       "reactivos": 10,
+       "temas": [
+        {
+         "id": "ciclo-proyecto",
+         "nombre": "Ciclo de vida del proyecto"
+        },
+        {
+         "id": "evaluacion-social",
+         "nombre": "Evaluación social vs. privada"
+        },
+        {
+         "id": "precios-sociales",
+         "nombre": "Precios sociales y externalidades"
+        },
+        {
+         "id": "indicadores-sociales",
+         "nombre": "VPN social, TIR social y B/C"
+        },
+        {
+         "id": "costo-eficiencia",
+         "nombre": "Costo-eficiencia y CAE"
+        },
+        {
+         "id": "marco-logico",
+         "nombre": "Marco lógico y MIR"
+        },
+        {
+         "id": "indicadores-desempeno",
+         "nombre": "Indicadores de desempeño en el sector público"
+        }
+       ]
+      },
+      {
+       "id": "3.4",
+       "nombre": "Inversión privada",
+       "reactivos": 13,
+       "temas": [
+        {
+         "id": "estudios",
+         "nombre": "Estudios de mercado, técnico, organizacional y financiero"
+        },
+        {
+         "id": "flujos",
+         "nombre": "Flujo de efectivo del proyecto"
+        },
+        {
+         "id": "vpn-tir",
+         "nombre": "VPN y TIR"
+        },
+        {
+         "id": "pri-ir",
+         "nombre": "Periodo de recuperación e índice de rentabilidad"
+        },
+        {
+         "id": "costo-capital",
+         "nombre": "TREMA y costo de capital (WACC)"
+        },
+        {
+         "id": "punto-equilibrio",
+         "nombre": "Punto de equilibrio y sensibilidad"
+        },
+        {
+         "id": "econometria",
+         "nombre": "Interpretación de modelos econométricos"
+        }
+       ]
+      }
+     ],
+     "descripcion": "Fundamentos y métodos para evaluar proyectos públicos y privados: principios contables, valor del dinero en el tiempo, rentabilidad privada y viabilidad social."
+    },
+    {
+     "id": "LYC",
+     "numero": "T",
+     "nombre": "Lenguaje y comunicación",
+     "seccion": "Transversal",
+     "archivo": "areas/lenguaje.json",
+     "activa": true,
+     "subareas": [
+      {
+       "id": "CL",
+       "nombre": "Comprensión lectora",
+       "reactivos": 30,
+       "temas": [
+        {
+         "id": "identificacion",
+         "nombre": "Identificación de información"
+        },
+        {
+         "id": "interpretacion",
+         "nombre": "Interpretación"
+        },
+        {
+         "id": "evaluacion",
+         "nombre": "Evaluación de la forma y el contenido"
+        }
+       ]
+      },
+      {
+       "id": "RI",
+       "nombre": "Redacción indirecta",
+       "reactivos": 30,
+       "temas": [
+        {
+         "id": "comunicativa",
+         "nombre": "Competencia comunicativa"
+        },
+        {
+         "id": "gramatical",
+         "nombre": "Competencia gramatical"
+        },
+        {
+         "id": "ortografica",
+         "nombre": "Competencia ortográfica"
+        }
+       ]
+      }
+     ],
+     "descripcion": "Comprensión lectora (identificar, interpretar y evaluar textos) y redacción indirecta (aspectos comunicativos, gramaticales y ortográficos)."
     }
-  ]
+   ]
+  }
+ ]
 }

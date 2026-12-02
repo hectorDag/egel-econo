@@ -41,12 +41,17 @@ const Plan = {
     // Días futuros de estudio (desde hoy hasta antes de la reserva).
     const futurosEstudio = [];
     for (let f = hoy; f < inicioReserva && f <= meta; f = U.sumarDias(f, 1)) futurosEstudio.push(f);
-    const reparto = U.repartir(futurosEstudio.length, necesidad.some(x => x > 0) ? necesidad : pesos);
+    // Primero un día para cada tema todavía no estudiado (la guía completa) y el resto según peso y debilidad.
+    const pendientes = unidades.map(u => u.activa ? u.sub.temas.filter(t => !this.cubierto(u.clave, t.id, pasados)).length : 0);
+    const minimos = pendientes.reduce((a, b) => a + b, 0) <= futurosEstudio.length ? pendientes : pendientes.map(() => 0);
+    const libres = futurosEstudio.length - minimos.reduce((a, b) => a + b, 0);
+    const extra = U.repartir(libres, necesidad.some(x => x > 0) ? necesidad : pesos);
+    const reparto = extra.map((x, i) => x + minimos[i]);
 
     const dias = pasados.slice();
     let k = 0;
     unidades.forEach((u, i) => {
-      const temas = this.ordenTemas(u, est);
+      const temas = this.ordenTemas(u, est, pasados);
       for (let j = 0; j < reparto[i]; j++) {
         const t = temas.length ? temas[j % temas.length] : null;
         dias.push({ fecha: futurosEstudio[k++], tipo: 'estudio', clave: u.clave, tema: t ? t.id : null, activa: u.activa });
@@ -65,9 +70,14 @@ const Plan = {
     return Progreso.e.plan;
   },
 
-  // Temas de la subárea, los más débiles (o no vistos) primero.
-  ordenTemas(u, est) {
+  // Un tema está cubierto si ya se estudió su lección o ya tuvo un día en el plan.
+  cubierto(clave, tema, pasados) {
+    return !!(Progreso.e.lecciones || {})[clave + '|' + tema] || pasados.some(d => d.tipo === 'estudio' && d.clave === clave && d.tema === tema);
+  },
+  // Temas de la subárea: primero los no estudiados (en el orden de la guía), luego los más débiles.
+  ordenTemas(u, est, pasados = []) {
     const puntaje = t => {
+      if (!this.cubierto(u.clave, t.id, pasados)) return -1;
       const s = est.tema[u.clave + '|' + t.id];
       if (!s || !s.n) return 0.5;
       return s.ok / s.n;

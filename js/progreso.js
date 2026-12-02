@@ -15,7 +15,8 @@ const Progreso = {
       simEnCurso: null,
       dias: {},         // fecha -> { preguntas, aciertos, tarjetas, fallos:[], xp, mision, sesion:{} }
       xp: 0,
-      plan: null
+      plan: null,
+      lecciones: {}     // 'AREA|sub|tema' -> { leida: fecha, veces }
     };
   },
 
@@ -24,6 +25,8 @@ const Progreso = {
       const t = localStorage.getItem(this.CLAVE);
       this.e = t ? Object.assign(this.porDefecto(), JSON.parse(t)) : this.porDefecto();
       this.e.config = Object.assign(this.porDefecto().config, this.e.config);
+      this.e.config.examen = 'econo';
+      if (!this.e.lecciones) this.e.lecciones = {};
     } catch { this.e = this.porDefecto(); }
     return this.e;
   },

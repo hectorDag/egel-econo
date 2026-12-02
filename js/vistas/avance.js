@@ -29,7 +29,7 @@ Vistas.avance = {
       html += '</tbody></table></div></section>';
     }
     const ult = Object.keys(e.dias).sort().slice(-30);
-    c.innerHTML = `<header class="cab"><h1>Avance</h1><p class="sub">Un tema es débil cuando tiene menos de 60 % de aciertos (con al menos 3 respuestas).</p></header>
+    c.innerHTML = `<header class="cab"><h1>Mis estadísticas</h1><p class="sub">Un tema es débil cuando tiene menos de 60 % de aciertos (con al menos 3 respuestas).</p></header>
       <div class="kpis">
         <div class="kpi"><div class="kpi-val">${Object.keys(e.respuestas).length}</div><div class="kpi-etq">preguntas distintas vistas de ${Datos.preguntas.length}</div></div>
         <div class="kpi"><div class="kpi-val">${r.total}</div><div class="kpi-etq">tarjetas de repaso (${r.dominadas} dominadas)</div></div>
@@ -38,7 +38,7 @@ Vistas.avance = {
       </div>
       <section class="tarjeta"><h2>Temas débiles</h2>
         ${debiles.length ? '<ul class="lista-debiles">' + debiles.sort((a, b) => a.p - b.p).map(d => `<li><span><b>${d.p} %</b> · ${U.esc(d.t.nombre)} <span class="gris">(${d.s.sub.id})</span></span>
-          <a class="btn btn-texto" href="#practica?clave=${encodeURIComponent(d.s.clave)}&tema=${d.t.id}&auto=1">Practicar</a></li>`).join('') + '</ul>'
+          <a class="btn btn-texto" href="#leccion?clave=${encodeURIComponent(d.s.clave)}&tema=${d.t.id}">Repasar tema</a></li>`).join('') + '</ul>'
           : '<p class="gris">Aún no hay temas débiles (o todavía no hay suficientes respuestas).</p>'}
       </section>
       ${html}
@@ -74,8 +74,24 @@ Vistas.plan = {
       if (x && x.preguntas) return `<span class="chip">${x.preguntas} preguntas</span>`;
       return d.fecha < hoy ? '<span class="chip mal">sin estudio</span>' : '';
     };
-    c.innerHTML = `<header class="cab"><h1>Plan de estudio</h1>
-      <p class="sub">${cfg.minutosDiarios} min diarios hasta el <b>${U.fechaLarga(cfg.fechaMeta)}</b>. Las últimas 2 semanas son de simulacros y repaso general.</p></header>
+    // Metas
+    const temasGuia = Guia.temas(), leidos = temasGuia.filter(x => Guia.leida(x.clave, x.t.id)).length;
+    const actual = semanas.find(x => x.dias.some(d => d.fecha === hoy)) || semanas.find(x => x.lunes > hoy);
+    const semEst = actual ? actual.dias.filter(d => d.tipo === 'estudio' && d.tema) : [];
+    const semHechos = semEst.filter(d => { const x = Guia.leida(d.clave, d.tema); return x && x.leida >= actual.lunes; }).length;
+    const diasMision = Object.values(Progreso.e.dias).filter(d => d.mision).length;
+    const diasPasados = dias.filter(d => d.fecha < hoy).length;
+    const finGuia = (dias.filter(d => d.tipo === 'estudio').map(d => d.fecha).sort().pop()) || cfg.fechaMeta;
+    const meta = (titulo, val, n, det) => `<div class="kpi"><div class="kpi-etq"><b>${titulo}</b></div><div class="kpi-val">${val} / ${n}</div>
+      <div class="barra"><span style="width:${n ? Math.min(100, U.pct(val, n)) : 0}%"></span></div><div class="kpi-etq">${det}</div></div>`;
+    c.innerHTML = `<header class="cab"><h1>Plan de estudio y metas</h1>
+      <p class="sub">${cfg.minutosDiarios} min diarios hasta el <b>${U.fechaLarga(cfg.fechaMeta)}</b>. Primero recorres toda la guía, tema por tema; las últimas 2 semanas son de simulacros y repaso general.</p></header>
+      <div class="kpis">
+        ${meta('Meta final: toda la guía', leidos, temasGuia.length, `temas estudiados · la guía termina el ${U.fechaCorta(finGuia)}`)}
+        ${meta('Meta de esta semana', semHechos, semEst.length, 'temas de la semana estudiados')}
+        ${meta('Meta diaria', Progreso.dia().preguntas, XP.META_PREGUNTAS, 'preguntas hoy + terminar tus tarjetas')}
+        ${meta('Constancia', diasMision, Math.max(diasPasados, diasMision), 'días con la misión cumplida')}
+      </div>
       <section class="tarjeta"><h2>Reparto de días por subárea</h2>
         <p class="gris">Proporcional a los reactivos oficiales; las subáreas débiles reciben más días. Las áreas "por agregar" ya tienen su espacio reservado.</p>
         <div class="tabla-scroll"><table class="tabla"><tbody>${Datos.subareas().map(s => `<tr class="${s.activa ? '' : 'inactiva'}"><td>${U.esc(s.sub.id + ' ' + s.sub.nombre)} ${s.activa ? '' : '<span class="chip">por agregar</span>'}</td><td><b>${conteo[s.clave] || 0}</b> días</td></tr>`).join('')}

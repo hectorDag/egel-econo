@@ -23,7 +23,7 @@ Vistas.inicio = {
           <h2>Sesión de hoy</h2>
           <p class="destacado">${U.esc(Plan.describir(plan))}</p>
           ${plan && plan.tipo === 'estudio' && !plan.activa ? '<p class="nota">Esta área todavía no tiene preguntas en la app; hoy se practicará tu tema más débil.</p>' : ''}
-          <ol class="pasos-mini"><li>10 min · repaso de tarjetas</li><li>40 min · lección y preguntas del tema del día</li><li>10 min · revisar errores</li></ol>
+          <ol class="pasos-mini"><li>10 min · repaso de tarjetas</li><li>40 min · guía del tema del día y sus preguntas</li><li>10 min · revisar errores</li></ol>
           <button class="btn btn-primario" onclick="App.ir('#sesion')">Empezar sesión de hoy</button>
         </section>
 
@@ -36,7 +36,7 @@ Vistas.inicio = {
           </div>
           <p class="gris">Recompensa: +${XP.MISION} XP y un día más de racha. Hoy llevas ${d.xp} XP.</p>
           <div class="botones">
-            <button class="btn" onclick="App.ir('#practica')">Practicar</button>
+            <button class="btn" onclick="App.ir('#guia')">Guía del examen</button>
             <button class="btn" onclick="App.ir('#repaso')" ${r.hoy ? '' : 'disabled'}>Repaso de hoy (${r.hoy})</button>
             <button class="btn" onclick="App.ir('#simulacros')">Simulacros</button>
           </div>
@@ -63,7 +63,7 @@ Vistas.sesion = {
     let paso2 = { texto: 'Práctica del tema del día', hash: '#practica' };
     if (plan && plan.tipo === 'estudio') {
       if (plan.activa) paso2 = plan.tema
-        ? { texto: `Lección y práctica: ${Plan.describir(plan)}`, hash: `#leccion?clave=${encodeURIComponent(plan.clave)}&tema=${plan.tema}&paso=practica` }
+        ? { texto: `Guía y preguntas: ${Plan.describir(plan)}`, hash: `#leccion?clave=${encodeURIComponent(plan.clave)}&tema=${plan.tema}&paso=practica` }
         : { texto: `Práctica: ${Plan.describir(plan)}`, hash: `#practica?clave=${encodeURIComponent(plan.clave)}&auto=1&min=40&paso=practica` };
       else paso2 = { texto: 'Práctica de tus temas más débiles (el área del día aún no está en la app)', hash: '#practica?debiles=1&auto=1&min=40&paso=practica' };
     } else if (plan && plan.tipo === 'mini-simulacro') paso2 = { texto: 'Mini simulacro de 20 reactivos', hash: '#simulacros?nuevo=mini&paso=practica' };
@@ -85,7 +85,7 @@ Vistas.sesion = {
           <div class="paso-acc"><a class="btn ${p.hecho ? '' : 'btn-primario'}" href="${p.hash}">${p.hecho ? 'Repetir' : 'Empezar'}</a>
           ${!p.hecho ? `<button class="btn btn-texto" data-marcar="${p.id}">Marcar hecho</button>` : ''}</div>
         </div>`).join('')}</div>
-      <p class="gris">Consejo: sigue los pasos en orden. En el paso 2 primero lees la lección del tema y después contestas sus preguntas; al terminar regresas aquí automáticamente.</p>`;
+      <p class="gris">Consejo: sigue los pasos en orden. En el paso 2 primero estudias el tema en la guía, paso a paso, y después contestas sus preguntas; al terminar regresas aquí automáticamente.</p>`;
     c.querySelectorAll('[data-marcar]').forEach(b => b.onclick = () => { s[b.dataset.marcar] = true; Progreso.guardar(); App.ruta(); });
   },
   marcar(paso) { if (paso) { Progreso.dia().sesion[paso] = true; Progreso.guardar(); } }

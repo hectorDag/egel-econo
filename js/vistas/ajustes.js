@@ -3,9 +3,7 @@ Vistas.ajustes = {
     const cfg = Progreso.e.config;
     const estados = { cargada: '✔ cargada', pendiente: 'por agregar', error: '⚠ error al cargar' };
     c.innerHTML = `<header class="cab"><h1>Ajustes</h1></header>
-      <section class="tarjeta form"><h2>Examen y plan</h2>
-        <label>Examen
-          <select id="aj-examen">${Datos.catalogo.examenes.map(x => `<option value="${x.id}" ${x.id === Datos.examen.id ? 'selected' : ''}>${U.esc(x.nombre)}</option>`).join('')}</select></label>
+      <section class="tarjeta form"><h2>Fecha meta y tiempo diario</h2>
         <div class="fila">
           <label>Fecha meta <input type="date" id="aj-meta" value="${cfg.fechaMeta}" min="${U.hoy()}"></label>
           <label>Minutos diarios <input type="number" id="aj-min" value="${cfg.minutosDiarios}" min="15" max="600" step="5"></label>
@@ -31,11 +29,9 @@ Vistas.ajustes = {
     U.el('#aj-guardar').onclick = async () => {
       const meta = U.el('#aj-meta').value, min = Number(U.el('#aj-min').value) || 60;
       if (!meta) return U.aviso('Elige una fecha meta');
-      const cambioExamen = U.el('#aj-examen').value !== cfg.examen;
-      cfg.fechaMeta = meta; cfg.minutosDiarios = min; cfg.examen = U.el('#aj-examen').value;
+      cfg.fechaMeta = meta; cfg.minutosDiarios = min;
       for (const t of Object.values(Progreso.e.tarjetas)) t.proxima = Repaso.tope(t.proxima);
       Progreso.guardar();
-      if (cambioExamen) await Datos.cargar(cfg.examen);
       Plan.generar(); U.aviso('Ajustes guardados y plan recalculado'); App.ruta();
     };
     U.el('#aj-exp').onclick = () => Progreso.exportar();
