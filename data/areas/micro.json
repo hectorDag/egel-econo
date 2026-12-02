@@ -2519,22 +2519,22 @@
   {
    "id": "MIC-1.2-001",
    "subarea": "1.2",
-   "tema": "equilibrio",
+   "tema": "mercado",
    "tipo": "calculo",
    "formato": "unica",
    "dificultad": 2,
    "casoId": null,
    "enunciado": "En el mercado de jitomate, la demanda es Qd = 120 − 4P y la oferta es Qs = 20 + 6P. ¿Cuáles son el precio y la cantidad de equilibrio?",
    "opciones": {
-    "A": "P = 10 y Q = 80",
+    "A": "P = 20 y Q = 40",
     "B": "P = 10 y Q = 100",
-    "C": "P = 20 y Q = 40"
+    "C": "P = 10 y Q = 80"
    },
-   "correcta": "A",
+   "correcta": "C",
    "explicacion": {
-    "A": "Correcta: Qd = Qs → 120 − 4P = 20 + 6P → 100 = 10P → P = 10. Sustituyendo: Qd = 120 − 40 = 80 y Qs = 20 + 60 = 80.",
+    "A": "Incorrecta: P = 20 resulta de dividir 100 entre 5 en lugar de 10. Con P = 20, Qd = 40 pero Qs = 140: habría un excedente, no equilibrio.",
     "B": "Incorrecta: el precio es correcto, pero Q = 100 no sale de sustituir P = 10 en ninguna de las dos funciones (es solo 120 − 20).",
-    "C": "Incorrecta: P = 20 resulta de dividir 100 entre 5 en lugar de 10. Con P = 20, Qd = 40 pero Qs = 140: habría un excedente, no equilibrio."
+    "C": "Correcta: Qd = Qs → 120 − 4P = 20 + 6P → 100 = 10P → P = 10. Sustituyendo: Qd = 120 − 40 = 80 y Qs = 20 + 60 = 80."
    },
    "formula": "F-MIC-05",
    "fuente": "Presentación Semana 2, equilibrio de mercado"
@@ -2542,7 +2542,7 @@
   {
    "id": "MIC-1.2-002",
    "subarea": "1.2",
-   "tema": "fallas-mercado",
+   "tema": "fallas",
    "tipo": "conceptual",
    "formato": "dos_correctas",
    "dificultad": 1,
@@ -2568,7 +2568,7 @@
   {
    "id": "MIC-1.2-003",
    "subarea": "1.2",
-   "tema": "demanda",
+   "tema": "mercado",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 1,
@@ -2576,14 +2576,14 @@
    "enunciado": "Cuando aumenta el ingreso de los hogares de una ciudad, disminuye la demanda de viajes en transporte público. Para esos hogares, el transporte público es un bien:",
    "opciones": {
     "A": "normal",
-    "B": "inferior",
-    "C": "complementario"
+    "B": "complementario",
+    "C": "inferior"
    },
-   "correcta": "B",
+   "correcta": "C",
    "explicacion": {
     "A": "Incorrecta: la demanda de un bien normal aumenta cuando sube el ingreso.",
-    "B": "Correcta: un bien inferior es aquel cuya demanda disminuye cuando aumenta el ingreso (los hogares lo sustituyen, por ejemplo, por auto propio).",
-    "C": "Incorrecta: \"complementario\" describe la relación entre dos bienes ante cambios de precio, no la respuesta al ingreso."
+    "B": "Incorrecta: \"complementario\" describe la relación entre dos bienes ante cambios de precio, no la respuesta al ingreso.",
+    "C": "Correcta: un bien inferior es aquel cuya demanda disminuye cuando aumenta el ingreso (los hogares lo sustituyen, por ejemplo, por auto propio)."
    },
    "formula": null,
    "fuente": "Presentación Semana 2, demanda y sus determinantes"
@@ -2591,7 +2591,7 @@
   {
    "id": "MIC-1.2-004",
    "subarea": "1.2",
-   "tema": "demanda",
+   "tema": "mercado",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 1,
@@ -2614,22 +2614,22 @@
   {
    "id": "MIC-1.2-005",
    "subarea": "1.2",
-   "tema": "demanda",
+   "tema": "mercado",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 1,
    "casoId": null,
    "enunciado": "El aumento en el precio de la gasolina reduce la demanda de autos grandes. ¿Qué relación hay entre la gasolina y esos autos?",
    "opciones": {
-    "A": "Son bienes sustitutos.",
+    "A": "Son bienes complementarios.",
     "B": "Ambos son bienes inferiores.",
-    "C": "Son bienes complementarios."
+    "C": "Son bienes sustitutos."
    },
-   "correcta": "C",
+   "correcta": "A",
    "explicacion": {
-    "A": "Incorrecta: si fueran sustitutos, el alza de la gasolina aumentaría la demanda de autos.",
+    "A": "Correcta: se consumen juntos; si uno se encarece, cae la demanda del otro.",
     "B": "Incorrecta: un bien inferior se define por su respuesta al ingreso, no al precio de otro bien.",
-    "C": "Correcta: se consumen juntos; si uno se encarece, cae la demanda del otro."
+    "C": "Incorrecta: si fueran sustitutos, el alza de la gasolina aumentaría la demanda de autos."
    },
    "formula": null,
    "fuente": "Presentación Semana 2, demanda y sus determinantes"
@@ -2637,7 +2637,7 @@
   {
    "id": "MIC-1.2-006",
    "subarea": "1.2",
-   "tema": "demanda",
+   "tema": "mercado",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 1,
@@ -2645,14 +2645,14 @@
    "enunciado": "¿Qué establece la ley de la demanda?",
    "opciones": {
     "A": "Si aumenta el ingreso, aumenta la cantidad demandada de todos los bienes.",
-    "B": "Si el precio de un bien sube, la cantidad ofrecida también sube.",
-    "C": "Si el precio de un bien sube, la cantidad demandada baja, todo lo demás constante."
+    "B": "Si el precio de un bien sube, la cantidad demandada baja, todo lo demás constante.",
+    "C": "Si el precio de un bien sube, la cantidad ofrecida también sube."
    },
-   "correcta": "C",
+   "correcta": "B",
    "explicacion": {
     "A": "Incorrecta: eso solo ocurre con los bienes normales y es un desplazamiento de la demanda, no la ley de la demanda.",
-    "B": "Incorrecta: esa es la ley de la oferta.",
-    "C": "Correcta: hay una relación inversa entre el precio y la cantidad demandada (ceteris paribus), por eso la curva tiene pendiente negativa."
+    "B": "Correcta: hay una relación inversa entre el precio y la cantidad demandada (ceteris paribus), por eso la curva tiene pendiente negativa.",
+    "C": "Incorrecta: esa es la ley de la oferta."
    },
    "formula": null,
    "fuente": "Presentación Semana 2, el mercado y la demanda"
@@ -2660,7 +2660,7 @@
   {
    "id": "MIC-1.2-007",
    "subarea": "1.2",
-   "tema": "demanda",
+   "tema": "mercado",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 2,
@@ -2683,7 +2683,7 @@
   {
    "id": "MIC-1.2-008",
    "subarea": "1.2",
-   "tema": "demanda",
+   "tema": "mercado",
    "tipo": "conceptual",
    "formato": "dos_correctas",
    "dificultad": 2,
@@ -2709,7 +2709,7 @@
   {
    "id": "MIC-1.2-009",
    "subarea": "1.2",
-   "tema": "oferta",
+   "tema": "mercado",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 1,
@@ -2732,7 +2732,7 @@
   {
    "id": "MIC-1.2-010",
    "subarea": "1.2",
-   "tema": "oferta",
+   "tema": "mercado",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 1,
@@ -2755,21 +2755,21 @@
   {
    "id": "MIC-1.2-011",
    "subarea": "1.2",
-   "tema": "oferta",
+   "tema": "mercado",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 2,
    "casoId": null,
    "enunciado": "El gobierno otorga un subsidio por unidad a los productores de maíz. ¿Qué efecto tiene sobre la oferta de maíz?",
    "opciones": {
-    "A": "La oferta aumenta: la curva se desplaza a la derecha.",
-    "B": "Solo aumenta la demanda de maíz.",
+    "A": "Solo aumenta la demanda de maíz.",
+    "B": "La oferta aumenta: la curva se desplaza a la derecha.",
     "C": "La oferta disminuye."
    },
-   "correcta": "A",
+   "correcta": "B",
    "explicacion": {
-    "A": "Correcta: el subsidio reduce el costo neto de producir y permite ofrecer más a cada precio.",
-    "B": "Incorrecta: el subsidio se paga al productor y afecta su costo, no a los compradores.",
+    "A": "Incorrecta: el subsidio se paga al productor y afecta su costo, no a los compradores.",
+    "B": "Correcta: el subsidio reduce el costo neto de producir y permite ofrecer más a cada precio.",
     "C": "Incorrecta: eso es lo que hace un impuesto a los productores."
    },
    "formula": null,
@@ -2778,22 +2778,22 @@
   {
    "id": "MIC-1.2-012",
    "subarea": "1.2",
-   "tema": "oferta",
+   "tema": "mercado",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 2,
    "casoId": null,
    "enunciado": "Los productores de aguacate esperan que el precio suba mucho el próximo mes. ¿Qué tiende a pasar hoy con la oferta?",
    "opciones": {
-    "A": "Disminuye hoy, porque guardan parte del producto para venderlo más caro después.",
+    "A": "No cambia, porque la oferta solo depende del precio actual.",
     "B": "Aumenta hoy, porque quieren vender todo antes de que suba el precio.",
-    "C": "No cambia, porque la oferta solo depende del precio actual."
+    "C": "Disminuye hoy, porque guardan parte del producto para venderlo más caro después."
    },
-   "correcta": "A",
+   "correcta": "C",
    "explicacion": {
-    "A": "Correcta: las expectativas de un precio mayor reducen la oferta presente.",
+    "A": "Incorrecta: las expectativas son un determinante de la oferta.",
     "B": "Incorrecta: si esperan un precio más alto, les conviene esperar, no vender todo hoy.",
-    "C": "Incorrecta: las expectativas son un determinante de la oferta."
+    "C": "Correcta: las expectativas de un precio mayor reducen la oferta presente."
    },
    "formula": null,
    "fuente": "Presentación Semana 2, la oferta"
@@ -2801,21 +2801,21 @@
   {
    "id": "MIC-1.2-013",
    "subarea": "1.2",
-   "tema": "equilibrio",
+   "tema": "mercado",
    "tipo": "caso",
    "formato": "unica",
    "dificultad": 2,
    "casoId": "MIC-1.2-C01",
    "enunciado": "¿Cuáles son el precio y la cantidad de equilibrio?",
    "opciones": {
-    "A": "P = 13.33 y Q = 133.3",
-    "B": "P = 20 y Q = 100",
+    "A": "P = 20 y Q = 100",
+    "B": "P = 13.33 y Q = 133.3",
     "C": "P = 20 y Q = 120"
    },
-   "correcta": "B",
+   "correcta": "A",
    "explicacion": {
-    "A": "Incorrecta: 13.33 = 160/12 resta 40 en lugar de sumarlo al pasar el término al otro lado.",
-    "B": "Correcta: 200 − 5P = −40 + 7P → 240 = 12P → P = 20; Q = 200 − 5(20) = 100 = −40 + 7(20).",
+    "A": "Correcta: 200 − 5P = −40 + 7P → 240 = 12P → P = 20; Q = 200 − 5(20) = 100 = −40 + 7(20).",
+    "B": "Incorrecta: 13.33 = 160/12 resta 40 en lugar de sumarlo al pasar el término al otro lado.",
     "C": "Incorrecta: el precio es correcto, pero con P = 20 la cantidad es 100, no 120."
    },
    "formula": "F-MIC-05",
@@ -2824,7 +2824,7 @@
   {
    "id": "MIC-1.2-014",
    "subarea": "1.2",
-   "tema": "equilibrio",
+   "tema": "mercado",
    "tipo": "caso",
    "formato": "unica",
    "dificultad": 2,
@@ -2832,14 +2832,14 @@
    "enunciado": "Si el precio fuera de 25 pesos por caja, ¿qué ocurriría en el mercado?",
    "opciones": {
     "A": "Escasez de 60 mil cajas; el precio tendería a subir.",
-    "B": "Excedente de 60 mil cajas; el precio tendería a bajar.",
-    "C": "Equilibrio, porque el precio es mayor que el costo."
+    "B": "Equilibrio, porque el precio es mayor que el costo.",
+    "C": "Excedente de 60 mil cajas; el precio tendería a bajar."
    },
-   "correcta": "B",
+   "correcta": "C",
    "explicacion": {
     "A": "Incorrecta: con P = 25 se ofrece más de lo que se demanda, así que no hay escasez.",
-    "B": "Correcta: Qd = 200 − 125 = 75 y Qs = −40 + 175 = 135; el excedente es 135 − 75 = 60 y presiona el precio a la baja.",
-    "C": "Incorrecta: el equilibrio solo ocurre en P = 20, donde Qd = Qs."
+    "B": "Incorrecta: el equilibrio solo ocurre en P = 20, donde Qd = Qs.",
+    "C": "Correcta: Qd = 200 − 125 = 75 y Qs = −40 + 175 = 135; el excedente es 135 − 75 = 60 y presiona el precio a la baja."
    },
    "formula": "F-MIC-05",
    "fuente": "Presentación Semana 2, equilibrio de mercado"
@@ -2847,7 +2847,7 @@
   {
    "id": "MIC-1.2-015",
    "subarea": "1.2",
-   "tema": "movimientos-desplazamientos",
+   "tema": "mercado",
    "tipo": "caso",
    "formato": "unica",
    "dificultad": 3,
@@ -2870,7 +2870,7 @@
   {
    "id": "MIC-1.2-016",
    "subarea": "1.2",
-   "tema": "equilibrio",
+   "tema": "mercado",
    "tipo": "caso",
    "formato": "unica",
    "dificultad": 3,
@@ -2878,14 +2878,14 @@
    "enunciado": "Con las funciones originales, el gobierno fija un precio máximo de 15 pesos por caja. ¿Qué consecuencia tiene?",
    "opciones": {
     "A": "Ninguna, porque el precio máximo es menor que el de equilibrio",
-    "B": "Una escasez de 60 mil cajas",
-    "C": "Un excedente de 60 mil cajas"
+    "B": "Un excedente de 60 mil cajas",
+    "C": "Una escasez de 60 mil cajas"
    },
-   "correcta": "B",
+   "correcta": "C",
    "explicacion": {
     "A": "Incorrecta: precisamente porque está por debajo del equilibrio, el precio máximo es efectivo y altera el mercado.",
-    "B": "Correcta: con P = 15, Qd = 200 − 75 = 125 y Qs = −40 + 105 = 65; faltan 125 − 65 = 60 mil cajas.",
-    "C": "Incorrecta: habría excedente si el precio estuviera por arriba del equilibrio."
+    "B": "Incorrecta: habría excedente si el precio estuviera por arriba del equilibrio.",
+    "C": "Correcta: con P = 15, Qd = 200 − 75 = 125 y Qs = −40 + 105 = 65; faltan 125 − 65 = 60 mil cajas."
    },
    "formula": "F-MIC-05",
    "fuente": "Presentación Semana 2, equilibrio de mercado"
@@ -2893,7 +2893,7 @@
   {
    "id": "MIC-1.2-017",
    "subarea": "1.2",
-   "tema": "equilibrio",
+   "tema": "mercado",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 1,
@@ -2901,14 +2901,14 @@
    "enunciado": "A un precio de 40 pesos, la cantidad ofrecida de un bien supera a la cantidad demandada. ¿Qué tiende a ocurrir?",
    "opciones": {
     "A": "El precio tiende a subir por la escasez.",
-    "B": "El precio tiende a bajar por el excedente.",
-    "C": "La demanda se desplaza a la derecha hasta igualar la oferta."
+    "B": "La demanda se desplaza a la derecha hasta igualar la oferta.",
+    "C": "El precio tiende a bajar por el excedente."
    },
-   "correcta": "B",
+   "correcta": "C",
    "explicacion": {
     "A": "Incorrecta: hay escasez cuando la cantidad demandada supera a la ofrecida.",
-    "B": "Correcta: cuando P > P*, sobra producto y los vendedores bajan el precio hasta el equilibrio.",
-    "C": "Incorrecta: el ajuste se da por el precio (movimientos sobre las curvas), no por un desplazamiento de la demanda."
+    "B": "Incorrecta: el ajuste se da por el precio (movimientos sobre las curvas), no por un desplazamiento de la demanda.",
+    "C": "Correcta: cuando P > P*, sobra producto y los vendedores bajan el precio hasta el equilibrio."
    },
    "formula": "F-MIC-05",
    "fuente": "Presentación Semana 2, actividad de reforzamiento"
@@ -2916,21 +2916,21 @@
   {
    "id": "MIC-1.2-018",
    "subarea": "1.2",
-   "tema": "equilibrio",
+   "tema": "mercado",
    "tipo": "calculo",
    "formato": "unica",
    "dificultad": 2,
    "casoId": null,
    "enunciado": "La demanda de un bien es Qd = 90 − 3P y la oferta es Qs = 2P − 10. ¿Cuál es la cantidad de equilibrio?",
    "opciones": {
-    "A": "20",
-    "B": "30",
+    "A": "30",
+    "B": "20",
     "C": "50"
    },
-   "correcta": "B",
+   "correcta": "A",
    "explicacion": {
-    "A": "Incorrecta: 20 es el precio de equilibrio, no la cantidad.",
-    "B": "Correcta: 90 − 3P = 2P − 10 → 100 = 5P → P = 20; Q = 90 − 60 = 30.",
+    "A": "Correcta: 90 − 3P = 2P − 10 → 100 = 5P → P = 20; Q = 90 − 60 = 30.",
+    "B": "Incorrecta: 20 es el precio de equilibrio, no la cantidad.",
     "C": "Incorrecta: 50 resulta de sustituir mal el precio (90 − 2(20)), mezclando las dos funciones."
    },
    "formula": "F-MIC-05",
@@ -2939,22 +2939,22 @@
   {
    "id": "MIC-1.2-019",
    "subarea": "1.2",
-   "tema": "movimientos-desplazamientos",
+   "tema": "mercado",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 1,
    "casoId": null,
    "enunciado": "Sube el precio de las tortillas y las familias compran menos. ¿Cómo se describe correctamente este cambio?",
    "opciones": {
-    "A": "Una disminución de la demanda de tortillas",
+    "A": "Una disminución de la cantidad demandada (movimiento a lo largo de la curva)",
     "B": "Un desplazamiento de la curva de demanda hacia la izquierda",
-    "C": "Una disminución de la cantidad demandada (movimiento a lo largo de la curva)"
+    "C": "Una disminución de la demanda de tortillas"
    },
-   "correcta": "C",
+   "correcta": "A",
    "explicacion": {
-    "A": "Incorrecta: \"disminución de la demanda\" se usa cuando cambia otro determinante y la curva completa se desplaza.",
+    "A": "Correcta: el cambio en el precio del propio bien genera un movimiento a lo largo de la curva: cambia la cantidad demandada.",
     "B": "Incorrecta: un cambio en el precio del propio bien no desplaza la curva.",
-    "C": "Correcta: el cambio en el precio del propio bien genera un movimiento a lo largo de la curva: cambia la cantidad demandada."
+    "C": "Incorrecta: \"disminución de la demanda\" se usa cuando cambia otro determinante y la curva completa se desplaza."
    },
    "formula": null,
    "fuente": "Presentación Semana 2, movimientos y desplazamientos"
@@ -2962,7 +2962,7 @@
   {
    "id": "MIC-1.2-020",
    "subarea": "1.2",
-   "tema": "movimientos-desplazamientos",
+   "tema": "mercado",
    "tipo": "grafica",
    "formato": "unica",
    "dificultad": 2,
@@ -2970,14 +2970,14 @@
    "enunciado": "Si disminuye la oferta de un bien (y la demanda no cambia), ¿qué ocurre con el equilibrio?",
    "opciones": {
     "A": "Baja el precio y sube la cantidad.",
-    "B": "Suben el precio y la cantidad.",
-    "C": "Sube el precio y baja la cantidad."
+    "B": "Sube el precio y baja la cantidad.",
+    "C": "Suben el precio y la cantidad."
    },
-   "correcta": "C",
+   "correcta": "B",
    "explicacion": {
     "A": "Incorrecta: ese es el efecto de un aumento de la oferta.",
-    "B": "Incorrecta: ese es el efecto de un aumento de la demanda.",
-    "C": "Correcta: la curva de oferta se desplaza a la izquierda; se mueve sobre la demanda hacia un precio mayor y una cantidad menor."
+    "B": "Correcta: la curva de oferta se desplaza a la izquierda; se mueve sobre la demanda hacia un precio mayor y una cantidad menor.",
+    "C": "Incorrecta: ese es el efecto de un aumento de la demanda."
    },
    "formula": null,
    "fuente": "Presentación Semana 2, movimientos y desplazamientos"
@@ -2985,7 +2985,7 @@
   {
    "id": "MIC-1.2-021",
    "subarea": "1.2",
-   "tema": "movimientos-desplazamientos",
+   "tema": "mercado",
    "tipo": "grafica",
    "formato": "unica",
    "dificultad": 2,
@@ -3008,21 +3008,21 @@
   {
    "id": "MIC-1.2-022",
    "subarea": "1.2",
-   "tema": "movimientos-desplazamientos",
+   "tema": "mercado",
    "tipo": "grafica",
    "formato": "unica",
    "dificultad": 3,
    "casoId": null,
    "enunciado": "En el mercado de autos eléctricos aumenta la demanda (más interés de los consumidores) y al mismo tiempo aumenta la oferta (nuevas fábricas). ¿Qué se puede afirmar con certeza sobre el nuevo equilibrio?",
    "opciones": {
-    "A": "El precio sube con certeza; la cantidad es ambigua.",
-    "B": "La cantidad sube con certeza; el efecto sobre el precio es ambiguo.",
+    "A": "La cantidad sube con certeza; el efecto sobre el precio es ambiguo.",
+    "B": "El precio sube con certeza; la cantidad es ambigua.",
     "C": "El precio y la cantidad bajan con certeza."
    },
-   "correcta": "B",
+   "correcta": "A",
    "explicacion": {
-    "A": "Incorrecta: el aumento de demanda empuja el precio hacia arriba y el de oferta hacia abajo; el resultado depende de cuál desplazamiento es mayor.",
-    "B": "Correcta: los dos cambios elevan la cantidad; sobre el precio tienen efectos opuestos, así que sin magnitudes no se sabe.",
+    "A": "Correcta: los dos cambios elevan la cantidad; sobre el precio tienen efectos opuestos, así que sin magnitudes no se sabe.",
+    "B": "Incorrecta: el aumento de demanda empuja el precio hacia arriba y el de oferta hacia abajo; el resultado depende de cuál desplazamiento es mayor.",
     "C": "Incorrecta: ambos desplazamientos aumentan la cantidad."
    },
    "formula": null,
@@ -3031,21 +3031,21 @@
   {
    "id": "MIC-1.2-023",
    "subarea": "1.2",
-   "tema": "estructuras-mercado",
+   "tema": "oligopolio",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 1,
    "casoId": null,
    "enunciado": "¿Qué estructura de mercado se caracteriza por muchas empresas, producto diferenciado y barreras de entrada bajas, como los restaurantes?",
    "opciones": {
-    "A": "Competencia monopolística",
-    "B": "Competencia perfecta",
+    "A": "Competencia perfecta",
+    "B": "Competencia monopolística",
     "C": "Oligopolio"
    },
-   "correcta": "A",
+   "correcta": "B",
    "explicacion": {
-    "A": "Correcta: cada restaurante ofrece algo un poco distinto, lo que le da algo de poder sobre el precio, pero hay muchos y es fácil entrar.",
-    "B": "Incorrecta: en competencia perfecta el producto es homogéneo.",
+    "A": "Incorrecta: en competencia perfecta el producto es homogéneo.",
+    "B": "Correcta: cada restaurante ofrece algo un poco distinto, lo que le da algo de poder sobre el precio, pero hay muchos y es fácil entrar.",
     "C": "Incorrecta: el oligopolio tiene pocas empresas y barreras altas."
    },
    "formula": null,
@@ -3054,21 +3054,21 @@
   {
    "id": "MIC-1.2-024",
    "subarea": "1.2",
-   "tema": "estructuras-mercado",
+   "tema": "competencia",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 1,
    "casoId": null,
    "enunciado": "En competencia perfecta, cada empresa es \"precio-aceptante\". Esto significa que:",
    "opciones": {
-    "A": "Toma el precio del mercado como dado, porque es demasiado pequeña para influir en él.",
-    "B": "Acepta el precio que le fija el gobierno.",
+    "A": "Acepta el precio que le fija el gobierno.",
+    "B": "Toma el precio del mercado como dado, porque es demasiado pequeña para influir en él.",
     "C": "Acepta cobrar un precio por debajo de su costo para ganar clientes."
    },
-   "correcta": "A",
+   "correcta": "B",
    "explicacion": {
-    "A": "Correcta: con muchas empresas y producto homogéneo, ninguna puede cobrar más que el precio de mercado sin perder a todos sus clientes.",
-    "B": "Incorrecta: el precio lo determina el mercado (oferta y demanda), no el gobierno.",
+    "A": "Incorrecta: el precio lo determina el mercado (oferta y demanda), no el gobierno.",
+    "B": "Correcta: con muchas empresas y producto homogéneo, ninguna puede cobrar más que el precio de mercado sin perder a todos sus clientes.",
     "C": "Incorrecta: no se trata de vender con pérdidas, sino de no tener poder para fijar el precio."
    },
    "formula": null,
@@ -3077,7 +3077,7 @@
   {
    "id": "MIC-1.2-025",
    "subarea": "1.2",
-   "tema": "estructuras-mercado",
+   "tema": "monopolio",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 2,
@@ -3085,14 +3085,14 @@
    "enunciado": "En comparación con la competencia perfecta, un monopolio:",
    "opciones": {
     "A": "Produce más y cobra menos, gracias a sus economías de escala.",
-    "B": "Produce lo mismo, pero con mayor calidad.",
-    "C": "Produce menos y cobra un precio mayor que el costo marginal (P > CMg)."
+    "B": "Produce menos y cobra un precio mayor que el costo marginal (P > CMg).",
+    "C": "Produce lo mismo, pero con mayor calidad."
    },
-   "correcta": "C",
+   "correcta": "B",
    "explicacion": {
     "A": "Incorrecta: aunque existan economías de escala, el monopolista restringe la producción para cobrar más.",
-    "B": "Incorrecta: la diferencia central está en cantidad y precio, no en calidad.",
-    "C": "Correcta: al ser la única empresa, fija el precio por arriba del costo marginal y vende menos que un mercado competitivo."
+    "B": "Correcta: al ser la única empresa, fija el precio por arriba del costo marginal y vende menos que un mercado competitivo.",
+    "C": "Incorrecta: la diferencia central está en cantidad y precio, no en calidad."
    },
    "formula": null,
    "fuente": "Presentación Semana 2, monopolio y oligopolio"
@@ -3100,7 +3100,7 @@
   {
    "id": "MIC-1.2-026",
    "subarea": "1.2",
-   "tema": "estructuras-mercado",
+   "tema": "oligopolio",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 2,
@@ -3123,7 +3123,7 @@
   {
    "id": "MIC-1.2-027",
    "subarea": "1.2",
-   "tema": "estructuras-mercado",
+   "tema": "monopolio",
    "tipo": "conceptual",
    "formato": "dos_correctas",
    "dificultad": 2,
@@ -3149,7 +3149,7 @@
   {
    "id": "MIC-1.2-028",
    "subarea": "1.2",
-   "tema": "estructuras-mercado",
+   "tema": "competencia",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 3,
@@ -3172,7 +3172,7 @@
   {
    "id": "MIC-1.2-029",
    "subarea": "1.2",
-   "tema": "mano-invisible",
+   "tema": "competencia",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 1,
@@ -3195,7 +3195,7 @@
   {
    "id": "MIC-1.2-030",
    "subarea": "1.2",
-   "tema": "mano-invisible",
+   "tema": "competencia",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 2,
@@ -3203,14 +3203,14 @@
    "enunciado": "Un sector registra ganancias muy altas durante varios años. Según el mecanismo de la competencia, ¿qué debería ocurrir?",
    "opciones": {
     "A": "Los trabajadores se alejan del sector porque las ganancias son para los dueños.",
-    "B": "Las ganancias atraen nuevas empresas, lo que aumenta la oferta y modera los precios.",
-    "C": "Las empresas existentes salen del mercado."
+    "B": "Las empresas existentes salen del mercado.",
+    "C": "Las ganancias atraen nuevas empresas, lo que aumenta la oferta y modera los precios."
    },
-   "correcta": "B",
+   "correcta": "C",
    "explicacion": {
     "A": "Incorrecta: el trabajo y el capital tienden a moverse hacia las actividades más demandadas y rentables.",
-    "B": "Correcta: la entrada y salida de empresas responde a las ganancias y pérdidas; así los recursos se mueven a donde son más valorados.",
-    "C": "Incorrecta: salen las empresas que tienen pérdidas, no las que ganan."
+    "B": "Incorrecta: salen las empresas que tienen pérdidas, no las que ganan.",
+    "C": "Correcta: la entrada y salida de empresas responde a las ganancias y pérdidas; así los recursos se mueven a donde son más valorados."
    },
    "formula": null,
    "fuente": "Presentación Semana 2, el mecanismo de la competencia"
@@ -3218,7 +3218,7 @@
   {
    "id": "MIC-1.2-031",
    "subarea": "1.2",
-   "tema": "mano-invisible",
+   "tema": "fallas",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 2,
@@ -3241,7 +3241,7 @@
   {
    "id": "MIC-1.2-032",
    "subarea": "1.2",
-   "tema": "fallas-mercado",
+   "tema": "fallas",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 1,
@@ -3264,7 +3264,7 @@
   {
    "id": "MIC-1.2-033",
    "subarea": "1.2",
-   "tema": "fallas-mercado",
+   "tema": "fallas",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 1,
@@ -3272,14 +3272,14 @@
    "enunciado": "Los vecinos de una colonia se benefician de la vigilancia que paga la junta vecinal, pero muchos se niegan a cooperar porque igual reciben el servicio. Este es el problema:",
    "opciones": {
     "A": "del riesgo moral",
-    "B": "de la selección adversa",
-    "C": "del polizón (free rider)"
+    "B": "del polizón (free rider)",
+    "C": "de la selección adversa"
    },
-   "correcta": "C",
+   "correcta": "B",
    "explicacion": {
     "A": "Incorrecta: el riesgo moral es un cambio de conducta después de un contrato, por información oculta.",
-    "B": "Incorrecta: la selección adversa surge antes de un trato, cuando una parte oculta características.",
-    "C": "Correcta: como no se puede excluir a quien no paga, cada vecino tiene incentivo a no pagar y aprovechar lo que pagan otros."
+    "B": "Correcta: como no se puede excluir a quien no paga, cada vecino tiene incentivo a no pagar y aprovechar lo que pagan otros.",
+    "C": "Incorrecta: la selección adversa surge antes de un trato, cuando una parte oculta características."
    },
    "formula": null,
    "fuente": "Presentación Semana 2, fallas de mercado: bienes públicos"
@@ -3287,7 +3287,7 @@
   {
    "id": "MIC-1.2-034",
    "subarea": "1.2",
-   "tema": "fallas-mercado",
+   "tema": "fallas",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 2,
@@ -3295,14 +3295,14 @@
    "enunciado": "Después de contratar un seguro de auto con cobertura total, un conductor deja de cuidar su vehículo y lo estaciona en cualquier lugar. Este es un caso de:",
    "opciones": {
     "A": "Selección adversa",
-    "B": "Riesgo moral",
-    "C": "Bien público"
+    "B": "Bien público",
+    "C": "Riesgo moral"
    },
-   "correcta": "B",
+   "correcta": "C",
    "explicacion": {
     "A": "Incorrecta: la selección adversa ocurre antes del trato (quién decide contratar), no por un cambio de conducta posterior.",
-    "B": "Correcta: el riesgo moral surge después del trato, cuando una parte cambia su comportamiento porque la otra no puede vigilarla.",
-    "C": "Incorrecta: no tiene que ver con bienes no rivales ni no excluibles."
+    "B": "Incorrecta: no tiene que ver con bienes no rivales ni no excluibles.",
+    "C": "Correcta: el riesgo moral surge después del trato, cuando una parte cambia su comportamiento porque la otra no puede vigilarla."
    },
    "formula": null,
    "fuente": "Presentación Semana 2, fallas de mercado: información asimétrica"
@@ -3310,21 +3310,21 @@
   {
    "id": "MIC-1.2-035",
    "subarea": "1.2",
-   "tema": "fallas-mercado",
+   "tema": "fallas",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 2,
    "casoId": null,
    "enunciado": "En el mercado de autos usados, los compradores desconfían y ofrecen poco, por lo que los dueños de autos en buen estado ya no venden. ¿Qué medida ayuda más a corregir esta selección adversa?",
    "opciones": {
-    "A": "Ofrecer garantías o certificaciones del estado del auto",
-    "B": "Fijar un precio máximo para los autos usados",
+    "A": "Fijar un precio máximo para los autos usados",
+    "B": "Ofrecer garantías o certificaciones del estado del auto",
     "C": "Prohibir la venta de autos usados"
    },
-   "correcta": "A",
+   "correcta": "B",
    "explicacion": {
-    "A": "Correcta: las garantías y certificaciones reducen la asimetría de información, así el comprador puede distinguir los autos buenos.",
-    "B": "Incorrecta: un precio máximo expulsaría aún más a los autos buenos.",
+    "A": "Incorrecta: un precio máximo expulsaría aún más a los autos buenos.",
+    "B": "Correcta: las garantías y certificaciones reducen la asimetría de información, así el comprador puede distinguir los autos buenos.",
     "C": "Incorrecta: eliminaría el mercado en lugar de corregir la falla."
    },
    "formula": null,
@@ -3333,7 +3333,7 @@
   {
    "id": "MIC-1.2-036",
    "subarea": "1.2",
-   "tema": "fallas-mercado",
+   "tema": "fallas",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 3,
@@ -3341,135 +3341,2087 @@
    "enunciado": "Las aseguradoras de gastos médicos observan que las personas con mayor riesgo de enfermarse son las más interesadas en contratar un seguro. Para reducir este problema, ¿qué medida es más adecuada?",
    "opciones": {
     "A": "Supervisar la conducta del asegurado después de contratar",
-    "B": "Cobrar un deducible después de un siniestro",
-    "C": "Pedir un examen o cuestionario médico antes de contratar"
+    "B": "Pedir un examen o cuestionario médico antes de contratar",
+    "C": "Cobrar un deducible después de un siniestro"
    },
-   "correcta": "C",
+   "correcta": "B",
    "explicacion": {
     "A": "Incorrecta: la supervisión también atiende el riesgo moral, no la selección adversa.",
-    "B": "Incorrecta: el deducible combate el riesgo moral (conducta posterior al contrato).",
-    "C": "Correcta: es selección adversa (antes del trato); obtener información previa permite tarifas acordes al riesgo."
+    "B": "Correcta: es selección adversa (antes del trato); obtener información previa permite tarifas acordes al riesgo.",
+    "C": "Incorrecta: el deducible combate el riesgo moral (conducta posterior al contrato)."
    },
    "formula": null,
    "fuente": "Presentación Semana 2, fallas de mercado: información asimétrica"
   },
   {
-   "id": "MIC-1.2-037",
+   "id": "MIC-1.2-101",
    "subarea": "1.2",
-   "tema": "ciclo-poblacion",
-   "tipo": "conceptual",
+   "tema": "elasticidades",
+   "tipo": "calculo",
    "formato": "unica",
    "dificultad": 1,
    "casoId": null,
-   "enunciado": "¿En qué fase del ciclo económico suele ser más alto el desempleo?",
+   "enunciado": "El precio de un bien sube de 50 a 55 pesos y la cantidad demandada baja de 100 a 80 unidades. Con el método simple (cambio entre valor inicial), ¿cuál es la elasticidad precio de la demanda?",
    "opciones": {
-    "A": "Auge",
-    "B": "Recuperación",
-    "C": "Depresión (fondo)"
+    "A": "−2",
+    "B": "−0.5",
+    "C": "−1"
    },
-   "correcta": "C",
+   "correcta": "A",
    "explicacion": {
-    "A": "Incorrecta: en el auge la producción y el empleo están en su punto más alto.",
-    "B": "Incorrecta: en la recuperación la actividad ya vuelve a crecer y el desempleo empieza a bajar.",
-    "C": "Correcta: es el punto más bajo del ciclo, con alto desempleo y capacidad ociosa."
+    "A": "Correcta: %ΔQ = −20/100 = −20 % y %ΔP = 5/50 = 10 %; ε = −20/10 = −2. La demanda es elástica.",
+    "B": "Incorrecta: −0.5 invierte el cociente (%ΔP/%ΔQ).",
+    "C": "Incorrecta: tendría elasticidad unitaria solo si la cantidad bajara 10 %."
    },
-   "formula": null,
-   "fuente": "Presentación Semana 2, el ciclo económico"
+   "formula": "F-MIC-13",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
   },
   {
-   "id": "MIC-1.2-038",
+   "id": "MIC-1.2-102",
    "subarea": "1.2",
-   "tema": "ciclo-poblacion",
-   "tipo": "conceptual",
+   "tema": "elasticidades",
+   "tipo": "calculo",
    "formato": "unica",
-   "dificultad": 1,
+   "dificultad": 2,
    "casoId": null,
-   "enunciado": "¿Qué criterio se usa con frecuencia para identificar una recesión?",
+   "enunciado": "Con los mismos datos (P de 50 a 55, Q de 100 a 80), ¿cuál es la elasticidad arco o del punto medio?",
    "opciones": {
-    "A": "Que la inflación supere el 10 % anual",
-    "B": "Que el PIB real caiga durante dos trimestres seguidos",
-    "C": "Que el gobierno tenga déficit fiscal"
+    "A": "−2.00",
+    "B": "−2.33",
+    "C": "−1.91"
    },
    "correcta": "B",
    "explicacion": {
-    "A": "Incorrecta: la inflación alta puede coexistir con crecimiento; no define una recesión.",
-    "B": "Correcta: una recesión es una caída del PIB, y por lo general se identifica con dos trimestres consecutivos de contracción.",
-    "C": "Incorrecta: el déficit fiscal puede existir en cualquier fase del ciclo."
+    "A": "Incorrecta: −2 es la elasticidad con el método simple, usando los valores iniciales.",
+    "B": "Correcta: %ΔQ = −20/90 = −22.2 % y %ΔP = 5/52.5 = 9.52 %; ε = −22.2/9.52 ≈ −2.33.",
+    "C": "Incorrecta: no corresponde a ningún promedio de los datos."
    },
-   "formula": null,
-   "fuente": "Presentación Semana 2, el ciclo económico"
+   "formula": "F-MIC-13",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
   },
   {
-   "id": "MIC-1.2-039",
+   "id": "MIC-1.2-103",
    "subarea": "1.2",
-   "tema": "ciclo-poblacion",
+   "tema": "elasticidades",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 1,
+   "casoId": null,
+   "enunciado": "Si la demanda de un bien es inelástica (|ε| < 1) y su precio sube, ¿qué pasa con el ingreso total de los vendedores?",
+   "opciones": {
+    "A": "No cambia",
+    "B": "Disminuye",
+    "C": "Aumenta"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: el ingreso no cambia solo con elasticidad unitaria.",
+    "B": "Incorrecta: eso pasa cuando la demanda es elástica.",
+    "C": "Correcta: la cantidad cae en menor proporción que lo que sube el precio, así que P × Q crece."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-104",
+   "subarea": "1.2",
+   "tema": "elasticidades",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 2,
    "casoId": null,
-   "enunciado": "Ordena las fases del ciclo económico a partir de una expansión.",
+   "enunciado": "Una aerolínea quiere aumentar su ingreso total. Estima que la elasticidad de su demanda es −1.8. ¿Qué le conviene?",
    "opciones": {
-    "A": "Auge → recesión → depresión → recuperación",
-    "B": "Auge → recuperación → recesión → depresión",
-    "C": "Recesión → auge → recuperación → depresión"
+    "A": "Bajar el precio",
+    "B": "Subir el precio",
+    "C": "Dejar el precio igual, pues el ingreso no depende de él"
    },
    "correcta": "A",
    "explicacion": {
-    "A": "Correcta: tras la cima (auge) viene la caída (recesión), el punto más bajo (depresión) y luego la recuperación.",
-    "B": "Incorrecta: la recuperación sigue a la depresión, no al auge.",
-    "C": "Incorrecta: del auge no se pasa directamente a la recuperación; el orden está mezclado."
+    "A": "Correcta: con demanda elástica, bajar el precio aumenta la cantidad en mayor proporción y el ingreso total sube.",
+    "B": "Incorrecta: subir el precio reduciría el ingreso porque la cantidad caería 1.8 % por cada 1 %.",
+    "C": "Incorrecta: el ingreso sí depende del precio cuando |ε| ≠ 1."
    },
    "formula": null,
-   "fuente": "Presentación Semana 2, el ciclo económico"
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
   },
   {
-   "id": "MIC-1.2-040",
+   "id": "MIC-1.2-105",
    "subarea": "1.2",
-   "tema": "ciclo-poblacion",
+   "tema": "elasticidades",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 1,
+   "casoId": null,
+   "enunciado": "¿Cuál de estos bienes tiende a tener la demanda más inelástica?",
+   "opciones": {
+    "A": "Los boletos de cine",
+    "B": "Una marca específica de refresco",
+    "C": "La insulina para un diabético"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: el cine es prescindible y tiene sustitutos de entretenimiento.",
+    "B": "Incorrecta: una marca concreta tiene muchos sustitutos y su demanda es muy elástica.",
+    "C": "Correcta: es una necesidad sin sustitutos cercanos."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-106",
+   "subarea": "1.2",
+   "tema": "elasticidades",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué factor hace más elástica la demanda de un bien?",
+   "opciones": {
+    "A": "Que pase más tiempo para ajustarse al cambio de precio",
+    "B": "Que el bien represente una parte muy pequeña del presupuesto",
+    "C": "Que el bien sea una necesidad"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: en el largo plazo los consumidores encuentran sustitutos y cambian hábitos.",
+    "B": "Incorrecta: si pesa poco en el presupuesto, el consumidor casi no reacciona.",
+    "C": "Incorrecta: las necesidades tienen demanda inelástica."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-107",
+   "subarea": "1.2",
+   "tema": "elasticidades",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 1,
+   "casoId": null,
+   "enunciado": "El ingreso de los hogares aumenta 8 % y la cantidad demandada de viajes al extranjero aumenta 12 %. ¿Qué elasticidad ingreso tiene y qué tipo de bien es?",
+   "opciones": {
+    "A": "0.67; bien necesario",
+    "B": "1.5; bien de lujo",
+    "C": "1.5; bien inferior"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: 0.67 invierte el cociente.",
+    "B": "Correcta: η = 12/8 = 1.5 > 1, así que es un bien normal de lujo.",
+    "C": "Incorrecta: un bien inferior tiene elasticidad ingreso negativa."
+   },
+   "formula": "F-MIC-13",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-108",
+   "subarea": "1.2",
+   "tema": "elasticidades",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "El ingreso aumenta 10 % y la cantidad demandada de un bien baja 3 %. ¿Qué clase de bien es?",
+   "opciones": {
+    "A": "Normal necesario, con elasticidad de 0.3",
+    "B": "Inferior, con elasticidad ingreso de −0.3",
+    "C": "De lujo, con elasticidad de 3.3"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: el signo es negativo, no positivo.",
+    "B": "Correcta: η = −3/10 = −0.3 < 0, la demanda cae al subir el ingreso.",
+    "C": "Incorrecta: invierte el cociente y además ignora el signo."
+   },
+   "formula": "F-MIC-13",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-109",
+   "subarea": "1.2",
+   "tema": "elasticidades",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "El precio del café sube 10 % y la cantidad demandada de té aumenta 15 %. ¿Cuál es la elasticidad cruzada y qué relación tienen?",
+   "opciones": {
+    "A": "−1.5; complementarios",
+    "B": "1.5; sustitutos",
+    "C": "1.5; complementarios"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: el signo es positivo porque ambas variables suben.",
+    "B": "Correcta: εxy = 15/10 = 1.5 > 0, la gente cambia café por té.",
+    "C": "Incorrecta: con elasticidad cruzada positiva los bienes son sustitutos."
+   },
+   "formula": "F-MIC-13",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-110",
+   "subarea": "1.2",
+   "tema": "elasticidades",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 1,
+   "casoId": null,
+   "enunciado": "La elasticidad cruzada entre impresoras y cartuchos de tinta es −0.8. Esto indica que son:",
+   "opciones": {
+    "A": "Complementarios",
+    "B": "Sustitutos",
+    "C": "Independientes"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: si sube el precio de uno, se compra menos del otro.",
+    "B": "Incorrecta: los sustitutos tienen elasticidad cruzada positiva.",
+    "C": "Incorrecta: los independientes tienen elasticidad cruzada cercana a cero."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-111",
+   "subarea": "1.2",
+   "tema": "elasticidades",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "La demanda es Q = 100 − 2P. ¿Cuál es la elasticidad precio en el punto P = 20?",
+   "opciones": {
+    "A": "−2, elástica",
+    "B": "−1.5, elástica",
+    "C": "−0.67, inelástica"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: −2 es la pendiente dQ/dP, no la elasticidad.",
+    "B": "Incorrecta: −1.5 invierte el cociente P/Q.",
+    "C": "Correcta: Q = 60 y ε = (dQ/dP)(P/Q) = −2 × 20/60 = −0.67."
+   },
+   "formula": "F-MIC-13",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-112",
+   "subarea": "1.2",
+   "tema": "elasticidades",
    "tipo": "conceptual",
    "formato": "unica",
    "dificultad": 3,
    "casoId": null,
-   "enunciado": "Un gobierno propone un programa para aumentar la natalidad como respuesta a una recesión actual. ¿Cuál es la principal debilidad de esta propuesta?",
+   "enunciado": "En una curva de demanda lineal, ¿qué ocurre con la elasticidad precio al movernos hacia precios más altos?",
    "opciones": {
-    "A": "Que una mayor población siempre reduce el PIB per cápita",
-    "B": "Que la población no influye en la demanda",
-    "C": "Que un nacimiento tarda cerca de 18 años en sumarse a la fuerza laboral, mientras que la recesión es un problema de corto plazo"
+    "A": "Disminuye en valor absoluto",
+    "B": "Se mantiene constante porque la pendiente es constante",
+    "C": "Aumenta en valor absoluto: la parte alta de la recta es elástica"
    },
    "correcta": "C",
    "explicacion": {
-    "A": "Incorrecta: el efecto de la población sobre el ingreso por habitante depende de la productividad, la inversión y otros factores.",
-    "B": "Incorrecta: más habitantes sí significan más consumidores, aunque el efecto tarda.",
-    "C": "Correcta: los plazos no coinciden; además, las recesiones suelen deberse a caídas de demanda, crisis financieras o choques externos."
+    "A": "Incorrecta: ocurre lo contrario.",
+    "B": "Incorrecta: la pendiente es constante, pero la elasticidad también depende de P/Q.",
+    "C": "Correcta: ε = (dQ/dP)(P/Q) y P/Q crece al subir P; en el punto medio |ε| = 1."
    },
    "formula": null,
-   "fuente": "Presentación Semana 2, población y ciclo económico"
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
   },
   {
-   "id": "MIC-1.2-041",
+   "id": "MIC-1.2-113",
    "subarea": "1.2",
-   "tema": "ciclo-poblacion",
+   "tema": "elasticidades",
    "tipo": "conceptual",
-   "formato": "dos_correctas",
+   "formato": "unica",
    "dificultad": 2,
    "casoId": null,
-   "enunciado": "Selecciona las DOS vías por las que la población influye en la actividad económica.",
+   "enunciado": "¿Qué indica una elasticidad precio de la oferta igual a cero?",
    "opciones": {
-    "A": "Por el lado de la demanda: más habitantes significan más consumidores.",
-    "B": "Por el lado de la oferta: más población en edad de trabajar amplía la fuerza laboral.",
-    "C": "Por el lado de los precios: más población siempre reduce la inflación."
+    "A": "Que la oferta es horizontal",
+    "B": "Que la cantidad ofrecida no cambia con el precio (oferta vertical)",
+    "C": "Que los productores no venden nada"
    },
-   "correcta": [
-    "A",
-    "B"
-   ],
+   "correcta": "B",
    "explicacion": {
-    "A": "Correcta: más consumidores elevan la demanda de vivienda, alimentos y servicios.",
-    "B": "Correcta: una fuerza laboral mayor aumenta la capacidad de producir.",
-    "C": "Incorrecta: no existe una relación automática entre el tamaño de la población y una inflación menor."
+    "A": "Incorrecta: una oferta horizontal es perfectamente elástica.",
+    "B": "Correcta: oferta perfectamente inelástica, como los boletos de un estadio en un partido.",
+    "C": "Incorrecta: la cantidad puede ser positiva; solo no reacciona al precio."
    },
    "formula": null,
-   "fuente": "Presentación Semana 2, población y ciclo económico"
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-114",
+   "subarea": "1.2",
+   "tema": "elasticidades",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Un impuesto por unidad se aplica a un bien con demanda muy inelástica y oferta muy elástica. ¿Quién paga la mayor parte del impuesto?",
+   "opciones": {
+    "A": "Los consumidores",
+    "B": "Los productores",
+    "C": "Se reparte siempre a partes iguales"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: el lado menos elástico del mercado soporta la mayor parte de la carga.",
+    "B": "Incorrecta: los productores pueden ajustarse mucho (oferta elástica), así que trasladan el impuesto.",
+    "C": "Incorrecta: el reparto depende de las elasticidades, no de quién paga legalmente."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-115",
+   "subarea": "1.2",
+   "tema": "elasticidades",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "La elasticidad de la oferta es 0.4 y la de la demanda es −1.2 (en valor absoluto, 1.2). ¿Qué proporción de un impuesto por unidad pagan los consumidores?",
+   "opciones": {
+    "A": "25 %",
+    "B": "75 %",
+    "C": "33 %"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: la parte del consumidor es Es/(Es + |Ed|) = 0.4/1.6 = 25 %; los productores, con oferta más inelástica, pagan 75 %.",
+    "B": "Incorrecta: 75 % es la parte de los productores.",
+    "C": "Incorrecta: 0.4/1.2 no es la fórmula de incidencia."
+   },
+   "formula": "F-MIC-14",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-116",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "La demanda es Qd = 100 − P y la oferta es Qs = P − 20. ¿Cuál es el excedente del consumidor en el equilibrio?",
+   "opciones": {
+    "A": "400",
+    "B": "1,600",
+    "C": "800"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: olvida que el precio máximo de la demanda es 100; usa la mitad de la altura.",
+    "B": "Incorrecta: 1,600 es el excedente total (consumidor más productor).",
+    "C": "Correcta: el equilibrio es P = 60 y Q = 40. EC = ½ × 40 × (100 − 60) = 800."
+   },
+   "formula": "F-MIC-15",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-117",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Con Qd = 100 − P y Qs = P − 20, ¿cuál es el excedente del productor en el equilibrio?",
+   "opciones": {
+    "A": "800",
+    "B": "1,200",
+    "C": "2,400"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: EP = ½ × 40 × (60 − 20) = 800; 20 es el precio mínimo al que se ofrece algo.",
+    "B": "Incorrecta: 1,200 usa una altura de 60 en lugar de 40.",
+    "C": "Incorrecta: 2,400 es P × Q, el ingreso de los productores."
+   },
+   "formula": "F-MIC-15",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-118",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "En el mismo mercado (Qd = 100 − P, Qs = P − 20) se cobra un impuesto de 10 pesos por unidad. ¿Cuánto paga el consumidor y cuánto recibe el productor?",
+   "opciones": {
+    "A": "Paga 60 y el productor recibe 50",
+    "B": "Paga 70 y el productor recibe 60",
+    "C": "Paga 65 y el productor recibe 55"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: supone que el productor paga todo el impuesto.",
+    "B": "Incorrecta: supone que el consumidor paga todo el impuesto.",
+    "C": "Correcta: Pc − Pp = 10 y 100 − Pc = Pp − 20 → Pp = 55, Pc = 65 y Q = 35. Como las pendientes son iguales, el impuesto se reparte a la mitad."
+   },
+   "formula": "F-MIC-14",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-119",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "Con el impuesto de 10 pesos, la cantidad baja de 40 a 35. ¿Cuál es la recaudación y cuál la pérdida irrecuperable de eficiencia?",
+   "opciones": {
+    "A": "Recaudación 400; pérdida 50",
+    "B": "Recaudación 350; pérdida 25",
+    "C": "Recaudación 350; pérdida 50"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: usa la cantidad sin impuesto (40) y olvida el ½.",
+    "B": "Correcta: recaudación = 10 × 35 = 350; pérdida = ½ × 10 × (40 − 35) = 25.",
+    "C": "Incorrecta: la recaudación es correcta, pero la pérdida es un triángulo: falta multiplicar por ½."
+   },
+   "formula": "F-MIC-15",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-120",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 1,
+   "casoId": null,
+   "enunciado": "¿Qué mide el excedente del consumidor?",
+   "opciones": {
+    "A": "El ingreso total de los vendedores",
+    "B": "La diferencia entre lo que los compradores están dispuestos a pagar y lo que pagan",
+    "C": "La diferencia entre el precio y el costo de producir"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: el ingreso total es P × Q.",
+    "B": "Correcta: es el área bajo la demanda y sobre el precio.",
+    "C": "Incorrecta: eso se relaciona con el excedente del productor."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-121",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "El gobierno fija un precio máximo por debajo del precio de equilibrio. ¿Qué ocurre?",
+   "opciones": {
+    "A": "Hay escasez: la cantidad demandada supera a la ofrecida",
+    "B": "Hay excedente de producción",
+    "C": "No tiene efecto"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: a un precio menor se demanda más y se ofrece menos.",
+    "B": "Incorrecta: el excedente aparece con un precio mínimo por encima del equilibrio.",
+    "C": "Incorrecta: un precio máximo es efectivo si queda por debajo del equilibrio."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-122",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Un salario mínimo fijado por encima del salario de equilibrio en un mercado laboral competitivo provoca:",
+   "opciones": {
+    "A": "Un aumento del empleo",
+    "B": "Escasez de trabajadores",
+    "C": "Desempleo: más personas buscan trabajo de las que se contratan"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: en competencia el empleo baja al subir el costo del trabajo.",
+    "B": "Incorrecta: la escasez ocurre con precios máximos.",
+    "C": "Correcta: es un precio mínimo efectivo; la cantidad ofrecida de trabajo supera a la demandada."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-123",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Con Qd = 100 − P y Qs = P − 20, el gobierno fija un precio máximo de 50. ¿De qué tamaño es la escasez?",
+   "opciones": {
+    "A": "10 unidades",
+    "B": "20 unidades",
+    "C": "30 unidades"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: 10 es la diferencia entre el equilibrio (60) y el precio máximo.",
+    "B": "Correcta: Qd = 50 y Qs = 30; faltan 50 − 30 = 20 unidades.",
+    "C": "Incorrecta: 30 es la cantidad ofrecida, no la escasez."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-124",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Un subsidio por unidad a los productores, en un mercado competitivo sin fallas, provoca:",
+   "opciones": {
+    "A": "Menor cantidad y precio más alto",
+    "B": "Mayor cantidad sin ninguna pérdida de eficiencia",
+    "C": "Mayor cantidad, menor precio al consumidor y una pérdida irrecuperable"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: eso lo hace un impuesto.",
+    "B": "Incorrecta: sin fallas de mercado, cualquier distorsión de la cantidad eficiente genera pérdida.",
+    "C": "Correcta: se producen unidades cuyo costo supera lo que valen para los consumidores; el gasto del gobierno supera las ganancias de excedente."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-125",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "¿Por qué un impuesto genera mayor pérdida de eficiencia cuando la demanda y la oferta son más elásticas?",
+   "opciones": {
+    "A": "Porque el precio al consumidor no cambia",
+    "B": "Porque la recaudación es mayor",
+    "C": "Porque la cantidad intercambiada cae más"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: el precio al consumidor sí cambia, salvo en casos extremos.",
+    "B": "Incorrecta: con más elasticidad la recaudación tiende a ser menor.",
+    "C": "Correcta: la pérdida es el triángulo entre la cantidad sin impuesto y con impuesto; si las curvas son elásticas, la cantidad se reduce mucho."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-126",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "Si se duplica un impuesto por unidad (con curvas lineales), ¿qué pasa con la pérdida irrecuperable de eficiencia?",
+   "opciones": {
+    "A": "Se multiplica aproximadamente por cuatro",
+    "B": "Se duplica",
+    "C": "No cambia"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: la pérdida es ½ × t × ΔQ y ΔQ también se duplica; crece con el cuadrado del impuesto.",
+    "B": "Incorrecta: olvida que la base del triángulo también crece.",
+    "C": "Incorrecta: un impuesto mayor distorsiona más."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-127",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Un país abre su mercado de maíz y el precio mundial es menor que el precio interno sin comercio. ¿Qué ocurre?",
+   "opciones": {
+    "A": "El excedente total disminuye",
+    "B": "El país exporta y ganan los productores",
+    "C": "El país importa; ganan los consumidores, pierden los productores y el excedente total aumenta"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: el comercio aumenta el excedente total.",
+    "B": "Incorrecta: se exporta cuando el precio mundial es mayor que el interno.",
+    "C": "Correcta: el precio baja al nivel mundial; la ganancia de los consumidores supera la pérdida de los productores."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-128",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Un arancel a las importaciones en un país pequeño tiene como efecto:",
+   "opciones": {
+    "A": "Bajar el precio interno",
+    "B": "Subir el precio interno, aumentar la producción nacional y generar pérdida de eficiencia",
+    "C": "Aumentar las importaciones"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: el arancel encarece el bien.",
+    "B": "Correcta: protege a los productores a costa de los consumidores; hay dos triángulos de pérdida (producción y consumo).",
+    "C": "Incorrecta: las importaciones disminuyen."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-129",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "La demanda es Qd = 100 − P. Si el precio es 40, ¿cuál es el excedente del consumidor?",
+   "opciones": {
+    "A": "1,800",
+    "B": "3,600",
+    "C": "2,400"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: Q = 60 y EC = ½ × 60 × (100 − 40) = 1,800.",
+    "B": "Incorrecta: olvida el ½ del triángulo.",
+    "C": "Incorrecta: 2,400 es el gasto de los consumidores (40 × 60)."
+   },
+   "formula": "F-MIC-15",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-130",
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 1,
+   "casoId": null,
+   "enunciado": "En un mercado competitivo sin fallas, ¿qué cantidad maximiza el excedente total?",
+   "opciones": {
+    "A": "La que fija el gobierno con un precio máximo",
+    "B": "Cualquier cantidad mayor a la de equilibrio",
+    "C": "La de equilibrio, donde la demanda corta a la oferta"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: un precio máximo reduce la cantidad intercambiada y genera pérdida.",
+    "B": "Incorrecta: las unidades extra cuestan más de lo que valen para los compradores.",
+    "C": "Correcta: se venden todas las unidades cuyo valor para el comprador supera su costo, y ninguna otra."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-131",
+   "subarea": "1.2",
+   "tema": "competencia",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 1,
+   "casoId": null,
+   "enunciado": "¿Cuál es el ingreso marginal de una empresa en competencia perfecta?",
+   "opciones": {
+    "A": "Cero",
+    "B": "Mayor que el precio",
+    "C": "El precio de mercado"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: cada unidad sí aporta ingreso.",
+    "B": "Incorrecta: una empresa precio-aceptante no puede cobrar más por unidades extra.",
+    "C": "Correcta: vende cada unidad adicional al mismo precio, así que IMg = P."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-132",
+   "subarea": "1.2",
+   "tema": "competencia",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Una empresa competitiva tiene CT = 50 + 2q + q². Si el precio es 22, ¿cuánto produce y cuánto gana?",
+   "opciones": {
+    "A": "q = 10 y beneficio de 220",
+    "B": "q = 11 y beneficio de 71",
+    "C": "q = 10 y beneficio de 50"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: 220 es el ingreso total, no el beneficio.",
+    "B": "Incorrecta: q = 11 sale de dividir 22/2 sin restar el 2 del CMg.",
+    "C": "Correcta: CMg = 2 + 2q = 22 → q = 10. IT = 220 y CT = 50 + 20 + 100 = 170; beneficio = 50."
+   },
+   "formula": "F-MIC-04",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-133",
+   "subarea": "1.2",
+   "tema": "competencia",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "Con CT = 50 + 2q + q², el costo variable medio es CVMe = 2 + q. ¿Por debajo de qué precio la empresa cierra en el corto plazo?",
+   "opciones": {
+    "A": "22",
+    "B": "2",
+    "C": "50"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: 22 es el precio del ejemplo, no el punto de cierre.",
+    "B": "Correcta: el mínimo del CVMe es 2 (cuando q tiende a 0); con un precio menor no cubre ni sus costos variables.",
+    "C": "Incorrecta: 50 es el costo fijo, que no influye en la decisión de cierre."
+   },
+   "formula": "F-MIC-04",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-134",
+   "subarea": "1.2",
+   "tema": "competencia",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "Con CT = 50 + 2q + q², ¿cuál es aproximadamente el precio de equilibrio de largo plazo si todas las empresas tienen esos costos?",
+   "opciones": {
+    "A": "2",
+    "B": "16.1",
+    "C": "22"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: 2 es el mínimo del CVMe, el punto de cierre de corto plazo.",
+    "B": "Correcta: en el largo plazo P = mín CTMe. CTMe = 50/q + 2 + q se minimiza en q = √50 ≈ 7.07, con CTMe ≈ 16.1.",
+    "C": "Incorrecta: 22 deja beneficios extraordinarios que atraerían nuevas empresas."
+   },
+   "formula": "F-MIC-04",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-135",
+   "subarea": "1.2",
+   "tema": "competencia",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué parte de la curva de costo marginal es la curva de oferta de corto plazo de una empresa competitiva?",
+   "opciones": {
+    "A": "Toda la curva de costo marginal",
+    "B": "El tramo por encima del mínimo del costo variable medio",
+    "C": "El tramo por encima del mínimo del costo fijo medio"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: con precios muy bajos la empresa no produce.",
+    "B": "Correcta: por debajo de ese mínimo la empresa prefiere cerrar y producir cero.",
+    "C": "Incorrecta: el costo fijo medio siempre baja y no define la oferta."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-136",
+   "subarea": "1.2",
+   "tema": "competencia",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "En el largo plazo de competencia perfecta, ¿por qué el beneficio económico es cero?",
+   "opciones": {
+    "A": "Porque las empresas se ponen de acuerdo",
+    "B": "Porque el gobierno regula el precio",
+    "C": "Porque la libre entrada y salida empuja el precio al mínimo del costo medio"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: los acuerdos son propios de la colusión, no de la competencia.",
+    "B": "Incorrecta: no se requiere regulación.",
+    "C": "Correcta: si hay beneficios entran empresas y el precio baja; si hay pérdidas salen y el precio sube."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-137",
+   "subarea": "1.2",
+   "tema": "competencia",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Una empresa competitiva tiene pérdidas en el corto plazo, pero el precio supera su costo variable medio. ¿Qué le conviene?",
+   "opciones": {
+    "A": "Cerrar de inmediato",
+    "B": "Seguir produciendo, porque cubre los costos variables y parte de los fijos",
+    "C": "Subir su precio"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: cerrar solo conviene si P < CVMe mínimo.",
+    "B": "Correcta: si cerrara perdería todo el costo fijo; produciendo pierde menos.",
+    "C": "Incorrecta: es precio-aceptante, no puede subir su precio."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-138",
+   "subarea": "1.2",
+   "tema": "competencia",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "En una industria de costos constantes, aumenta la demanda. ¿Cómo es la curva de oferta de largo plazo?",
+   "opciones": {
+    "A": "Vertical",
+    "B": "Horizontal, al nivel del mínimo del costo medio",
+    "C": "Con pendiente negativa"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: en el largo plazo la industria puede ampliarse.",
+    "B": "Correcta: entran empresas hasta que el precio regresa al mismo mínimo del CTMe; solo cambia la cantidad.",
+    "C": "Incorrecta: eso corresponde a industrias de costos decrecientes."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-139",
+   "subarea": "1.2",
+   "tema": "competencia",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 1,
+   "casoId": null,
+   "enunciado": "¿Cuál NO es un supuesto de la competencia perfecta?",
+   "opciones": {
+    "A": "Productos diferenciados por marca",
+    "B": "Muchos compradores y vendedores",
+    "C": "Libre entrada y salida"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: en competencia perfecta el producto es homogéneo; la diferenciación es de la competencia monopolística.",
+    "B": "Incorrecta: sí es un supuesto.",
+    "C": "Incorrecta: sí es un supuesto."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-140",
+   "subarea": "1.2",
+   "tema": "competencia",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué tipo de eficiencia logra el equilibrio de largo plazo en competencia perfecta?",
+   "opciones": {
+    "A": "Solo asignativa",
+    "B": "Asignativa (P = CMg) y productiva (P = mín CTMe)",
+    "C": "Ninguna"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: también es productiva, porque produce en el mínimo del CTMe.",
+    "B": "Correcta: el precio refleja el costo marginal y se produce al costo medio más bajo posible.",
+    "C": "Incorrecta: es el modelo de referencia de eficiencia."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-141",
+   "subarea": "1.2",
+   "tema": "competencia",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "En un mercado competitivo hay 100 empresas idénticas y cada una ofrece q = 2P − 4. ¿Cuál es la oferta de mercado?",
+   "opciones": {
+    "A": "Q = 200P − 400",
+    "B": "Q = 2P − 4",
+    "C": "Q = 200P − 4"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: se suman horizontalmente las 100 ofertas: Q = 100 × (2P − 4).",
+    "B": "Incorrecta: es la oferta de una sola empresa.",
+    "C": "Incorrecta: solo multiplica la pendiente; también el término constante se multiplica por 100."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-142",
+   "subarea": "1.2",
+   "tema": "monopolio",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Un monopolio enfrenta la demanda P = 100 − 2Q y tiene costo marginal constante de 20. ¿Qué cantidad y precio elige?",
+   "opciones": {
+    "A": "Q = 25 y P = 50",
+    "B": "Q = 40 y P = 20",
+    "C": "Q = 20 y P = 60"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: Q = 25 maximiza el ingreso total (IMg = 0), no el beneficio.",
+    "B": "Incorrecta: Q = 40 y P = 20 es el resultado competitivo (P = CMg).",
+    "C": "Correcta: IMg = 100 − 4Q = 20 → Q = 20; en la demanda, P = 100 − 40 = 60."
+   },
+   "formula": "F-MIC-16",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-143",
+   "subarea": "1.2",
+   "tema": "monopolio",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Con P = 100 − 2Q y CMg = 20 (sin costos fijos), ¿cuál es el beneficio del monopolista?",
+   "opciones": {
+    "A": "800",
+    "B": "1,200",
+    "C": "400"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: (P − CMg) × Q = (60 − 20) × 20 = 800.",
+    "B": "Incorrecta: 1,200 es el ingreso total (60 × 20).",
+    "C": "Incorrecta: 400 usa la mitad de la cantidad."
+   },
+   "formula": "F-MIC-16",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-144",
+   "subarea": "1.2",
+   "tema": "monopolio",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "Con P = 100 − 2Q y CMg = 20, la cantidad competitiva sería 40 y la del monopolio es 20 (P = 60). ¿Cuál es la pérdida irrecuperable de eficiencia?",
+   "opciones": {
+    "A": "200",
+    "B": "800",
+    "C": "400"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: usa la mitad de la altura del triángulo.",
+    "B": "Incorrecta: 800 es el beneficio del monopolio, no la pérdida social.",
+    "C": "Correcta: ½ × (40 − 20) × (60 − 20) = 400."
+   },
+   "formula": "F-MIC-15",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-145",
+   "subarea": "1.2",
+   "tema": "monopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Por qué el ingreso marginal de un monopolista es menor que el precio?",
+   "opciones": {
+    "A": "Porque su costo marginal es creciente",
+    "B": "Porque paga impuestos",
+    "C": "Porque para vender una unidad más debe bajar el precio de todas las unidades"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: el costo marginal no influye en el ingreso marginal.",
+    "B": "Incorrecta: los impuestos no definen el ingreso marginal.",
+    "C": "Correcta: enfrenta toda la demanda del mercado, que tiene pendiente negativa."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-146",
+   "subarea": "1.2",
+   "tema": "monopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "¿En qué tramo de la curva de demanda produce siempre un monopolista que maximiza beneficios?",
+   "opciones": {
+    "A": "En el tramo elástico",
+    "B": "En el tramo inelástico",
+    "C": "Donde la elasticidad es cero"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: necesita IMg = CMg > 0, y el IMg es positivo solo donde |ε| > 1.",
+    "B": "Incorrecta: en el tramo inelástico el IMg es negativo; subir el precio aumentaría el ingreso y reduciría costos.",
+    "C": "Incorrecta: con elasticidad cero no hay tramo con IMg positivo."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-147",
+   "subarea": "1.2",
+   "tema": "monopolio",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "Un monopolista tiene costo marginal de 30 y enfrenta una elasticidad precio de −4. Según la regla del margen, ¿qué precio fija?",
+   "opciones": {
+    "A": "37.5",
+    "B": "120",
+    "C": "40"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: 37.5 suma 25 % al costo, pero el margen se mide sobre el precio.",
+    "B": "Incorrecta: 120 multiplica el costo por la elasticidad.",
+    "C": "Correcta: (P − CMg)/P = 1/|ε| = 0.25 → P = 30/(1 − 0.25) = 40."
+   },
+   "formula": "F-MIC-16",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-148",
+   "subarea": "1.2",
+   "tema": "monopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué mide el índice de Lerner, (P − CMg)/P?",
+   "opciones": {
+    "A": "La participación de mercado",
+    "B": "El poder de mercado de la empresa",
+    "C": "La concentración de la industria"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: la participación se mide con las ventas.",
+    "B": "Correcta: vale 0 en competencia perfecta y crece cuanto más se aleja el precio del costo marginal.",
+    "C": "Incorrecta: la concentración se mide con índices como el Herfindahl-Hirschman."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-149",
+   "subarea": "1.2",
+   "tema": "monopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Un cine cobra menos a estudiantes y adultos mayores que al público general. ¿Qué tipo de discriminación de precios es?",
+   "opciones": {
+    "A": "De tercer grado",
+    "B": "De primer grado",
+    "C": "De segundo grado"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: separa grupos con distinta elasticidad y cobra un precio a cada grupo.",
+    "B": "Incorrecta: la de primer grado cobra a cada persona su máxima disposición a pagar.",
+    "C": "Incorrecta: la de segundo grado cobra según la cantidad comprada (por ejemplo, descuentos por volumen)."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-150",
+   "subarea": "1.2",
+   "tema": "monopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "En la discriminación de tercer grado, ¿a qué grupo se le cobra el precio más alto?",
+   "opciones": {
+    "A": "Al de demanda más elástica",
+    "B": "Al de demanda más inelástica",
+    "C": "Al grupo más numeroso"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: al grupo elástico se le cobra menos para no perderlo.",
+    "B": "Correcta: reaccionan menos al precio, así que el margen óptimo es mayor.",
+    "C": "Incorrecta: el tamaño del grupo no define el precio."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-151",
+   "subarea": "1.2",
+   "tema": "monopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "Con discriminación perfecta (de primer grado), ¿qué pasa con la eficiencia y el excedente del consumidor?",
+   "opciones": {
+    "A": "El excedente del consumidor es máximo",
+    "B": "Hay más pérdida de eficiencia que con un precio único",
+    "C": "La cantidad es eficiente y el excedente del consumidor es cero"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: el monopolista se apropia de todo el excedente.",
+    "B": "Incorrecta: desaparece la pérdida irrecuperable.",
+    "C": "Correcta: vende a todos los que valoran el bien por encima del CMg, pero se queda con todo el excedente."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-152",
+   "subarea": "1.2",
+   "tema": "monopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué es un monopolio natural?",
+   "opciones": {
+    "A": "Un monopolio sobre un recurso natural",
+    "B": "Un monopolio protegido por una patente",
+    "C": "Una industria donde una sola empresa produce a menor costo que varias, por economías de escala"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: controlar un recurso es otra barrera de entrada distinta.",
+    "B": "Incorrecta: la patente es una barrera legal.",
+    "C": "Correcta: el costo medio baja en todo el rango relevante de la demanda, como en las redes de agua."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-153",
+   "subarea": "1.2",
+   "tema": "monopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "Si se regula a un monopolio natural para que cobre P = CMg, ¿qué problema surge?",
+   "opciones": {
+    "A": "Cobra un precio mayor",
+    "B": "Produce menos que sin regulación",
+    "C": "La empresa tiene pérdidas, porque el CMg está por debajo del costo medio"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: el precio regulado es menor.",
+    "B": "Incorrecta: con P = CMg produce más.",
+    "C": "Correcta: con costo medio decreciente, CMg < CMe; por eso se usa un subsidio o se regula a P = CMe."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-154",
+   "subarea": "1.2",
+   "tema": "monopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Un monopolio tiene costo marginal constante. Si se le cobra un impuesto por unidad, ¿qué ocurre?",
+   "opciones": {
+    "A": "El precio no cambia porque el monopolista absorbe todo",
+    "B": "Sube el precio y baja la cantidad",
+    "C": "Aumenta la cantidad"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: el monopolista traslada parte del impuesto.",
+    "B": "Correcta: el CMg sube y el nuevo cruce IMg = CMg da menos cantidad y mayor precio.",
+    "C": "Incorrecta: un costo mayor reduce la producción."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-155",
+   "subarea": "1.2",
+   "tema": "oligopolio",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Dos empresas compiten a la Cournot. La demanda es P = 120 − Q y el costo marginal es cero. ¿Cuánto produce cada una y cuál es el precio?",
+   "opciones": {
+    "A": "40 cada una; P = 40",
+    "B": "60 cada una; P = 0",
+    "C": "30 cada una; P = 60"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: cada una produce (a − c)/3 = 120/3 = 40; Q = 80 y P = 120 − 80 = 40.",
+    "B": "Incorrecta: Q = 120 es el resultado competitivo (P = CMg = 0).",
+    "C": "Incorrecta: 30 cada una (Q = 60) es repartirse la cantidad del monopolio."
+   },
+   "formula": "F-MIC-17",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-156",
+   "subarea": "1.2",
+   "tema": "oligopolio",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "Con la misma demanda (P = 120 − Q, CMg = 0), la empresa 1 es líder a la Stackelberg. ¿Cuánto producen la líder y la seguidora?",
+   "opciones": {
+    "A": "60 y 30",
+    "B": "40 y 40",
+    "C": "30 y 60"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: la líder produce (a − c)/2 = 60 sabiendo que la seguidora responde con (120 − 60)/2 = 30; P = 30.",
+    "B": "Incorrecta: 40 y 40 es Cournot, donde deciden al mismo tiempo.",
+    "C": "Incorrecta: la ventaja de mover primero la tiene la líder."
+   },
+   "formula": "F-MIC-17",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-157",
+   "subarea": "1.2",
+   "tema": "oligopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Dos empresas con productos idénticos y el mismo costo marginal compiten en precios (Bertrand). ¿Cuál es el resultado?",
+   "opciones": {
+    "A": "Un precio intermedio como en Cournot",
+    "B": "El precio de monopolio",
+    "C": "El precio iguala al costo marginal"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: el resultado de Cournot surge al competir en cantidades.",
+    "B": "Incorrecta: sin colusión no pueden sostener el precio de monopolio.",
+    "C": "Correcta: cada una tiene incentivo a bajar un poco el precio para quedarse con todo el mercado, hasta P = CMg."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-158",
+   "subarea": "1.2",
+   "tema": "oligopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué es un equilibrio de Nash?",
+   "opciones": {
+    "A": "El resultado que maximiza el beneficio conjunto",
+    "B": "Una combinación de estrategias en la que nadie gana cambiando la suya, dadas las de los demás",
+    "C": "La estrategia que siempre gana"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: el equilibrio de Nash puede no maximizar el beneficio conjunto, como en el dilema del prisionero.",
+    "B": "Correcta: cada jugador da la mejor respuesta a lo que hacen los otros.",
+    "C": "Incorrecta: no garantiza ganar."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-159",
+   "subarea": "1.2",
+   "tema": "oligopolio",
+   "tipo": "caso",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "Dos empresas eligen precio alto o bajo. Pagos (empresa 1, empresa 2): ambas alto (50, 50); 1 alto y 2 bajo (10, 70); 1 bajo y 2 alto (70, 10); ambas bajo (30, 30). ¿Cuál es el equilibrio de Nash?",
+   "opciones": {
+    "A": "Ambas eligen precio alto",
+    "B": "Ambas eligen precio bajo",
+    "C": "No hay equilibrio de Nash"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: (alto, alto) da más a ambas, pero cada una gana desviándose a bajo.",
+    "B": "Correcta: precio bajo es estrategia dominante para cada una (70 > 50 y 30 > 10). Es un dilema del prisionero.",
+    "C": "Incorrecta: existe y es (bajo, bajo)."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-160",
+   "subarea": "1.2",
+   "tema": "oligopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué es una estrategia dominante?",
+   "opciones": {
+    "A": "La estrategia que eligen la mayoría de los jugadores",
+    "B": "La mejor estrategia sin importar lo que hagan los demás",
+    "C": "La estrategia de la empresa más grande"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: no depende de lo que hagan los demás.",
+    "B": "Correcta: da el mayor pago ante cualquier estrategia de los rivales.",
+    "C": "Incorrecta: no se relaciona con el tamaño."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-161",
+   "subarea": "1.2",
+   "tema": "oligopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "¿Por qué los cárteles tienden a ser inestables?",
+   "opciones": {
+    "A": "Porque cada miembro gana produciendo más de su cuota",
+    "B": "Porque el gobierno siempre los descubre",
+    "C": "Porque los consumidores dejan de comprar"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: al precio alto del cártel, vender una unidad más es muy rentable; es el incentivo del dilema del prisionero.",
+    "B": "Incorrecta: la inestabilidad viene de sus propios incentivos.",
+    "C": "Incorrecta: la demanda no desaparece."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-162",
+   "subarea": "1.2",
+   "tema": "oligopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "En un juego repetido indefinidamente, ¿qué puede sostener la cooperación entre empresas?",
+   "opciones": {
+    "A": "Estrategias de castigo como \"ojo por ojo\"",
+    "B": "Que el juego dure un número fijo y conocido de periodos",
+    "C": "Que las empresas no se observen entre sí"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: la amenaza de castigar una traición en el futuro hace que cooperar convenga.",
+    "B": "Incorrecta: con fin conocido, por inducción hacia atrás se traiciona desde el inicio.",
+    "C": "Incorrecta: sin observarse no pueden castigar las desviaciones."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-163",
+   "subarea": "1.2",
+   "tema": "oligopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "En el largo plazo de la competencia monopolística, ¿cuál es el resultado?",
+   "opciones": {
+    "A": "Beneficio extraordinario permanente",
+    "B": "Beneficio económico cero, con precio mayor que el costo marginal",
+    "C": "Precio igual al costo marginal"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: la entrada de nuevas marcas elimina los beneficios.",
+    "B": "Correcta: la libre entrada elimina los beneficios, pero cada empresa conserva algo de poder por la diferenciación.",
+    "C": "Incorrecta: la demanda de cada empresa tiene pendiente negativa, así que P > CMg."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-164",
+   "subarea": "1.2",
+   "tema": "oligopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "¿Qué es el \"exceso de capacidad\" en la competencia monopolística?",
+   "opciones": {
+    "A": "Tener más empleados que en competencia",
+    "B": "Producir a la izquierda del mínimo del costo medio",
+    "C": "Producir más que en competencia perfecta"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: no se refiere al número de empleados.",
+    "B": "Correcta: la tangencia entre la demanda y el costo medio ocurre en el tramo decreciente del CMe.",
+    "C": "Incorrecta: cada empresa produce menos que en el mínimo del costo medio."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-165",
+   "subarea": "1.2",
+   "tema": "oligopolio",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Una industria tiene cuatro empresas con participaciones de 40 %, 30 %, 20 % y 10 %. ¿Cuál es el índice Herfindahl-Hirschman?",
+   "opciones": {
+    "A": "1,000",
+    "B": "2,500",
+    "C": "3,000"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: 1,000 es la suma de cuadrados sin la empresa más grande.",
+    "B": "Incorrecta: 2,500 sería si las cuatro tuvieran 25 % (4 × 625).",
+    "C": "Correcta: 40² + 30² + 20² + 10² = 1,600 + 900 + 400 + 100 = 3,000. Es un mercado muy concentrado."
+   },
+   "formula": "F-MIC-17",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-166",
+   "subarea": "1.2",
+   "tema": "oligopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Comparando con Cournot (mismos datos), ¿cómo es la producción total en Stackelberg?",
+   "opciones": {
+    "A": "Mayor, y el precio es menor",
+    "B": "Menor, y el precio es mayor",
+    "C": "Igual"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: la líder produce más de lo que produciría en Cournot y la seguidora no lo compensa del todo.",
+    "B": "Incorrecta: ocurre lo contrario.",
+    "C": "Incorrecta: con P = 120 − Q fueron 80 en Cournot y 90 en Stackelberg."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-167",
+   "subarea": "1.2",
+   "tema": "oligopolio",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 1,
+   "casoId": null,
+   "enunciado": "¿Qué caracteriza a un oligopolio?",
+   "opciones": {
+    "A": "Muchas empresas pequeñas",
+    "B": "Pocas empresas que toman en cuenta las reacciones de sus rivales",
+    "C": "Una sola empresa sin sustitutos"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: eso describe competencia perfecta o monopolística.",
+    "B": "Correcta: la interdependencia estratégica es su rasgo principal.",
+    "C": "Incorrecta: eso describe un monopolio."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-168",
+   "subarea": "1.2",
+   "tema": "fallas",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "Una fábrica contamina un río y no paga por ello. Sin intervención, el mercado de su producto:",
+   "opciones": {
+    "A": "Produce más de lo socialmente eficiente",
+    "B": "Produce menos de lo eficiente",
+    "C": "Produce la cantidad eficiente"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: el costo marginal social supera al privado y la empresa solo considera el privado.",
+    "B": "Incorrecta: eso ocurre con externalidades positivas.",
+    "C": "Incorrecta: la externalidad hace que el mercado se equivoque."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-169",
+   "subarea": "1.2",
+   "tema": "fallas",
+   "tipo": "calculo",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "La demanda es P = 70 − Q y el costo marginal privado es CMg = 10 + Q. Cada unidad causa un daño ambiental de 6. ¿Cuál es la cantidad de mercado y cuál la socialmente óptima?",
+   "opciones": {
+    "A": "30 y 33",
+    "B": "30 y 27",
+    "C": "27 y 30"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: con una externalidad negativa el óptimo es menor, no mayor.",
+    "B": "Correcta: mercado: 70 − Q = 10 + Q → Q = 30. Óptimo social: 70 − Q = 16 + Q → Q = 27.",
+    "C": "Incorrecta: invierte los resultados."
+   },
+   "formula": "F-MIC-18",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-170",
+   "subarea": "1.2",
+   "tema": "fallas",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué es un impuesto pigouviano?",
+   "opciones": {
+    "A": "Un arancel a las importaciones",
+    "B": "Un impuesto sobre la renta progresivo",
+    "C": "Un impuesto igual al daño marginal externo, para que el contaminador lo tome en cuenta"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: no es un impuesto al comercio exterior.",
+    "B": "Incorrecta: no se relaciona con el ingreso.",
+    "C": "Correcta: internaliza la externalidad y lleva la producción al óptimo social."
+   },
+   "formula": "F-MIC-18",
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-171",
+   "subarea": "1.2",
+   "tema": "fallas",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "Según el teorema de Coase, ¿cuándo pueden las partes resolver una externalidad por sí mismas?",
+   "opciones": {
+    "A": "Nunca",
+    "B": "Solo si el gobierno cobra un impuesto",
+    "C": "Si los derechos de propiedad están bien definidos y los costos de negociar son bajos"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: el teorema señala las condiciones en que sí es posible.",
+    "B": "Incorrecta: Coase propone justamente una solución privada.",
+    "C": "Correcta: negociando llegan al resultado eficiente, sin importar a quién se asignó el derecho."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-172",
+   "subarea": "1.2",
+   "tema": "fallas",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "La vacunación protege también a quienes no se vacunan. Sin intervención, el mercado de vacunas:",
+   "opciones": {
+    "A": "Produce más de lo óptimo",
+    "B": "Produce menos de lo socialmente óptimo",
+    "C": "Llega al óptimo"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: eso pasa con externalidades negativas.",
+    "B": "Correcta: hay una externalidad positiva; el beneficio social supera al privado. Se corrige con subsidios.",
+    "C": "Incorrecta: el comprador no toma en cuenta el beneficio para los demás."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-173",
+   "subarea": "1.2",
+   "tema": "fallas",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué tipo de bien es un camino rural sin peaje y casi sin tráfico?",
+   "opciones": {
+    "A": "Un bien club: excluible y no rival",
+    "B": "Un recurso común: rival y no excluible",
+    "C": "Un bien público: no excluible y no rival"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: sin peaje no es excluible.",
+    "B": "Incorrecta: sin congestión el uso no es rival.",
+    "C": "Correcta: no se puede impedir su uso y que alguien lo use no reduce lo que queda para otros."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-174",
+   "subarea": "1.2",
+   "tema": "fallas",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "La sobrepesca en mares abiertos es un ejemplo de:",
+   "opciones": {
+    "A": "La tragedia de los comunes",
+    "B": "Selección adversa",
+    "C": "Un bien club"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: el recurso es rival y no excluible, así que cada pescador lo sobreexplota.",
+    "B": "Incorrecta: la selección adversa es un problema de información.",
+    "C": "Incorrecta: los bienes club son excluibles."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-175",
+   "subarea": "1.2",
+   "tema": "fallas",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "¿Qué mecanismo ayuda a reducir la selección adversa en el mercado de seguros?",
+   "opciones": {
+    "A": "Exámenes médicos y primas según el riesgo",
+    "B": "Eliminar los deducibles",
+    "C": "Prohibir los contratos"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: la aseguradora obtiene información y separa a los asegurados por riesgo (filtrado).",
+    "B": "Incorrecta: los deducibles ayudan contra el riesgo moral; quitarlos lo empeora.",
+    "C": "Incorrecta: prohibir el mercado no resuelve la asimetría."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-176",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 1,
+   "casoId": null,
+   "enunciado": "¿Cuándo una asignación es eficiente en el sentido de Pareto?",
+   "opciones": {
+    "A": "Cuando no se puede mejorar a alguien sin empeorar a otro",
+    "B": "Cuando todos reciben lo mismo",
+    "C": "Cuando el gobierno redistribuye el ingreso"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: ya no quedan intercambios que beneficien a alguien sin perjudicar a nadie.",
+    "B": "Incorrecta: la eficiencia no exige igualdad.",
+    "C": "Incorrecta: la redistribución no garantiza eficiencia."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-177",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "En la caja de Edgeworth, ¿qué condición cumple una asignación eficiente en el intercambio?",
+   "opciones": {
+    "A": "La TMS es igual a uno",
+    "B": "Los dos consumidores tienen la misma cantidad de cada bien",
+    "C": "Las TMS de los dos consumidores son iguales"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: la TMS común puede tener cualquier valor.",
+    "B": "Incorrecta: la eficiencia no exige repartir por igual.",
+    "C": "Correcta: las curvas de indiferencia son tangentes; no hay intercambio que mejore a ambos."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-178",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué es la curva de contrato?",
+   "opciones": {
+    "A": "La frontera de posibilidades de producción",
+    "B": "El conjunto de asignaciones eficientes de Pareto en la caja de Edgeworth",
+    "C": "La recta de precios"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: la FPP muestra las combinaciones máximas de producción.",
+    "B": "Correcta: une todos los puntos de tangencia entre las curvas de indiferencia de ambos consumidores.",
+    "C": "Incorrecta: la recta de precios pasa por la dotación inicial."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-179",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué establece el primer teorema del bienestar?",
+   "opciones": {
+    "A": "Todo equilibrio competitivo es eficiente en el sentido de Pareto",
+    "B": "Toda asignación eficiente es justa",
+    "C": "Los mercados siempre reducen la desigualdad"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: con mercados completos y sin externalidades, el equilibrio competitivo es eficiente.",
+    "B": "Incorrecta: la eficiencia no implica justicia.",
+    "C": "Incorrecta: el teorema no habla de desigualdad."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-180",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "¿Qué establece el segundo teorema del bienestar?",
+   "opciones": {
+    "A": "Los impuestos siempre mejoran el bienestar",
+    "B": "El equilibrio competitivo siempre es equitativo",
+    "C": "Cualquier asignación eficiente puede alcanzarse con mercados competitivos tras redistribuir las dotaciones"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: los impuestos distorsionantes generan pérdidas.",
+    "B": "Incorrecta: el equilibrio depende de las dotaciones iniciales.",
+    "C": "Correcta: separa la eficiencia de la equidad; la redistribución puede hacerse con transferencias de suma fija."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-181",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué condición cumple la eficiencia en la producción con dos bienes y dos insumos?",
+   "opciones": {
+    "A": "La TMST entre trabajo y capital es igual en ambas industrias",
+    "B": "Las dos industrias usan los mismos insumos en igual cantidad",
+    "C": "El salario es igual a la renta del capital"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: si las TMST fueran distintas, reasignar insumos aumentaría la producción de un bien sin reducir la del otro.",
+    "B": "Incorrecta: no hace falta usar las mismas cantidades.",
+    "C": "Incorrecta: lo relevante es el cociente w/r, no que sean iguales."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-182",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "¿Qué condición une la eficiencia en la producción con la del consumo (eficiencia global)?",
+   "opciones": {
+    "A": "La tasa marginal de transformación es igual a la TMS de los consumidores",
+    "B": "La TMS es igual a la TMST",
+    "C": "El precio es igual al costo medio"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: lo que cuesta producir un bien en términos del otro iguala lo que los consumidores están dispuestos a cambiar.",
+    "B": "Incorrecta: la TMST compara insumos, no bienes de consumo.",
+    "C": "Incorrecta: esa es una condición de largo plazo de la empresa."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-183",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué representa la pendiente de la frontera de posibilidades de producción?",
+   "opciones": {
+    "A": "El precio relativo fijado por el gobierno",
+    "B": "La tasa marginal de sustitución",
+    "C": "La tasa marginal de transformación, es decir, el costo de oportunidad de un bien en términos del otro"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: la FPP refleja tecnología y recursos, no decisiones del gobierno.",
+    "B": "Incorrecta: la TMS es pendiente de una curva de indiferencia.",
+    "C": "Correcta: indica cuánto de un bien se sacrifica para producir una unidad más del otro."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-184",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Por qué la frontera de posibilidades de producción suele ser cóncava al origen?",
+   "opciones": {
+    "A": "Porque hay desempleo",
+    "B": "Porque los recursos no son igualmente aptos para producir ambos bienes",
+    "C": "Porque los precios son fijos"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: el desempleo ubica a la economía dentro de la frontera.",
+    "B": "Correcta: el costo de oportunidad aumenta al especializarse más en un bien.",
+    "C": "Incorrecta: la forma de la frontera no depende de los precios."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-185",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 1,
+   "casoId": null,
+   "enunciado": "Una economía produce en un punto dentro de su frontera de posibilidades de producción. Esto indica:",
+   "opciones": {
+    "A": "Que hay recursos desempleados o mal asignados",
+    "B": "Que la economía es eficiente",
+    "C": "Que la producción es imposible"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: podría producir más de un bien sin renunciar al otro.",
+    "B": "Incorrecta: la eficiencia está sobre la frontera.",
+    "C": "Incorrecta: los puntos fuera de la frontera son los inalcanzables."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-186",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "En un equilibrio general competitivo con dos consumidores, ¿qué relación hay entre sus TMS y los precios?",
+   "opciones": {
+    "A": "Cada TMS es igual a uno",
+    "B": "Ambas TMS son iguales al precio relativo p1/p2",
+    "C": "La TMS de cada uno depende de su ingreso, no de los precios"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: el valor depende de los precios.",
+    "B": "Correcta: cada uno elige TMS = p1/p2 y, como enfrentan los mismos precios, sus TMS se igualan: la asignación es eficiente.",
+    "C": "Incorrecta: en el óptimo cada consumidor iguala su TMS al precio relativo."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-187",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "Según la ley de Walras, si en una economía de dos mercados uno está en equilibrio, ¿qué pasa con el otro?",
+   "opciones": {
+    "A": "Tiene exceso de oferta",
+    "B": "Tiene exceso de demanda",
+    "C": "También está en equilibrio"
+   },
+   "correcta": "C",
+   "explicacion": {
+    "A": "Incorrecta: contradice la ley de Walras.",
+    "B": "Incorrecta: contradice la ley de Walras.",
+    "C": "Correcta: el valor de los excesos de demanda suma cero; si uno es cero, el otro también."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-188",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué analiza el equilibrio general que no analiza el equilibrio parcial?",
+   "opciones": {
+    "A": "Las interacciones entre varios mercados al mismo tiempo",
+    "B": "Solo el mercado de un bien",
+    "C": "El comportamiento de una sola empresa"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: considera cómo un cambio en un mercado afecta a los demás y regresa al primero.",
+    "B": "Incorrecta: eso es equilibrio parcial.",
+    "C": "Incorrecta: eso es teoría de la empresa."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-189",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 3,
+   "casoId": null,
+   "enunciado": "Una asignación da todos los bienes a una sola persona. ¿Puede ser eficiente en el sentido de Pareto?",
+   "opciones": {
+    "A": "No, porque es desigual",
+    "B": "Sí, porque mejorar a otro exigiría quitarle algo a esa persona",
+    "C": "No, porque no hay intercambio"
+   },
+   "correcta": "B",
+   "explicacion": {
+    "A": "Incorrecta: confunde eficiencia con equidad.",
+    "B": "Correcta: la eficiencia de Pareto no considera la equidad.",
+    "C": "Incorrecta: la eficiencia no requiere que haya intercambio."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
+  },
+  {
+   "id": "MIC-1.2-190",
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "tipo": "conceptual",
+   "formato": "unica",
+   "dificultad": 2,
+   "casoId": null,
+   "enunciado": "¿Qué situación impide que el equilibrio competitivo sea eficiente en el sentido de Pareto?",
+   "opciones": {
+    "A": "La presencia de externalidades o de poder de mercado",
+    "B": "Que haya muchos consumidores",
+    "C": "Que los precios sean flexibles"
+   },
+   "correcta": "A",
+   "explicacion": {
+    "A": "Correcta: son fallas que rompen los supuestos del primer teorema del bienestar.",
+    "B": "Incorrecta: muchos participantes favorecen la competencia.",
+    "C": "Incorrecta: los precios flexibles son necesarios para el equilibrio."
+   },
+   "formula": null,
+   "fuente": "Guía Ceneval ECONO (área 1, descriptores) y bibliografía sugerida (Mankiw; Pindyck y Rubinfeld; Varian; Krugman y Wells)"
   }
  ],
  "formulas": [
@@ -3568,6 +5520,54 @@
    "expresion": "VPMgL = P·PMgL = w;  VPMgK = P·PMgK = r;  con poder de mercado: IMg·PMg = w",
    "variables": "",
    "ejemplo": "P = 10, PMg = 12 → VPMg = 120"
+  },
+  {
+   "id": "F-MIC-13",
+   "subarea": "1.2",
+   "nombre": "Elasticidades",
+   "expresion": "ε = %ΔQ/%ΔP;  punto: ε = (dQ/dP)(P/Q);  arco: (ΔQ/Q̄)/(ΔP/P̄);  ingreso: η = %ΔQ/%ΔI;  cruzada: εxy = %ΔQx/%ΔPy",
+   "variables": "Q̄ y P̄: promedios; |ε| > 1 elástica",
+   "ejemplo": "Q = 100 − 2P, P = 20 → ε = −2 × 20/60 = −0.67"
+  },
+  {
+   "id": "F-MIC-14",
+   "subarea": "1.2",
+   "nombre": "Incidencia de un impuesto",
+   "expresion": "Pc − Pp = t;  parte del consumidor = Es/(Es + |Ed|);  parte del productor = |Ed|/(Es + |Ed|)",
+   "variables": "Pc: precio que paga el consumidor; Pp: precio que recibe el productor",
+   "ejemplo": "Es = 0.4, |Ed| = 1.2 → consumidor paga 25 %"
+  },
+  {
+   "id": "F-MIC-15",
+   "subarea": "1.2",
+   "nombre": "Excedentes y pérdida de eficiencia",
+   "expresion": "EC = ½·Q·(Pmáx − P);  EP = ½·Q·(P − Pmín);  pérdida = ½·t·ΔQ",
+   "variables": "Pmáx: corte de la demanda; Pmín: corte de la oferta",
+   "ejemplo": "Qd = 100 − P, Qs = P − 20 → EC = EP = 800"
+  },
+  {
+   "id": "F-MIC-16",
+   "subarea": "1.2",
+   "nombre": "Monopolio",
+   "expresion": "IMg = CMg;  con P = a − bQ: IMg = a − 2bQ;  Lerner: (P − CMg)/P = 1/|ε|",
+   "variables": "",
+   "ejemplo": "P = 100 − 2Q, CMg = 20 → Q = 20, P = 60"
+  },
+  {
+   "id": "F-MIC-17",
+   "subarea": "1.2",
+   "nombre": "Oligopolio",
+   "expresion": "Cournot (2 empresas, P = a − Q, costo c): qi = (a − c)/3;  Stackelberg: líder (a − c)/2, seguidora (a − c)/4;  Bertrand: P = c;  IHH = Σ sᵢ²",
+   "variables": "sᵢ: participación en %",
+   "ejemplo": "a = 120, c = 0 → Cournot 40 y 40; Stackelberg 60 y 30"
+  },
+  {
+   "id": "F-MIC-18",
+   "subarea": "1.2",
+   "nombre": "Externalidades",
+   "expresion": "CMg social = CMg privado + daño marginal;  óptimo: P = CMg social;  impuesto pigouviano = daño marginal",
+   "variables": "",
+   "ejemplo": "P = 70 − Q, CMg = 10 + Q, daño 6 → Q* = 27"
   }
  ],
  "lecciones": [
@@ -4001,6 +6001,541 @@
      "a": "El efecto ingreso de un aumento salarial siempre aumenta las horas trabajadas.",
      "v": false,
      "por": "Si el ocio es normal, el efecto ingreso reduce las horas; por eso la oferta puede volverse hacia atrás."
+    }
+   ]
+  },
+  {
+   "subarea": "1.2",
+   "tema": "mercado",
+   "titulo": "Demanda, oferta y equilibrio",
+   "objetivo": "Identificar qué mueve la demanda y la oferta, calcular el equilibrio de un mercado y predecir qué pasa con el precio y la cantidad cuando algo cambia.",
+   "secciones": [
+    {
+     "titulo": "La demanda",
+     "texto": "La **ley de la demanda** dice que, si todo lo demás se mantiene constante, cuando sube el precio de un bien baja la cantidad demandada.\n• Un cambio en el **precio del propio bien** es un **movimiento a lo largo** de la curva.\n• Un cambio en cualquier otro factor **desplaza** la curva: ingreso (bien normal o inferior), precios de sustitutos y complementarios, gustos, expectativas y número de compradores."
+    },
+    {
+     "titulo": "La oferta",
+     "texto": "La **ley de la oferta** dice que a mayor precio, mayor cantidad ofrecida.\nDesplazan la oferta: los **costos de los insumos**, la **tecnología**, los impuestos y subsidios, las expectativas y el número de vendedores. Por ejemplo, una mejora tecnológica abarata producir y desplaza la oferta a la derecha."
+    },
+    {
+     "titulo": "El equilibrio",
+     "texto": "El equilibrio está donde **Qd = Qs**.\n• Si el precio está **por encima** del equilibrio hay **excedente** (sobra producto) y el precio tiende a bajar.\n• Si está **por debajo** hay **escasez** y el precio tiende a subir.\nPara calcularlo se igualan las funciones, se despeja P y se sustituye en cualquiera de ellas para obtener Q."
+    },
+    {
+     "titulo": "Cambios en el equilibrio",
+     "texto": "Método en tres pasos: 1) ¿qué curva se mueve?, 2) ¿hacia dónde?, 3) ¿qué pasa con P y Q?\n• Aumenta la demanda: suben P y Q.\n• Aumenta la oferta: baja P y sube Q.\n• Si **ambas** se mueven, uno de los dos resultados queda **indeterminado**: depende de cuál se movió más."
+    }
+   ],
+   "clave": [
+    "Precio del propio bien = movimiento sobre la curva; cualquier otro factor = desplazamiento.",
+    "Equilibrio: Qd = Qs.",
+    "Si se mueven las dos curvas, P o Q queda indeterminado."
+   ],
+   "ejemplo": {
+    "enunciado": "La demanda es Qd = 200 − 5P y la oferta es Qs = 20 + 4P. Calcula el equilibrio y di qué pasa si el precio se fija en 15.",
+    "pasos": [
+     "Igualamos: 200 − 5P = 20 + 4P → 180 = 9P → P = 20.",
+     "Sustituimos: Qd = 200 − 100 = 100 y Qs = 20 + 80 = 100. Equilibrio: P = 20, Q = 100.",
+     "Con P = 15: Qd = 125 y Qs = 80. Hay escasez de 45 unidades y el precio tendería a subir."
+    ],
+    "solucion": "Igualamos: 200 − 5P = 20 + 4P → 180 = 9P → P = 20. Sustituimos: Qd = 200 − 100 = 100 y Qs = 20 + 80 = 100. Equilibrio: P = 20, Q = 100. Con P = 15: Qd = 125 y Qs = 80. Hay escasez de 45 unidades y el precio tendería a subir."
+   },
+   "errores": [
+    "Decir que \"sube la demanda\" cuando solo sube la cantidad demandada por un precio más bajo.",
+    "Pensar que un aumento del precio de un insumo desplaza la demanda (desplaza la oferta).",
+    "Dar un resultado seguro de P y Q cuando ambas curvas se mueven."
+   ],
+   "comprueba": [
+    {
+     "a": "Si baja el precio de un bien, su curva de demanda se desplaza a la derecha.",
+     "v": false,
+     "por": "Es un movimiento a lo largo de la curva, no un desplazamiento."
+    },
+    {
+     "a": "Si aumenta la demanda y la oferta no cambia, suben el precio y la cantidad de equilibrio.",
+     "v": true,
+     "por": "La demanda se desplaza a la derecha sobre una oferta con pendiente positiva."
+    },
+    {
+     "a": "Si aumentan la oferta y la demanda al mismo tiempo, la cantidad de equilibrio sube con seguridad.",
+     "v": true,
+     "por": "Ambos movimientos aumentan Q; lo indeterminado es el precio."
+    },
+    {
+     "a": "Un precio por encima del equilibrio genera escasez.",
+     "v": false,
+     "por": "Genera excedente: se ofrece más de lo que se demanda."
+    }
+   ]
+  },
+  {
+   "subarea": "1.2",
+   "tema": "elasticidades",
+   "titulo": "Elasticidades",
+   "objetivo": "Calcular e interpretar las elasticidades precio, ingreso y cruzada, y usarlas para predecir el ingreso de los vendedores y quién paga un impuesto.",
+   "secciones": [
+    {
+     "titulo": "Elasticidad precio de la demanda",
+     "texto": "Mide cuánto cambia la cantidad demandada, en %, cuando el precio cambia 1 %: **ε = %ΔQ / %ΔP**.\n• |ε| > 1: **elástica** (la cantidad reacciona mucho).\n• |ε| < 1: **inelástica**.\n• |ε| = 1: **unitaria**.\nCon el **método del punto medio** (arco) se divide entre los promedios para que el resultado no dependa de la dirección del cambio. En un punto: ε = (dQ/dP) × (P/Q)."
+    },
+    {
+     "titulo": "Elasticidad e ingreso total",
+     "texto": "El ingreso total es P × Q.\n• Demanda **inelástica**: si sube el precio, **sube** el ingreso.\n• Demanda **elástica**: si sube el precio, **baja** el ingreso.\n• Elasticidad unitaria: el ingreso no cambia.\nEn una demanda lineal la elasticidad no es constante: la parte alta es elástica y la baja, inelástica; en el punto medio |ε| = 1."
+    },
+    {
+     "titulo": "Qué hace elástica a una demanda",
+     "texto": "• Tener **sustitutos cercanos**.\n• Ser un bien de **lujo** y no una necesidad.\n• Pesar mucho en el **presupuesto**.\n• El **tiempo**: en el largo plazo la demanda es más elástica.\n• Definir el mercado de forma estrecha (una marca es más elástica que \"refrescos\")."
+    },
+    {
+     "titulo": "Elasticidad ingreso y cruzada",
+     "texto": "• **Ingreso**: η = %ΔQ/%ΔI. Si η < 0 el bien es **inferior**; entre 0 y 1, **normal necesario**; mayor que 1, **de lujo**.\n• **Cruzada**: εxy = %ΔQx/%ΔPy. Positiva = **sustitutos**; negativa = **complementarios**; cercana a cero = independientes."
+    },
+    {
+     "titulo": "Elasticidad e incidencia de impuestos",
+     "texto": "Quien paga un impuesto no depende de a quién se lo cobra la ley, sino de las elasticidades: **el lado menos elástico paga la mayor parte**.\nParte del consumidor = Es / (Es + |Ed|)."
+    }
+   ],
+   "clave": [
+    "ε = %ΔQ/%ΔP; |ε| > 1 elástica.",
+    "Inelástica: subir el precio sube el ingreso.",
+    "η < 0 inferior; η > 1 lujo. Cruzada > 0 sustitutos.",
+    "El lado menos elástico paga más del impuesto."
+   ],
+   "ejemplo": {
+    "enunciado": "La demanda es Q = 120 − 3P. Calcula la elasticidad en P = 10 y di si conviene subir el precio para aumentar el ingreso.",
+    "pasos": [
+     "Cantidad en P = 10: Q = 120 − 30 = 90.",
+     "Elasticidad en el punto: ε = (dQ/dP)(P/Q) = −3 × 10/90 = −0.33.",
+     "|ε| < 1: la demanda es inelástica en ese punto.",
+     "Subir el precio sí aumenta el ingreso: la cantidad baja en menor proporción que lo que sube el precio."
+    ],
+    "solucion": "Cantidad en P = 10: Q = 120 − 30 = 90. Elasticidad en el punto: ε = (dQ/dP)(P/Q) = −3 × 10/90 = −0.33. |ε| < 1: la demanda es inelástica en ese punto. Subir el precio sí aumenta el ingreso: la cantidad baja en menor proporción que lo que sube el precio."
+   },
+   "errores": [
+    "Confundir la pendiente de la demanda con su elasticidad.",
+    "Invertir el cociente (%ΔP/%ΔQ).",
+    "Olvidar el signo en la elasticidad ingreso y cruzada, que es el que clasifica el bien."
+   ],
+   "comprueba": [
+    {
+     "a": "Si la demanda es elástica, una baja del precio aumenta el ingreso total.",
+     "v": true,
+     "por": "La cantidad sube en mayor proporción que lo que baja el precio."
+    },
+    {
+     "a": "Una demanda lineal tiene la misma elasticidad en todos sus puntos.",
+     "v": false,
+     "por": "La pendiente es constante, pero la elasticidad cambia con P/Q."
+    },
+    {
+     "a": "Si la elasticidad cruzada entre dos bienes es negativa, son sustitutos.",
+     "v": false,
+     "por": "Negativa indica complementarios."
+    },
+    {
+     "a": "Los bienes con muchos sustitutos tienen demanda más elástica.",
+     "v": true,
+     "por": "Los consumidores cambian fácilmente a otro bien."
+    }
+   ]
+  },
+  {
+   "subarea": "1.2",
+   "tema": "bienestar",
+   "titulo": "Excedentes, impuestos e intervención del gobierno",
+   "objetivo": "Medir el bienestar con los excedentes del consumidor y del productor, y calcular los efectos de impuestos, subsidios, precios máximos y mínimos, y del comercio internacional.",
+   "secciones": [
+    {
+     "titulo": "Excedentes",
+     "texto": "• **Excedente del consumidor (EC)**: lo que los compradores estarían dispuestos a pagar menos lo que pagan. Es el área bajo la demanda y sobre el precio.\n• **Excedente del productor (EP)**: lo que reciben los vendedores menos su costo. Es el área sobre la oferta y bajo el precio.\n• **Excedente total** = EC + EP. En un mercado competitivo sin fallas se **maximiza** en el equilibrio."
+    },
+    {
+     "titulo": "Impuestos",
+     "texto": "Un impuesto t por unidad abre una cuña: **Pc − Pp = t**.\n• Baja la cantidad intercambiada.\n• La recaudación es t × Q (con impuesto).\n• Aparece una **pérdida irrecuperable de eficiencia**: el triángulo ½ × t × ΔQ. Crece más que proporcionalmente con el impuesto (si t se duplica, la pérdida casi se cuadruplica) y es mayor cuanto más elásticas son las curvas."
+    },
+    {
+     "titulo": "Controles de precios",
+     "texto": "• **Precio máximo** por debajo del equilibrio: provoca **escasez**, filas y mercados negros (ejemplo: control de rentas).\n• **Precio mínimo** por encima del equilibrio: provoca **excedente** (ejemplo: salario mínimo alto en un mercado competitivo genera desempleo).\nUn control solo tiene efecto si queda del lado \"que muerde\" del equilibrio."
+    },
+    {
+     "titulo": "Subsidios y comercio",
+     "texto": "• Un **subsidio** aumenta la cantidad por encima de la eficiente y cuesta al gobierno más de lo que ganan consumidores y productores.\n• **Comercio**: si el precio mundial es menor que el interno, el país **importa**; ganan los consumidores, pierden los productores y el excedente total sube.\n• Un **arancel** sube el precio interno, protege a los productores y genera dos triángulos de pérdida."
+    }
+   ],
+   "clave": [
+    "EC = ½·Q·(Pmáx − P); EP = ½·Q·(P − Pmín).",
+    "Pérdida por impuesto = ½·t·ΔQ.",
+    "Precio máximo efectivo → escasez; precio mínimo efectivo → excedente."
+   ],
+   "ejemplo": {
+    "enunciado": "Demanda Qd = 120 − 2P y oferta Qs = 2P. Calcula el equilibrio, los excedentes y el efecto de un impuesto de 10 por unidad.",
+    "pasos": [
+     "Equilibrio: 120 − 2P = 2P → P = 30, Q = 60.",
+     "EC = ½ × 60 × (60 − 30) = 900 (la demanda corta el eje de precios en 60). EP = ½ × 60 × 30 = 900.",
+     "Con el impuesto: 120 − 2Pc = 2Pp y Pc = Pp + 10 → Pp = 25, Pc = 35, Q = 50.",
+     "Recaudación = 10 × 50 = 500. Pérdida = ½ × 10 × (60 − 50) = 50."
+    ],
+    "solucion": "Equilibrio: 120 − 2P = 2P → P = 30, Q = 60. EC = ½ × 60 × (60 − 30) = 900 (la demanda corta el eje de precios en 60). EP = ½ × 60 × 30 = 900. Con el impuesto: 120 − 2Pc = 2Pp y Pc = Pp + 10 → Pp = 25, Pc = 35, Q = 50. Recaudación = 10 × 50 = 500. Pérdida = ½ × 10 × (60 − 50) = 50."
+   },
+   "errores": [
+    "Calcular la recaudación con la cantidad sin impuesto.",
+    "Olvidar el ½ en las áreas de los triángulos.",
+    "Creer que un precio máximo por encima del equilibrio genera escasez (no tiene efecto)."
+   ],
+   "comprueba": [
+    {
+     "a": "Un impuesto por unidad reduce la cantidad intercambiada.",
+     "v": true,
+     "por": "La cuña entre lo que paga el consumidor y lo que recibe el productor reduce las transacciones."
+    },
+    {
+     "a": "La pérdida irrecuperable de un impuesto es igual a lo que recauda el gobierno.",
+     "v": false,
+     "por": "La recaudación pasa al gobierno; la pérdida es el excedente que nadie recibe."
+    },
+    {
+     "a": "Un precio máximo por debajo del equilibrio provoca escasez.",
+     "v": true,
+     "por": "Se demanda más y se ofrece menos."
+    },
+    {
+     "a": "Cuando un país importa, ganan los productores nacionales.",
+     "v": false,
+     "por": "Pierden: el precio baja al nivel mundial. Ganan los consumidores."
+    }
+   ]
+  },
+  {
+   "subarea": "1.2",
+   "tema": "competencia",
+   "titulo": "Competencia perfecta en el corto y largo plazo",
+   "objetivo": "Determinar cuánto produce una empresa competitiva, cuándo le conviene cerrar y cómo la entrada y salida de empresas llevan al equilibrio de largo plazo.",
+   "secciones": [
+    {
+     "titulo": "Supuestos",
+     "texto": "• Muchos compradores y vendedores.\n• Producto **homogéneo**.\n• Información perfecta.\n• **Libre entrada y salida**.\nPor eso cada empresa es **precio-aceptante**: su demanda es horizontal y **IMg = P**."
+    },
+    {
+     "titulo": "Corto plazo",
+     "texto": "Regla: producir donde **P = CMg** (en el tramo creciente).\n• Beneficio = (P − CTMe) × q.\n• **Punto de cierre**: si P < mín CVMe, cierra (pierde solo el costo fijo).\n• Si CVMe < P < CTMe tiene pérdidas, pero le conviene seguir produciendo.\n• La **oferta de corto plazo** de la empresa es el CMg por encima del mínimo del CVMe; la del mercado es la suma horizontal de las ofertas de todas las empresas."
+    },
+    {
+     "titulo": "Largo plazo",
+     "texto": "Con beneficios extraordinarios **entran** empresas, la oferta del mercado aumenta y el precio baja; con pérdidas **salen**. El proceso termina cuando **P = mín CTMe** y el beneficio económico es **cero**.\nEn una industria de **costos constantes**, la oferta de largo plazo es horizontal."
+    },
+    {
+     "titulo": "Eficiencia",
+     "texto": "El equilibrio de largo plazo es eficiente:\n• **Asignativa**: P = CMg.\n• **Productiva**: se produce en el mínimo del costo medio.\nEs la \"mano invisible\": cada quien busca su interés y el resultado maximiza el excedente total."
+    }
+   ],
+   "clave": [
+    "IMg = P; produce donde P = CMg.",
+    "Cierra si P < mín CVMe.",
+    "Largo plazo: P = mín CTMe y beneficio cero."
+   ],
+   "ejemplo": {
+    "enunciado": "Una empresa competitiva tiene CT = 100 + 10q + q². El precio es 50. ¿Cuánto produce, cuánto gana y qué pasará en el largo plazo?",
+    "pasos": [
+     "CMg = 10 + 2q. Con P = CMg: 50 = 10 + 2q → q = 20.",
+     "IT = 50 × 20 = 1,000; CT = 100 + 200 + 400 = 700; beneficio = 300.",
+     "Hay beneficios extraordinarios, así que entrarán empresas y el precio bajará.",
+     "Largo plazo: CTMe = 100/q + 10 + q es mínimo en q = 10, con CTMe = 30. El precio bajará hasta 30."
+    ],
+    "solucion": "CMg = 10 + 2q. Con P = CMg: 50 = 10 + 2q → q = 20. IT = 50 × 20 = 1,000; CT = 100 + 200 + 400 = 700; beneficio = 300. Hay beneficios extraordinarios, así que entrarán empresas y el precio bajará. Largo plazo: CTMe = 100/q + 10 + q es mínimo en q = 10, con CTMe = 30. El precio bajará hasta 30."
+   },
+   "errores": [
+    "Producir donde el CTMe es mínimo en el corto plazo, en lugar de P = CMg.",
+    "Usar el costo total medio para decidir el cierre de corto plazo.",
+    "Pensar que beneficio económico cero significa que la empresa no gana nada (sí cubre su costo de oportunidad)."
+   ],
+   "comprueba": [
+    {
+     "a": "Una empresa competitiva enfrenta una demanda horizontal.",
+     "v": true,
+     "por": "Puede vender todo lo que quiera al precio de mercado."
+    },
+    {
+     "a": "Si P está entre el CVMe y el CTMe, la empresa debe cerrar.",
+     "v": false,
+     "por": "Le conviene producir: cubre sus costos variables y parte de los fijos."
+    },
+    {
+     "a": "En el largo plazo el beneficio económico es cero.",
+     "v": true,
+     "por": "La libre entrada y salida elimina los beneficios extraordinarios."
+    },
+    {
+     "a": "El equilibrio competitivo de largo plazo es ineficiente.",
+     "v": false,
+     "por": "Es eficiente: P = CMg = mín CTMe."
+    }
+   ]
+  },
+  {
+   "subarea": "1.2",
+   "tema": "monopolio",
+   "titulo": "Monopolio y discriminación de precios",
+   "objetivo": "Calcular el equilibrio de un monopolio, medir su poder de mercado y su costo social, y distinguir los tipos de discriminación de precios.",
+   "secciones": [
+    {
+     "titulo": "Fuentes del monopolio",
+     "texto": "• **Barreras legales**: patentes, concesiones.\n• Control de un **recurso** clave.\n• **Monopolio natural**: economías de escala tan grandes que una sola empresa produce más barato que varias.\n• Efectos de red."
+    },
+    {
+     "titulo": "Cómo decide el monopolista",
+     "texto": "Enfrenta toda la demanda del mercado, con pendiente negativa. Para vender una unidad más debe bajar el precio de todas, así que **IMg < P**.\nRegla: **IMg = CMg** y luego se lee el precio en la demanda. Con P = a − bQ, el IMg es a − 2bQ (doble pendiente).\nSiempre produce en el **tramo elástico** de la demanda."
+    },
+    {
+     "titulo": "Poder de mercado y costo social",
+     "texto": "• **Índice de Lerner**: (P − CMg)/P = 1/|ε|. Cuanto menos elástica la demanda, mayor el margen.\n• Comparado con la competencia: **menor cantidad, mayor precio** y una **pérdida irrecuperable de eficiencia**.\n• Regulación de un monopolio natural: con P = CMg la empresa pierde (CMg < CMe); con P = CMe no pierde, pero queda algo de ineficiencia."
+    },
+    {
+     "titulo": "Discriminación de precios",
+     "texto": "• **Primer grado** (perfecta): cobra a cada quien su máxima disposición a pagar. La cantidad es eficiente y el EC es cero.\n• **Segundo grado**: precios según la cantidad o versión (descuentos por volumen).\n• **Tercer grado**: precios distintos por grupo; el grupo con demanda **más inelástica** paga más.\nRequiere poder de mercado, identificar a los grupos y evitar la reventa."
+    }
+   ],
+   "clave": [
+    "IMg = CMg; con P = a − bQ, IMg = a − 2bQ.",
+    "Lerner: (P − CMg)/P = 1/|ε|.",
+    "Tercer grado: más caro para la demanda más inelástica."
+   ],
+   "ejemplo": {
+    "enunciado": "Un monopolio enfrenta P = 80 − Q y tiene CMg = 20. Calcula su equilibrio, su beneficio y la pérdida de eficiencia.",
+    "pasos": [
+     "IMg = 80 − 2Q. Con IMg = CMg: 80 − 2Q = 20 → Q = 30.",
+     "Precio en la demanda: P = 80 − 30 = 50. Beneficio = (50 − 20) × 30 = 900.",
+     "Cantidad competitiva: P = CMg → 80 − Q = 20 → Q = 60.",
+     "Pérdida = ½ × (60 − 30) × (50 − 20) = 450."
+    ],
+    "solucion": "IMg = 80 − 2Q. Con IMg = CMg: 80 − 2Q = 20 → Q = 30. Precio en la demanda: P = 80 − 30 = 50. Beneficio = (50 − 20) × 30 = 900. Cantidad competitiva: P = CMg → 80 − Q = 20 → Q = 60. Pérdida = ½ × (60 − 30) × (50 − 20) = 450."
+   },
+   "errores": [
+    "Igualar el precio (no el IMg) al costo marginal.",
+    "Leer el precio en la curva de IMg en lugar de la demanda.",
+    "Creer que el monopolista cobra \"el precio más alto posible\" sin importar la cantidad."
+   ],
+   "comprueba": [
+    {
+     "a": "El ingreso marginal de un monopolista es menor que el precio.",
+     "v": true,
+     "por": "Debe bajar el precio a todas las unidades para vender una más."
+    },
+    {
+     "a": "Un monopolista maximizador puede producir en el tramo inelástico de la demanda.",
+     "v": false,
+     "por": "Ahí el IMg es negativo; siempre produce en el tramo elástico."
+    },
+    {
+     "a": "Con discriminación perfecta desaparece la pérdida irrecuperable.",
+     "v": true,
+     "por": "Vende hasta donde la disposición a pagar iguala al costo marginal."
+    },
+    {
+     "a": "En la discriminación de tercer grado se cobra más al grupo con demanda más elástica.",
+     "v": false,
+     "por": "Se cobra más al grupo menos elástico."
+    }
+   ]
+  },
+  {
+   "subarea": "1.2",
+   "tema": "oligopolio",
+   "titulo": "Oligopolio, competencia monopolística y teoría de juegos",
+   "objetivo": "Usar la teoría de juegos para predecir la interacción estratégica entre empresas y calcular los equilibrios de Cournot, Stackelberg y Bertrand.",
+   "secciones": [
+    {
+     "titulo": "Teoría de juegos",
+     "texto": "• **Estrategia dominante**: la mejor sin importar lo que hagan los demás.\n• **Equilibrio de Nash**: nadie gana cambiando su estrategia, dadas las de los otros.\n• **Dilema del prisionero**: cada jugador tiene una estrategia dominante que lleva a un resultado peor para ambos. Explica por qué los **cárteles** son inestables.\n• En juegos **repetidos indefinidamente**, la amenaza de castigo (\"ojo por ojo\") puede sostener la cooperación."
+    },
+    {
+     "titulo": "Cournot y Stackelberg (cantidades)",
+     "texto": "• **Cournot**: las empresas eligen cantidades al mismo tiempo. Con dos empresas, P = a − Q y costo c: cada una produce **(a − c)/3**.\n• **Stackelberg**: una empresa líder mueve primero. La líder produce **(a − c)/2** y la seguidora **(a − c)/4**. La producción total es mayor y el precio menor que en Cournot; la líder gana más (ventaja del primer movimiento)."
+    },
+    {
+     "titulo": "Bertrand (precios)",
+     "texto": "Si las empresas venden un producto idéntico, tienen el mismo costo y compiten en **precios**, cada una baja un poco el precio para quedarse con todo el mercado: el resultado es **P = CMg**, como en competencia perfecta, aun con solo dos empresas (paradoja de Bertrand)."
+    },
+    {
+     "titulo": "Competencia monopolística y concentración",
+     "texto": "• Muchas empresas con **productos diferenciados** y libre entrada.\n• Corto plazo: actúan como un pequeño monopolio. Largo plazo: **beneficio cero** con **P > CMg** y **exceso de capacidad**.\n• La concentración se mide con el **índice Herfindahl-Hirschman**: IHH = Σ (participación en %)². Mayor de 2,500 se considera muy concentrado."
+    }
+   ],
+   "clave": [
+    "Nash: nadie gana cambiando solo su estrategia.",
+    "Cournot (a − c)/3 cada una; Stackelberg (a − c)/2 y (a − c)/4.",
+    "Bertrand con producto idéntico: P = CMg.",
+    "IHH = suma de participaciones al cuadrado."
+   ],
+   "ejemplo": {
+    "enunciado": "Demanda P = 90 − Q y costo marginal de 0 para dos empresas. Compara Cournot y Stackelberg.",
+    "pasos": [
+     "Cournot: cada una produce (90 − 0)/3 = 30; Q = 60 y P = 30. Beneficio de cada una: 30 × 30 = 900.",
+     "Stackelberg: la líder produce 90/2 = 45 y la seguidora responde con (90 − 45)/2 = 22.5.",
+     "Q = 67.5 y P = 22.5. Líder: 45 × 22.5 = 1,012.5; seguidora: 22.5 × 22.5 = 506.25.",
+     "La líder gana más que en Cournot, la seguidora menos, y los consumidores pagan un precio menor."
+    ],
+    "solucion": "Cournot: cada una produce (90 − 0)/3 = 30; Q = 60 y P = 30. Beneficio de cada una: 30 × 30 = 900. Stackelberg: la líder produce 90/2 = 45 y la seguidora responde con (90 − 45)/2 = 22.5. Q = 67.5 y P = 22.5. Líder: 45 × 22.5 = 1,012.5; seguidora: 22.5 × 22.5 = 506.25. La líder gana más que en Cournot, la seguidora menos, y los consumidores pagan un precio menor."
+   },
+   "errores": [
+    "Pensar que el equilibrio de Nash siempre es el mejor resultado conjunto.",
+    "Confundir Cournot (cantidades) con Bertrand (precios).",
+    "Creer que en competencia monopolística el precio es igual al costo marginal."
+   ],
+   "comprueba": [
+    {
+     "a": "En el dilema del prisionero, el equilibrio de Nash es el mejor resultado para ambos jugadores.",
+     "v": false,
+     "por": "Ambos estarían mejor cooperando, pero cada uno tiene incentivo a traicionar."
+    },
+    {
+     "a": "En Stackelberg, la empresa líder produce más que en Cournot.",
+     "v": true,
+     "por": "Aprovecha que la seguidora reacciona a lo que ella produce."
+    },
+    {
+     "a": "Con Bertrand y producto homogéneo, dos empresas bastan para que P = CMg.",
+     "v": true,
+     "por": "Cada una baja el precio hasta el costo marginal."
+    },
+    {
+     "a": "Un IHH de 1,000 indica un mercado muy concentrado.",
+     "v": false,
+     "por": "Es poco concentrado; muy concentrado es más de 2,500."
+    }
+   ]
+  },
+  {
+   "subarea": "1.2",
+   "tema": "fallas",
+   "titulo": "Externalidades, bienes públicos e información asimétrica",
+   "objetivo": "Reconocer las fallas de mercado, calcular el óptimo social con externalidades y elegir la política o el mecanismo que las corrige.",
+   "secciones": [
+    {
+     "titulo": "Externalidades",
+     "texto": "Una externalidad es un efecto sobre terceros que no pasa por el precio.\n• **Negativa** (contaminación): CMg social = CMg privado + daño marginal. El mercado produce **demasiado**.\n• **Positiva** (vacunas, educación): el beneficio social supera al privado. El mercado produce **muy poco**."
+    },
+    {
+     "titulo": "Cómo se corrigen",
+     "texto": "• **Impuesto pigouviano** igual al daño marginal (o subsidio igual al beneficio externo).\n• **Regulación** y estándares.\n• **Permisos negociables** de contaminación.\n• **Teorema de Coase**: si los derechos de propiedad están bien definidos y negociar cuesta poco, las partes llegan solas al resultado eficiente."
+    },
+    {
+     "titulo": "Tipos de bienes",
+     "texto": "Según **rivalidad** y **exclusión**:\n• Privados: rivales y excluibles.\n• **Públicos**: no rivales y no excluibles (alumbrado, defensa). Problema del **free rider** (polizón): nadie quiere pagar, así que el mercado los ofrece poco.\n• **Recursos comunes**: rivales y no excluibles (pesca). **Tragedia de los comunes**.\n• **Bienes club**: excluibles y no rivales (streaming, TV de paga)."
+    },
+    {
+     "titulo": "Información asimétrica",
+     "texto": "• **Selección adversa** (antes del contrato): el mercado de \"limones\" de autos usados; en seguros se aseguran más los de alto riesgo. Soluciones: **señalización**, **filtrado** (exámenes médicos), garantías.\n• **Riesgo moral** (después del contrato): el asegurado se cuida menos. Soluciones: **deducibles**, coaseguros, monitoreo, incentivos.\n• **Problema principal-agente**: el agente no actúa en interés del principal."
+    }
+   ],
+   "clave": [
+    "Externalidad negativa: se produce de más; positiva: de menos.",
+    "Impuesto pigouviano = daño marginal.",
+    "Bien público: no rival y no excluible → free rider.",
+    "Selección adversa: antes; riesgo moral: después."
+   ],
+   "ejemplo": {
+    "enunciado": "Demanda P = 100 − Q, CMg privado = 20 + Q y cada unidad contamina con un daño de 10. Calcula la cantidad de mercado, la óptima y el impuesto que la corrige.",
+    "pasos": [
+     "Mercado: 100 − Q = 20 + Q → Q = 40 (P = 60).",
+     "CMg social = 30 + Q. Óptimo: 100 − Q = 30 + Q → Q = 35 (P = 65).",
+     "Un impuesto pigouviano de 10 por unidad hace que la empresa enfrente el CMg social.",
+     "El mercado producía 5 unidades de más."
+    ],
+    "solucion": "Mercado: 100 − Q = 20 + Q → Q = 40 (P = 60). CMg social = 30 + Q. Óptimo: 100 − Q = 30 + Q → Q = 35 (P = 65). Un impuesto pigouviano de 10 por unidad hace que la empresa enfrente el CMg social. El mercado producía 5 unidades de más."
+   },
+   "errores": [
+    "Confundir selección adversa con riesgo moral.",
+    "Llamar bien público a cualquier bien que provee el gobierno.",
+    "Pensar que con externalidades negativas el mercado produce poco."
+   ],
+   "comprueba": [
+    {
+     "a": "Con una externalidad negativa el mercado produce más que el óptimo social.",
+     "v": true,
+     "por": "Las empresas ignoran el daño que causan."
+    },
+    {
+     "a": "Un bien público es rival y excluible.",
+     "v": false,
+     "por": "Es no rival y no excluible."
+    },
+    {
+     "a": "Los deducibles ayudan a reducir el riesgo moral.",
+     "v": true,
+     "por": "El asegurado sigue soportando parte del costo y se cuida más."
+    },
+    {
+     "a": "El teorema de Coase requiere que el gobierno cobre impuestos.",
+     "v": false,
+     "por": "Plantea una solución privada mediante negociación."
+    }
+   ]
+  },
+  {
+   "subarea": "1.2",
+   "tema": "eq-general",
+   "titulo": "Equilibrio general y eficiencia de Pareto",
+   "objetivo": "Analizar la eficiencia en el intercambio, en la producción y global, y entender qué dicen los teoremas del bienestar.",
+   "secciones": [
+    {
+     "titulo": "Equilibrio parcial y general",
+     "texto": "El **equilibrio parcial** estudia un mercado aislado. El **equilibrio general** considera todos los mercados a la vez: un cambio en uno afecta a los demás y regresa al primero.\n**Ley de Walras**: el valor de los excesos de demanda suma cero; con n mercados, si n − 1 están en equilibrio, el último también."
+    },
+    {
+     "titulo": "Eficiencia de Pareto e intercambio",
+     "texto": "Una asignación es **eficiente de Pareto** si no se puede mejorar a nadie sin empeorar a otro. No dice nada de equidad.\nEn la **caja de Edgeworth** (dos personas, dos bienes) es eficiente donde las curvas de indiferencia son tangentes: **TMSᴬ = TMSᴮ**. El conjunto de esos puntos es la **curva de contrato**."
+    },
+    {
+     "titulo": "Eficiencia en la producción y global",
+     "texto": "• **Producción**: TMST igual en todas las industrias; sus combinaciones forman la **frontera de posibilidades de producción (FPP)**.\n• La pendiente de la FPP es la **tasa marginal de transformación** (TMT), el costo de oportunidad. Suele ser cóncava porque los recursos no son igual de aptos para todo.\n• **Eficiencia global**: TMT = TMS."
+    },
+    {
+     "titulo": "Teoremas del bienestar",
+     "texto": "• **Primero**: todo equilibrio competitivo es eficiente de Pareto (si no hay externalidades, poder de mercado ni información asimétrica).\n• **Segundo**: cualquier asignación eficiente puede alcanzarse con mercados competitivos si antes se redistribuyen las dotaciones (por ejemplo, con transferencias de suma fija).\nEn competencia, todos enfrentan los mismos precios, así que todas las TMS son iguales a p1/p2."
+    }
+   ],
+   "clave": [
+    "Pareto: no se puede mejorar a uno sin empeorar a otro.",
+    "Intercambio eficiente: TMSᴬ = TMSᴮ (curva de contrato).",
+    "Global: TMT = TMS.",
+    "1.er teorema: competencia → eficiencia; 2.º: eficiencia + redistribución."
+   ],
+   "ejemplo": {
+    "enunciado": "En una caja de Edgeworth, en la asignación actual la TMS de Ana es 3 y la de Beto es 1. ¿Es eficiente? ¿Qué intercambio mejora a ambos?",
+    "pasos": [
+     "No es eficiente: las TMS son distintas.",
+     "Ana valora el bien 1 en 3 unidades del bien 2; Beto lo valora en solo 1.",
+     "Si Beto le da a Ana una unidad del bien 1 a cambio de 2 unidades del bien 2, Ana gana (paga 2 por algo que vale 3 para ella) y Beto también (recibe 2 por algo que vale 1 para él).",
+     "Seguirán intercambiando hasta que sus TMS se igualen, sobre la curva de contrato."
+    ],
+    "solucion": "No es eficiente: las TMS son distintas. Ana valora el bien 1 en 3 unidades del bien 2; Beto lo valora en solo 1. Si Beto le da a Ana una unidad del bien 1 a cambio de 2 unidades del bien 2, Ana gana (paga 2 por algo que vale 3 para ella) y Beto también (recibe 2 por algo que vale 1 para él). Seguirán intercambiando hasta que sus TMS se igualen, sobre la curva de contrato."
+   },
+   "errores": [
+    "Confundir eficiencia de Pareto con equidad.",
+    "Creer que en la curva de contrato ambos tienen las mismas cantidades.",
+    "Olvidar que el primer teorema falla con externalidades o poder de mercado."
+   ],
+   "comprueba": [
+    {
+     "a": "Una asignación eficiente de Pareto puede ser muy desigual.",
+     "v": true,
+     "por": "La eficiencia no considera cómo se reparte el bienestar."
+    },
+    {
+     "a": "En la curva de contrato las TMS de los dos consumidores son distintas.",
+     "v": false,
+     "por": "Son iguales: las curvas de indiferencia son tangentes."
+    },
+    {
+     "a": "El primer teorema del bienestar dice que el equilibrio competitivo es eficiente.",
+     "v": true,
+     "por": "Siempre que no haya fallas de mercado."
+    },
+    {
+     "a": "Un punto dentro de la FPP es eficiente.",
+     "v": false,
+     "por": "Se podría producir más de un bien sin renunciar al otro."
     }
    ]
   }
