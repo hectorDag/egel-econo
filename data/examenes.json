@@ -207,28 +207,16 @@
               "reactivos": 10,
               "temas": [
                 {
-                  "id": "estados-financieros",
-                  "nombre": "Estados financieros y sus elementos"
+                  "id": "estados",
+                  "nombre": "Estados financieros: balance y resultados"
                 },
                 {
-                  "id": "balance",
-                  "nombre": "Balance general (estado de situación financiera)"
-                },
-                {
-                  "id": "resultados",
-                  "nombre": "Estado de resultados"
-                },
-                {
-                  "id": "flujo-efectivo",
-                  "nombre": "Estado de flujo de efectivo"
+                  "id": "flujo",
+                  "nombre": "Flujo de efectivo y depreciación"
                 },
                 {
                   "id": "razones",
-                  "nombre": "Razones financieras y DuPont"
-                },
-                {
-                  "id": "depreciacion",
-                  "nombre": "Depreciación y amortización"
+                  "nombre": "Razones financieras e interpretación"
                 },
                 {
                   "id": "foda",
@@ -242,28 +230,16 @@
               "reactivos": 12,
               "temas": [
                 {
-                  "id": "interes-simple",
-                  "nombre": "Interés simple"
-                },
-                {
-                  "id": "interes-compuesto",
-                  "nombre": "Interés compuesto y valor futuro"
-                },
-                {
-                  "id": "valor-presente",
-                  "nombre": "Valor presente y descuento"
+                  "id": "interes",
+                  "nombre": "Interés simple y compuesto"
                 },
                 {
                   "id": "tasas",
-                  "nombre": "Tasas nominal, efectiva y real"
+                  "nombre": "Tasas nominal, efectiva, real y de descuento"
                 },
                 {
                   "id": "anualidades",
-                  "nombre": "Anualidades y perpetuidades"
-                },
-                {
-                  "id": "amortizacion",
-                  "nombre": "Amortización de créditos"
+                  "nombre": "Valor presente, anualidades y amortización"
                 },
                 {
                   "id": "valuacion",
@@ -277,32 +253,20 @@
               "reactivos": 10,
               "temas": [
                 {
-                  "id": "ciclo-proyecto",
-                  "nombre": "Ciclo de vida del proyecto"
+                  "id": "ciclo",
+                  "nombre": "Ciclo de proyectos y marco lógico"
                 },
                 {
-                  "id": "evaluacion-social",
-                  "nombre": "Evaluación social vs. privada"
+                  "id": "social",
+                  "nombre": "Evaluación social y precios sociales"
                 },
                 {
-                  "id": "precios-sociales",
-                  "nombre": "Precios sociales y externalidades"
+                  "id": "indicadores",
+                  "nombre": "Rentabilidad social y costo-eficiencia"
                 },
                 {
-                  "id": "indicadores-sociales",
-                  "nombre": "VPN social, TIR social y B/C"
-                },
-                {
-                  "id": "costo-eficiencia",
-                  "nombre": "Costo-eficiencia y CAE"
-                },
-                {
-                  "id": "marco-logico",
-                  "nombre": "Marco lógico y MIR"
-                },
-                {
-                  "id": "indicadores-desempeno",
-                  "nombre": "Indicadores de desempeño en el sector público"
+                  "id": "desempeno",
+                  "nombre": "Indicadores de desempeño"
                 }
               ]
             },
@@ -313,27 +277,19 @@
               "temas": [
                 {
                   "id": "estudios",
-                  "nombre": "Estudios de mercado, técnico, organizacional y financiero"
+                  "nombre": "Estudios del proyecto y flujos de efectivo"
                 },
                 {
-                  "id": "flujos",
-                  "nombre": "Flujo de efectivo del proyecto"
-                },
-                {
-                  "id": "vpn-tir",
-                  "nombre": "VPN y TIR"
-                },
-                {
-                  "id": "pri-ir",
-                  "nombre": "Periodo de recuperación e índice de rentabilidad"
+                  "id": "rentabilidad",
+                  "nombre": "VPN, TIR, periodo de recuperación e índice de rentabilidad"
                 },
                 {
                   "id": "costo-capital",
-                  "nombre": "TREMA y costo de capital (WACC)"
+                  "nombre": "Costo de capital y TREMA"
                 },
                 {
-                  "id": "punto-equilibrio",
-                  "nombre": "Punto de equilibrio y sensibilidad"
+                  "id": "riesgo",
+                  "nombre": "Punto de equilibrio y análisis de sensibilidad"
                 },
                 {
                   "id": "econometria",
