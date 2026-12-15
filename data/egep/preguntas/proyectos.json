@@ -715,6 +715,668 @@
  {
   "area": "Proyectos de inversión",
   "num": 32,
+  "pregunta": "Inversión que realiza el gobierno con recursos públicos para crear o mejorar la capacidad de producir bienes o servicios, como un hospital o una carretera.",
+  "opciones": [
+   "Inversión pública",
+   "Inversión privada",
+   "Inversión extranjera de cartera"
+  ],
+  "respuesta": "Inversión pública",
+  "explicacion": "La hace el Estado buscando beneficio social, no solo ganancia.",
+  "por_que_no": {
+   "Inversión privada": "La privada la hacen particulares buscando ganancia.",
+   "Inversión extranjera de cartera": "La inversión de cartera es compra de acciones o bonos por extranjeros."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "conceptos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 33,
+  "pregunta": "Si el gobierno se endeuda mucho para financiar su gasto, sube la tasa de interés y las empresas invierten menos. ¿Cómo se llama este efecto?",
+  "opciones": [
+   "Crowding out (efecto desplazamiento)",
+   "Efecto multiplicador",
+   "Efecto riqueza"
+  ],
+  "respuesta": "Crowding out (efecto desplazamiento)",
+  "explicacion": "El gasto público \"desplaza\" al gasto privado al competir por los mismos fondos prestables.",
+  "por_que_no": {
+   "Efecto multiplicador": "El multiplicador amplifica el gasto; no lo desplaza.",
+   "Efecto riqueza": "El efecto riqueza es el cambio en el consumo cuando cambia el valor de los activos de las familias."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "conceptos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 34,
+  "pregunta": "¿Cuáles son características que deben cumplir todas las inversiones? (respuesta múltiple)",
+  "opciones": [
+   "Buscar rentabilidad",
+   "Tener un riesgo asociado",
+   "Ser temporales",
+   "Estar garantizadas por el gobierno"
+  ],
+  "respuesta": [
+   "Buscar rentabilidad",
+   "Tener un riesgo asociado",
+   "Ser temporales"
+  ],
+  "explicacion": "Toda inversión busca un rendimiento, implica riesgo y tiene un horizonte de tiempo.",
+  "por_que_no": {
+   "Estar garantizadas por el gobierno": "La mayoría de las inversiones no tienen garantía del gobierno."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "conceptos",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 35,
+  "pregunta": "Indicadores medibles que sirven para evaluar si un proyecto está alcanzando sus objetivos, como \"porcentaje de avance de obra\".",
+  "opciones": [
+   "KPI (indicadores clave de desempeño)",
+   "Razones financieras",
+   "Flujos netos de efectivo"
+  ],
+  "respuesta": "KPI (indicadores clave de desempeño)",
+  "explicacion": "Los KPI miden el desempeño frente a metas concretas.",
+  "por_que_no": {
+   "Razones financieras": "Las razones financieras miden la situación financiera de una empresa.",
+   "Flujos netos de efectivo": "Los flujos netos son entradas menos salidas de dinero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "conceptos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 36,
+  "pregunta": "Ordena las etapas de la preinversión de un proyecto: 1) Factibilidad 2) Perfil 3) Prefactibilidad",
+  "opciones": [
+   "2, 3, 1",
+   "1, 3, 2",
+   "3, 2, 1"
+  ],
+  "respuesta": "2, 3, 1",
+  "explicacion": "Se va de lo general a lo detallado: perfil (idea), prefactibilidad (alternativas) y factibilidad (estudio definitivo).",
+  "por_que_no": {
+   "1, 3, 2": "Empieza por el estudio más detallado.",
+   "3, 2, 1": "Pone la prefactibilidad antes del perfil."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "ciclo",
+  "tipo": "ordenamiento",
+  "formato": "ordenamiento",
+  "dificultad": 1
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 37,
+  "pregunta": "Relaciona cada estudio con la pregunta que responde. A) Mercado B) Técnico C) Financiero D) Administrativo. 1) ¿Cómo y dónde se va a producir? 2) ¿Cuánto se va a vender y a qué precio? 3) ¿Quién y cómo se va a organizar? 4) ¿Cuánto dinero se necesita y de dónde saldrá?",
+  "opciones": [
+   "A-2, B-1, C-4, D-3",
+   "A-1, B-2, C-4, D-3",
+   "A-2, B-4, C-1, D-3"
+  ],
+  "respuesta": "A-2, B-1, C-4, D-3",
+  "explicacion": "Mercado = demanda y precio; técnico = proceso, tamaño y localización; financiero = inversión y financiamiento; administrativo = organización.",
+  "por_que_no": {
+   "A-1, B-2, C-4, D-3": "Invierte el estudio de mercado y el técnico.",
+   "A-2, B-4, C-1, D-3": "Pone al técnico con el dinero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "ciclo",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 38,
+  "pregunta": "¿En qué fase del ciclo del proyecto se realiza la evaluación ex post para saber si se cumplieron los objetivos?",
+  "opciones": [
+   "Postinversión",
+   "Preinversión",
+   "Inversión"
+  ],
+  "respuesta": "Postinversión",
+  "explicacion": "Después de que el proyecto opera se compara lo logrado con lo planeado.",
+  "por_que_no": {
+   "Preinversión": "En la preinversión se evalúa antes (ex ante).",
+   "Inversión": "En la inversión se ejecuta la obra."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 39,
+  "pregunta": "Estudio que define el tamaño de la planta, su localización, el proceso de producción y la maquinaria necesaria.",
+  "opciones": [
+   "Estudio técnico",
+   "Estudio de mercado",
+   "Estudio financiero"
+  ],
+  "respuesta": "Estudio técnico",
+  "explicacion": "Responde cómo, dónde y con qué se va a producir.",
+  "por_que_no": {
+   "Estudio de mercado": "El de mercado estima la demanda.",
+   "Estudio financiero": "El financiero calcula la inversión y su rentabilidad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 40,
+  "pregunta": "Diferencia principal entre la evaluación privada y la evaluación social de un proyecto.",
+  "opciones": [
+   "La social incluye efectos sobre toda la sociedad, como externalidades y beneficios indirectos",
+   "La social solo usa precios de mercado",
+   "La privada incluye externalidades y la social no"
+  ],
+  "respuesta": "La social incluye efectos sobre toda la sociedad, como externalidades y beneficios indirectos",
+  "explicacion": "La privada mide la ganancia del inversionista; la social mide el bienestar de todo el país (efectos directos, indirectos, externalidades, redistributivos e intangibles).",
+  "por_que_no": {
+   "La social solo usa precios de mercado": "La social suele usar precios sociales (sombra), no solo de mercado.",
+   "La privada incluye externalidades y la social no": "Es al revés: la social es la que incluye externalidades."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 41,
+  "pregunta": "Para evaluar un proyecto público se compara lo que pasaría si se hace contra lo que pasaría si no se hace. ¿Cómo se llama esta comparación?",
+  "opciones": [
+   "Situación con proyecto y sin proyecto",
+   "Antes y después",
+   "Análisis FODA"
+  ],
+  "respuesta": "Situación con proyecto y sin proyecto",
+  "explicacion": "Así se aísla el efecto real del proyecto. \"Antes y después\" mezcla cambios que habrían ocurrido de todos modos.",
+  "por_que_no": {
+   "Antes y después": "Antes y después no aísla el efecto del proyecto.",
+   "Análisis FODA": "El FODA es un diagnóstico de fortalezas, oportunidades, debilidades y amenazas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 42,
+  "pregunta": "En 2024 el Tren Maya tuvo ingresos de 276 mdp y gastos de operación de 2,837 mdp (Actividad 8). ¿Qué porcentaje de sus gastos cubrió con sus ingresos?",
+  "opciones": [
+   "9.7 %",
+   "10.3 %",
+   "90.3 %"
+  ],
+  "respuesta": "9.7 %",
+  "explicacion": "Cobertura = ingresos / gastos = 276 / 2,837 = 9.7 %. Por eso su justificación depende de los beneficios sociales, no de su rentabilidad privada.",
+  "por_que_no": {
+   "10.3 %": "Es 2,837/276/100: el cociente está invertido.",
+   "90.3 %": "Es lo que no cubre (100 − 9.7)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "social",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 43,
+  "pregunta": "En la evaluación social del Tren Maya, el aumento del turismo en pueblos cercanos que no son estaciones es un efecto:",
+  "opciones": [
+   "Indirecto (secundario)",
+   "Directo",
+   "Redistributivo"
+  ],
+  "respuesta": "Indirecto (secundario)",
+  "explicacion": "Ocurre en mercados relacionados, no en el servicio de transporte mismo.",
+  "por_que_no": {
+   "Directo": "Los directos son los del propio servicio: pasajeros y tiempo ahorrado.",
+   "Redistributivo": "Los redistributivos son cambios en quién gana y quién pierde ingreso."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 44,
+  "pregunta": "Un proyecto requiere una inversión de $120,000 y genera flujos de $30,000 cada año. ¿Cuál es su periodo de recuperación?",
+  "opciones": [
+   "4 años",
+   "3 años",
+   "0.25 años"
+  ],
+  "respuesta": "4 años",
+  "explicacion": "PR = inversión / flujo anual = 120,000 / 30,000 = 4 años.",
+  "por_que_no": {
+   "3 años": "Con 3 años solo se recuperan $90,000.",
+   "0.25 años": "Invierte el cociente (30,000/120,000)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "sin-valor",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 45,
+  "pregunta": "Inversión de $150,000 con flujos de $50,000, $40,000, $30,000 y $60,000 en los años 1 a 4. ¿Cuál es el periodo de recuperación?",
+  "opciones": [
+   "3.5 años",
+   "3 años",
+   "4 años"
+  ],
+  "respuesta": "3.5 años",
+  "explicacion": "Acumulado: 50,000 → 90,000 → 120,000. Faltan 30,000 de los 60,000 del año 4: medio año. PR = 3.5 años.",
+  "por_que_no": {
+   "3 años": "A los 3 años solo se recuperaron $120,000.",
+   "4 años": "A los 4 años ya se recuperó de más: se recupera a mitad del año 4."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "sin-valor",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 46,
+  "pregunta": "Una inversión de $200,000 genera una utilidad neta anual de $30,000. ¿Cuál es su tasa simple de rendimiento (TSR)?",
+  "opciones": [
+   "15 %",
+   "6.67 %",
+   "30 %"
+  ],
+  "respuesta": "15 %",
+  "explicacion": "TSR = utilidad neta anual / inversión = 30,000 / 200,000 = 15 %.",
+  "por_que_no": {
+   "6.67 %": "Invierte el cociente.",
+   "30 %": "Divide entre 100,000 en lugar de 200,000."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "sin-valor",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 47,
+  "pregunta": "Una fábrica de mochilas tiene costos fijos de $90,000 al mes, vende cada mochila en $400 y cada una le cuesta $250 en materiales y mano de obra. ¿Cuál es su punto de equilibrio?",
+  "opciones": [
+   "600 mochilas",
+   "225 mochilas",
+   "360 mochilas"
+  ],
+  "respuesta": "600 mochilas",
+  "explicacion": "PE = CF / (P − CVu) = 90,000 / (400 − 250) = 600 mochilas.",
+  "por_que_no": {
+   "225 mochilas": "90,000/400: olvida el costo variable.",
+   "360 mochilas": "90,000/250: divide entre el costo en vez del margen."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "sin-valor",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 48,
+  "pregunta": "Principal desventaja del periodo de recuperación como criterio de evaluación.",
+  "opciones": [
+   "Ignora el valor del dinero en el tiempo y los flujos posteriores a la recuperación",
+   "Es muy difícil de calcular",
+   "Solo sirve para proyectos públicos"
+  ],
+  "respuesta": "Ignora el valor del dinero en el tiempo y los flujos posteriores a la recuperación",
+  "explicacion": "Un peso del año 4 vale igual que uno del año 1, y lo que pase después de recuperar no cuenta.",
+  "por_que_no": {
+   "Es muy difícil de calcular": "Es de los indicadores más fáciles de calcular.",
+   "Solo sirve para proyectos públicos": "Se usa en proyectos públicos y privados."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "sin-valor",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 49,
+  "pregunta": "Inviertes $10,000 a una tasa de 8 % anual compuesta durante 3 años. ¿Cuál será su valor futuro?",
+  "opciones": [
+   "$12,597.12",
+   "$12,400.00",
+   "$10,800.00"
+  ],
+  "respuesta": "$12,597.12",
+  "explicacion": "VF = VP(1 + i)ⁿ = 10,000 × 1.08³ = $12,597.12.",
+  "por_que_no": {
+   "$12,400.00": "$12,400 es interés simple (10,000 × (1 + 0.08 × 3)); con compuesto se gana interés sobre interés.",
+   "$10,800.00": "$10,800 es solo un año."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 50,
+  "pregunta": "Te prometen $50,000 dentro de 2 años. Si tu tasa de descuento es 10 %, ¿cuánto vale hoy esa promesa?",
+  "opciones": [
+   "$41,322.31",
+   "$40,000.00",
+   "$60,500.00"
+  ],
+  "respuesta": "$41,322.31",
+  "explicacion": "VP = VF / (1 + i)ⁿ = 50,000 / 1.1² = $41,322.31.",
+  "por_que_no": {
+   "$40,000.00": "Descuenta con interés simple (50,000/1.2).",
+   "$60,500.00": "Calcula el valor futuro en lugar del presente."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 51,
+  "pregunta": "Un proyecto requiere $500,000 y genera flujos de $150,000, $180,000, $200,000 y $220,000 en los años 1 a 4. Con una tasa de 10 %, ¿cuál es su VPN y la decisión?",
+  "opciones": [
+   "VPN = $85,649.89; se acepta",
+   "VPN = $250,000.00; se acepta",
+   "VPN = −$85,649.89; se rechaza"
+  ],
+  "respuesta": "VPN = $85,649.89; se acepta",
+  "explicacion": "VP de flujos: 136,363.64 + 148,760.33 + 150,262.96 + 150,262.96 = 585,649.89. VPN = 585,649.89 − 500,000 = $85,649.89 ≥ 0: se acepta.",
+  "por_que_no": {
+   "VPN = $250,000.00; se acepta": "$250,000 suma los flujos sin descontarlos.",
+   "VPN = −$85,649.89; se rechaza": "El signo está al revés: los flujos descontados superan la inversión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 52,
+  "pregunta": "Con los datos anteriores (VP de los flujos = $585,649.89 e inversión = $500,000), ¿cuál es la relación beneficio/costo?",
+  "opciones": [
+   "1.17",
+   "0.85",
+   "0.17"
+  ],
+  "respuesta": "1.17",
+  "explicacion": "B/C = VP de beneficios / inversión = 585,649.89 / 500,000 = 1.17 > 1: se acepta.",
+  "por_que_no": {
+   "0.85": "Invierte el cociente.",
+   "0.17": "Es VPN/inversión, que se llama índice de rentabilidad neto, no B/C."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 53,
+  "pregunta": "Un proyecto cuesta $1,000 y da $400 al año durante 3 años. Sabiendo que con 9 % el VPN es +$12.52 y con 10 % es −$5.26, ¿cuál es su TIR aproximada?",
+  "opciones": [
+   "Entre 9 % y 10 % (≈ 9.7 %)",
+   "20 %",
+   "Menos de 9 %"
+  ],
+  "respuesta": "Entre 9 % y 10 % (≈ 9.7 %)",
+  "explicacion": "La TIR es la tasa donde VPN = 0. Como el VPN cambia de signo entre 9 % y 10 %, la TIR está entre ambas. Interpolando: 9 % + 12.52/(12.52 + 5.26) × 1 % ≈ 9.7 %.",
+  "por_que_no": {
+   "20 %": "20 % es la ganancia total (1,200 − 1,000)/1,000 sin descontar.",
+   "Menos de 9 %": "Con 9 % el VPN aún es positivo, así que la TIR es mayor."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 54,
+  "pregunta": "Si la TIR de un proyecto es 18 % y la tasa mínima que exige el inversionista (TREMA) es 12 %, ¿qué se puede afirmar?",
+  "opciones": [
+   "El proyecto se acepta y su VPN a 12 % es positivo",
+   "El proyecto se rechaza",
+   "El VPN a 12 % es negativo"
+  ],
+  "respuesta": "El proyecto se acepta y su VPN a 12 % es positivo",
+  "explicacion": "Si la TIR supera la tasa exigida, descontar a una tasa menor que la TIR da VPN > 0.",
+  "por_que_no": {
+   "El proyecto se rechaza": "Se rechaza solo si la TIR es menor que la TREMA.",
+   "El VPN a 12 % es negativo": "Con una tasa menor que la TIR, el VPN es positivo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 55,
+  "pregunta": "Un VPN igual a cero significa que el proyecto no genera ningún rendimiento.",
+  "opciones": [
+   "Verdadero",
+   "Falso"
+  ],
+  "respuesta": "Falso",
+  "explicacion": "VPN = 0 significa que rinde exactamente la tasa de descuento exigida: recupera la inversión y paga esa tasa.",
+  "por_que_no": {
+   "Verdadero": "Es falso: sí rinde, justo la tasa exigida (por eso se acepta con VPN ≥ 0)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "verdadero_falso",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 56,
+  "pregunta": "Actividad 7: un proyecto tiene E(VPN) = $208,657.22 y σ(VPN) = $411,925.56. Suponiendo distribución normal, ¿cuál es la probabilidad de que el VPN sea menor o igual a cero?",
+  "opciones": [
+   "30.62 %",
+   "50.65 %",
+   "69.38 %"
+  ],
+  "respuesta": "30.62 %",
+  "explicacion": "z = (0 − 208,657.22)/411,925.56 = −0.51. P(Z ≤ −0.51) = 30.62 %. En Excel: =DISTR.NORM.N(0;208657.22;411925.56;VERDADERO).",
+  "por_que_no": {
+   "50.65 %": "50.65 % confunde el valor de z (0.5065) con una probabilidad.",
+   "69.38 %": "69.38 % es la probabilidad de que el VPN sea positivo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "riesgo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 57,
+  "pregunta": "Un proyecto tiene E(VPN) = $100,000 y σ(VPN) = $50,000. ¿Cuál es la probabilidad aproximada de pérdida, P(VPN ≤ 0)?",
+  "opciones": [
+   "2.28 %",
+   "50 %",
+   "97.72 %"
+  ],
+  "respuesta": "2.28 %",
+  "explicacion": "z = −100,000/50,000 = −2. P(Z ≤ −2) ≈ 2.28 %.",
+  "por_que_no": {
+   "50 %": "50 % sería si E(VPN) fuera cero.",
+   "97.72 %": "97.72 % es la probabilidad de ganar."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "riesgo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 58,
+  "pregunta": "Un proyecto tiene flujos independientes con σ₁ = $10,000 (año 1) y σ₂ = $20,000 (año 2). Con i = 10 %, ¿cuál es σ(VPN)?",
+  "opciones": [
+   "$18,864",
+   "$25,619.83",
+   "$30,000"
+  ],
+  "respuesta": "$18,864",
+  "explicacion": "Flujos independientes: σ(VPN) = √[σ₁²/(1+i)² + σ₂²/(1+i)⁴] = √[10,000²/1.21 + 20,000²/1.4641] ≈ $18,864.",
+  "por_que_no": {
+   "$25,619.83": "$25,619.83 suma las σ descontadas (10,000/1.1 + 20,000/1.21): esa fórmula es para flujos perfectamente correlacionados.",
+   "$30,000": "Suma las σ sin descontar ni elevar al cuadrado."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "riesgo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 59,
+  "pregunta": "Inversionista que acepta mucho riesgo a cambio de la posibilidad de grandes ganancias, como invertir en startups.",
+  "opciones": [
+   "Perfil agresivo",
+   "Perfil conservador",
+   "Perfil moderado"
+  ],
+  "respuesta": "Perfil agresivo",
+  "explicacion": "El agresivo busca alto rendimiento aunque pueda perder.",
+  "por_que_no": {
+   "Perfil conservador": "El conservador prefiere seguridad aunque gane poco (CETES).",
+   "Perfil moderado": "El moderado busca un punto medio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "riesgo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 60,
+  "pregunta": "Un proyecto tiene una relación beneficio/costo de 0.92. ¿Qué decisión se toma?",
+  "opciones": [
+   "Se rechaza: por cada peso invertido regresan 92 centavos a valor presente",
+   "Se acepta: el resultado es positivo",
+   "Se acepta si la TIR es positiva"
+  ],
+  "respuesta": "Se rechaza: por cada peso invertido regresan 92 centavos a valor presente",
+  "explicacion": "B/C < 1 equivale a VPN < 0: no se recupera la inversión a la tasa exigida.",
+  "por_que_no": {
+   "Se acepta: el resultado es positivo": "Que sea positivo no basta: debe ser mayor que 1.",
+   "Se acepta si la TIR es positiva": "La TIR debe superar la tasa exigida, no solo ser positiva; y con B/C < 1 no la supera."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 61,
+  "pregunta": "Indicador que calcula en cuánto tiempo se recupera la inversión usando flujos traídos a valor presente.",
+  "opciones": [
+   "Periodo de recuperación descontado",
+   "Periodo de recuperación simple",
+   "Tasa simple de rendimiento"
+  ],
+  "respuesta": "Periodo de recuperación descontado",
+  "explicacion": "Es como el periodo de recuperación, pero cada flujo se divide entre (1 + i)ᵗ antes de acumular; siempre es mayor que el simple.",
+  "por_que_no": {
+   "Periodo de recuperación simple": "El simple no descuenta los flujos.",
+   "Tasa simple de rendimiento": "La TSR es un porcentaje de rendimiento, no un tiempo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 62,
   "pregunta": "Se invierten 10,000 pesos a una tasa de interés simple de 12 % anual durante 3 años. ¿Cuál es el monto al final?",
   "opciones": [
    "13,600",
@@ -738,7 +1400,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 33,
+  "num": 63,
   "pregunta": "¿Cuántos años se necesitan para que 5,000 pesos generen 1,500 de interés a una tasa simple de 10 % anual?",
   "opciones": [
    "3 años",
@@ -762,7 +1424,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 34,
+  "num": 64,
   "pregunta": "Se invierten 10,000 pesos a 10 % anual compuesto durante 3 años. ¿Cuál es el valor futuro?",
   "opciones": [
    "13,310",
@@ -786,7 +1448,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 35,
+  "num": 65,
   "pregunta": "Se depositan 20,000 pesos a una tasa nominal de 12 % anual capitalizable mensualmente durante 2 años. ¿Cuál es el monto final?",
   "opciones": [
    "25,394.69",
@@ -810,7 +1472,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 36,
+  "num": 66,
   "pregunta": "¿Aproximadamente cuántos años tarda en duplicarse un capital invertido a 8 % anual compuesto?",
   "opciones": [
    "12.5 años",
@@ -834,7 +1496,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 37,
+  "num": 67,
   "pregunta": "Selecciona las DOS condiciones que aumentan el valor futuro de una inversión, todo lo demás constante.",
   "opciones": [
    "Una tasa de interés mayor",
@@ -860,7 +1522,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 38,
+  "num": 68,
   "pregunta": "Una tarjeta de crédito cobra una tasa nominal de 12 % anual capitalizable mensualmente. ¿Cuál es la tasa efectiva anual?",
   "opciones": [
    "12 %",
@@ -884,7 +1546,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 39,
+  "num": 69,
   "pregunta": "Un pagaré ofrece una tasa nominal de 11 % anual y la inflación esperada es 4 %. ¿Cuál es la tasa real (ecuación de Fisher)?",
   "opciones": [
    "6.73 %",
@@ -908,7 +1570,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 40,
+  "num": 70,
   "pregunta": "El banco A paga 10 % anual capitalizable trimestralmente y el banco B paga 10.3 % anual efectivo. ¿Cuál conviene a un ahorrador?",
   "opciones": [
    "El banco A, porque su tasa efectiva es ≈10.38 %",
@@ -932,7 +1594,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 41,
+  "num": 71,
   "pregunta": "¿Qué tasa mensual equivale a una tasa efectiva anual de 12 %?",
   "opciones": [
    "1 %",
@@ -956,7 +1618,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 42,
+  "num": 72,
   "pregunta": "¿Cuál es la diferencia entre el interés simple y el compuesto?",
   "opciones": [
    "En el simple la tasa es mayor.",
@@ -980,7 +1642,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 43,
+  "num": 73,
   "pregunta": "¿Cuál es el monto de 20,000 pesos invertidos 6 meses a 8 % anual simple?",
   "opciones": [
    "21,600",
@@ -1004,7 +1666,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 44,
+  "num": 74,
   "pregunta": "¿Qué capital hay que invertir hoy a 10 % anual simple para tener 10,000 en 2 años?",
   "opciones": [
    "8,264.46",
@@ -1028,7 +1690,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 45,
+  "num": 75,
   "pregunta": "¿Cuál es el valor futuro de 5,000 pesos a 6 % anual compuesto durante 5 años?",
   "opciones": [
    "6,691.13",
@@ -1052,7 +1714,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 46,
+  "num": 76,
   "pregunta": "¿A qué tasa anual compuesta se duplica un capital en 6 años?",
   "opciones": [
    "16.67 %",
@@ -1076,7 +1738,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 47,
+  "num": 77,
   "pregunta": "Se invierten 10,000 pesos a 12 % nominal anual capitalizable trimestralmente durante 2 años. ¿Cuál es el monto?",
   "opciones": [
    "12,667.70",
@@ -1100,7 +1762,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 48,
+  "num": 78,
   "pregunta": "Con la misma tasa nominal, ¿qué produce más intereses en un año?",
   "opciones": [
    "Ambas producen lo mismo",
@@ -1123,7 +1785,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 49,
+  "num": 79,
   "pregunta": "¿Cuál es el valor presente de 1,000 pesos que se recibirán en 3 años a 5 % anual compuesto?",
   "opciones": [
    "863.84",
@@ -1147,7 +1809,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 50,
+  "num": 80,
   "pregunta": "En una ecuación de valor, ¿qué se necesita para comparar cantidades en distintas fechas?",
   "opciones": [
    "Sumarlas directamente",
@@ -1171,7 +1833,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 51,
+  "num": 81,
   "pregunta": "¿Cuál es la tasa efectiva anual de una tasa nominal de 18 % capitalizable mensualmente?",
   "opciones": [
    "18.00 %",
@@ -1195,7 +1857,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 52,
+  "num": 82,
   "pregunta": "Una inversión rinde 10 % nominal y la inflación es 4 %. ¿Cuál es la tasa real exacta?",
   "opciones": [
    "14.40 %",
@@ -1219,7 +1881,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 53,
+  "num": 83,
   "pregunta": "Un pagaré de 100,000 pesos vence en 91 días y se descuenta a una tasa de descuento de 10 % anual (año de 360 días). ¿Cuánto se recibe hoy?",
   "opciones": [
    "90,000.00",
@@ -1243,7 +1905,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 54,
+  "num": 84,
   "pregunta": "¿Qué diferencia hay entre una tasa de interés y una tasa de descuento?",
   "opciones": [
    "Son lo mismo",
@@ -1267,7 +1929,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 55,
+  "num": 85,
   "pregunta": "Una tasa de descuento de 10 % anual a 6 meses, ¿a qué tasa de interés simple anual equivale?",
   "opciones": [
    "10.00 %",
@@ -1291,7 +1953,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 56,
+  "num": 86,
   "pregunta": "Un Cete de valor nominal 10 pesos a 28 días se compra en 9.98 pesos. ¿Cuál es su tasa de rendimiento anual (año de 360 días)?",
   "opciones": [
    "2.57 %",
@@ -1315,7 +1977,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 57,
+  "num": 87,
   "pregunta": "¿Qué indica la tasa efectiva anual?",
   "opciones": [
    "La tasa menos la inflación",
@@ -1339,7 +2001,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 58,
+  "num": 88,
   "pregunta": "¿Qué es la tasa de rendimiento de una inversión?",
   "opciones": [
    "El precio de compra",
@@ -1362,7 +2024,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 59,
+  "num": 89,
   "pregunta": "Un crédito cobra 1 % mensual efectivo. ¿Cuál es la tasa efectiva anual?",
   "opciones": [
    "13.00 %",
@@ -1386,7 +2048,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 60,
+  "num": 90,
   "pregunta": "Si la inflación supera la tasa nominal de un ahorro, ¿qué ocurre?",
   "opciones": [
    "La tasa real es positiva",
@@ -1410,7 +2072,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 61,
+  "num": 91,
   "pregunta": "¿Qué es el CAT en un crédito en México?",
   "opciones": [
    "El costo anual total, que incluye intereses, comisiones y otros cargos",
@@ -1433,7 +2095,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 62,
+  "num": 92,
   "pregunta": "¿Cuál es el orden correcto de las etapas de preinversión de un proyecto?",
   "opciones": [
    "Perfil → prefactibilidad → factibilidad",
@@ -1456,7 +2118,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 63,
+  "num": 93,
   "pregunta": "¿Qué caracteriza al estudio a nivel de perfil?",
   "opciones": [
    "Se hace después de construir el proyecto",
@@ -1479,7 +2141,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 64,
+  "num": 94,
   "pregunta": "¿Qué es la evaluación ex post de un proyecto?",
   "opciones": [
    "La evaluación que se hace antes de decidir la inversión",
@@ -1502,7 +2164,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 65,
+  "num": 95,
   "pregunta": "¿En qué se diferencia la evaluación social de la evaluación privada de un proyecto?",
   "opciones": [
    "La social solo se aplica a empresas privadas",
@@ -1525,7 +2187,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 66,
+  "num": 96,
   "pregunta": "En la evaluación social de un proyecto, ¿cómo se tratan los impuestos y subsidios que paga o recibe el proyecto?",
   "opciones": [
    "Se suman como beneficios sociales",
@@ -1548,7 +2210,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 67,
+  "num": 97,
   "pregunta": "Un proyecto tiene un VPN privado negativo, pero un VPN social positivo. ¿Qué indica esto?",
   "opciones": [
    "Que es socialmente deseable, pero un inversionista privado no lo haría sin apoyo; puede justificar la participación del Estado",
@@ -1571,7 +2233,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 68,
+  "num": 98,
   "pregunta": "En una región con alto desempleo, ¿cómo suele ser el precio social (precio sombra) de la mano de obra no calificada respecto al salario de mercado?",
   "opciones": [
    "Mayor que el salario de mercado",
@@ -1594,7 +2256,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 69,
+  "num": 99,
   "pregunta": "¿Qué es una externalidad positiva de un proyecto?",
   "opciones": [
    "Una ganancia del inversionista",
@@ -1617,7 +2279,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 70,
+  "num": 100,
   "pregunta": "Selecciona los DOS beneficios que son típicos de un proyecto de carretera en la evaluación social.",
   "opciones": [
    "Ahorro en tiempo de viaje de los usuarios",
@@ -1642,7 +2304,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 71,
+  "num": 101,
   "pregunta": "¿Qué es la tasa social de descuento?",
   "opciones": [
    "La tasa con la que se descuentan los flujos de los proyectos públicos, que refleja el costo de oportunidad para la sociedad de los recursos",
@@ -1666,7 +2328,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 72,
+  "num": 102,
   "pregunta": "¿Cuál es el valor presente neto social (VPNS) del libramiento?",
   "opciones": [
    "250.00 millones",
@@ -1691,7 +2353,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 73,
+  "num": 103,
   "pregunta": "Con base en el VPNS, ¿qué se recomienda?",
   "opciones": [
    "Rechazar el proyecto, porque los beneficios anuales (150) son menores que la inversión (500)",
@@ -1716,7 +2378,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 74,
+  "num": 104,
   "pregunta": "¿Cuál es la relación beneficio-costo del libramiento?",
   "opciones": [
    "1.14",
@@ -1741,7 +2403,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 75,
+  "num": 105,
   "pregunta": "La TIR social del libramiento es aproximadamente 15.2 %. ¿Cómo se interpreta?",
   "opciones": [
    "El proyecto se rechaza, porque la TIR es mayor que 10 %",
@@ -1766,7 +2428,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 76,
+  "num": 106,
   "pregunta": "¿Cuál es la regla de decisión con la relación beneficio-costo (B/C)?",
   "opciones": [
    "Aceptar si B/C > 1",
@@ -1790,7 +2452,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 77,
+  "num": 107,
   "pregunta": "¿Cuál es el costo anual equivalente (CAE) de la alternativa A?",
   "opciones": [
    "200.00",
@@ -1815,7 +2477,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 78,
+  "num": 108,
   "pregunta": "¿Qué alternativa es más costo-eficiente?",
   "opciones": [
    "A, porque su CAE (262.75) es menor que el de B (277.65)",
@@ -1840,7 +2502,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 79,
+  "num": 109,
   "pregunta": "¿Cuándo se usa el análisis costo-eficiencia en lugar del costo-beneficio?",
   "opciones": [
    "Cuando no se conocen los costos",
@@ -1863,7 +2525,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 80,
+  "num": 110,
   "pregunta": "Un programa de vacunación A cuesta 2 millones y vacuna a 10,000 niños; el programa B cuesta 3 millones y vacuna a 20,000. ¿Cuál es más costo-eficiente?",
   "opciones": [
    "A, porque cuesta menos en total",
@@ -1886,7 +2548,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 81,
+  "num": 111,
   "pregunta": "¿Cuáles son los niveles de objetivos de la Matriz de Indicadores para Resultados (MIR) en la metodología de marco lógico, de mayor a menor?",
   "opciones": [
    "Diagnóstico, presupuesto, ejecución y auditoría",
@@ -1909,7 +2571,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 82,
+  "num": 112,
   "pregunta": "En la metodología de marco lógico, ¿cómo se construye el árbol de objetivos?",
   "opciones": [
    "Copiando los indicadores de otros programas",
@@ -1932,7 +2594,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 83,
+  "num": 113,
   "pregunta": "En la MIR de un programa de becas, \"Becas entregadas a estudiantes de bajos ingresos\" corresponde al nivel de:",
   "opciones": [
    "Componente",
@@ -1955,7 +2617,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 84,
+  "num": 114,
   "pregunta": "En la MIR, ¿qué son los supuestos?",
   "opciones": [
    "Los montos del presupuesto",
@@ -1978,7 +2640,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 85,
+  "num": 115,
   "pregunta": "Un indicador que mide el grado en que un programa cumple sus metas (por ejemplo, porcentaje de viviendas conectadas a la red de agua respecto a la meta) es de:",
   "opciones": [
    "Eficacia",
@@ -2001,7 +2663,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 86,
+  "num": 116,
   "pregunta": "\"Costo promedio por consulta médica otorgada\" es un indicador de:",
   "opciones": [
    "Eficacia",
@@ -2024,7 +2686,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 87,
+  "num": 117,
   "pregunta": "\"Porcentaje de usuarios satisfechos con la atención\" es un indicador de:",
   "opciones": [
    "Calidad",
@@ -2047,7 +2709,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 88,
+  "num": 118,
   "pregunta": "En la evaluación de un proyecto, ¿qué es la situación \"sin proyecto\" optimizada?",
   "opciones": [
    "La situación cuando el proyecto ya fue construido",
@@ -2070,7 +2732,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 89,
+  "num": 119,
   "pregunta": "Para un bien que se importa, ¿cómo se aproxima su precio social en la evaluación de proyectos?",
   "opciones": [
    "Con su precio internacional (CIF) convertido a pesos con el tipo de cambio social, sin aranceles",
@@ -2093,7 +2755,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 90,
+  "num": 120,
   "pregunta": "Un proyecto de presa genera electricidad, pero desplaza a una comunidad y afecta un ecosistema. En la evaluación social, estos efectos:",
   "opciones": [
    "Se incluyen como costos sociales (externalidades), aunque haya que valorarlos con métodos indirectos",
@@ -2116,7 +2778,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 91,
+  "num": 121,
   "pregunta": "Dos proyectos públicos mutuamente excluyentes tienen VPN social de 80 y 120 millones, con TIR social de 25 % y 18 %. ¿Cuál debe elegirse?",
   "opciones": [
    "Ninguno",
@@ -2140,7 +2802,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 92,
+  "num": 122,
   "pregunta": "¿Cuáles son las grandes fases del ciclo de vida de un proyecto?",
   "opciones": [
    "Diagnóstico, contabilidad y auditoría",
@@ -2163,7 +2825,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 93,
+  "num": 123,
   "pregunta": "¿Qué diferencia hay entre el estudio de prefactibilidad y el de factibilidad?",
   "opciones": [
    "La prefactibilidad es más detallada",
@@ -2186,7 +2848,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 94,
+  "num": 124,
   "pregunta": "En la metodología de marco lógico, ¿qué se construye primero?",
   "opciones": [
    "El presupuesto",
@@ -2209,7 +2871,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 95,
+  "num": 125,
   "pregunta": "En el árbol de problemas, ¿qué se ubica en las raíces?",
   "opciones": [
    "Las causas del problema central",
@@ -2232,7 +2894,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 96,
+  "num": 126,
   "pregunta": "En la MIR, ¿qué nivel describe el cambio que se espera en la población objetivo como resultado directo del programa?",
   "opciones": [
    "Las actividades",
@@ -2255,7 +2917,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 97,
+  "num": 127,
   "pregunta": "¿Qué columnas tiene la Matriz de Indicadores para Resultados?",
   "opciones": [
    "Activo, pasivo y capital",
@@ -2278,7 +2940,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 98,
+  "num": 128,
   "pregunta": "¿Qué es la lógica vertical de la MIR?",
   "opciones": [
    "La relación entre presupuesto y gasto",
@@ -2301,7 +2963,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 99,
+  "num": 129,
   "pregunta": "¿Para qué sirven los medios de verificación en la MIR?",
   "opciones": [
    "Para indicar las fuentes de información con que se miden los indicadores",
@@ -2324,7 +2986,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 100,
+  "num": 130,
   "pregunta": "En un mercado con competencia imperfecta (por ejemplo, un monopolio que vende un insumo), ¿cómo se valora socialmente el insumo que usa un proyecto?",
   "opciones": [
    "Con su costo marginal de producción o de oportunidad, no con el precio de mercado que incluye el margen",
@@ -2347,7 +3009,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 101,
+  "num": 131,
   "pregunta": "Si un proyecto compra un insumo cuya oferta es totalmente inelástica, ¿cómo se valora socialmente?",
   "opciones": [
    "Por el valor que tenía para los usuarios que dejan de usarlo (precio de demanda)",
@@ -2370,7 +3032,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 102,
+  "num": 132,
   "pregunta": "¿Qué es el precio social de la divisa?",
   "opciones": [
    "El tipo de cambio oficial",
@@ -2393,7 +3055,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 103,
+  "num": 133,
   "pregunta": "Para la evaluación social, ¿qué son las transferencias?",
   "opciones": [
    "Los beneficios de los usuarios",
@@ -2416,7 +3078,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 104,
+  "num": 134,
   "pregunta": "Un proyecto de riego permite producir más maíz. Si el mercado de maíz es pequeño y el precio baja, ¿cómo se mide el beneficio social?",
   "opciones": [
    "Solo con el ingreso adicional de los agricultores",
@@ -2439,7 +3101,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 105,
+  "num": 135,
   "pregunta": "Un proyecto público cuesta 100 y genera beneficios netos sociales de 30 al año durante 5 años. Con una tasa social de descuento de 10 %, ¿cuál es el VPN social?",
   "opciones": [
    "−13.72",
@@ -2463,7 +3125,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 106,
+  "num": 136,
   "pregunta": "Con los mismos datos (VP de beneficios 113.72 y costo 100), ¿cuál es la relación beneficio-costo?",
   "opciones": [
    "0.88",
@@ -2487,7 +3149,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 107,
+  "num": 137,
   "pregunta": "Una planta potabilizadora cuesta 1,000, dura 10 años y tiene costos de operación de 50 al año. Con tasa social de 10 %, ¿cuál es su costo anual equivalente?",
   "opciones": [
    "212.75",
@@ -2511,7 +3173,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 108,
+  "num": 138,
   "pregunta": "¿Qué representa la tasa social de descuento?",
   "opciones": [
    "La tasa de los Cetes",
@@ -2535,7 +3197,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 109,
+  "num": 139,
   "pregunta": "¿Por qué conviene el CAE para comparar alternativas con distinta vida útil?",
   "opciones": [
    "Porque ignora la inversión",
@@ -2559,7 +3221,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 110,
+  "num": 140,
   "pregunta": "¿Qué mide un indicador de eficacia?",
   "opciones": [
    "La satisfacción de los usuarios",
@@ -2582,7 +3244,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 111,
+  "num": 141,
   "pregunta": "¿Qué mide un indicador de eficiencia?",
   "opciones": [
    "La capacidad de generar ingresos propios",
@@ -2605,7 +3267,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 112,
+  "num": 142,
   "pregunta": "¿Qué mide un indicador de economía, según Armijo (CEPAL)?",
   "opciones": [
    "La capacidad de generar y movilizar recursos financieros",
@@ -2628,7 +3290,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 113,
+  "num": 143,
   "pregunta": "\"Tiempo promedio de espera para recibir una consulta\" es un indicador de:",
   "opciones": [
    "Economía",
@@ -2651,7 +3313,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 114,
+  "num": 144,
   "pregunta": "Un programa planeó entregar 5,000 becas y entregó 4,500. ¿Cuál es su indicador de eficacia?",
   "opciones": [
    "111 %",
@@ -2675,7 +3337,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 115,
+  "num": 145,
   "pregunta": "El programa gastó 9 millones de pesos para entregar 4,500 becas. ¿Cuál es el costo promedio por beca y qué dimensión mide?",
   "opciones": [
    "500 pesos; calidad",
@@ -2699,7 +3361,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 116,
+  "num": 146,
   "pregunta": "¿Qué ámbito de control mide un indicador de resultado final (impacto)?",
   "opciones": [
    "Las actividades realizadas",
@@ -2722,7 +3384,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 117,
+  "num": 147,
   "pregunta": "¿Qué características debe tener un buen indicador según la metodología CREMA?",
   "opciones": [
    "Claro, relevante, económico, monitoreable y adecuado",
@@ -2745,7 +3407,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 118,
+  "num": 148,
   "pregunta": "En la MIR, un indicador de nivel componente suele medir:",
   "opciones": [
    "El presupuesto aprobado",
@@ -2768,7 +3430,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 119,
+  "num": 149,
   "pregunta": "¿Qué es la línea base de un indicador?",
   "opciones": [
    "El valor del indicador antes de que el programa inicie, que sirve de punto de comparación",
@@ -2791,7 +3453,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 120,
+  "num": 150,
   "pregunta": "¿Para qué sirve la planificación estratégica en el sector público?",
   "opciones": [
    "Para definir misión, objetivos y prioridades y vincularlos con el presupuesto y los indicadores",
@@ -2814,7 +3476,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 121,
+  "num": 151,
   "pregunta": "Un hospital atiende más pacientes por médico, pero aumentan las quejas por mala atención. ¿Qué indican sus indicadores?",
   "opciones": [
    "Empeora la eficacia y mejora la economía",
@@ -2837,7 +3499,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 122,
+  "num": 152,
   "pregunta": "¿Cuál es el VPN del proyecto a la TREMA de 12 %?",
   "opciones": [
    "500.00",
@@ -2862,7 +3524,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 123,
+  "num": 153,
   "pregunta": "La TIR del proyecto es aproximadamente 18.0 %. ¿Qué decisión se toma y por qué?",
   "opciones": [
    "Rechazar, porque la TIR es menor que 20 %",
@@ -2887,7 +3549,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 124,
+  "num": 154,
   "pregunta": "¿Cuál es el periodo de recuperación simple (sin descontar) de la inversión?",
   "opciones": [
    "2 años",
@@ -2912,7 +3574,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 125,
+  "num": 155,
   "pregunta": "¿Cuál es el índice de rentabilidad (VP de los flujos / inversión)?",
   "opciones": [
    "1.13",
@@ -2937,7 +3599,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 126,
+  "num": 156,
   "pregunta": "¿Qué significa que un proyecto tenga un VPN igual a cero?",
   "opciones": [
    "Que pierde dinero",
@@ -2961,7 +3623,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 127,
+  "num": 157,
   "pregunta": "¿Qué es la TIR de un proyecto?",
   "opciones": [
    "La tasa de interés que cobra el banco",
@@ -2985,7 +3647,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 128,
+  "num": 158,
   "pregunta": "Al aumentar la tasa de descuento, el VPN de un proyecto convencional (inversión inicial y luego flujos positivos):",
   "opciones": [
    "Disminuye",
@@ -3009,7 +3671,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 129,
+  "num": 159,
   "pregunta": "Un proyecto requiere 500 hoy y genera 200 al final de cada uno de los siguientes 3 años. Con una TREMA de 10 %, ¿cuál es su VPN y qué se decide?",
   "opciones": [
    "−2.63: rechazar, porque no alcanza a cubrir la TREMA",
@@ -3033,7 +3695,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 130,
+  "num": 160,
   "pregunta": "Selecciona las DOS limitaciones conocidas de la TIR.",
   "opciones": [
    "Puede haber varias TIR si los flujos cambian de signo más de una vez.",
@@ -3059,7 +3721,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 131,
+  "num": 161,
   "pregunta": "¿Cuál es la principal debilidad del periodo de recuperación simple (PRI)?",
   "opciones": [
    "Siempre da el mismo resultado que el VPN",
@@ -3083,7 +3745,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 132,
+  "num": 162,
   "pregunta": "Una inversión de 90,000 genera flujos constantes de 30,000 al año. ¿Cuál es su periodo de recuperación simple?",
   "opciones": [
    "0.33 años",
@@ -3107,7 +3769,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 133,
+  "num": 163,
   "pregunta": "¿Qué estudio de un proyecto de inversión determina la demanda, la oferta, el precio y la comercialización del producto?",
   "opciones": [
    "Estudio técnico",
@@ -3130,7 +3792,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 134,
+  "num": 164,
   "pregunta": "Definir el tamaño óptimo de la planta, su localización y el proceso productivo corresponde al estudio:",
   "opciones": [
    "Organizacional",
@@ -3153,7 +3815,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 135,
+  "num": 165,
   "pregunta": "¿Por qué el estudio de mercado suele hacerse antes que el técnico y el financiero?",
   "opciones": [
    "Porque es el más barato",
@@ -3176,7 +3838,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 136,
+  "num": 166,
   "pregunta": "Selecciona los DOS elementos que forman parte del estudio financiero de un proyecto.",
   "opciones": [
    "La inversión inicial y el capital de trabajo",
@@ -3201,7 +3863,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 137,
+  "num": 167,
   "pregunta": "Al construir el flujo de efectivo de un proyecto, ¿cómo se trata la depreciación?",
   "opciones": [
    "Se resta dos veces",
@@ -3225,7 +3887,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 138,
+  "num": 168,
   "pregunta": "Un proyecto tiene ingresos anuales de 1,000, costos de operación de 600 y depreciación de 100. Con ISR de 30 %, ¿cuál es su flujo neto de efectivo anual?",
   "opciones": [
    "300",
@@ -3249,7 +3911,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 139,
+  "num": 169,
   "pregunta": "El año pasado una empresa pagó 50,000 por un estudio de mercado para el proyecto que ahora evalúa. ¿Cómo se trata ese gasto en el flujo del proyecto?",
   "opciones": [
    "No se incluye: es un costo hundido que ya se pagó, se haga o no el proyecto",
@@ -3272,7 +3934,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 140,
+  "num": 170,
   "pregunta": "Al final del horizonte de evaluación, ¿qué se suma al último flujo del proyecto?",
   "opciones": [
    "Toda la inversión inicial",
@@ -3295,7 +3957,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 141,
+  "num": 171,
   "pregunta": "Un proyecto tiene costos fijos anuales de 200,000, precio de venta de 50 y costo variable unitario de 30. ¿Cuál es su punto de equilibrio en unidades?",
   "opciones": [
    "10,000",
@@ -3319,7 +3981,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 142,
+  "num": 172,
   "pregunta": "Con los mismos datos (CF = 200,000, P = 50, CVu = 30), ¿cuántas unidades debe vender para obtener una utilidad de 60,000?",
   "opciones": [
    "11,200",
@@ -3343,7 +4005,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 143,
+  "num": 173,
   "pregunta": "¿Para qué sirve el análisis de sensibilidad en la evaluación de un proyecto?",
   "opciones": [
    "Para ver cómo cambian el VPN o la TIR si varían variables clave como el precio, la demanda o los costos",
@@ -3366,7 +4028,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 144,
+  "num": 174,
   "pregunta": "En el análisis de escenarios, un proyecto tiene VPN de 500 (optimista), 120 (más probable) y −300 (pesimista). ¿Qué conclusión es la más adecuada?",
   "opciones": [
    "El proyecto es rentable en todos los casos",
@@ -3389,7 +4051,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 145,
+  "num": 175,
   "pregunta": "¿Qué estudio del proyecto define la estructura de la organización, el personal y los aspectos legales?",
   "opciones": [
    "El estudio de mercado",
@@ -3412,7 +4074,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 146,
+  "num": 176,
   "pregunta": "Ingresos 1,000; costos de operación 600; depreciación 100; ISR 30 %. ¿Cuál es el flujo neto de efectivo de operación?",
   "opciones": [
    "210",
@@ -3436,7 +4098,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 147,
+  "num": 177,
   "pregunta": "¿Por qué se incluye el capital de trabajo en la inversión inicial de un proyecto?",
   "opciones": [
    "Porque es un gasto de publicidad",
@@ -3459,7 +4121,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 148,
+  "num": 178,
   "pregunta": "Un terreno que la empresa ya posee y que podría rentar en 20,000 al año se usará en el proyecto. ¿Cómo se trata?",
   "opciones": [
    "No se incluye porque ya es de la empresa",
@@ -3482,7 +4144,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 149,
+  "num": 179,
   "pregunta": "¿Qué determina el estudio técnico?",
   "opciones": [
    "El tamaño óptimo, la localización, la ingeniería y el proceso productivo",
@@ -3505,7 +4167,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 150,
+  "num": 180,
   "pregunta": "¿Qué se incluye en el estudio de mercado de un proyecto?",
   "opciones": [
    "Análisis de la demanda, la oferta, los precios y la comercialización",
@@ -3528,7 +4190,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 151,
+  "num": 181,
   "pregunta": "¿Qué es el valor de rescate (valor de desecho) de un proyecto?",
   "opciones": [
    "La depreciación del primer año",
@@ -3551,7 +4213,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 152,
+  "num": 182,
   "pregunta": "Un proyecto invierte 1,000 y genera 300, 400 y 500 en los años 1 a 3. Con TREMA de 10 %, ¿cuál es el VPN?",
   "opciones": [
    "−21.04",
@@ -3575,7 +4237,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 153,
+  "num": 183,
   "pregunta": "Con los flujos anteriores (−1,000; 300; 400; 500), ¿cuál es el periodo de recuperación simple?",
   "opciones": [
    "3 años",
@@ -3599,7 +4261,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 154,
+  "num": 184,
   "pregunta": "Dos proyectos mutuamente excluyentes: A tiene mayor TIR y B mayor VPN a la TREMA. ¿Cuál se elige?",
   "opciones": [
    "B, el de mayor VPN",
@@ -3623,7 +4285,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 155,
+  "num": 185,
   "pregunta": "¿Qué indica un índice de rentabilidad (VP de flujos / inversión) de 1.25?",
   "opciones": [
    "Que el proyecto pierde 25 %",
@@ -3647,7 +4309,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 156,
+  "num": 186,
   "pregunta": "Costos fijos 60,000; precio 25; costo variable unitario 10. ¿Cuál es el punto de equilibrio en unidades?",
   "opciones": [
    "6,000",
@@ -3671,7 +4333,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 157,
+  "num": 187,
   "pregunta": "Con los mismos datos, ¿cuál es el punto de equilibrio en pesos?",
   "opciones": [
    "100,000",
@@ -3695,7 +4357,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 158,
+  "num": 188,
   "pregunta": "Con CF = 60,000, P = 25 y CVu = 10, ¿cuántas unidades se deben vender para ganar 30,000?",
   "opciones": [
    "2,000",
@@ -3719,7 +4381,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 159,
+  "num": 189,
   "pregunta": "Con P = 25 y CVu = 10, ¿cuál es el margen de contribución en porcentaje?",
   "opciones": [
    "15 %",
@@ -3743,7 +4405,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 160,
+  "num": 190,
   "pregunta": "Las ventas previstas son 5,000 unidades y el punto de equilibrio 4,000. ¿Cuál es el margen de seguridad?",
   "opciones": [
    "80 %",
@@ -3767,7 +4429,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 161,
+  "num": 191,
   "pregunta": "¿Qué muestra el análisis de sensibilidad de un proyecto?",
   "opciones": [
    "Cómo cambia el VPN cuando varía una variable, manteniendo las demás constantes",
@@ -3790,7 +4452,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 162,
+  "num": 192,
   "pregunta": "¿Qué diferencia hay entre análisis de sensibilidad y de escenarios?",
   "opciones": [
    "El de escenarios cambia varias variables a la vez (optimista, base, pesimista)",
@@ -3813,7 +4475,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 163,
+  "num": 193,
   "pregunta": "Un proyecto tiene VPN de 500 (optimista, 25 %), 120 (base, 50 %) y −200 (pesimista, 25 %). ¿Cuál es el VPN esperado?",
   "opciones": [
    "135",
@@ -3836,7 +4498,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 164,
+  "num": 194,
   "pregunta": "¿Qué es el apalancamiento operativo?",
   "opciones": [
    "El uso de deuda para financiar el proyecto",
@@ -3859,7 +4521,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 165,
+  "num": 195,
   "pregunta": "Si aumentan los costos fijos y todo lo demás se mantiene, ¿qué pasa con el punto de equilibrio?",
   "opciones": [
    "Aumenta",
@@ -3883,7 +4545,7 @@
  },
  {
   "area": "Proyectos de inversión",
-  "num": 166,
+  "num": 196,
   "pregunta": "¿Qué indica un VPN que se vuelve negativo con una baja de 3 % en el precio?",
   "opciones": [
    "Que el proyecto no tiene riesgo",

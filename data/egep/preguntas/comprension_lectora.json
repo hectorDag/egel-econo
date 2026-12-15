@@ -899,6 +899,342 @@
  {
   "area": "Comprensión lectora",
   "num": 40,
+  "pregunta": "Personaje que se opone al protagonista y genera el conflicto de la historia.",
+  "opciones": [
+   "Antagonista",
+   "Narrador",
+   "Personaje secundario"
+  ],
+  "respuesta": "Antagonista",
+  "explicacion": "El antagonista obstaculiza los objetivos del protagonista.",
+  "por_que_no": {
+   "Narrador": "El narrador cuenta la historia; puede no participar en ella.",
+   "Personaje secundario": "El secundario acompaña, pero no necesariamente se opone."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "cuento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 41,
+  "pregunta": "Relato breve de tradición oral que mezcla hechos reales con elementos fantásticos y se asocia a un lugar, como \"La Llorona\".",
+  "opciones": [
+   "Leyenda",
+   "Cuento",
+   "Fábula"
+  ],
+  "respuesta": "Leyenda",
+  "explicacion": "La leyenda se transmite de generación en generación y se vincula con un lugar o hecho histórico.",
+  "por_que_no": {
+   "Cuento": "El cuento es ficción de un autor, no tradición de un lugar.",
+   "Fábula": "La fábula tiene animales y una moraleja."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "cuento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 42,
+  "pregunta": "Ordena la estructura clásica de un cuento: 1) Desenlace 2) Planteamiento 3) Nudo",
+  "opciones": [
+   "2, 3, 1",
+   "3, 2, 1",
+   "2, 1, 3"
+  ],
+  "respuesta": "2, 3, 1",
+  "explicacion": "Planteamiento (presenta personajes y situación), nudo (surge el conflicto) y desenlace (se resuelve).",
+  "por_que_no": {
+   "3, 2, 1": "Empieza por el conflicto.",
+   "2, 1, 3": "Pone el desenlace antes del nudo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "cuento",
+  "tipo": "ordenamiento",
+  "formato": "ordenamiento",
+  "dificultad": 1
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 43,
+  "pregunta": "¿Cuáles son las preguntas que debe responder el contenido de una nota informativa? (respuesta múltiple)",
+  "opciones": [
+   "¿Qué?",
+   "¿Quién?",
+   "¿Cuándo?",
+   "¿Qué opino?"
+  ],
+  "respuesta": [
+   "¿Qué?",
+   "¿Quién?",
+   "¿Cuándo?"
+  ],
+  "explicacion": "Las básicas son qué, quién, cómo, cuándo y dónde.",
+  "por_que_no": {
+   "¿Qué opino?": "La opinión del periodista no va en una nota informativa: rompe la objetividad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "nota",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 44,
+  "pregunta": "Una nota que narra un hecho de hace tres años sin ninguna novedad incumple la característica de:",
+  "opciones": [
+   "Actualidad",
+   "Objetividad",
+   "Lenguaje y estilo"
+  ],
+  "respuesta": "Actualidad",
+  "explicacion": "La nota informativa trata hechos recientes.",
+  "por_que_no": {
+   "Objetividad": "La objetividad es no opinar.",
+   "Lenguaje y estilo": "El lenguaje se refiere a la redacción clara y breve."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "nota",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 45,
+  "pregunta": "Ordena la estructura de una reseña académica: 1) Conclusión (¿es recomendable?) 2) Contextualización (autor, tema, fecha) 3) Descripción y evaluación",
+  "opciones": [
+   "2, 3, 1",
+   "3, 2, 1",
+   "1, 2, 3"
+  ],
+  "respuesta": "2, 3, 1",
+  "explicacion": "Primero se ubica la obra, luego se describe y evalúa y al final se recomienda o no.",
+  "por_que_no": {
+   "3, 2, 1": "Evalúa antes de presentar la obra.",
+   "1, 2, 3": "Empieza por la conclusión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "resena",
+  "tipo": "ordenamiento",
+  "formato": "ordenamiento",
+  "dificultad": 2
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 46,
+  "pregunta": "En una reseña, la frase \"la autora sustenta su tesis con datos del INEGI, aunque omite el periodo 2020–2022\" corresponde a:",
+  "opciones": [
+   "Una valoración sustentada",
+   "Una contextualización",
+   "Una cita textual"
+  ],
+  "respuesta": "Una valoración sustentada",
+  "explicacion": "Juzga la obra (fortaleza y debilidad) con razones.",
+  "por_que_no": {
+   "Una contextualización": "La contextualización da autor, tema y fecha.",
+   "Una cita textual": "No reproduce palabras de la autora."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "resena",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 47,
+  "pregunta": "Tipo de ensayo dirigido a especialistas, con rigor metodológico, citas y bibliografía.",
+  "opciones": [
+   "Ensayo académico",
+   "Ensayo literario",
+   "Crónica"
+  ],
+  "respuesta": "Ensayo académico",
+  "explicacion": "El académico argumenta con evidencia y fuentes para lectores especializados.",
+  "por_que_no": {
+   "Ensayo literario": "El literario busca belleza y se dirige al público general.",
+   "Crónica": "La crónica narra hechos en orden temporal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "ensayo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 48,
+  "pregunta": "En la introducción de un ensayo se presentan el tema y la postura del autor.",
+  "opciones": [
+   "Verdadero",
+   "Falso"
+  ],
+  "respuesta": "Verdadero",
+  "explicacion": "La introducción plantea el tema y la tesis; el desarrollo argumenta y el cierre reflexiona.",
+  "por_que_no": {
+   "Falso": "Es verdadero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "ensayo",
+  "tipo": "concepto",
+  "formato": "verdadero_falso",
+  "dificultad": 1
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 49,
+  "pregunta": "Apartado del artículo de investigación que resume trabajos previos sobre el tema.",
+  "opciones": [
+   "Antecedentes",
+   "Resultados",
+   "Conclusiones"
+  ],
+  "respuesta": "Antecedentes",
+  "explicacion": "Los antecedentes muestran qué se sabe y qué falta, para justificar la propuesta.",
+  "por_que_no": {
+   "Resultados": "Los resultados son lo que encontró este estudio.",
+   "Conclusiones": "Las conclusiones contrastan hallazgos con objetivos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "articulo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 50,
+  "pregunta": "En el estilo APA, ¿cómo se cita en el texto una idea de Sandoval publicada en 2014?",
+  "opciones": [
+   "(Sandoval, 2014)",
+   "[1]",
+   "Sandoval, \"2014\", p."
+  ],
+  "respuesta": "(Sandoval, 2014)",
+  "explicacion": "APA usa el formato autor-fecha entre paréntesis.",
+  "por_que_no": {
+   "[1]": "El número entre corchetes es el estilo IEEE o Vancouver.",
+   "Sandoval, \"2014\", p.": "No es un formato de cita reconocido."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "articulo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 51,
+  "pregunta": "Según el texto, ¿quién administra la cuenta individual de ahorro para el retiro?",
+  "opciones": [
+   "Una Afore",
+   "La CONSAR",
+   "El patrón"
+  ],
+  "respuesta": "Una Afore",
+  "explicacion": "El texto dice que el ahorro se deposita en una cuenta \"administrada por una Afore\".",
+  "por_que_no": {
+   "La CONSAR": "La CONSAR es la autoridad que se cita como fuente, no la que administra.",
+   "El patrón": "El patrón aporta, pero no administra la cuenta."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "CL-L01"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 52,
+  "pregunta": "Según el texto, ¿cuál es el principal problema del sistema de ahorro para el retiro?",
+  "opciones": [
+   "La informalidad laboral",
+   "El bajo rendimiento de las Afores",
+   "Las aportaciones voluntarias"
+  ],
+  "respuesta": "La informalidad laboral",
+  "explicacion": "El texto dice: \"el principal problema no es el rendimiento, sino la informalidad\".",
+  "por_que_no": {
+   "El bajo rendimiento de las Afores": "El texto descarta expresamente el rendimiento como problema principal.",
+   "Las aportaciones voluntarias": "Las aportaciones voluntarias se presentan como una solución, no como problema."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "CL-L01"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 53,
+  "pregunta": "¿Cuál es la idea central del texto?",
+  "opciones": [
+   "El ahorro para el retiro depende sobre todo de que el empleo sea formal",
+   "Ahorrar 50 pesos a la semana garantiza una buena pensión",
+   "Las Afores deben desaparecer"
+  ],
+  "respuesta": "El ahorro para el retiro depende sobre todo de que el empleo sea formal",
+  "explicacion": "El texto cierra con que las reformas deben acompañarse de políticas de formalización: esa es la idea que organiza todo.",
+  "por_que_no": {
+   "Ahorrar 50 pesos a la semana garantiza una buena pensión": "Es un dato de apoyo, y el texto no dice que \"garantice\" nada.",
+   "Las Afores deben desaparecer": "El texto no propone eliminar las Afores."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "CL-L01"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 54,
+  "pregunta": "En el texto, la expresión \"gracias al interés compuesto\" sirve para:",
+  "opciones": [
+   "Explicar por qué un ahorro pequeño puede crecer mucho",
+   "Criticar a las Afores",
+   "Contradecir a la CONSAR"
+  ],
+  "respuesta": "Explicar por qué un ahorro pequeño puede crecer mucho",
+  "explicacion": "Introduce la causa del aumento de la pensión.",
+  "por_que_no": {
+   "Criticar a las Afores": "No hay crítica en esa frase.",
+   "Contradecir a la CONSAR": "Apoya, no contradice, el dato de la CONSAR."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "CL-L01"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 55,
   "pregunta": "Según el texto, ¿cuánto tiempo al día pasan millones de personas trasladándose en las grandes zonas metropolitanas?",
   "opciones": [
    "Entre una y dos horas",
@@ -922,7 +1258,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 41,
+  "num": 56,
   "pregunta": "¿Por qué, según el texto, construir más vialidades no resuelve el problema a largo plazo?",
   "opciones": [
    "Porque las nuevas vialidades atraen más automóviles y el tráfico vuelve",
@@ -946,7 +1282,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 42,
+  "num": 57,
   "pregunta": "¿Cuál es la idea principal del texto?",
   "opciones": [
    "Las estadísticas oficiales de transporte urbano son incorrectas.",
@@ -970,7 +1306,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 43,
+  "num": 58,
   "pregunta": "¿Qué función cumple la frase final \"pensar la ciudad no como un conjunto de calles, sino como un sistema de tiempos\"?",
   "opciones": [
    "Introduce un problema nuevo que no se había mencionado",
@@ -994,7 +1330,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 44,
+  "num": 59,
   "pregunta": "¿Qué fuentes de información combina la autora del libro reseñado?",
   "opciones": [
    "Registros del PIB y estados financieros",
@@ -1018,7 +1354,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 45,
+  "num": 60,
   "pregunta": "Según el reseñista, ¿cuál es una limitación del libro?",
   "opciones": [
    "Sus entrevistas se concentran en zonas urbanas",
@@ -1042,7 +1378,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 46,
+  "num": 61,
   "pregunta": "¿Qué postura general tiene el autor de la reseña sobre el libro?",
   "opciones": [
    "Lo valora positivamente, aunque señala algunas limitaciones",
@@ -1066,7 +1402,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 47,
+  "num": 62,
   "pregunta": "¿Qué conector introduce en el texto el paso de los aciertos a las críticas?",
   "opciones": [
    "\"Para ello\"",
@@ -1090,7 +1426,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 48,
+  "num": 63,
   "pregunta": "¿Qué le pidió Don Aurelio a Lucía durante el primer mes?",
   "opciones": [
    "Que escuchara los relojes",
@@ -1114,7 +1450,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 49,
+  "num": 64,
   "pregunta": "¿Qué significa, en el cuento, que Don Aurelio le dejara las llaves a Lucía?",
   "opciones": [
    "Que estaba enojado y quería dejar el oficio",
@@ -1138,7 +1474,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 50,
+  "num": 65,
   "pregunta": "La comparación \"como quien cojea\" sirve para:",
   "opciones": [
    "Indicar que Lucía estaba lastimada de una pierna",
@@ -1162,7 +1498,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 51,
+  "num": 66,
   "pregunta": "¿Qué enseñanza transmite el cuento de manera implícita?",
   "opciones": [
    "Que la técnica se aprende rápido si se lee un manual",
@@ -1186,7 +1522,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 52,
+  "num": 67,
   "pregunta": "Según el autor, ¿de qué depende la ganancia de las aplicaciones?",
   "opciones": [
    "Del precio que cobran a los usuarios",
@@ -1210,7 +1546,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 53,
+  "num": 68,
   "pregunta": "¿Qué quiere decir el autor con que \"el usuario deja de ser cliente para convertirse en producto\"?",
   "opciones": [
    "Que la atención del usuario es lo que la industria comercializa",
@@ -1234,7 +1570,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 54,
+  "num": 69,
   "pregunta": "¿Qué recurso usa el autor para mostrar que su propuesta no es radical?",
   "opciones": [
    "La cita de un especialista",
@@ -1258,7 +1594,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 55,
+  "num": 70,
   "pregunta": "¿Cuál es la propuesta central del ensayo?",
   "opciones": [
    "Prohibir las notificaciones",
@@ -1282,7 +1618,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 56,
+  "num": 71,
   "pregunta": "¿Quiénes pueden participar en la convocatoria?",
   "opciones": [
    "Cualquier persona mayor de edad del estado",
@@ -1306,7 +1642,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 57,
+  "num": 72,
   "pregunta": "¿Qué documento NO se pide en el registro?",
   "opciones": [
    "Comprobante de domicilio",
@@ -1330,7 +1666,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 58,
+  "num": 73,
   "pregunta": "Un equipo de cuatro amigos de 22 años con un negocio de ocho meses quiere participar. Según las bases, ¿pueden hacerlo así?",
   "opciones": [
    "No, porque los equipos pueden tener como máximo tres integrantes",
@@ -1354,7 +1690,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 59,
+  "num": 74,
   "pregunta": "¿Qué rasgo del texto es propio del género convocatoria?",
   "opciones": [
    "La narración de una historia con personajes",
@@ -1378,7 +1714,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 60,
+  "num": 75,
   "pregunta": "¿Cuántas estaciones tiene el sistema de bicicletas al iniciar?",
   "opciones": [
    "600",
@@ -1402,7 +1738,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 61,
+  "num": 76,
   "pregunta": "¿Qué preocupación expresaron algunos comerciantes?",
   "opciones": [
    "El costo de la inscripción anual",
@@ -1426,7 +1762,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 62,
+  "num": 77,
   "pregunta": "¿Qué se puede inferir del dato de que los traslados cortos en auto son un tercio de los viajes del centro?",
   "opciones": [
    "Que los autos ya no circularán en el centro",
@@ -1450,7 +1786,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 63,
+  "num": 78,
   "pregunta": "¿Por qué este texto es una nota informativa y no un artículo de opinión?",
   "opciones": [
    "Porque presenta hechos y declaraciones atribuidas a fuentes, sin juicios del autor",
@@ -1474,7 +1810,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 64,
+  "num": 79,
   "pregunta": "¿Cuántas mujeres formaron el grupo de comparación?",
   "opciones": [
    "210",
@@ -1498,7 +1834,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 65,
+  "num": 80,
   "pregunta": "¿Por qué los autores recomiendan complementar el crédito con capacitación?",
   "opciones": [
    "Porque el crédito no tuvo efecto en los ingresos",
@@ -1522,7 +1858,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 66,
+  "num": 81,
   "pregunta": "¿Qué elementos propios de un resumen de investigación contiene el texto?",
   "opciones": [
    "Requisitos, fechas y premios",
@@ -1546,7 +1882,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 67,
+  "num": 82,
   "pregunta": "Según el texto, ¿qué beneficios atribuyen los defensores a la eliminación del efectivo?",
   "opciones": [
    "Menor evasión fiscal y menos delitos",
@@ -1570,7 +1906,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 68,
+  "num": 83,
   "pregunta": "¿Cuál es la tesis del autor?",
   "opciones": [
    "El efectivo debe eliminarse cuanto antes para reducir delitos",
@@ -1594,7 +1930,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 69,
+  "num": 84,
   "pregunta": "¿Qué estrategia argumentativa usa el autor en la frase \"Reconozco que esos beneficios son reales. Sin embargo, …\"?",
   "opciones": [
    "Concesión: admite un argumento contrario antes de refutarlo",
@@ -1618,7 +1954,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 70,
+  "num": 85,
   "pregunta": "¿Qué población estudió la investigación?",
   "opciones": [
    "Migrantes que envían remesas desde el extranjero",
@@ -1642,7 +1978,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 71,
+  "num": 86,
   "pregunta": "Según el texto, ¿en qué caso desaparece el efecto de las remesas sobre la permanencia escolar?",
   "opciones": [
    "Cuando el adolescente es hombre",
@@ -1666,7 +2002,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 72,
+  "num": 87,
   "pregunta": "¿Cuál es la idea central del resumen?",
   "opciones": [
    "La regularidad de las remesas favorece la permanencia escolar, sobre todo de las mujeres",
@@ -1690,7 +2026,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 73,
+  "num": 88,
   "pregunta": "¿Qué quieren decir los autores con que \"la regularidad del ingreso, más que su monto, parece ser la clave\"?",
   "opciones": [
    "Que el monto de las remesas no se pudo medir",
@@ -1714,7 +2050,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 74,
+  "num": 89,
   "pregunta": "¿Para qué incluyen los autores la advertencia del tercer párrafo?",
   "opciones": [
    "Para reconocer una limitación: los hogares con remesas podrían ser distintos en otros aspectos",
@@ -1738,7 +2074,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 75,
+  "num": 90,
   "pregunta": "¿Qué ejemplo ilustra mejor la recomendación final del texto?",
   "opciones": [
    "Un apoyo único de monto alto al inicio del ciclo escolar",
@@ -1762,7 +2098,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 76,
+  "num": 91,
   "pregunta": "¿Qué dato del texto respalda que el efecto es mayor en mujeres?",
   "opciones": [
    "Los años en que se levantó la encuesta",
@@ -1786,7 +2122,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 77,
+  "num": 92,
   "pregunta": "¿Qué rasgo hace que el texto sea un resumen de artículo de investigación y no una nota informativa?",
   "opciones": [
    "Presenta objetivo, datos, resultados, limitaciones y conclusiones",
@@ -1810,7 +2146,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 78,
+  "num": 93,
   "pregunta": "¿Dónde anotaba don Abel lo que le fiaban los vecinos?",
   "opciones": [
    "En la caja registradora",
@@ -1834,7 +2170,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 79,
+  "num": 94,
   "pregunta": "¿Qué ventaja principal destacó el joven sobre la aplicación?",
   "opciones": [
    "Atraer más clientes jóvenes",
@@ -1858,7 +2194,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 80,
+  "num": 95,
   "pregunta": "¿Qué significa la frase \"la confianza también era una forma de dinero\"?",
   "opciones": [
    "Que la confianza se podía vender",
@@ -1882,7 +2218,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 81,
+  "num": 96,
   "pregunta": "¿Qué quiere decir don Abel al final con \"Primero enséñele a la aplicación a reconocer a doña Lupe\"?",
   "opciones": [
    "Que la aplicación no puede medir la confianza que él conoce de cada vecino",
@@ -1906,7 +2242,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 82,
+  "num": 97,
   "pregunta": "¿Qué función cumple el detalle de que doña Lupe pagó en 1998 un fiado de 1986?",
   "opciones": [
    "Explicar cómo funciona la aplicación",
@@ -1930,7 +2266,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 83,
+  "num": 98,
   "pregunta": "¿Por qué el narrador menciona que la tableta seguía \"todavía en su caja\"?",
   "opciones": [
    "Para describir el tamaño de la tienda",
@@ -1954,7 +2290,7 @@
  },
  {
   "area": "Comprensión lectora",
-  "num": 84,
+  "num": 99,
   "pregunta": "¿Qué situación real ilustra el conflicto del cuento?",
   "opciones": [
    "Un pequeño comercio que debe decidir entre sus prácticas tradicionales y la digitalización",

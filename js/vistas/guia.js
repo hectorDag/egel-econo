@@ -105,6 +105,7 @@ Vistas.leccion = {
       <p class="gris">${U.esc(Datos.etiquetaSub(clave))}: ${s.sub.reactivos} reactivos del examen. Al final contestarás preguntas de este tema (${nPreg} en el banco).</p></section>` });
     if (l.simple) pasos.push({ id: 'simple', corto: 'En palabras simples', html: `<section class="tarjeta lec-simple"><div class="lec-etq">🧠 En palabras simples</div>
       ${[].concat(l.simple).map(x => `<p class="lec-grande">${U.fmt(x)}</p>`).join('')}</section>` });
+    if (l.diagrama && typeof Interactivos !== 'undefined') pasos.push({ id: 'diag', corto: 'Esquema', html: `<section class="tarjeta"><div class="lec-etq">🗺️ En un esquema</div>${Interactivos.estatica(l.diagrama)}</section>` });
     if (l.vida_real) pasos.push({ id: 'vida', corto: 'En la vida real', html: `<section class="tarjeta lec-vida"><div class="lec-etq">🌮 En la vida real</div>
       ${l.vida_real.titulo ? `<h2>${U.esc(l.vida_real.titulo)}</h2>` : ''}<p>${U.fmt(l.vida_real.texto || l.vida_real)}</p>
       ${l.vida_real.tabla ? tabla(l.vida_real.tabla) : ''}</section>` });

@@ -558,6 +558,802 @@
  {
   "area": "Economía financiera",
   "num": 25,
+  "pregunta": "Relaciona cada estado financiero con lo que muestra. A) Estado de situación financiera B) Estado de resultados C) Estado de flujos de efectivo. 1) Entradas y salidas de efectivo del periodo 2) Activos, pasivos y capital en una fecha 3) Ingresos, costos, gastos y utilidad del periodo",
+  "opciones": [
+   "A-2, B-3, C-1",
+   "A-3, B-2, C-1",
+   "A-1, B-3, C-2"
+  ],
+  "respuesta": "A-2, B-3, C-1",
+  "explicacion": "El balance es una \"foto\" en una fecha; el de resultados y el de flujos son \"películas\" de un periodo.",
+  "por_que_no": {
+   "A-3, B-2, C-1": "Invierte balance y resultados.",
+   "A-1, B-3, C-2": "Pone el balance como flujo de efectivo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "estados",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 1
+ },
+ {
+  "area": "Economía financiera",
+  "num": 26,
+  "pregunta": "Una empresa tiene activos totales de $800,000 y pasivos totales de $500,000. Según la ecuación contable, ¿cuál es su capital contable?",
+  "opciones": [
+   "$300,000",
+   "$1,300,000",
+   "$1.6"
+  ],
+  "respuesta": "$300,000",
+  "explicacion": "Activo = Pasivo + Capital → Capital = 800,000 − 500,000 = $300,000.",
+  "por_que_no": {
+   "$1,300,000": "Suma activo y pasivo.",
+   "$1.6": "Divide activo entre pasivo; eso no es el capital."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "estados",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Economía financiera",
+  "num": 27,
+  "pregunta": "Normas que regulan la elaboración de los estados financieros en México.",
+  "opciones": [
+   "NIF (Normas de Información Financiera)",
+   "NOM (Normas Oficiales Mexicanas)",
+   "Ley del Mercado de Valores"
+  ],
+  "respuesta": "NIF (Normas de Información Financiera)",
+  "explicacion": "Las emite el CINIF y establecen cómo se presentan los estados financieros.",
+  "por_que_no": {
+   "NOM (Normas Oficiales Mexicanas)": "Las NOM regulan productos y servicios (seguridad, etiquetado).",
+   "Ley del Mercado de Valores": "La LMV regula la bolsa y las emisoras, no la técnica contable."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 28,
+  "pregunta": "Una empresa tiene activo circulante de $600,000 (de los cuales $200,000 son inventario) y pasivo circulante de $400,000. ¿Cuál es su prueba del ácido?",
+  "opciones": [
+   "1.00",
+   "1.50",
+   "0.50"
+  ],
+  "respuesta": "1.00",
+  "explicacion": "Prueba del ácido = (AC − inventario)/PC = (600,000 − 200,000)/400,000 = 1.00. Tiene $1 de activos líquidos por cada $1 de deuda de corto plazo.",
+  "por_que_no": {
+   "1.50": "1.50 es la razón circulante: incluye el inventario.",
+   "0.50": "0.50 usa solo el inventario en el numerador."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 29,
+  "pregunta": "Una empresa tiene utilidad neta de $90,000 y ventas de $1,200,000. ¿Cuál es su margen de utilidad neta?",
+  "opciones": [
+   "7.5 %",
+   "13.3 %",
+   "75 %"
+  ],
+  "respuesta": "7.5 %",
+  "explicacion": "Margen neto = utilidad neta / ventas = 90,000/1,200,000 = 7.5 %: de cada peso vendido le quedan 7.5 centavos.",
+  "por_que_no": {
+   "13.3 %": "Es ventas/utilidad dividido entre 100.",
+   "75 %": "Se recorre el punto decimal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Economía financiera",
+  "num": 30,
+  "pregunta": "Utilidad neta de $150,000, activo total de $1,000,000 y capital contable de $600,000. ¿Cuáles son el ROA y el ROE?",
+  "opciones": [
+   "ROA = 15 %; ROE = 25 %",
+   "ROA = 25 %; ROE = 15 %",
+   "ROA = 15 %; ROE = 60 %"
+  ],
+  "respuesta": "ROA = 15 %; ROE = 25 %",
+  "explicacion": "ROA = UN/activo total = 150,000/1,000,000 = 15 %. ROE = UN/capital = 150,000/600,000 = 25 %.",
+  "por_que_no": {
+   "ROA = 25 %; ROE = 15 %": "Invierte ROA y ROE.",
+   "ROA = 15 %; ROE = 60 %": "60 % es la proporción capital/activo, no el ROE."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 31,
+  "pregunta": "Pasivo total de $450,000 y activo total de $750,000. ¿Cuál es la razón de deuda total?",
+  "opciones": [
+   "60 %",
+   "167 %",
+   "40 %"
+  ],
+  "respuesta": "60 %",
+  "explicacion": "Deuda total = pasivo total / activo total = 450,000/750,000 = 60 %: el 60 % de los activos se financió con deuda.",
+  "por_que_no": {
+   "167 %": "Invierte el cociente.",
+   "40 %": "40 % es la parte financiada con capital."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 32,
+  "pregunta": "Relaciona cada grupo de razones con un ejemplo. A) Liquidez B) Endeudamiento C) Rentabilidad D) Actividad. 1) Rotación de inventarios 2) ROE 3) Cobertura de intereses 4) Prueba del ácido",
+  "opciones": [
+   "A-4, B-3, C-2, D-1",
+   "A-3, B-4, C-2, D-1",
+   "A-4, B-2, C-3, D-1"
+  ],
+  "respuesta": "A-4, B-3, C-2, D-1",
+  "explicacion": "Liquidez: pagar corto plazo. Endeudamiento: cuánto debe y si cubre intereses. Rentabilidad: cuánto gana. Actividad: qué tan rápido usa sus activos.",
+  "por_que_no": {
+   "A-3, B-4, C-2, D-1": "Invierte liquidez y endeudamiento.",
+   "A-4, B-2, C-3, D-1": "Pone el ROE como endeudamiento."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "razones",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 33,
+  "pregunta": "Razones que se calculan con datos del estado de situación financiera y del estado de resultados al mismo tiempo, como el ROA.",
+  "opciones": [
+   "Mezcladas",
+   "Estáticas",
+   "Dinámicas"
+  ],
+  "respuesta": "Mezcladas",
+  "explicacion": "El ROA usa la utilidad (resultados) y el activo (balance).",
+  "por_que_no": {
+   "Estáticas": "Las estáticas usan solo el balance.",
+   "Dinámicas": "Las dinámicas usan solo el estado de resultados."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "razones",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 34,
+  "pregunta": "Una empresa tuvo un costo de ventas de $1,200,000 y un inventario promedio de $300,000. ¿Cuál es su rotación de inventarios?",
+  "opciones": [
+   "4 veces al año (cada 90 días)",
+   "0.25 veces al año",
+   "12 veces al año"
+  ],
+  "respuesta": "4 veces al año (cada 90 días)",
+  "explicacion": "Rotación = costo de ventas / inventario promedio = 1,200,000/300,000 = 4 veces; 360/4 = 90 días.",
+  "por_que_no": {
+   "0.25 veces al año": "Invierte el cociente.",
+   "12 veces al año": "No corresponde a los datos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 35,
+  "pregunta": "Una empresa tiene una utilidad antes de intereses e impuestos (UAII) de $500,000 y paga $125,000 de intereses. ¿Cuál es su razón de cobertura de intereses?",
+  "opciones": [
+   "4 veces",
+   "0.25 veces",
+   "25 %"
+  ],
+  "respuesta": "4 veces",
+  "explicacion": "Cobertura = UAII / intereses = 500,000/125,000 = 4: su utilidad operativa alcanza para pagar 4 veces los intereses.",
+  "por_que_no": {
+   "0.25 veces": "Invierte el cociente.",
+   "25 %": "Expresa la proporción intereses/UAII como porcentaje; la cobertura se mide en veces."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 36,
+  "pregunta": "Una startup tiene $3,600,000 en el banco y gasta $300,000 netos al mes (burn rate). ¿Cuál es su runway?",
+  "opciones": [
+   "12 meses",
+   "0.08 meses",
+   "30 meses"
+  ],
+  "respuesta": "12 meses",
+  "explicacion": "Runway = efectivo / burn rate = 3,600,000 / 300,000 = 12 meses antes de quedarse sin dinero.",
+  "por_que_no": {
+   "0.08 meses": "Invierte el cociente.",
+   "30 meses": "No corresponde a los datos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "startups",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Economía financiera",
+  "num": 37,
+  "pregunta": "Conseguir un cliente le cuesta a una app $400 en publicidad (CAC) y cada cliente le deja $1,500 a lo largo de su relación (LTV). ¿Qué indica la razón LTV/CAC?",
+  "opciones": [
+   "3.75: cada cliente deja casi 4 veces lo que costó conseguirlo; el modelo es sano",
+   "0.27: pierde dinero con cada cliente",
+   "1,100: es la utilidad total de la empresa"
+  ],
+  "respuesta": "3.75: cada cliente deja casi 4 veces lo que costó conseguirlo; el modelo es sano",
+  "explicacion": "LTV/CAC = 1,500/400 = 3.75. Una regla común es que sea mayor que 3.",
+  "por_que_no": {
+   "0.27: pierde dinero con cada cliente": "Es CAC/LTV, invertido.",
+   "1,100: es la utilidad total de la empresa": "1,100 es la ganancia por cliente (LTV − CAC), no la utilidad total."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "startups",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 38,
+  "pregunta": "En finanzas de startups, \"burn rate\" significa:",
+  "opciones": [
+   "El dinero que la empresa gasta cada mes por encima de lo que ingresa",
+   "El rendimiento que exige el inversionista",
+   "La tasa de crecimiento de los clientes"
+  ],
+  "respuesta": "El dinero que la empresa gasta cada mes por encima de lo que ingresa",
+  "explicacion": "Es la velocidad a la que \"quema\" su efectivo.",
+  "por_que_no": {
+   "El rendimiento que exige el inversionista": "El rendimiento exigido es el múltiplo o la tasa del fondo.",
+   "La tasa de crecimiento de los clientes": "El crecimiento de clientes es otra métrica (growth)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "startups",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Economía financiera",
+  "num": 39,
+  "pregunta": "Relaciona cada autoridad con lo que supervisa. A) CNBV B) CNSF C) CONSAR D) CONDUSEF. 1) Afores 2) Bancos y casas de bolsa 3) Defiende a los usuarios de servicios financieros 4) Aseguradoras y afianzadoras",
+  "opciones": [
+   "A-2, B-4, C-1, D-3",
+   "A-4, B-2, C-1, D-3",
+   "A-2, B-4, C-3, D-1"
+  ],
+  "respuesta": "A-2, B-4, C-1, D-3",
+  "explicacion": "CNBV: bancos y valores. CNSF: seguros y fianzas. CONSAR: sistema de ahorro para el retiro. CONDUSEF: protege al usuario.",
+  "por_que_no": {
+   "A-4, B-2, C-1, D-3": "Invierte CNBV y CNSF.",
+   "A-2, B-4, C-3, D-1": "Invierte CONSAR y CONDUSEF."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "sistema",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 40,
+  "pregunta": "Autoridad que encabeza el sistema financiero mexicano y define la política de ingresos y gasto del gobierno.",
+  "opciones": [
+   "SHCP (Secretaría de Hacienda y Crédito Público)",
+   "Banco de México",
+   "CNBV"
+  ],
+  "respuesta": "SHCP (Secretaría de Hacienda y Crédito Público)",
+  "explicacion": "Hacienda está en la cúspide y de ella dependen las comisiones supervisoras.",
+  "por_que_no": {
+   "Banco de México": "Banxico es autónomo y se encarga de la política monetaria.",
+   "CNBV": "La CNBV es un órgano de Hacienda que supervisa."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Economía financiera",
+  "num": 41,
+  "pregunta": "¿Cuáles son intermediarios financieros? (respuesta múltiple)",
+  "opciones": [
+   "Banca múltiple",
+   "Afores",
+   "CONDUSEF",
+   "Casas de bolsa"
+  ],
+  "respuesta": [
+   "Banca múltiple",
+   "Afores",
+   "Casas de bolsa"
+  ],
+  "explicacion": "Captan o administran recursos del público y los canalizan a inversiones.",
+  "por_que_no": {
+   "CONDUSEF": "La CONDUSEF es una autoridad que protege al usuario; no intermedia recursos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 42,
+  "pregunta": "Objetivo prioritario del Banco de México según su ley.",
+  "opciones": [
+   "Procurar la estabilidad del poder adquisitivo de la moneda",
+   "Maximizar el crecimiento del PIB",
+   "Supervisar a las aseguradoras"
+  ],
+  "respuesta": "Procurar la estabilidad del poder adquisitivo de la moneda",
+  "explicacion": "Es decir, mantener la inflación baja y estable. También promueve el sano desarrollo del sistema financiero.",
+  "por_que_no": {
+   "Maximizar el crecimiento del PIB": "El crecimiento no es su mandato prioritario.",
+   "Supervisar a las aseguradoras": "Las aseguradoras las supervisa la CNSF."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 43,
+  "pregunta": "Relaciona cada mercado con lo que se negocia. A) Mercado de dinero B) Mercado de capitales C) Mercado de derivados D) Mercado cambiario. 1) Divisas 2) Futuros, opciones y swaps 3) Deuda de corto plazo como CETES 4) Acciones y deuda de largo plazo",
+  "opciones": [
+   "A-3, B-4, C-2, D-1",
+   "A-4, B-3, C-2, D-1",
+   "A-3, B-4, C-1, D-2"
+  ],
+  "respuesta": "A-3, B-4, C-2, D-1",
+  "explicacion": "Dinero = corto plazo; capitales = largo plazo y acciones; derivados = contratos sobre otros activos; cambiario = monedas.",
+  "por_que_no": {
+   "A-4, B-3, C-2, D-1": "Invierte dinero y capitales.",
+   "A-3, B-4, C-1, D-2": "Invierte derivados y cambiario."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "mercados-fin",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 44,
+  "pregunta": "Mercado donde una empresa coloca por primera vez sus acciones y recibe directamente el dinero de los inversionistas.",
+  "opciones": [
+   "Mercado primario",
+   "Mercado secundario",
+   "Mercado de derivados"
+  ],
+  "respuesta": "Mercado primario",
+  "explicacion": "En el primario el emisor recibe los recursos; en el secundario los inversionistas se venden títulos entre sí.",
+  "por_que_no": {
+   "Mercado secundario": "En el secundario el dinero va de un inversionista a otro, no a la empresa.",
+   "Mercado de derivados": "Los derivados son contratos, no colocaciones de acciones."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Economía financiera",
+  "num": 45,
+  "pregunta": "Instrumento de deuda del gobierno federal de corto plazo que se vende a descuento.",
+  "opciones": [
+   "CETES",
+   "Bonos M",
+   "FIBRAS"
+  ],
+  "respuesta": "CETES",
+  "explicacion": "Los Certificados de la Tesorería se compran por debajo de su valor nominal ($10) y al vencer pagan el valor completo.",
+  "por_que_no": {
+   "Bonos M": "Los Bonos M son de largo plazo y pagan cupón.",
+   "FIBRAS": "Las FIBRAS invierten en bienes raíces."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 46,
+  "pregunta": "Instrumento que permite invertir en bienes raíces (centros comerciales, oficinas) y recibir parte de las rentas.",
+  "opciones": [
+   "FIBRA",
+   "CKD",
+   "ETF"
+  ],
+  "respuesta": "FIBRA",
+  "explicacion": "Los Fideicomisos de Infraestructura y Bienes Raíces reparten la mayor parte de sus rentas.",
+  "por_que_no": {
+   "CKD": "Los CKD financian proyectos de infraestructura o capital privado.",
+   "ETF": "Un ETF replica un índice y cotiza en bolsa."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 47,
+  "pregunta": "Las dos bolsas de valores que operan en México.",
+  "opciones": [
+   "BMV y BIVA",
+   "NYSE y NASDAQ",
+   "BMV y MexDer"
+  ],
+  "respuesta": "BMV y BIVA",
+  "explicacion": "La Bolsa Mexicana de Valores y la Bolsa Institucional de Valores (desde 2018).",
+  "por_que_no": {
+   "NYSE y NASDAQ": "Son bolsas de Estados Unidos.",
+   "BMV y MexDer": "MexDer es el mercado de derivados, no una bolsa de acciones."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Economía financiera",
+  "num": 48,
+  "pregunta": "Cuando compras acciones de una empresa a otro inversionista a través de la bolsa, operas en el mercado secundario.",
+  "opciones": [
+   "Verdadero",
+   "Falso"
+  ],
+  "respuesta": "Verdadero",
+  "explicacion": "El dinero va al otro inversionista, no a la empresa: eso es el mercado secundario.",
+  "por_que_no": {
+   "Falso": "Es verdadero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "verdadero_falso",
+  "dificultad": 1
+ },
+ {
+  "area": "Economía financiera",
+  "num": 49,
+  "pregunta": "Institución que administra la cuenta individual de ahorro para el retiro de los trabajadores.",
+  "opciones": [
+   "Afore",
+   "CONSAR",
+   "IMSS"
+  ],
+  "respuesta": "Afore",
+  "explicacion": "Las Administradoras de Fondos para el Retiro invierten el ahorro de cada trabajador.",
+  "por_que_no": {
+   "CONSAR": "La CONSAR las supervisa, no administra cuentas.",
+   "IMSS": "El IMSS recauda las cuotas, pero no administra la cuenta individual."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Economía financiera",
+  "num": 50,
+  "pregunta": "Relaciona cada banco de desarrollo con su sector. A) Nafin B) Bancomext C) Banobras D) SHF. 1) Infraestructura y servicios públicos 2) Vivienda 3) Comercio exterior 4) Micro, pequeñas y medianas empresas",
+  "opciones": [
+   "A-4, B-3, C-1, D-2",
+   "A-3, B-4, C-1, D-2",
+   "A-4, B-3, C-2, D-1"
+  ],
+  "respuesta": "A-4, B-3, C-1, D-2",
+  "explicacion": "Nafin: pymes; Bancomext: exportadores; Banobras: obras y servicios públicos; Sociedad Hipotecaria Federal: vivienda.",
+  "por_que_no": {
+   "A-3, B-4, C-1, D-2": "Invierte Nafin y Bancomext.",
+   "A-4, B-3, C-2, D-1": "Invierte Banobras y SHF."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "banca-desarrollo",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 51,
+  "pregunta": "Programa creado en 2006 por Nafin, Bancomext, Banobras y Focir que invierte en fondos de capital privado y emprendedor.",
+  "opciones": [
+   "Fondo de Fondos",
+   "FIRA",
+   "Afore"
+  ],
+  "respuesta": "Fondo de Fondos",
+  "explicacion": "Ha invertido más de 1,100 mdd en más de 120 fondos.",
+  "por_que_no": {
+   "FIRA": "FIRA son fideicomisos para el campo.",
+   "Afore": "Una Afore administra ahorro para el retiro."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "banca-desarrollo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 52,
+  "pregunta": "Según tu Actividad 10, ¿qué porcentaje de las patentes otorgadas en México en 2024 fueron para mexicanos?",
+  "opciones": [
+   "Alrededor de 6.4 %",
+   "Alrededor de 64 %",
+   "Alrededor de 30 %"
+  ],
+  "respuesta": "Alrededor de 6.4 %",
+  "explicacion": "La mayoría de las patentes son de extranjeros; refleja la baja inversión en I+D (≈ 0.3 % del PIB).",
+  "por_que_no": {
+   "Alrededor de 64 %": "Se recorre el punto decimal.",
+   "Alrededor de 30 %": "No corresponde al dato."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "banca-desarrollo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 53,
+  "pregunta": "Inviertes 60 % en el activo A (rendimiento esperado 12 %) y 40 % en el B (6 %). ¿Cuál es el rendimiento esperado del portafolio?",
+  "opciones": [
+   "9.6 %",
+   "9.0 %",
+   "18.0 %"
+  ],
+  "respuesta": "9.6 %",
+  "explicacion": "E(Rp) = 0.6 × 12 % + 0.4 × 6 % = 7.2 % + 2.4 % = 9.6 %.",
+  "por_que_no": {
+   "9.0 %": "9 % es el promedio simple; hay que ponderar por los pesos.",
+   "18.0 %": "Suma los rendimientos sin ponderar."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-EG-EFI-ERP"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 54,
+  "pregunta": "Portafolio con 50 % en A (σ = 20 %) y 50 % en B (σ = 10 %), con correlación ρ = 0. ¿Cuál es el riesgo (σ) del portafolio?",
+  "opciones": [
+   "11.18 %",
+   "15.00 %",
+   "5.00 %"
+  ],
+  "respuesta": "11.18 %",
+  "explicacion": "σp = √(0.5²·0.20² + 0.5²·0.10² + 2·0.5·0.5·0·0.20·0.10) = √(0.01 + 0.0025) = √0.0125 = 11.18 %.",
+  "por_que_no": {
+   "15.00 %": "15 % es el promedio de las σ: solo pasa si ρ = 1.",
+   "5.00 %": "5 % sería si ρ = −1 (0.5·20 % − 0.5·10 %)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-EG-EFI-SP"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 55,
+  "pregunta": "¿Qué tipo de riesgo se puede eliminar diversificando?",
+  "opciones": [
+   "El riesgo propio de cada empresa (no sistemático)",
+   "El riesgo de mercado (sistemático)",
+   "Todo el riesgo"
+  ],
+  "respuesta": "El riesgo propio de cada empresa (no sistemático)",
+  "explicacion": "Las malas noticias de una empresa se compensan con buenas de otra; pero una crisis general afecta a todas.",
+  "por_que_no": {
+   "El riesgo de mercado (sistemático)": "El sistemático afecta a todo el mercado y no se diversifica.",
+   "Todo el riesgo": "Siempre queda el riesgo sistemático."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "portafolio",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 56,
+  "pregunta": "Entre menor sea la correlación entre dos activos, mayor es el beneficio de combinarlos en un portafolio.",
+  "opciones": [
+   "Verdadero",
+   "Falso"
+  ],
+  "respuesta": "Verdadero",
+  "explicacion": "Con correlación baja o negativa, cuando uno baja el otro no baja igual, y el riesgo total disminuye.",
+  "por_que_no": {
+   "Falso": "Es verdadero: es la base de la diversificación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "portafolio",
+  "tipo": "concepto",
+  "formato": "verdadero_falso",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 57,
+  "pregunta": "Un fondo de capital de riesgo estima que una startup valdrá 100 mdd al venderse y exige ganar 10 veces su dinero. Si invierte 2 mdd, ¿qué porcentaje de la empresa debe pedir?",
+  "opciones": [
+   "20 %",
+   "2 %",
+   "10 %"
+  ],
+  "respuesta": "20 %",
+  "explicacion": "Post-money = 100/10 = 10 mdd. Participación = 2/10 = 20 %.",
+  "por_que_no": {
+   "2 %": "2 % sería 2/100: usa el valor de salida sin descontar el múltiplo.",
+   "10 %": "10 % confunde el múltiplo con la participación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "capital-riesgo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-EG-EFI-VC"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 58,
+  "pregunta": "Con los datos anteriores (post-money de 10 mdd e inversión de 2 mdd), ¿cuál es la valuación pre-money?",
+  "opciones": [
+   "8 mdd",
+   "12 mdd",
+   "10 mdd"
+  ],
+  "respuesta": "8 mdd",
+  "explicacion": "Pre-money = post-money − inversión = 10 − 2 = 8 mdd. Es lo que vale la empresa antes de recibir el dinero.",
+  "por_que_no": {
+   "12 mdd": "Suma la inversión en lugar de restarla.",
+   "10 mdd": "Es el post-money."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "capital-riesgo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-EG-EFI-VC"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 59,
+  "pregunta": "Ordena las etapas de financiamiento de una startup: 1) Serie A 2) Semilla 3) Salida (venta o bolsa) 4) Pre-semilla 5) Series B y C",
+  "opciones": [
+   "4, 2, 1, 5, 3",
+   "2, 4, 1, 5, 3",
+   "4, 2, 5, 1, 3"
+  ],
+  "respuesta": "4, 2, 1, 5, 3",
+  "explicacion": "Pre-semilla (idea), semilla (producto), Serie A (escalar), Series B y C (expandir) y salida.",
+  "por_que_no": {
+   "2, 4, 1, 5, 3": "Pone la semilla antes de la pre-semilla.",
+   "4, 2, 5, 1, 3": "Pone las Series B y C antes que la A."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "capital-riesgo",
+  "tipo": "ordenamiento",
+  "formato": "ordenamiento",
+  "dificultad": 1
+ },
+ {
+  "area": "Economía financiera",
+  "num": 60,
+  "pregunta": "¿Por qué un fondo de capital de riesgo exige múltiplos tan altos (10× o más)?",
+  "opciones": [
+   "Porque la mayoría de las startups fracasan y las pocas exitosas deben compensar las pérdidas",
+   "Porque la ley lo obliga",
+   "Porque las startups no pagan impuestos"
+  ],
+  "respuesta": "Porque la mayoría de las startups fracasan y las pocas exitosas deben compensar las pérdidas",
+  "explicacion": "El riesgo es altísimo: el rendimiento exigido lo refleja.",
+  "por_que_no": {
+   "Porque la ley lo obliga": "No hay una ley que fije el múltiplo.",
+   "Porque las startups no pagan impuestos": "Las startups sí pagan impuestos; no es la razón."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "capital-riesgo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Economía financiera",
+  "num": 61,
   "pregunta": "¿Cuál es la razón circulante de la empresa?",
   "opciones": [
    "2.0",
@@ -582,7 +1378,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 26,
+  "num": 62,
   "pregunta": "¿Cuál es la prueba ácida?",
   "opciones": [
    "1.0",
@@ -607,7 +1403,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 27,
+  "num": 63,
   "pregunta": "¿Qué proporción de los activos está financiada con pasivos (razón de endeudamiento)?",
   "opciones": [
    "50 %",
@@ -632,7 +1428,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 28,
+  "num": 64,
   "pregunta": "¿Cuál es el capital de trabajo neto de la empresa?",
   "opciones": [
    "800 mil pesos",
@@ -657,7 +1453,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 29,
+  "num": 65,
   "pregunta": "¿Cuál es la utilidad neta?",
   "opciones": [
    "560",
@@ -682,7 +1478,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 30,
+  "num": 66,
   "pregunta": "¿Cuál es el margen bruto?",
   "opciones": [
    "16 %",
@@ -707,7 +1503,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 31,
+  "num": 67,
   "pregunta": "Según el método DuPont, ¿cuál es el rendimiento sobre el capital (ROE) y de qué se compone?",
   "opciones": [
    "10 %: margen neto × rotación de activos",
@@ -732,7 +1528,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 32,
+  "num": 68,
   "pregunta": "Por el método indirecto, ¿cuál es el flujo de efectivo de la operación, si el capital de trabajo no cambió?",
   "opciones": [
    "490",
@@ -757,7 +1553,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 33,
+  "num": 69,
   "pregunta": "¿Qué estado financiero muestra los recursos de la empresa (activos), sus obligaciones (pasivos) y su capital en una fecha determinada?",
   "opciones": [
    "Estado de flujo de efectivo",
@@ -781,7 +1577,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 34,
+  "num": 70,
   "pregunta": "¿Cuál es la ecuación contable fundamental?",
   "opciones": [
    "Activo = Pasivo + Capital contable",
@@ -805,7 +1601,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 35,
+  "num": 71,
   "pregunta": "¿Qué organismo emite en México las Normas de Información Financiera (NIF)?",
   "opciones": [
    "El CINIF (Consejo Mexicano de Normas de Información Financiera)",
@@ -828,7 +1624,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 36,
+  "num": 72,
   "pregunta": "Selecciona las DOS cuentas que pertenecen al activo.",
   "opciones": [
    "Inventarios",
@@ -853,7 +1649,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 37,
+  "num": 73,
   "pregunta": "Una empresa tiene activos por 3,500 y pasivos por 2,100. ¿Cuál es su capital contable?",
   "opciones": [
    "5,600",
@@ -877,7 +1673,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 38,
+  "num": 74,
   "pregunta": "¿Cómo se clasifica un préstamo bancario que la empresa debe pagar en 18 meses?",
   "opciones": [
    "Pasivo no circulante (largo plazo)",
@@ -900,7 +1696,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 39,
+  "num": 75,
   "pregunta": "¿Qué representan las utilidades retenidas dentro del capital contable?",
   "opciones": [
    "Las deudas con los accionistas",
@@ -923,7 +1719,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 40,
+  "num": 76,
   "pregunta": "¿Qué mide el estado de resultados?",
   "opciones": [
    "La posición de activos y pasivos en una fecha",
@@ -947,7 +1743,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 41,
+  "num": 77,
   "pregunta": "Una empresa vende 800, su costo de ventas es 500, sus gastos de operación son 150 y paga 30 de intereses. ¿Cuál es su utilidad de operación (UAII)?",
   "opciones": [
    "150",
@@ -971,7 +1767,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 42,
+  "num": 78,
   "pregunta": "¿Por qué la depreciación aparece como gasto en el estado de resultados aunque no implique una salida de efectivo en el periodo?",
   "opciones": [
    "Porque distribuye el costo de un activo fijo a lo largo de su vida útil",
@@ -995,7 +1791,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 43,
+  "num": 79,
   "pregunta": "¿En qué sección del estado de flujo de efectivo se registra la compra de maquinaria?",
   "opciones": [
    "Actividades de inversión",
@@ -1018,7 +1814,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 44,
+  "num": 80,
   "pregunta": "Selecciona las DOS operaciones que son actividades de financiamiento.",
   "opciones": [
    "Obtener un préstamo bancario",
@@ -1043,7 +1839,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 45,
+  "num": 81,
   "pregunta": "Una empresa reporta utilidades, pero tiene problemas para pagar a sus proveedores. ¿Cuál es la explicación más probable?",
   "opciones": [
    "Tiene demasiado capital contable",
@@ -1066,7 +1862,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 46,
+  "num": 82,
   "pregunta": "¿Qué mide la razón circulante?",
   "opciones": [
    "La liquidez: capacidad de pagar las deudas de corto plazo con los activos de corto plazo",
@@ -1090,7 +1886,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 47,
+  "num": 83,
   "pregunta": "El costo de ventas anual es 6,000 y el inventario promedio es 1,500. ¿Cuál es la rotación de inventarios y cuántos días tarda en venderse el inventario?",
   "opciones": [
    "4 veces; unos 91 días",
@@ -1114,7 +1910,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 48,
+  "num": 84,
   "pregunta": "El análisis vertical de los estados financieros consiste en:",
   "opciones": [
    "Calcular el valor presente de los flujos",
@@ -1137,7 +1933,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 49,
+  "num": 85,
   "pregunta": "Las ventas de una empresa pasaron de 2,000 en 2024 a 2,300 en 2025. Según el análisis horizontal, ¿cuál fue la variación?",
   "opciones": [
    "13 %",
@@ -1160,7 +1956,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 50,
+  "num": 86,
   "pregunta": "Un equipo cuesta 250,000, tiene un valor de rescate de 50,000 y una vida útil de 5 años. Con el método de línea recta, ¿cuál es la depreciación anual?",
   "opciones": [
    "40,000",
@@ -1184,7 +1980,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 51,
+  "num": 87,
   "pregunta": "Con los datos anteriores (costo 250,000, rescate 50,000, 5 años, línea recta), ¿cuál es el valor en libros del equipo al final del segundo año?",
   "opciones": [
    "80,000",
@@ -1208,7 +2004,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 52,
+  "num": 88,
   "pregunta": "¿Qué diferencia hay entre depreciación y amortización?",
   "opciones": [
    "Son lo mismo con otro nombre",
@@ -1232,7 +2028,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 53,
+  "num": 89,
   "pregunta": "¿En qué parte del balance general se registran las cuentas por pagar a proveedores?",
   "opciones": [
    "Capital contable",
@@ -1256,7 +2052,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 54,
+  "num": 90,
   "pregunta": "Ventas 1,200; costo de ventas 450; gastos de operación 200; intereses 50; tasa de impuestos 30 %. ¿Cuál es la utilidad neta?",
   "opciones": [
    "500",
@@ -1280,7 +2076,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 55,
+  "num": 91,
   "pregunta": "¿Qué diferencia hay entre el balance general y el estado de resultados?",
   "opciones": [
    "El balance muestra solo el efectivo",
@@ -1303,7 +2099,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 56,
+  "num": 92,
   "pregunta": "¿Qué es la UAII (utilidad antes de intereses e impuestos)?",
   "opciones": [
    "Las ventas menos los impuestos",
@@ -1327,7 +2123,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 57,
+  "num": 93,
   "pregunta": "Una empresa paga dividendos en efectivo. ¿Qué cuentas del balance disminuyen?",
   "opciones": [
    "Efectivo y utilidades retenidas",
@@ -1351,7 +2147,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 58,
+  "num": 94,
   "pregunta": "¿Cuáles son las tres secciones del estado de flujo de efectivo?",
   "opciones": [
    "Ingresos, costos y gastos",
@@ -1374,7 +2170,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 59,
+  "num": 95,
   "pregunta": "Utilidad neta 300; depreciación 80; aumento de cuentas por cobrar 40; aumento de proveedores 25. ¿Cuál es el flujo de operación (método indirecto)?",
   "opciones": [
    "445",
@@ -1398,7 +2194,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 60,
+  "num": 96,
   "pregunta": "En el método indirecto, ¿por qué se suma la depreciación a la utilidad neta?",
   "opciones": [
    "Porque es un ingreso extraordinario",
@@ -1421,7 +2217,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 61,
+  "num": 97,
   "pregunta": "El pago de dividendos a los accionistas se registra en:",
   "opciones": [
    "Actividades de operación",
@@ -1444,7 +2240,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 62,
+  "num": 98,
   "pregunta": "Un vehículo cuesta 120,000, su valor de rescate es 20,000 y su vida útil 4 años. ¿Cuál es la depreciación anual en línea recta?",
   "opciones": [
    "25,000",
@@ -1468,7 +2264,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 63,
+  "num": 99,
   "pregunta": "Con los datos anteriores (costo 120,000, depreciación anual 25,000), ¿cuál es el valor en libros al final del año 2?",
   "opciones": [
    "95,000",
@@ -1492,7 +2288,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 64,
+  "num": 100,
   "pregunta": "Con el método de suma de dígitos, un activo con base depreciable de 100,000 y vida de 4 años, ¿cuánto se deprecia el primer año?",
   "opciones": [
    "40,000",
@@ -1516,7 +2312,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 65,
+  "num": 101,
   "pregunta": "¿Qué efecto tiene un método de depreciación acelerada sobre los impuestos en los primeros años?",
   "opciones": [
    "Los reduce, porque aumenta el gasto deducible al inicio",
@@ -1539,7 +2335,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 66,
+  "num": 102,
   "pregunta": "Una empresa pide un préstamo bancario de largo plazo. ¿En qué sección del flujo de efectivo aparece?",
   "opciones": [
    "Inversión, como salida",
@@ -1562,7 +2358,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 67,
+  "num": 103,
   "pregunta": "La utilidad neta es 150 y los activos totales 1,000. ¿Cuál es el rendimiento sobre activos (ROA)?",
   "opciones": [
    "6.7 %",
@@ -1586,7 +2382,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 68,
+  "num": 104,
   "pregunta": "Las ventas a crédito anuales son 3,600 y las cuentas por cobrar 500. ¿Cuál es el periodo promedio de cobro (año de 360 días)?",
   "opciones": [
    "36 días",
@@ -1610,7 +2406,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 69,
+  "num": 105,
   "pregunta": "Una razón de endeudamiento que pasa de 40 % a 70 % en dos años indica:",
   "opciones": [
    "Mayor liquidez",
@@ -1634,7 +2430,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 70,
+  "num": 106,
   "pregunta": "¿Cuál es la razón circulante de Grupo Textil Norte?",
   "opciones": [
    "1.0",
@@ -1659,7 +2455,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 71,
+  "num": 107,
   "pregunta": "¿Cuál es la prueba ácida de la empresa?",
   "opciones": [
    "2.0",
@@ -1684,7 +2480,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 72,
+  "num": 108,
   "pregunta": "¿Qué porcentaje del activo total está financiado con pasivos?",
   "opciones": [
    "33.3 %",
@@ -1709,7 +2505,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 73,
+  "num": 109,
   "pregunta": "¿Cuál es la utilidad neta de Grupo Textil Norte?",
   "opciones": [
    "525",
@@ -1733,7 +2529,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 74,
+  "num": 110,
   "pregunta": "¿Cuál es el rendimiento sobre el capital (ROE)?",
   "opciones": [
    "35 %",
@@ -1758,7 +2554,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 75,
+  "num": 111,
   "pregunta": "Según el método DuPont, ¿qué combinación explica el ROE de la empresa?",
   "opciones": [
    "Margen neto 20 % × rotación de activos 1.5 × multiplicador de capital 1.0",
@@ -1783,7 +2579,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 76,
+  "num": 112,
   "pregunta": "¿Cuántas veces cubre la utilidad de operación los gastos por intereses?",
   "opciones": [
    "6 veces",
@@ -1808,7 +2604,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 77,
+  "num": 113,
   "pregunta": "¿Cuál es la rotación de inventarios y su equivalente en días (año de 365 días)?",
   "opciones": [
    "9 veces; 40.6 días",
@@ -1833,7 +2629,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 78,
+  "num": 114,
   "pregunta": "¿Cuál es el periodo promedio de cobro (año de 365 días)?",
   "opciones": [
    "47.3 días",
@@ -1858,7 +2654,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 79,
+  "num": 115,
   "pregunta": "En un análisis vertical del estado de resultados, ¿qué porcentaje representa el costo de ventas?",
   "opciones": [
    "40 %",
@@ -1882,7 +2678,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 80,
+  "num": 116,
   "pregunta": "¿Cuál es el capital de trabajo neto de la empresa?",
   "opciones": [
    "500",
@@ -1907,7 +2703,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 81,
+  "num": 117,
   "pregunta": "¿Qué estado financiero muestra los activos, pasivos y capital contable de una entidad a una fecha determinada?",
   "opciones": [
    "Estado de resultado integral",
@@ -1930,7 +2726,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 82,
+  "num": 118,
   "pregunta": "¿Cuál es el propósito de los estados financieros consolidados?",
   "opciones": [
    "Sumar los estados de empresas competidoras del mismo sector",
@@ -1953,7 +2749,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 83,
+  "num": 119,
   "pregunta": "¿Qué estado financiero explica las variaciones de las utilidades retenidas, aportaciones y reservas durante el periodo?",
   "opciones": [
    "Estado de cambios en el capital contable",
@@ -1976,7 +2772,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 84,
+  "num": 120,
   "pregunta": "En un periodo de inflación, una empresa mantiene más activos monetarios (efectivo, cuentas por cobrar) que pasivos monetarios. ¿Qué efecto tiene?",
   "opciones": [
    "Sufre una pérdida por posición monetaria",
@@ -1999,7 +2795,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 85,
+  "num": 121,
   "pregunta": "Las ventas de una empresa pasaron de 4,000 a 4,500 miles de pesos. En un análisis horizontal, ¿cuál es la variación?",
   "opciones": [
    "12.5 %",
@@ -2022,7 +2818,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 86,
+  "num": 122,
   "pregunta": "¿En qué se diferencia el análisis horizontal del vertical?",
   "opciones": [
    "Son el mismo análisis con distinto nombre",
@@ -2045,7 +2841,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 87,
+  "num": 123,
   "pregunta": "Compraste una acción en 100 pesos, recibiste un dividendo de 2 pesos y la vendiste en 110 al cabo de un año. ¿Cuál fue tu rendimiento?",
   "opciones": [
    "12 %",
@@ -2068,7 +2864,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 88,
+  "num": 124,
   "pregunta": "¿Cuál es el rendimiento esperado de la acción?",
   "opciones": [
    "8.33 %",
@@ -2093,7 +2889,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 89,
+  "num": 125,
   "pregunta": "¿Cuál es la desviación estándar del rendimiento?",
   "opciones": [
    "75 %",
@@ -2118,7 +2914,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 90,
+  "num": 126,
   "pregunta": "¿Cuál es el coeficiente de variación de la acción?",
   "opciones": [
    "1.15",
@@ -2143,7 +2939,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 91,
+  "num": 127,
   "pregunta": "La inversión A rinde 10 % con σ = 8 %; la B rinde 15 % con σ = 15 %. ¿Cuál tiene menor riesgo por unidad de rendimiento?",
   "opciones": [
    "Ambas tienen el mismo riesgo relativo",
@@ -2167,7 +2963,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 92,
+  "num": 128,
   "pregunta": "Los rendimientos anuales de un fondo fueron 5 %, 10 % y 15 %. ¿Cuál es la desviación estándar muestral?",
   "opciones": [
    "4.08 %",
@@ -2190,7 +2986,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 93,
+  "num": 129,
   "pregunta": "Una inversión ganó 20 % el primer año y perdió 10 % el segundo. ¿Cuál fue su rendimiento promedio geométrico anual?",
   "opciones": [
    "5.00 %",
@@ -2213,7 +3009,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 94,
+  "num": 130,
   "pregunta": "Un instrumento paga 11 % nominal y la inflación es 4 %. ¿Cuál es el rendimiento real exacto (ecuación de Fisher)?",
   "opciones": [
    "6.73 %",
@@ -2236,7 +3032,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 95,
+  "num": 131,
   "pregunta": "Un inversionista estadounidense compra un instrumento en pesos que rinde 10 %. Durante el año, el peso se deprecia 5 % frente al dólar. ¿Cuál es su rendimiento aproximado en dólares?",
   "opciones": [
    "4.76 %",
@@ -2259,7 +3055,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 96,
+  "num": 132,
   "pregunta": "Inviertes 60 % en un activo que rinde 12 % y 40 % en otro que rinde 8 %. ¿Cuál es el rendimiento esperado del portafolio?",
   "opciones": [
    "10.4 %",
@@ -2283,7 +3079,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 97,
+  "num": 133,
   "pregunta": "Un portafolio tiene 50 % en A (σ = 20 %) y 50 % en B (σ = 10 %), con correlación 0. ¿Cuál es su desviación estándar?",
   "opciones": [
    "11.18 %",
@@ -2307,7 +3103,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 98,
+  "num": 134,
   "pregunta": "¿Con qué coeficiente de correlación entre dos activos es posible, en teoría, eliminar por completo el riesgo del portafolio?",
   "opciones": [
    "+1",
@@ -2331,7 +3127,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 99,
+  "num": 135,
   "pregunta": "La correlación entre A y B es 0.5, σA = 20 % y σB = 10 %. ¿Cuál es su covarianza?",
   "opciones": [
    "0.005 (50 %²)",
@@ -2355,7 +3151,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 100,
+  "num": 136,
   "pregunta": "La covarianza entre dos activos es 0.006, σA = 0.20 y σB = 0.10. ¿Cuál es su coeficiente de correlación?",
   "opciones": [
    "3.33",
@@ -2379,7 +3175,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 101,
+  "num": 137,
   "pregunta": "Con σA = 20 %, σB = 10 % y correlación 0, ¿qué peso en A minimiza la varianza del portafolio?",
   "opciones": [
    "50 %",
@@ -2403,7 +3199,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 102,
+  "num": 138,
   "pregunta": "¿Qué tipo de riesgo puede eliminarse mediante la diversificación?",
   "opciones": [
    "El riesgo sistemático o de mercado",
@@ -2426,7 +3222,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 103,
+  "num": 139,
   "pregunta": "¿Qué representa la frontera eficiente de Markowitz?",
   "opciones": [
    "Los portafolios con el máximo rendimiento esperado para cada nivel de riesgo",
@@ -2449,7 +3245,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 104,
+  "num": 140,
   "pregunta": "En una gráfica de riesgo (eje X: desviación estándar) contra rendimiento (eje Y), ¿qué indica que un activo esté más a la derecha que otro con el mismo rendimiento?",
   "opciones": [
    "Que tiene mayor liquidez y se vende con más facilidad",
@@ -2472,7 +3268,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 105,
+  "num": 141,
   "pregunta": "¿Qué distingue al mercado de dinero del mercado de capitales?",
   "opciones": [
    "El mercado de capitales negocia solo divisas y metales",
@@ -2495,7 +3291,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 106,
+  "num": 142,
   "pregunta": "¿Qué ocurre en el mercado primario de valores?",
   "opciones": [
    "Los inversionistas intercambian títulos ya emitidos",
@@ -2518,7 +3314,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 107,
+  "num": 143,
   "pregunta": "¿Cuáles son las bolsas de valores que operan actualmente en México?",
   "opciones": [
    "MexDer y Banxico",
@@ -2541,7 +3337,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 108,
+  "num": 144,
   "pregunta": "¿Qué caracteriza al mercado extrabursátil (OTC)?",
   "opciones": [
    "Opera solo fuera del horario de la bolsa",
@@ -2564,7 +3360,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 109,
+  "num": 145,
   "pregunta": "Un inversionista entrega 1,000,000 de pesos en un reporto a 7 días con un premio de 10 % anual (base 360). ¿Cuánto premio recibe?",
   "opciones": [
    "1,944.44",
@@ -2587,7 +3383,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 110,
+  "num": 146,
   "pregunta": "¿Qué es una operación de reporto?",
   "opciones": [
    "Un reporte financiero trimestral de una emisora",
@@ -2610,7 +3406,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 111,
+  "num": 147,
   "pregunta": "¿Cómo se colocan principalmente los valores gubernamentales como los Cetes en el mercado primario?",
   "opciones": [
    "Mediante subastas que realiza Banxico como agente financiero del gobierno",
@@ -2633,7 +3429,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 112,
+  "num": 148,
   "pregunta": "¿Qué es una colocación sindicada?",
   "opciones": [
    "La colocación de una emisión por un grupo de intermediarios",
@@ -2656,7 +3452,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 113,
+  "num": 149,
   "pregunta": "¿Cómo se llama la primera venta de acciones de una empresa al público inversionista?",
   "opciones": [
    "Recompra de acciones",
@@ -2679,7 +3475,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 114,
+  "num": 150,
   "pregunta": "¿En qué se diferencia una orden de mercado de una orden limitada?",
   "opciones": [
    "Son iguales; solo cambia el nombre",
@@ -2702,7 +3498,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 115,
+  "num": 151,
   "pregunta": "¿En qué consiste una venta en corto?",
   "opciones": [
    "Vender rápidamente antes del cierre de la sesión",
@@ -2725,7 +3521,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 116,
+  "num": 152,
   "pregunta": "¿Qué es un ADR (American Depositary Receipt)?",
   "opciones": [
    "Un índice de las principales acciones de Nueva York",
@@ -2748,7 +3544,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 117,
+  "num": 153,
   "pregunta": "¿Qué es un ETF?",
   "opciones": [
    "Un fondo que replica un índice y cotiza como una acción",
@@ -2771,7 +3567,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 118,
+  "num": 154,
   "pregunta": "¿Qué es un CPO (certificado de participación ordinario) en el mercado mexicano?",
   "opciones": [
    "Un certificado de depósito bancario a plazo fijo",
@@ -2794,7 +3590,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 119,
+  "num": 155,
   "pregunta": "¿En qué invierte principalmente una FIBRA?",
   "opciones": [
    "En materias primas agrícolas",
@@ -2817,7 +3613,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 120,
+  "num": 156,
   "pregunta": "¿Qué es el Costo Anual Total (CAT) de un crédito?",
   "opciones": [
    "Solo la tasa de interés nominal anual del crédito",
@@ -2840,7 +3636,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 121,
+  "num": 157,
   "pregunta": "Dos bancos ofrecen un crédito personal por el mismo monto y plazo: uno con CAT de 35 % y otro con CAT de 42 %. ¿Cuál conviene?",
   "opciones": [
    "Es indiferente",
@@ -2863,7 +3659,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 122,
+  "num": 158,
   "pregunta": "Inviertes 50,000 pesos en un pagaré bancario a 91 días con tasa de 9 % anual (base 360). ¿Cuánto interés bruto recibes?",
   "opciones": [
    "4,500.00",
@@ -2887,7 +3683,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 123,
+  "num": 159,
   "pregunta": "El saldo de tu tarjeta es de 10,000 pesos y pagas 2,000. Si la tasa es 3 % mensual, ¿cuánto interés (sin IVA) se cobra el siguiente mes sobre el saldo restante?",
   "opciones": [
    "300",
@@ -2910,7 +3706,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 124,
+  "num": 160,
   "pregunta": "¿Qué protege el IPAB?",
   "opciones": [
    "Las inversiones en acciones de la bolsa",
@@ -2933,7 +3729,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 125,
+  "num": 161,
   "pregunta": "¿Qué es el SPEI?",
   "opciones": [
    "Un seguro de depósito para cuentas de ahorro",
@@ -2956,7 +3752,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 126,
+  "num": 162,
   "pregunta": "¿Qué indicador debe consultar un ahorrador para comparar el rendimiento neto de inflación y comisiones de productos de depósito?",
   "opciones": [
    "La GAT real",
@@ -2979,7 +3775,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 127,
+  "num": 163,
   "pregunta": "Un fondo de inversión tiene activos netos de 50,000,000 de pesos y 10,000,000 de acciones en circulación. ¿Cuál es el precio por acción?",
   "opciones": [
    "0.20",
@@ -3002,7 +3798,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 128,
+  "num": 164,
   "pregunta": "El precio de una acción de un fondo pasó de 5.00 a 5.40 en un año. ¿Cuál fue su rendimiento?",
   "opciones": [
    "40 %",
@@ -3025,7 +3821,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 129,
+  "num": 165,
   "pregunta": "¿Qué diferencia hay entre la gestión activa y la pasiva de un fondo?",
   "opciones": [
    "La activa nunca cobra comisiones y la pasiva sí",
@@ -3048,7 +3844,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 130,
+  "num": 166,
   "pregunta": "Un fondo obtuvo un rendimiento bruto de 10 % y cobra una comisión anual de 1.5 % sobre activos. ¿Cuál es el rendimiento neto aproximado para el inversionista?",
   "opciones": [
    "11.5 %",
@@ -3071,7 +3867,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 131,
+  "num": 167,
   "pregunta": "¿Qué tipo de fondo es más adecuado para un inversionista conservador que puede necesitar su dinero en cualquier momento?",
   "opciones": [
    "Fondo de deuda de corto plazo con liquidez diaria",
@@ -3094,7 +3890,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 132,
+  "num": 168,
   "pregunta": "¿Cuál es el objetivo prioritario del Banco de México según la Constitución?",
   "opciones": [
    "Maximizar el crecimiento del PIB y del empleo mediante crédito directo a las empresas",
@@ -3117,7 +3913,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 133,
+  "num": 169,
   "pregunta": "¿Qué organismo regula y supervisa a los bancos y a las casas de bolsa en México?",
   "opciones": [
    "Consar",
@@ -3140,7 +3936,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 134,
+  "num": 170,
   "pregunta": "¿Qué autoridad supervisa a las aseguradoras y afianzadoras?",
   "opciones": [
    "CNBV",
@@ -3163,7 +3959,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 135,
+  "num": 171,
   "pregunta": "Un usuario quiere presentar una queja porque su banco le cobró una comisión que no reconoce. ¿A qué organismo debe acudir si el banco no lo resuelve?",
   "opciones": [
    "Banxico",
@@ -3186,7 +3982,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 136,
+  "num": 172,
   "pregunta": "¿Qué organismo regula y supervisa a las Afores?",
   "opciones": [
    "Consar",
@@ -3209,7 +4005,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 137,
+  "num": 173,
   "pregunta": "¿Qué papel tiene la SHCP en el sistema financiero?",
   "opciones": [
    "Es el banco central autónomo que fija la tasa de interés objetivo",
@@ -3232,7 +4028,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 138,
+  "num": 174,
   "pregunta": "¿Qué función tiene el IPAB?",
   "opciones": [
    "Garantizar los depósitos bancarios hasta un límite",
@@ -3255,7 +4051,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 139,
+  "num": 175,
   "pregunta": "Una casa de bolsa incumple de forma reiterada las reglas de operación del mercado de valores. ¿Qué autoridad puede imponerle sanciones administrativas?",
   "opciones": [
    "Condusef",
@@ -3278,7 +4074,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 140,
+  "num": 176,
   "pregunta": "¿Qué operación es característica de un banco múltiple?",
   "opciones": [
    "Administrar las cuentas individuales de los trabajadores para su retiro",
@@ -3301,7 +4097,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 141,
+  "num": 177,
   "pregunta": "¿Qué entidad actúa como intermediario en el mercado de valores, ejecutando operaciones de compra y venta de valores por cuenta de sus clientes?",
   "opciones": [
    "Afianzadora",
@@ -3324,7 +4120,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 142,
+  "num": 178,
   "pregunta": "¿Qué hace una afianzadora?",
   "opciones": [
    "Garantiza ante un tercero que su cliente cumplirá una obligación",
@@ -3347,7 +4143,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 143,
+  "num": 179,
   "pregunta": "¿Qué son las sociedades cooperativas de ahorro y préstamo (Socaps)?",
   "opciones": [
    "Bancos de desarrollo que canalizan recursos federales a sectores prioritarios",
@@ -3370,7 +4166,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 144,
+  "num": 180,
   "pregunta": "¿Qué documentos emite un almacén general de depósito?",
   "opciones": [
    "Pólizas de seguro sobre las mercancías almacenadas",
@@ -3393,7 +4189,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 145,
+  "num": 181,
   "pregunta": "¿Qué caracteriza a una Sofom (sociedad financiera de objeto múltiple)?",
   "opciones": [
    "Otorga crédito, arrendamiento o factoraje sin captar depósitos del público",
@@ -3416,7 +4212,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 146,
+  "num": 182,
   "pregunta": "¿Qué es una unión de crédito?",
   "opciones": [
    "Una organización que da crédito y servicios a sus socios",
@@ -3439,7 +4235,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 147,
+  "num": 183,
   "pregunta": "¿Cuál es la actividad principal de una casa de cambio?",
   "opciones": [
    "Comprar y vender divisas",
@@ -3462,7 +4258,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 148,
+  "num": 184,
   "pregunta": "¿Qué distingue a la banca de desarrollo de la banca comercial?",
   "opciones": [
    "No puede otorgar créditos; solo ofrece asesoría técnica",
@@ -3485,7 +4281,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 149,
+  "num": 185,
   "pregunta": "Una empresa exportadora busca financiamiento y garantías para vender al extranjero. ¿Qué banco de desarrollo es el más afín?",
   "opciones": [
    "Sociedad Hipotecaria Federal",
@@ -3508,7 +4304,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 150,
+  "num": 186,
   "pregunta": "¿Qué significa que un banco de desarrollo opere como banca de segundo piso?",
   "opciones": [
    "Atiende directamente a cada cliente final en sus propias sucursales",
@@ -3531,7 +4327,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 151,
+  "num": 187,
   "pregunta": "¿Qué tipos de instituciones de tecnología financiera (ITF) contempla la Ley Fintech de 2018?",
   "opciones": [
    "De financiamiento colectivo y de fondos de pago electrónico",
@@ -3554,7 +4350,7 @@
  },
  {
   "area": "Economía financiera",
-  "num": 152,
+  "num": 188,
   "pregunta": "Una plataforma digital reúne a muchos inversionistas para financiar proyectos de pequeñas empresas. ¿Qué figura de la Ley Fintech corresponde?",
   "opciones": [
    "Casa de cambio",

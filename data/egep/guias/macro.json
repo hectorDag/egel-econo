@@ -65,7 +65,15 @@
      "v": true,
      "por": "Es la forma en que se reparte el valor de lo producido."
     }
-   ]
+   ],
+   "simple": [
+    "El PIB es el valor de todo lo que se produjo en el país en un periodo, contado una sola vez (solo bienes finales).",
+    "Se puede medir de tres formas y da lo mismo: sumando lo que se gastó, sumando el valor que agregó cada empresa o sumando los ingresos que se pagaron."
+   ],
+   "vida_real": {
+    "titulo": "Del trigo al pan",
+    "texto": "El agricultor vende trigo en $10, el molinero lo vuelve harina y la vende en $25, el panadero vende el pan en $40. El PIB no es 10 + 25 + 40 = 75: es 40, el valor del bien final. Por valor agregado: 10 + 15 + 15 = 40. Mismo resultado."
+   }
   },
   {
    "tema": "pib-real",
@@ -127,7 +135,15 @@
      "v": false,
      "por": "Solo incluye bienes producidos en el país."
     }
-   ]
+   ],
+   "simple": [
+    "El PIB nominal puede subir solo porque subieron los precios. El PIB real usa los precios de un año fijo para medir si de verdad se produjo más.",
+    "El deflactor te dice cuánto de la subida fue precio: nominal ÷ real × 100."
+   ],
+   "vida_real": {
+    "titulo": "Tu sueldo y la inflación",
+    "texto": "Si tu sueldo sube 5 % pero los precios suben 5 %, en pesos ganas más (nominal), pero compras lo mismo (real). Con el PIB pasa igual."
+   }
   },
   {
    "tema": "indicadores",
@@ -192,7 +208,14 @@
      "v": false,
      "por": "Aparece en las recesiones."
     }
-   ]
+   ],
+   "simple": [
+    "La inflación es cuánto suben los precios en general (la mide el INPC). El desempleo es el porcentaje de quienes buscan trabajo y no lo encuentran (lo mide la ENOE). La ley de Okun dice que cuando sube el desempleo, baja el PIB."
+   ],
+   "vida_real": {
+    "titulo": "En la tienda de la esquina",
+    "texto": "Si la misma despensa que costaba $1,000 hoy cuesta $1,040, hubo 4 % de inflación en tu despensa. El INPC hace eso con una canasta de cientos de productos."
+   }
   },
   {
    "tema": "balanza",
@@ -258,7 +281,17 @@
      "v": false,
      "por": "Va en la cuenta financiera."
     }
-   ]
+   ],
+   "simple": [
+    "La balanza de pagos es el estado de cuenta del país con el resto del mundo. Dentro está la cuenta corriente (mercancías, servicios, rentas y remesas) y dentro de ella la balanza comercial (solo mercancías)."
+   ],
+   "vida_real": {
+    "titulo": "Remesas y autos",
+    "texto": "Los autos que México exporta van en la balanza comercial. El dinero que tu tío manda desde Estados Unidos (remesa) va en la cuenta corriente, pero no en la comercial. Una fábrica que construye una empresa extranjera va en la cuenta financiera."
+   },
+   "diagrama": {
+    "tipo": "balanza"
+   }
   },
   {
    "tema": "oa-da",
@@ -323,7 +356,16 @@
      "v": false,
      "por": "Solo afecta el nivel de precios."
     }
-   ]
+   ],
+   "simple": [
+    "La demanda agregada es todo lo que el país quiere comprar; la oferta agregada, todo lo que las empresas quieren producir. Donde se cruzan está el equilibrio de corto plazo.",
+    "La línea vertical es lo que se produce con pleno empleo. Si el equilibrio queda a su izquierda falta producción (brecha recesiva); si queda a la derecha, sobra demanda y suben los precios (brecha inflacionaria)."
+   ],
+   "vida_real": {
+    "titulo": "2009 y 2020",
+    "texto": "En 2009 la crisis financiera hizo que la gente y las empresas dejaran de gastar: la DA se fue a la izquierda. En 2020 la pandemia además cerró fábricas: se movieron la DA y la OA al mismo tiempo."
+   },
+   "interactivo": "oa-da"
   },
   {
    "tema": "consumo",
@@ -384,7 +426,16 @@
      "v": false,
      "por": "Puede no aumentarlo porque baja el ingreso."
     }
-   ]
+   ],
+   "simple": [
+    "Keynes dice que consumes según lo que ganas hoy. Friedman, según lo que esperas ganar normalmente. Modigliani, según toda tu vida (ahorras al trabajar, gastas al jubilarte).",
+    "El multiplicador explica por qué un peso de gasto público puede subir el ingreso en más de un peso."
+   ],
+   "vida_real": {
+    "titulo": "El efecto dominó del gasto",
+    "texto": "El gobierno le paga $100 a un albañil. Él gasta $80 en la fonda; la dueña gasta $64 en el mercado; el del mercado gasta $51… Si sumas todas las rondas, el ingreso total subió $500. Eso es un multiplicador de 5 con PMC = 0.8."
+   },
+   "interactivo": "multiplicador"
   },
   {
    "tema": "is-lm",
@@ -449,7 +500,15 @@
      "v": false,
      "por": "El desplazamiento es total."
     }
-   ]
+   ],
+   "simple": [
+    "IS-LM junta dos mercados en una gráfica: el de bienes (IS) y el del dinero (LM). Donde se cruzan se determinan juntos el ingreso y la tasa de interés.",
+    "Política fiscal → mueve la IS. Política monetaria → mueve la LM."
+   ],
+   "vida_real": {
+    "titulo": "Dos palancas del gobierno",
+    "texto": "Si Hacienda gasta más en carreteras, la IS va a la derecha: sube el ingreso y también la tasa de interés. Si Banxico baja la tasa (más dinero), la LM va a la derecha: sube el ingreso y baja la tasa."
+   }
   },
   {
    "tema": "politica",
@@ -510,7 +569,14 @@
      "v": false,
      "por": "Es vertical en la tasa natural."
     }
-   ]
+   ],
+   "simple": [
+    "La política fiscal es lo que hace Hacienda (gasto e impuestos). La monetaria es lo que hace Banxico (tasa de interés y dinero). Cuál funciona mejor depende del tipo de cambio: con tipo fijo, la fiscal; con tipo flexible, la monetaria (Mundell-Fleming)."
+   ],
+   "vida_real": {
+    "titulo": "Banxico y tu crédito",
+    "texto": "Cuando Banxico sube la tasa para controlar la inflación, tu tarjeta y los créditos de auto se encarecen, la gente gasta menos y los precios se calman."
+   }
   },
   {
    "tema": "crecimiento",
@@ -575,7 +641,15 @@
      "v": false,
      "por": "El desarrollo es más amplio."
     }
-   ]
+   ],
+   "simple": [
+    "Crecer es producir más cada año. La regla del 70 te dice en cuántos años se duplica algo: 70 entre la tasa de crecimiento."
+   ],
+   "vida_real": {
+    "titulo": "Dos Méxicos",
+    "texto": "Creciendo 6.05 % al año, como en 1934–1982, el PIB se duplicaba en unos 12 años. Creciendo 1.94 %, como en 1983–2020, tarda unos 36 años. Una generación de diferencia."
+   },
+   "interactivo": "regla70"
   },
   {
    "tema": "solow",
@@ -640,7 +714,16 @@
      "v": false,
      "por": "Maximiza el consumo por trabajador."
     }
-   ]
+   ],
+   "simple": [
+    "Ahorrar e invertir aumenta las máquinas por trabajador, pero cada máquina extra rinde menos y además se desgastan. Llega un punto en que lo que inviertes solo alcanza para reponer lo desgastado: el estado estacionario.",
+    "Para seguir creciendo después de ese punto se necesita tecnología."
+   ],
+   "vida_real": {
+    "titulo": "La taquería que solo compra planchas",
+    "texto": "La primera plancha extra duplica la producción; la décima casi no ayuda porque no hay quién las atienda. Lo que de verdad multiplica la producción es una mejor forma de hacer tacos (tecnología)."
+   },
+   "interactivo": "solow"
   }
  ],
  "formulas": [
@@ -650,7 +733,9 @@
    "expresion": "PIB real = Σ Q_t × P_base;  Deflactor = (PIB nominal / PIB real) × 100",
    "variables": "Q_t: cantidades del año; P_base: precios del año base",
    "ejemplo": "Nominal 2,530 y real 2,200 → deflactor = 115.",
-   "tema": "pib-real"
+   "tema": "pib-real",
+   "palabras": "El deflactor mide cuánto han subido los precios respecto al año base. El PIB real quita ese efecto.",
+   "truco": "Nominal \"inflado\" ÷ deflactor = real."
   },
   {
    "id": "F-MAC-03",
@@ -658,7 +743,9 @@
    "expresion": "g = (X_t − X_t−1) / X_t−1 × 100",
    "variables": "X: PIB real, INPC (inflación) o cualquier variable",
    "ejemplo": "PIB real de 100 a 103 → g = 3 %. Per cápita ≈ g del PIB − g de la población.",
-   "tema": "pib-real"
+   "tema": "pib-real",
+   "palabras": "Cuánto creció respecto al año anterior, en porcentaje.",
+   "truco": "(Nuevo − viejo) ÷ viejo."
   },
   {
    "id": "F-MAC-01",
@@ -666,7 +753,9 @@
    "expresion": "Y = C + I + G + (X − M)",
    "variables": "C: consumo; I: inversión; G: gasto de gobierno; X: exportaciones; M: importaciones",
    "ejemplo": "C = 700, I = 200, G = 150, X = 120, M = 170 → Y = 1,000.",
-   "tema": "pib"
+   "tema": "pib",
+   "palabras": "Todo lo que se gasta en bienes hechos en el país: familias, empresas, gobierno y extranjeros, menos lo que se compró afuera.",
+   "truco": "\"Ci Gi X menos M\": C + I + G + X − M."
   },
   {
    "id": "F-MAC-04",
@@ -698,7 +787,9 @@
    "expresion": "k = 1 / (1 − PMC);  ΔY = k × ΔG",
    "variables": "PMC: propensión marginal a consumir",
    "ejemplo": "PMC = 0.8 → k = 5; ΔG = 100 → ΔY = 500.",
-   "tema": "consumo"
+   "tema": "consumo",
+   "palabras": "Cada peso de gasto nuevo se vuelve ingreso de alguien, que gasta una parte; al final el ingreso sube varias veces el gasto inicial.",
+   "truco": "1 ÷ (lo que se ahorra de cada peso)."
   },
   {
    "id": "F-MAC-12",
@@ -730,7 +821,9 @@
    "expresion": "Años para duplicarse ≈ 70 / g (%)",
    "variables": "g: tasa de crecimiento anual en porcentaje",
    "ejemplo": "g = 2 % → 35 años; g = 7 % → 10 años.",
-   "tema": "crecimiento"
+   "tema": "crecimiento",
+   "palabras": "Divide 70 entre la tasa de crecimiento y obtienes cuántos años tarda algo en duplicarse.",
+   "truco": "Sirve igual para el PIB, la población o tus ahorros."
   },
   {
    "id": "F-MAC-07",
@@ -738,7 +831,8 @@
    "expresion": "Δk = s·f(k) − δk;  estado estacionario: s·f(k*) = δk*;  con población: s·f(k*) = (δ + n)k*",
    "variables": "s: tasa de ahorro; δ: depreciación; n: crecimiento de la población; k: capital por trabajador",
    "ejemplo": "f(k) = √k, s = 0.3, δ = 0.1 → k* = 9, y* = 3.",
-   "tema": "solow"
+   "tema": "solow",
+   "palabras": "El capital por trabajador crece si lo que se invierte supera lo que se desgasta."
   },
   {
    "id": "F-MAC-15",

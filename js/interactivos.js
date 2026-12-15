@@ -73,11 +73,11 @@ const Interactivos = (() => {
         const qMin = Math.sqrt(v.CF / b), cmeMin = v.CF ? CMe(qMin) : v.a;
         const svg = grafica({ x0: 0, x1: qmax, y0: 0, y1: 45, ejeX: 'Tacos al día (q)', ejeY: 'Pesos por taco', fy: x => '$' + f0(x),
           series: [{ pts: rango(1, qmax).map(x => [x, CMg(x)]), color: COL.rojo, etq: 'Costo marginal (CMg)' },
-                   { pts: rango(15, qmax).map(x => [x, CMe(x)]), color: COL.morado, etq: 'Costo medio (CMe)', etqEn: [qmax, CMe(qmax)] },
-                   { pts: rango(1, qmax).map(x => [x, CVMe(x)]), color: COL.gris, punteada: true, etq: 'Costo variable medio', etqEn: [qmax, CVMe(qmax) + 3] },
-                   { pts: [[0, v.P], [qmax, v.P]], color: COL.verde, etq: 'Precio = ingreso marginal', etqEn: [qmax * 0.35, v.P], ancla: 'start' }],
+                   { pts: rango(15, qmax).map(x => [x, CMe(x)]), color: COL.morado, etq: 'Costo medio (CMe)', etqEn: [Math.min(qmax * 0.45, Math.max(40, Math.sqrt(v.CF / b) * 0.35 + 20)), 43], ancla: 'start' },
+                   { pts: rango(1, qmax).map(x => [x, CVMe(x)]), color: COL.gris, punteada: true, etq: 'Costo variable medio', etqEn: [qmax, CVMe(qmax) - 4.5] },
+                   { pts: [[0, v.P], [qmax, v.P]], color: COL.verde, etq: 'Precio = ingreso marginal', etqEn: [qmax * 0.01, v.P + 1.2], ancla: 'start' }],
           extras: M => q > 0 ? `<rect x="${M.X(0)}" y="${M.Y(Math.max(v.P, CMe(q)))}" width="${M.X(q) - M.X(0)}" height="${Math.abs(M.Y(v.P) - M.Y(CMe(q)))}" fill="${util >= 0 ? COL.verde : COL.rojo}" opacity=".15"/>
-            ${guia(M, q, v.P, 0, 0)}${punto(M, q, v.P, COL.verde, 'q* = ' + f0(q))}` : '' });
+            ${guia(M, q, v.P, 0, 0)}${punto(M, q, v.P, COL.verde)}<text x="${M.X(q) + 6}" y="${M.Y(0) - 8}" class="serie-etq" fill="${COL.verde}">q* = ${f0(q)}</text>` : '' });
         const fila = x => x < 0 ? '' : `<tr${Math.abs(x - q) < 1e-6 ? ' class="resaltar"' : ''}><td>${f0(x)}</td><td>$${f0(v.P * x)}</td><td>$${f0(CT(x))}</td><td>$${f2(CMg(x))}</td><td><b>${din(v.P * x - CT(x))}</b></td></tr>`;
         const tabla = `<div class="tabla-scroll"><table class="tabla"><thead><tr><th>Tacos</th><th>Ingreso (P·q)</th><th>Costo total</th><th>Costo del siguiente taco (CMg)</th><th>Ganancia</th></tr></thead><tbody>
           ${[q - 100, q - 50, q, q + 50, q + 100].map(x => fila(Math.round(x))).join('')}</tbody></table></div>`;

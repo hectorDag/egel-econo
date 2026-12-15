@@ -2,6 +2,90 @@
  "area": "Microeconomía",
  "lecciones": [
   {
+   "tema": "fundamentos",
+   "titulo": "Fundamentos: agentes, flujo circular y economía política clásica",
+   "objetivo": "Entender quiénes toman las decisiones en la economía, cómo circula el dinero entre ellos y cómo veían los clásicos a las clases sociales y la competencia.",
+   "simple": [
+    "La economía es un gran intercambio: las familias trabajan para las empresas y, con lo que ganan, les compran lo que producen. El dinero da vueltas en círculo.",
+    "La micro mira a una familia o a una empresa; la macro mira al país completo."
+   ],
+   "vida_real": {
+    "titulo": "Tu propio flujo circular",
+    "texto": "Cuando trabajas medio tiempo en una tienda, vendes tu trabajo (mercado de factores) y recibes un salario. Con ese salario compras comida y ropa (mercado de bienes), y ese dinero regresa a las empresas, que con él pagan más salarios. Si además pagas impuestos y usas una carretera pública, ya entró el gobierno al círculo."
+   },
+   "secciones": [
+    {
+     "titulo": "Micro y macro",
+     "texto": "La **microeconomía** estudia decisiones individuales: qué compra un consumidor, cuánto produce una empresa, cómo se forma el precio de un bien. La **macroeconomía** estudia agregados: PIB, inflación, desempleo."
+    },
+    {
+     "titulo": "Agentes y flujo circular",
+     "texto": "Los agentes son **familias**, **empresas** y **gobierno** (y el sector externo en una economía abierta). En el **mercado de bienes** las familias gastan y las empresas venden; en el **mercado de factores** las familias ofrecen trabajo, tierra y capital y reciben salarios, rentas, intereses y ganancias.",
+     "diagrama": {
+      "tipo": "flujo-circular"
+     }
+    },
+    {
+     "titulo": "Economía política clásica",
+     "texto": "Para los clásicos (Smith, Ricardo, Marx) cada **clase** se define por su papel en la producción y su ingreso: la **capitalista** es dueña de los medios de producción y recibe **ganancia, interés y renta**; la **trabajadora** vende su fuerza de trabajo por un **salario**.\nLa **competencia** funciona como una \"mano invisible\": forma precios, asigna recursos y premia la eficiencia, aunque tiene límites (monopolios, externalidades, bienes públicos, información asimétrica)."
+    }
+   ],
+   "tabla": {
+    "titulo": "Clases sociales en la economía política clásica",
+    "encabezados": [
+     "Clase",
+     "Qué aporta",
+     "Qué recibe"
+    ],
+    "filas": [
+     [
+      "Capitalista",
+      "Capital (máquinas, dinero)",
+      "Ganancia e interés"
+     ],
+     [
+      "Trabajadora",
+      "Fuerza de trabajo",
+      "Salario"
+     ],
+     [
+      "Terrateniente",
+      "Tierra",
+      "Renta"
+     ]
+    ]
+   },
+   "ejemplo": {
+    "enunciado": "¿Puede haber auge económico con una población que disminuye?",
+    "pasos": [
+     "Menos población significa menos consumidores y menos trabajadores.",
+     "Pero la producción puede crecer si sube la productividad: más tecnología, más inversión, más exportaciones.",
+     "Conclusión: sí es posible, aunque más difícil (ejemplo: Japón)."
+    ]
+   },
+   "comprueba": [
+    {
+     "a": "El salario es el ingreso típico de la clase capitalista.",
+     "v": false,
+     "por": "El salario es de la clase trabajadora; la capitalista recibe ganancia, interés y renta."
+    },
+    {
+     "a": "En el flujo circular, el dinero que gastan las familias regresa a ellas como ingresos.",
+     "v": true,
+     "por": "Las empresas usan las ventas para pagar salarios, rentas e intereses."
+    }
+   ],
+   "clave": [
+    "Micro = decisiones individuales; macro = agregados.",
+    "Flujo circular: bienes por gasto, factores por ingresos.",
+    "Clases clásicas: se distinguen por la propiedad de los medios de producción."
+   ],
+   "errores": [
+    "Creer que más población saca de una recesión: su efecto tarda décadas.",
+    "Confundir mercado de bienes con mercado de factores."
+   ]
+  },
+  {
    "tema": "preferencias",
    "titulo": "Preferencias, utilidad y curvas de indiferencia",
    "objetivo": "Identificar cómo se representan los gustos del consumidor con funciones de utilidad y curvas de indiferencia, y calcular la utilidad marginal y la tasa marginal de sustitución.",
@@ -59,7 +143,18 @@
      "v": false,
      "por": "La TMS no cambia, porque el orden de las canastas es el mismo."
     }
-   ]
+   ],
+   "simple": [
+    "Las preferencias son tus gustos ordenados: qué canasta te gusta más que otra. Una curva de indiferencia junta todas las canastas que te dejan **igual de contento**.",
+    "Su forma depende de cómo se relacionan los bienes: si se reemplazan (dos marcas de agua) es recta; si se usan juntos (zapato izquierdo y derecho) es una L; si te gusta mezclar (tacos y refresco) es curva."
+   ],
+   "vida_real": {
+    "titulo": "Tacos y refresco",
+    "texto": "Si tienes 4 tacos y 1 refresco, quizá darías 2 tacos por otro refresco. Si tienes 1 taco y 4 refrescos, no darías tus tacos tan fácil. Esa disposición a cambiar, que va bajando, es la tasa marginal de sustitución y hace que la curva sea convexa."
+   },
+   "diagrama": {
+    "tipo": "curvas-indiferencia"
+   }
   },
   {
    "tema": "presupuesto",
@@ -119,7 +214,16 @@
      "v": false,
      "por": "Lo amplía: abarata el bien 1."
     }
-   ]
+   ],
+   "simple": [
+    "La recta presupuestal es tu \"límite de gasto\": todas las combinaciones que puedes comprar gastando exactamente tu ingreso.",
+    "Los impuestos la mueven: el impuesto al ingreso la recorre hacia adentro sin girarla; los impuestos a un bien la giran porque ese bien se vuelve más caro respecto al otro."
+   ],
+   "vida_real": {
+    "titulo": "Tu quincena",
+    "texto": "Con $2,000 a la quincena, si cada comida cuesta $50 y cada viaje en Uber $100, puedes comprar 40 comidas, o 20 viajes, o cualquier mezcla en la recta. Si te descuentan $500 de impuestos, la recta se recorre hacia adentro; si sube el IVA de los viajes, la recta gira."
+   },
+   "interactivo": "presupuesto"
   },
   {
    "tema": "eleccion",
@@ -179,7 +283,15 @@
      "v": false,
      "por": "El efecto sustitución siempre va en sentido contrario al cambio del precio; el efecto ingreso es el que puede ir en cualquier sentido."
     }
-   ]
+   ],
+   "simple": [
+    "El consumidor elige la mejor canasta que le alcanza: donde su curva de indiferencia apenas toca la recta presupuestal.",
+    "Ahí lo que él valora un bien respecto al otro (TMS) es igual a lo que el mercado cobra (p₁/p₂)."
+   ],
+   "vida_real": {
+    "titulo": "Bien normal, inferior y Giffen",
+    "texto": "Si te suben el sueldo y comes más en restaurantes, para ti es un **bien normal**. Si dejas de comer sopas instantáneas, son un **bien inferior**. Un **bien Giffen** es un caso raro: una familia muy pobre que, al subir el precio de las tortillas, deja de comprar carne y termina comprando más tortillas."
+   }
   },
   {
    "tema": "mercados",
@@ -244,6 +356,122 @@
      "v": false,
      "por": "Es eficiente: P = CMg = mín CTMe."
     }
+   ],
+   "simple": [
+    "Los mercados se clasifican de varias maneras: por cuántos vendedores hay (competencia perfecta, monopolio, oligopolio), por quién compra (consumidores, industriales, distribuidores, gobierno), por su alcance (local, regional, nacional, internacional, global) y por lo que se vende (consumo, servicios, inversión)."
+   ],
+   "vida_real": {
+    "titulo": "Mercados que conoces",
+    "texto": "El tianguis se acerca a la competencia perfecta (muchos puestos con productos iguales). La telefonía celular es un oligopolio (pocas empresas grandes). Las cafeterías son competencia monopolística (muchas, pero cada una con su estilo)."
+   }
+  },
+  {
+   "tema": "costos",
+   "titulo": "Costos y maximización del beneficio (sin memorizar)",
+   "objetivo": "Entender la lógica de los costos de una empresa con un ejemplo cotidiano y saber cuánto conviene producir: el punto donde P = CMg.",
+   "simple": [
+    "Toda la teoría de costos responde una sola pregunta: **¿me conviene hacer una unidad más?**",
+    "Para contestarla comparas dos números: lo que te pagan por esa unidad (el precio) y lo que te cuesta hacerla (el costo marginal). Si te pagan más de lo que te cuesta, hazla. Cuando ya te cuesta lo mismo que te pagan, detente. Eso es todo: **P = CMg**.",
+    "Los demás nombres (costo fijo, variable, medio) solo sirven para saber si al final del día ganas o pierdes."
+   ],
+   "vida_real": {
+    "titulo": "La taquería de doña Lupe",
+    "texto": "Doña Lupe paga **$1,500 diarios** de renta y gas: los paga aunque no venda ni un taco (**costo fijo**). Además, cada taco necesita tortilla y carne (**costo variable**), y conforme se llena la plancha cada taco extra le cuesta un poco más porque se tarda más y desperdicia más.\nSi vende el taco en $25:\n• El taco 100 le cuesta unos $14 → le deja $11. ¡Hazlo!\n• El taco 375 le cuesta $25 → le deja $0. Aquí se detiene.\n• El taco 450 le cuesta $28 → pierde $3. Ya no conviene.",
+    "tabla": {
+     "encabezados": [
+      "Concepto",
+      "Pregunta que responde",
+      "En la taquería"
+     ],
+     "filas": [
+      [
+       "Costo fijo (CF)",
+       "¿Qué pago aunque no produzca?",
+       "Renta y gas: $1,500"
+      ],
+      [
+       "Costo variable (CV)",
+       "¿Qué crece con cada unidad?",
+       "Tortillas, carne, salsa"
+      ],
+      [
+       "Costo total (CT)",
+       "¿Cuánto gasté en total?",
+       "CF + CV"
+      ],
+      [
+       "Costo medio (CMe)",
+       "¿Cuánto me costó cada taco en promedio?",
+       "CT ÷ tacos"
+      ],
+      [
+       "Costo marginal (CMg)",
+       "¿Cuánto me cuesta el SIGUIENTE taco?",
+       "Cambio en CT por un taco más"
+      ]
+     ]
+    }
+   },
+   "secciones": [
+    {
+     "titulo": "Paso 1: separa lo fijo de lo variable",
+     "texto": "**Costo fijo (CF):** no cambia con la producción (renta, permisos, seguros). **Costo variable (CV):** aumenta con cada unidad (materia prima, energía). **Costo total:** CT = CF + CV.\nPista: si al día siguiente decides no abrir y aún así lo pagas, es fijo."
+    },
+    {
+     "titulo": "Paso 2: promedio contra \"el siguiente\"",
+     "texto": "El **costo medio** es un promedio: CMe = CT/q. Te dice cuánto te costó cada unidad si repartes todo por igual.\nEl **costo marginal** es el costo de la **siguiente** unidad: CMg = ΔCT/Δq.\nAnalogía: tu promedio de calificaciones es el \"medio\"; la calificación del próximo examen es el \"marginal\". Si el próximo examen sale más bajo que tu promedio, tu promedio baja; si sale más alto, sube. Por eso **el CMg corta al CMe en su punto más bajo**."
+    },
+    {
+     "titulo": "Paso 3: ¿por qué el costo marginal sube?",
+     "texto": "En el corto plazo hay algo fijo (la plancha, el local). Al agregar más trabajo o insumos a ese espacio fijo, cada unidad extra rinde menos: es la **ley de rendimientos decrecientes**. Si cada trabajador extra produce menos, cada taco extra cuesta más."
+    },
+    {
+     "titulo": "Paso 4: la regla de oro P = CMg",
+     "texto": "En competencia perfecta la empresa no fija el precio: lo toma del mercado. Cada unidad extra le da P de ingreso (su **ingreso marginal** es P). Produce hasta que **P = CMg**.\nEn cualquier estructura de mercado la regla general es **ingreso marginal = costo marginal** (IMg = CMg).\nLa ganancia es (P − CMe) × q: el rectángulo entre el precio y el costo medio."
+    },
+    {
+     "titulo": "Paso 5: ¿y si hay pérdidas? Cierre en el corto plazo",
+     "texto": "Si P < CMe, hay pérdida. Pero cerrar no elimina el costo fijo. Por eso:\n• Si P cubre el **costo variable medio**, conviene seguir abierta: cada venta ayuda a pagar parte del fijo.\n• Si P está por debajo del mínimo del CVMe, conviene cerrar (**punto de cierre**).\nY el **punto de equilibrio** es donde no se gana ni se pierde: q = CF / (P − CVu)."
+    }
+   ],
+   "interactivo": "costos",
+   "ejemplo": {
+    "enunciado": "Una taquería tiene CT = 1,500 + 10q + 0.02q². Su costo marginal es CMg = 10 + 0.04q y vende cada taco a $25. ¿Cuántos tacos hace y cuánto gana?",
+    "pasos": [
+     "Aplica la regla: P = CMg → 25 = 10 + 0.04q.",
+     "Despeja: 0.04q = 15 → q = 375 tacos.",
+     "Ingreso: 25 × 375 = $9,375.",
+     "Costo: 1,500 + 10(375) + 0.02(375²) = 1,500 + 3,750 + 2,812.5 = $8,062.50.",
+     "Ganancia: 9,375 − 8,062.50 = **$1,312.50** al día."
+    ]
+   },
+   "comprueba": [
+    {
+     "a": "El costo marginal es el costo total dividido entre la cantidad producida.",
+     "v": false,
+     "por": "Eso es el costo medio. El marginal es el costo de UNA unidad más."
+    },
+    {
+     "a": "Si el precio es mayor que el costo marginal, a la empresa le conviene producir más.",
+     "v": true,
+     "por": "La unidad extra deja más ingreso que costo."
+    },
+    {
+     "a": "Una empresa con pérdidas siempre debe cerrar de inmediato.",
+     "v": false,
+     "por": "En el corto plazo sigue abierta si el precio cubre el costo variable medio: así pierde menos que cerrando."
+    }
+   ],
+   "clave": [
+    "La pregunta clave: ¿me conviene una unidad más? Compara P con CMg.",
+    "Medio = promedio; marginal = la siguiente unidad.",
+    "Ganancia máxima en P = CMg (en general IMg = CMg).",
+    "Corto plazo: opera si P ≥ CVMe mínimo; punto de equilibrio = CF/(P − CVu)."
+   ],
+   "errores": [
+    "Confundir costo medio con costo marginal.",
+    "Creer que la ganancia es máxima donde el costo medio es mínimo.",
+    "Olvidar que el costo fijo se paga aunque se cierre."
    ]
   },
   {
@@ -310,7 +538,14 @@
      "v": false,
      "por": "Plantea una solución privada mediante negociación."
     }
-   ]
+   ],
+   "simple": [
+    "Una falla de mercado es cuando el mercado, solo, no llega al mejor resultado para la sociedad. Las tres principales: bienes públicos (nadie quiere pagarlos), externalidades (afectas a otros sin pagar o cobrar) e información asimétrica (uno sabe más que el otro)."
+   ],
+   "vida_real": {
+    "titulo": "Ejemplos cotidianos",
+    "texto": "El alumbrado de tu calle es un bien público. El vecino que hace fiesta hasta las 3 a. m. genera una externalidad negativa. Comprar un auto usado sin saber si tiene fallas es información asimétrica."
+   }
   },
   {
    "tema": "juegos",
@@ -376,7 +611,15 @@
      "v": false,
      "por": "Es poco concentrado; muy concentrado es más de 2,500."
     }
-   ]
+   ],
+   "simple": [
+    "La teoría de juegos estudia decisiones cuando lo que te conviene depende de lo que haga el otro.",
+    "Un **equilibrio de Nash** es una situación en la que nadie quiere cambiar su decisión, dado lo que hacen los demás."
+   ],
+   "vida_real": {
+    "titulo": "Dos gasolineras en la misma esquina",
+    "texto": "Si las dos mantienen precios, ganan bien. Pero a cada una le tienta bajar para quedarse con los clientes. Al final ambas bajan y ganan menos: es el dilema del prisionero. En una subasta inglesa (como las del espectro 5G) gana quien más valora y paga la segunda oferta más un incremento."
+   }
   }
  ],
  "formulas": [
@@ -386,7 +629,9 @@
    "expresion": "p1x1 + p2x2 = m;  x1 máx = m/p1;  x2 máx = m/p2;  pendiente = −p1/p2",
    "variables": "m: ingreso; p1, p2: precios; x1, x2: cantidades",
    "ejemplo": "m = 1,200, p1 = 3, p2 = 6 → x1 máx = 400, x2 máx = 200, pendiente = −0.5.",
-   "tema": "presupuesto"
+   "tema": "presupuesto",
+   "palabras": "Lo que gastas en los dos bienes no puede pasar de tu ingreso. Si gastas todo en un bien, compras m entre su precio.",
+   "truco": "Para el máximo de un bien: \"todo mi dinero entre su precio\"."
   },
   {
    "id": "F-MIC-03",
@@ -394,7 +639,9 @@
    "expresion": "A la cantidad: p1' = p1 + t;  ad valorem: p2' = p2(1 + τ);  directo: m' = m − T",
    "variables": "t: impuesto por unidad; τ: tasa ad valorem; T: impuesto de suma fija",
    "ejemplo": "p2 = 10 con τ = 20 % → p2' = 12.",
-   "tema": "presupuesto"
+   "tema": "presupuesto",
+   "palabras": "Un impuesto a la cantidad suma pesos al precio; uno ad valorem suma un porcentaje; uno al ingreso te quita dinero antes de comprar.",
+   "truco": "Cantidad: +t. Valor: ×(1 + τ). Ingreso: m − T."
   },
   {
    "id": "F-MIC-01",
@@ -410,7 +657,9 @@
    "expresion": "π = IT − CT;  IMg = CMg;  en competencia perfecta P = CMg",
    "variables": "IT = P × Q; CT = CF + CV; CMg = ΔCT/ΔQ",
    "ejemplo": "P = 40 y CMg = 4 + 2q → q = 18.",
-   "tema": "costos"
+   "tema": "costos",
+   "palabras": "La ganancia es máxima donde el ingreso de una unidad extra iguala su costo extra.",
+   "truco": "IMg = CMg; en competencia perfecta IMg = P."
   },
   {
    "id": "F-MIC-06",
@@ -450,7 +699,8 @@
    "expresion": "CT = CF + CV;  CTMe = CT/Q;  CVMe = CV/Q;  CMg = ΔCT/ΔQ",
    "variables": "CF: costo fijo; CV: costo variable; Q: cantidad",
    "ejemplo": "Cierre de corto plazo si P < CVMe mínimo.",
-   "tema": "costos"
+   "tema": "costos",
+   "palabras": "Costo total = lo que pagas aunque no produzcas (fijo) + lo que crece con cada unidad (variable)."
   },
   {
    "id": "F-MIC-05",
@@ -491,6 +741,51 @@
    "variables": "",
    "ejemplo": "P = 70 − Q, CMg = 10 + Q, daño 6 → Q* = 27",
    "tema": "fallas"
+  },
+  {
+   "id": "F-EG-MIC-CME",
+   "tema": "costos",
+   "nombre": "Costo medio (costo por unidad)",
+   "expresion": "CMe = CT / q = CF/q + CV/q",
+   "palabras": "Lo que te cuesta, en promedio, cada taco: todo lo que gastaste dividido entre los tacos que hiciste.",
+   "truco": "\"Medio\" = promedio. Si ves \"medio\", divide entre q.",
+   "variables": "CT: costo total; CF: costo fijo; CV: costo variable; q: cantidad",
+   "ejemplo": "CF = 1,500, CV = 1,200, q = 100 → CMe = 27"
+  },
+  {
+   "id": "F-EG-MIC-CMG",
+   "tema": "costos",
+   "nombre": "Costo marginal (costo del siguiente)",
+   "expresion": "CMg = ΔCT / Δq",
+   "palabras": "Cuánto te cuesta hacer UNA unidad más. No es el promedio: es el costo del siguiente taco.",
+   "truco": "\"Marginal\" = \"en el margen\", la orillita: la última unidad.",
+   "ejemplo": "CT pasa de 5,300 a 5,318 al hacer un taco más → CMg = 18"
+  },
+  {
+   "id": "F-EG-MIC-PCMG",
+   "tema": "costos",
+   "nombre": "Maximización del beneficio",
+   "expresion": "P = CMg  (en general, IMg = CMg)",
+   "palabras": "Sigue produciendo mientras te paguen por una unidad extra más de lo que te cuesta; detente cuando se igualan.",
+   "truco": "Pregúntate: \"¿el siguiente taco me deja dinero?\". Si P > CMg, sí; si P < CMg, ya no.",
+   "ejemplo": "P = 25, CMg = 10 + 0.04q → q = 375"
+  },
+  {
+   "id": "F-EG-MIC-PE",
+   "tema": "costos",
+   "nombre": "Punto de equilibrio en unidades",
+   "expresion": "q = CF / (P − CVu)",
+   "palabras": "Cuántas unidades necesitas vender para cubrir tus costos fijos con lo que te deja cada venta.",
+   "truco": "P − CVu es lo que \"sobra\" de cada venta para pagar la renta.",
+   "ejemplo": "CF = 8,000, P = 50, CVu = 30 → 400 unidades"
+  },
+  {
+   "id": "F-EG-MIC-TMS",
+   "tema": "eleccion",
+   "nombre": "Óptimo del consumidor",
+   "expresion": "TMS = UMg₁ / UMg₂ = p₁ / p₂",
+   "palabras": "Compras la mejor canasta cuando lo que tú valoras un bien respecto al otro es igual a lo que el mercado cobra por él.",
+   "truco": "Tu \"tipo de cambio\" personal (TMS) = el \"tipo de cambio\" del mercado (precios)."
   }
  ],
  "casos": [

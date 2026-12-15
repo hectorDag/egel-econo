@@ -2,6 +2,54 @@
  "area": "Proyectos de inversión",
  "lecciones": [
   {
+   "tema": "conceptos",
+   "titulo": "Proyecto de inversión, tipos de inversión y crowding out",
+   "objetivo": "Saber qué es un proyecto de inversión, distinguir la inversión pública de la privada y entender el efecto desplazamiento.",
+   "simple": [
+    "Un proyecto de inversión es un plan para gastar dinero hoy esperando obtener algo mayor después. Toda inversión busca rentabilidad, tiene riesgo y dura un tiempo.",
+    "Si la hace el gobierno es pública (busca bienestar social); si la hace un particular es privada (busca ganancia)."
+   ],
+   "vida_real": {
+    "titulo": "Una cafetería y un hospital",
+    "texto": "Abrir una cafetería es inversión privada: si no deja ganancia, no se hace. Construir un hospital es inversión pública: aunque no deje ganancia en pesos, se justifica por la salud de la población. Si el gobierno pide prestado mucho para el hospital y sube la tasa de interés, quizá la cafetería ya no consiga crédito: eso es el crowding out."
+   },
+   "secciones": [
+    {
+     "titulo": "¿Qué es un proyecto de inversión?",
+     "texto": "Es la **unidad mínima de planeación**: un conjunto de actividades ordenadas para decidir si conviene invertir recursos. Su finalidad, en el caso público, es **crear, ampliar, mejorar, modernizar o recuperar** la capacidad de producir bienes o servicios."
+    },
+    {
+     "titulo": "Pública contra privada",
+     "texto": "Según quién la hace: **pública** (gobierno, busca rentabilidad social) o **privada** (particulares, busca ganancia).\nCriterios de toda inversión: **ser rentable**, **tener riesgo** y **ser temporal**."
+    },
+    {
+     "titulo": "Crowding out",
+     "texto": "Cuando el gasto público se financia con deuda, compite con las empresas por el ahorro disponible; la tasa de interés sube y la inversión privada baja. Es el **efecto desplazamiento**."
+    }
+   ],
+   "comprueba": [
+    {
+     "a": "La inversión pública se justifica únicamente si genera ganancia financiera.",
+     "v": false,
+     "por": "Se justifica por su rentabilidad social, aunque no deje ganancia en pesos."
+    },
+    {
+     "a": "El crowding out reduce la inversión privada.",
+     "v": true,
+     "por": "El gasto público sube la tasa y desplaza a la inversión privada."
+    }
+   ],
+   "clave": [
+    "Proyecto = plan para invertir hoy y obtener más después.",
+    "Pública = gobierno, beneficio social; privada = particulares, ganancia.",
+    "Crowding out = el gasto público desplaza al privado."
+   ],
+   "errores": [
+    "Creer que el crowding out estimula el gasto privado.",
+    "Confundir la finalidad del proyecto con sus fases."
+   ]
+  },
+  {
    "tema": "ciclo",
    "titulo": "Ciclo de proyectos y marco lógico",
    "objetivo": "Identificar las etapas del ciclo de vida de un proyecto público y construir los elementos de la metodología de marco lógico y la MIR.",
@@ -60,7 +108,18 @@
      "v": false,
      "por": "Son factores externos."
     }
-   ]
+   ],
+   "simple": [
+    "Un proyecto pasa por tres fases: se estudia (preinversión), se construye (inversión) y se opera y evalúa (postinversión).",
+    "En la preinversión se va afinando: primero una idea general (perfil), luego se comparan alternativas (prefactibilidad) y al final el estudio detallado (factibilidad), con sus cuatro estudios: mercado, técnico, administrativo y financiero."
+   ],
+   "vida_real": {
+    "titulo": "Abrir un gimnasio",
+    "texto": "Perfil: \"en mi colonia no hay gimnasio\". Prefactibilidad: comparo rentar o construir. Factibilidad: estudio de mercado (cuántos socios), técnico (aparatos y local), administrativo (entrenadores y horarios) y financiero (cuánto dinero y de dónde). Luego construyo (inversión) y, al año, reviso si se cumplió lo planeado (postinversión)."
+   },
+   "diagrama": {
+    "tipo": "ciclo-proyecto"
+   }
   },
   {
    "tema": "social",
@@ -125,6 +184,96 @@
      "v": false,
      "por": "Es una transferencia."
     }
+   ],
+   "simple": [
+    "La evaluación privada pregunta \"¿gana dinero el inversionista?\". La social pregunta \"¿gana la sociedad?\", e incluye efectos que no pasan por la caja: tiempo ahorrado, contaminación, empleos en otros lugares.",
+    "Siempre se compara la situación CON proyecto contra la situación SIN proyecto."
+   ],
+   "vida_real": {
+    "titulo": "El Tren Maya (Actividad 8)",
+    "texto": "Costó unos 470 mil mdp (contra 120 mil anunciados). En 2024 sus ingresos (276 mdp) cubrieron solo 9.7 % de sus gastos (2,837 mdp). Privadamente no es rentable; su evaluación social depende de efectos como el turismo regional, el empleo y los costos ambientales."
+   }
+  },
+  {
+   "tema": "sin-valor",
+   "titulo": "Indicadores sin valor del dinero en el tiempo",
+   "objetivo": "Calcular el periodo de recuperación, la tasa simple de rendimiento y el punto de equilibrio, y saber por qué son indicadores limitados.",
+   "simple": [
+    "Estos indicadores son \"rápidos\": suman pesos de distintos años como si valieran lo mismo. Sirven para una primera idea, pero no para decidir solos.",
+    "El periodo de recuperación responde \"¿en cuánto tiempo recupero lo que invertí?\". La tasa simple de rendimiento, \"¿qué porcentaje de la inversión gano cada año?\". El punto de equilibrio, \"¿cuánto debo vender para no perder?\"."
+   ],
+   "vida_real": {
+    "titulo": "El puesto de jugos",
+    "texto": "Compras un extractor de $12,000 y te deja $3,000 al mes: lo recuperas en 4 meses. Si la renta del puesto es $6,000 y cada jugo te deja $15 libres, necesitas vender 400 jugos al mes para no perder."
+   },
+   "secciones": [
+    {
+     "titulo": "Periodo de recuperación (PR)",
+     "texto": "Con flujos iguales: PR = inversión / flujo anual. Con flujos distintos, se acumulan hasta cubrir la inversión y se calcula la fracción del último año.\nDesventaja: ignora el valor del dinero en el tiempo y lo que pasa después de recuperar."
+    },
+    {
+     "titulo": "Tasa simple de rendimiento (TSR) y tasa promedio",
+     "texto": "TSR = utilidad neta anual / inversión. La tasa promedio usa la utilidad promedio de varios años."
+    },
+    {
+     "titulo": "Punto de equilibrio y presupuesto",
+     "texto": "Punto de equilibrio = CF / (P − CVu): ventas donde no hay utilidad ni pérdida. Sirve para conocer las ventas mínimas, separar costos fijos y variables y fijar precios mínimos.\nEl **presupuesto** detalla ingresos y egresos esperados durante la vida del proyecto. El **valor nominal** es el precio de referencia impreso en un título al emitirse."
+    }
+   ],
+   "tabla": {
+    "titulo": "¿Considera el valor del dinero en el tiempo?",
+    "encabezados": [
+     "No lo considera",
+     "Sí lo considera"
+    ],
+    "filas": [
+     [
+      "Periodo de recuperación",
+      "VPN (valor presente neto)"
+     ],
+     [
+      "Tasa simple de rendimiento",
+      "TIR (tasa interna de rendimiento)"
+     ],
+     [
+      "Tasa promedio de rendimiento",
+      "Relación beneficio/costo"
+     ],
+     [
+      "Punto de equilibrio",
+      "Periodo de recuperación descontado"
+     ]
+    ]
+   },
+   "ejemplo": {
+    "enunciado": "Inversión de $150,000 con flujos de $50,000, $40,000, $30,000 y $60,000. ¿Periodo de recuperación?",
+    "pasos": [
+     "Acumula: año 1 = 50,000; año 2 = 90,000; año 3 = 120,000.",
+     "Faltan 150,000 − 120,000 = 30,000.",
+     "El año 4 da 60,000: se necesita 30,000/60,000 = 0.5 del año.",
+     "PR = 3.5 años."
+    ]
+   },
+   "comprueba": [
+    {
+     "a": "El periodo de recuperación considera el valor del dinero en el tiempo.",
+     "v": false,
+     "por": "Suma pesos de distintos años como si valieran igual."
+    },
+    {
+     "a": "El punto de equilibrio indica cuántas unidades hay que vender para no ganar ni perder.",
+     "v": true,
+     "por": "Es donde ingresos totales = costos totales."
+    }
+   ],
+   "clave": [
+    "Sin valor del dinero: PR, TSR, tasa promedio, punto de equilibrio.",
+    "PR = inversión / flujo anual.",
+    "PE = CF / (P − CVu)."
+   ],
+   "errores": [
+    "Poner el VPN entre los indicadores sin valor del dinero.",
+    "Olvidar restar el costo variable en el punto de equilibrio."
    ]
   },
   {
@@ -186,7 +335,16 @@
      "v": false,
      "por": "También suma los costos anuales de operación."
     }
-   ]
+   ],
+   "simple": [
+    "Un peso hoy vale más que un peso mañana, porque hoy lo puedes invertir. Por eso, para comparar, todo se \"trae a hoy\" dividiendo entre (1 + i) por cada año.",
+    "VPN = lo que valen hoy todos los flujos menos lo que inviertes. Si es positivo, el proyecto rinde más que tu tasa exigida. La TIR es la tasa que deja el VPN en cero: el rendimiento propio del proyecto."
+   ],
+   "vida_real": {
+    "titulo": "¿Préstamo a tu primo?",
+    "texto": "Tu primo te pide $10,000 y promete devolverte $11,000 en un año. Si en CETES ganas 10 %, en un año tendrías $11,000 de todos modos: el VPN del préstamo es cero. Si promete $11,500, el VPN es positivo; si promete $10,500, negativo."
+   },
+   "interactivo": "vpn"
   },
   {
    "tema": "riesgo",
@@ -247,7 +405,16 @@
      "v": false,
      "por": "Es el precio menos el costo variable."
     }
-   ]
+   ],
+   "simple": [
+    "Los flujos del futuro no son seguros. Por eso se calcula un VPN esperado (el promedio) y una desviación estándar (qué tanto puede variar).",
+    "Con esos dos números y la curva normal se calcula la probabilidad de perder dinero: P(VPN ≤ 0)."
+   ],
+   "vida_real": {
+    "titulo": "Tu Actividad 7",
+    "texto": "El proyecto tenía un VPN esperado de $208,657 pero con una desviación de $411,926: mucha incertidumbre. Resultado: 30.62 % de probabilidad de perder. ¿Lo harías? Un inversionista conservador probablemente no; uno agresivo, quizá sí."
+   },
+   "interactivo": "riesgo-vpn"
   }
  ],
  "formulas": [
@@ -298,6 +465,65 @@
    "variables": "CF: costos fijos; P: precio; CVu: costo variable unitario",
    "ejemplo": "200,000/(50 − 30) = 10,000 unidades.",
    "tema": "riesgo"
+  },
+  {
+   "id": "F-EG-PRO-VPN",
+   "tema": "vpn-tir",
+   "nombre": "Valor presente neto (VPN)",
+   "expresion": "VPN = −I₀ + Σ Fₜ / (1 + i)ᵗ",
+   "palabras": "Trae cada flujo futuro a pesos de hoy, súmalos y réstales la inversión. Si queda positivo, el proyecto rinde más que tu tasa exigida.",
+   "truco": "Dividir entre (1 + i)ᵗ es \"quitarle los intereses\" de t años."
+  },
+  {
+   "id": "F-EG-PRO-TIR",
+   "tema": "vpn-tir",
+   "nombre": "Tasa interna de rendimiento (TIR)",
+   "expresion": "TIR = i tal que VPN = 0",
+   "palabras": "La tasa que hace que el proyecto apenas recupere la inversión. Si es mayor que la tasa que exiges, conviene.",
+   "truco": "Se encuentra probando tasas (gráfica o interpolación) hasta que el VPN cambie de signo."
+  },
+  {
+   "id": "F-EG-PRO-BC",
+   "tema": "vpn-tir",
+   "nombre": "Relación beneficio/costo",
+   "expresion": "B/C = VP de beneficios / inversión",
+   "palabras": "Cuántos pesos (de hoy) regresan por cada peso invertido. Mayor que 1: conviene."
+  },
+  {
+   "id": "F-EG-PRO-VF",
+   "tema": "vpn-tir",
+   "nombre": "Valor futuro y presente",
+   "expresion": "VF = VP(1 + i)ⁿ ;  VP = VF / (1 + i)ⁿ",
+   "palabras": "Hacia el futuro se multiplica por (1 + i) cada año; hacia hoy se divide."
+  },
+  {
+   "id": "F-EG-PRO-PR",
+   "tema": "sin-valor",
+   "nombre": "Periodo de recuperación",
+   "expresion": "PR = I₀ / flujo anual (flujos iguales)",
+   "palabras": "En cuánto tiempo recuperas lo que invertiste, sin descontar."
+  },
+  {
+   "id": "F-EG-PRO-TSR",
+   "tema": "sin-valor",
+   "nombre": "Tasa simple de rendimiento",
+   "expresion": "TSR = utilidad neta anual / inversión",
+   "palabras": "Qué porcentaje de lo invertido ganas cada año."
+  },
+  {
+   "id": "F-EG-PRO-RIESGO",
+   "tema": "riesgo",
+   "nombre": "Probabilidad de pérdida",
+   "expresion": "z = (0 − E(VPN)) / σ ;  P(VPN ≤ 0) = P(Z ≤ z)",
+   "palabras": "Cuántas desviaciones estándar está el cero por debajo del VPN esperado; con eso se busca el área en la tabla normal.",
+   "truco": "Excel: =DISTR.NORM.N(0; E; σ; VERDADERO)"
+  },
+  {
+   "id": "F-EG-PRO-SIGMA",
+   "tema": "riesgo",
+   "nombre": "Desviación estándar del VPN",
+   "expresion": "Independientes: σ = √[Σ σₜ² / (1+i)²ᵗ] ; correlacionados: σ = Σ σₜ / (1+i)ᵗ",
+   "palabras": "Si los años son independientes, los riesgos se compensan (raíz de la suma de cuadrados); si están correlacionados, se suman."
   }
  ],
  "casos": [

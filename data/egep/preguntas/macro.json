@@ -577,6 +577,926 @@
  {
   "area": "Macroeconomía",
   "num": 26,
+  "pregunta": "¿Por qué el PIB solo cuenta los bienes y servicios finales y no los intermedios?",
+  "opciones": [
+   "Para no contar dos veces el mismo valor",
+   "Porque los intermedios no pagan impuestos",
+   "Porque los intermedios se importan"
+  ],
+  "respuesta": "Para no contar dos veces el mismo valor",
+  "explicacion": "El valor de la harina ya va incluido en el precio del pan; si se contaran ambos, la harina se sumaría dos veces.",
+  "por_que_no": {
+   "Porque los intermedios no pagan impuestos": "Los bienes intermedios sí pagan impuestos; ese no es el motivo.",
+   "Porque los intermedios se importan": "Muchos intermedios se producen en el país; el problema es la doble contabilidad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 27,
+  "pregunta": "Un país tiene consumo de 700, inversión de 200, gasto de gobierno de 150, exportaciones de 300 e importaciones de 250 (miles de millones). ¿Cuál es su PIB por el método del gasto?",
+  "opciones": [
+   "1,100",
+   "1,600",
+   "1,050"
+  ],
+  "respuesta": "1,100",
+  "explicacion": "PIB = C + I + G + X − M = 700 + 200 + 150 + 300 − 250 = 1,100.",
+  "por_que_no": {
+   "1,600": "Suma las importaciones en lugar de restarlas: lo importado no se produjo en el país.",
+   "1,050": "Olvida las exportaciones netas (X − M)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "pib",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-01"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 28,
+  "pregunta": "Una economía tiene un valor agregado bruto de 1,000, impuestos a los productos de 120 y subvenciones de 20. ¿Cuál es su PIB por el método del valor agregado?",
+  "opciones": [
+   "1,100",
+   "1,140",
+   "880"
+  ],
+  "respuesta": "1,100",
+  "explicacion": "PIB = VAB + impuestos − subvenciones = 1,000 + 120 − 20 = 1,100.",
+  "por_que_no": {
+   "1,140": "Suma las subvenciones en lugar de restarlas.",
+   "880": "Resta los impuestos y suma las subvenciones: está al revés."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "pib",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 29,
+  "pregunta": "Una armadora japonesa produce autos en Guanajuato. Ese valor se cuenta en:",
+  "opciones": [
+   "El PIB de México",
+   "El PIB de Japón",
+   "El PNB de México"
+  ],
+  "respuesta": "El PIB de México",
+  "explicacion": "El PIB cuenta lo producido dentro del territorio, sin importar quién es el dueño.",
+  "por_que_no": {
+   "El PIB de Japón": "Japón lo cuenta en su PNB (producto de sus nacionales), no en su PIB.",
+   "El PNB de México": "El PNB de México cuenta lo producido por mexicanos, estén donde estén."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 30,
+  "pregunta": "Ordena de lo más general a lo más particular: 1) Cuenta corriente 2) Balanza de pagos 3) Balanza comercial",
+  "opciones": [
+   "2, 1, 3",
+   "3, 1, 2",
+   "1, 2, 3"
+  ],
+  "respuesta": "2, 1, 3",
+  "explicacion": "La balanza de pagos contiene la cuenta corriente, y esta contiene la balanza comercial.",
+  "por_que_no": {
+   "3, 1, 2": "Va de lo particular a lo general: al revés.",
+   "1, 2, 3": "La cuenta corriente es parte de la balanza de pagos, no al revés."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "pib",
+  "tipo": "ordenamiento",
+  "formato": "ordenamiento",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 31,
+  "pregunta": "El PIB nominal de un año es 3,300 y el PIB real (a precios del año base) es 3,000. ¿Cuál es el deflactor del PIB?",
+  "opciones": [
+   "110",
+   "90.9",
+   "10"
+  ],
+  "respuesta": "110",
+  "explicacion": "Deflactor = (PIB nominal / PIB real) × 100 = 3,300/3,000 × 100 = 110. Los precios están 10 % arriba del año base.",
+  "por_que_no": {
+   "90.9": "Es real/nominal × 100: invierte el cociente.",
+   "10": "10 es el aumento de precios en %, no el índice."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-02"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 32,
+  "pregunta": "El PIB nominal es 5,000 y el deflactor es 125. ¿Cuál es el PIB real?",
+  "opciones": [
+   "4,000",
+   "6,250",
+   "5,125"
+  ],
+  "respuesta": "4,000",
+  "explicacion": "PIB real = PIB nominal / (deflactor/100) = 5,000/1.25 = 4,000. Se le quita el efecto de los precios.",
+  "por_que_no": {
+   "6,250": "Multiplica en lugar de dividir: infla todavía más.",
+   "5,125": "Suma el deflactor; no tiene sentido económico."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-02"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 33,
+  "pregunta": "El PIB real pasó de 2,100 a 2,163. ¿Cuál fue la tasa de crecimiento?",
+  "opciones": [
+   "3.0 %",
+   "2.9 %",
+   "63 %"
+  ],
+  "respuesta": "3.0 %",
+  "explicacion": "Tasa = (PIBₜ − PIBₜ₋₁)/PIBₜ₋₁ = (2,163 − 2,100)/2,100 = 0.03 = 3.0 %.",
+  "por_que_no": {
+   "2.9 %": "Divide entre el año nuevo (63/2,163 = 2.9 %): se divide entre el año anterior.",
+   "63 %": "63 es el aumento absoluto, no la tasa."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-03"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 34,
+  "pregunta": "Un país tiene un PIB de 30 billones de pesos y 130 millones de habitantes. ¿Cuál es su PIB per cápita aproximado?",
+  "opciones": [
+   "230,769 pesos",
+   "4.3 pesos",
+   "23,077 pesos"
+  ],
+  "respuesta": "230,769 pesos",
+  "explicacion": "PIB per cápita = PIB / población = 30,000,000,000,000 / 130,000,000 ≈ 230,769 pesos.",
+  "por_que_no": {
+   "4.3 pesos": "Invierte el cociente.",
+   "23,077 pesos": "Se equivoca por un cero al convertir billones."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 35,
+  "pregunta": "¿Por qué para comparar el crecimiento entre años se usa el PIB real y no el nominal?",
+  "opciones": [
+   "Porque el nominal puede subir solo por inflación, sin producir más",
+   "Porque el real incluye las importaciones",
+   "Porque el nominal no incluye servicios"
+  ],
+  "respuesta": "Porque el nominal puede subir solo por inflación, sin producir más",
+  "explicacion": "El PIB real usa precios de un año base y mide solo el cambio en cantidades.",
+  "por_que_no": {
+   "Porque el real incluye las importaciones": "Ambos excluyen importaciones del cálculo final.",
+   "Porque el nominal no incluye servicios": "Ambos incluyen servicios."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "pib-real",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 36,
+  "pregunta": "Según tu Actividad 3, ¿cómo fue el crecimiento promedio del PIB de México en 1934–1982 comparado con 1983–2020?",
+  "opciones": [
+   "6.05 % frente a 1.94 %",
+   "1.94 % frente a 6.05 %",
+   "3 % en ambos periodos"
+  ],
+  "respuesta": "6.05 % frente a 1.94 %",
+  "explicacion": "El periodo de industrialización y desarrollo estabilizador creció mucho más rápido; desde 1983 el crecimiento fue bajo y con 7 años de caída.",
+  "por_que_no": {
+   "1.94 % frente a 6.05 %": "Está al revés.",
+   "3 % en ambos periodos": "Los periodos fueron muy distintos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "pib-real",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 37,
+  "pregunta": "El INPC pasó de 130 a 135.2 en un año. ¿Cuál fue la inflación anual?",
+  "opciones": [
+   "4.0 %",
+   "5.2 %",
+   "3.8 %"
+  ],
+  "respuesta": "4.0 %",
+  "explicacion": "Inflación = (135.2 − 130)/130 = 0.04 = 4 %.",
+  "por_que_no": {
+   "5.2 %": "5.2 es la diferencia en puntos, no en porcentaje.",
+   "3.8 %": "Divide entre 135.2: se divide entre el índice inicial."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "indicadores",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-04"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 38,
+  "pregunta": "En una ciudad hay 60,000 personas ocupadas y 2,500 desocupadas que buscan trabajo. ¿Cuál es la tasa de desempleo?",
+  "opciones": [
+   "4.0 %",
+   "4.2 %",
+   "2.5 %"
+  ],
+  "respuesta": "4.0 %",
+  "explicacion": "Tasa de desempleo = desocupados / población económicamente activa = 2,500 / (60,000 + 2,500) = 4.0 %.",
+  "por_que_no": {
+   "4.2 %": "Divide entre los ocupados (2,500/60,000 = 4.2 %); la PEA incluye también a los desocupados.",
+   "2.5 %": "No corresponde a ningún cociente correcto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "indicadores",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-04"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 39,
+  "pregunta": "Relación que dice que cuando el desempleo sube por encima de su tasa natural, el PIB cae por debajo de su potencial.",
+  "opciones": [
+   "Ley de Okun",
+   "Curva de Phillips",
+   "Regla de Taylor"
+  ],
+  "respuesta": "Ley de Okun",
+  "explicacion": "Okun relaciona desempleo y producción: más desempleo, menos PIB.",
+  "por_que_no": {
+   "Curva de Phillips": "Phillips relaciona inflación y desempleo.",
+   "Regla de Taylor": "Taylor es una regla para fijar la tasa de interés del banco central."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "indicadores",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 40,
+  "pregunta": "Encuesta del INEGI con la que se mide el desempleo en México.",
+  "opciones": [
+   "ENOE (Encuesta Nacional de Ocupación y Empleo)",
+   "INPC",
+   "ENIGH"
+  ],
+  "respuesta": "ENOE (Encuesta Nacional de Ocupación y Empleo)",
+  "explicacion": "La ENOE mide la ocupación, el desempleo y la informalidad.",
+  "por_que_no": {
+   "INPC": "El INPC mide la inflación.",
+   "ENIGH": "La ENIGH mide ingresos y gastos de los hogares."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "indicadores",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 41,
+  "pregunta": "México exportó mercancías por 593 mil mdd e importó 598 mil mdd. ¿Cuál fue el saldo de la balanza comercial?",
+  "opciones": [
+   "Déficit de 5 mil mdd",
+   "Superávit de 5 mil mdd",
+   "Superávit de 1,191 mil mdd"
+  ],
+  "respuesta": "Déficit de 5 mil mdd",
+  "explicacion": "Saldo = X − M = 593 − 598 = −5: se importó más de lo que se exportó.",
+  "por_que_no": {
+   "Superávit de 5 mil mdd": "El signo está al revés: X < M es déficit.",
+   "Superávit de 1,191 mil mdd": "Suma exportaciones e importaciones; el saldo es la diferencia."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "balanza",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 42,
+  "pregunta": "Las remesas que envían los mexicanos que trabajan en Estados Unidos se registran en:",
+  "opciones": [
+   "La cuenta corriente",
+   "La balanza comercial",
+   "La cuenta financiera"
+  ],
+  "respuesta": "La cuenta corriente",
+  "explicacion": "Son transferencias: forman parte de la cuenta corriente, pero no de la balanza comercial (que solo registra mercancías).",
+  "por_que_no": {
+   "La balanza comercial": "La balanza comercial solo registra mercancías.",
+   "La cuenta financiera": "La cuenta financiera registra inversión y préstamos, no transferencias."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "balanza",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 43,
+  "pregunta": "Observa la gráfica: el equilibrio E entre la DA y la OA de corto plazo queda a la izquierda de la OA de largo plazo. ¿Qué política ayudaría a cerrar la brecha?",
+  "opciones": [
+   "Una política fiscal o monetaria expansiva",
+   "Una política fiscal contractiva",
+   "Subir la tasa de interés"
+  ],
+  "respuesta": "Una política fiscal o monetaria expansiva",
+  "explicacion": "Es una brecha recesiva: hace falta más demanda. Más gasto o menores tasas mueven la DA a la derecha.",
+  "por_que_no": {
+   "Una política fiscal contractiva": "Recortar gasto mueve la DA a la izquierda y agrava la recesión.",
+   "Subir la tasa de interés": "Subir la tasa frena la inversión y el consumo: contrae la DA."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "oa-da",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "grafica": {
+   "tipo": "oa-da",
+   "caso": "recesiva"
+  }
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 44,
+  "pregunta": "Observa la gráfica: el equilibrio E queda a la derecha de la OA de largo plazo. ¿Qué describe?",
+  "opciones": [
+   "Una brecha inflacionaria",
+   "Una brecha recesiva",
+   "El equilibrio de largo plazo"
+  ],
+  "respuesta": "Una brecha inflacionaria",
+  "explicacion": "Se produce más que el pleno empleo; la presión sobre los recursos sube los precios.",
+  "por_que_no": {
+   "Una brecha recesiva": "La recesiva queda a la izquierda.",
+   "El equilibrio de largo plazo": "En el largo plazo E está justo sobre la línea vertical."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "oa-da",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "grafica": {
+   "tipo": "oa-da",
+   "caso": "inflacionaria"
+  }
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 45,
+  "pregunta": "La crisis de 2009 fue principalmente un choque de demanda. ¿Qué curva se desplazó y hacia dónde?",
+  "opciones": [
+   "La DA hacia la izquierda",
+   "La OA hacia la derecha",
+   "La OA de largo plazo hacia la derecha"
+  ],
+  "respuesta": "La DA hacia la izquierda",
+  "explicacion": "Cayeron el consumo, la inversión y las exportaciones: la demanda agregada se contrajo.",
+  "por_que_no": {
+   "La OA hacia la derecha": "Un desplazamiento de la OA a la derecha sería una mejora en la producción.",
+   "La OA de largo plazo hacia la derecha": "La OA de largo plazo cambia por capacidad productiva, no por una crisis financiera."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 46,
+  "pregunta": "En 2020 la pandemia cerró fábricas y al mismo tiempo la gente dejó de gastar. ¿Qué tipo de choque fue?",
+  "opciones": [
+   "De oferta y de demanda a la vez",
+   "Solo de demanda",
+   "Solo de oferta"
+  ],
+  "respuesta": "De oferta y de demanda a la vez",
+  "explicacion": "Se movieron hacia la izquierda tanto la OA (no se podía producir) como la DA (no se gastaba).",
+  "por_que_no": {
+   "Solo de demanda": "También se interrumpió la producción.",
+   "Solo de oferta": "También cayó el gasto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 47,
+  "pregunta": "Si el gobierno aumenta su gasto en infraestructura, en el modelo OA-DA de corto plazo:",
+  "opciones": [
+   "La DA se desplaza a la derecha; suben la producción y los precios",
+   "La OA se desplaza a la izquierda; bajan la producción y los precios",
+   "No cambia nada en el corto plazo"
+  ],
+  "respuesta": "La DA se desplaza a la derecha; suben la producción y los precios",
+  "explicacion": "El gasto público es un componente de la DA (C + I + G + X − M).",
+  "por_que_no": {
+   "La OA se desplaza a la izquierda; bajan la producción y los precios": "El gasto no reduce la capacidad de producir.",
+   "No cambia nada en el corto plazo": "En el corto plazo sí cambia la producción."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 48,
+  "pregunta": "Si la propensión marginal a consumir es 0.75, ¿cuánto vale el multiplicador keynesiano?",
+  "opciones": [
+   "4",
+   "1.33",
+   "0.25"
+  ],
+  "respuesta": "4",
+  "explicacion": "Multiplicador = 1/(1 − PMC) = 1/(1 − 0.75) = 1/0.25 = 4.",
+  "por_que_no": {
+   "1.33": "1/0.75 = 1.33: divide entre la PMC en lugar de la PMS.",
+   "0.25": "0.25 es la propensión a ahorrar, no el multiplicador."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "consumo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-05"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 49,
+  "pregunta": "La PMC es 0.8 y el gobierno aumenta su gasto en 50 mil millones. ¿Cuánto aumenta el ingreso?",
+  "opciones": [
+   "250 mil millones",
+   "62.5 mil millones",
+   "40 mil millones"
+  ],
+  "respuesta": "250 mil millones",
+  "explicacion": "k = 1/(1 − 0.8) = 5. ΔY = 5 × 50 = 250 mil millones.",
+  "por_que_no": {
+   "62.5 mil millones": "Usa 1/0.8 = 1.25 como multiplicador.",
+   "40 mil millones": "Multiplica por la PMC (0.8 × 50): es solo la primera ronda de consumo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "consumo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-05"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 50,
+  "pregunta": "Si la propensión marginal a ahorrar es 0.1, ¿cuál es la propensión marginal a consumir?",
+  "opciones": [
+   "0.9",
+   "0.1",
+   "10"
+  ],
+  "respuesta": "0.9",
+  "explicacion": "PMC + PMS = 1, porque cada peso extra se gasta o se ahorra: PMC = 1 − 0.1 = 0.9.",
+  "por_que_no": {
+   "0.1": "Es la PMS misma.",
+   "10": "10 es el multiplicador (1/0.1), no la PMC."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "consumo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 51,
+  "pregunta": "Relaciona cada teoría del consumo con su autor. A) Renta permanente B) Ciclo vital C) Consumo depende del ingreso actual. 1) Keynes 2) Friedman 3) Modigliani",
+  "opciones": [
+   "A-2, B-3, C-1",
+   "A-3, B-2, C-1",
+   "A-1, B-3, C-2"
+  ],
+  "respuesta": "A-2, B-3, C-1",
+  "explicacion": "Friedman: renta permanente. Modigliani: ciclo vital (ahorrar al trabajar, desahorrar al jubilarse). Keynes: ingreso actual.",
+  "por_que_no": {
+   "A-3, B-2, C-1": "Invierte a Friedman y Modigliani.",
+   "A-1, B-3, C-2": "Pone a Keynes con la renta permanente."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "consumo",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 52,
+  "pregunta": "Un estudiante pide prestado hoy porque espera ganar más cuando se titule. ¿Qué teoría lo explica mejor?",
+  "opciones": [
+   "Hipótesis del ciclo vital",
+   "Teoría keynesiana del consumo",
+   "Multiplicador keynesiano"
+  ],
+  "respuesta": "Hipótesis del ciclo vital",
+  "explicacion": "Se suaviza el consumo a lo largo de la vida: se pide prestado de joven, se ahorra al trabajar y se desahorra al jubilarse.",
+  "por_que_no": {
+   "Teoría keynesiana del consumo": "Keynes liga el consumo al ingreso de hoy, que es bajo.",
+   "Multiplicador keynesiano": "El multiplicador explica la propagación del gasto, no la decisión de endeudarse."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "consumo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 53,
+  "pregunta": "En el modelo IS-LM, un aumento del gasto público desplaza:",
+  "opciones": [
+   "La curva IS a la derecha",
+   "La curva LM a la derecha",
+   "La curva LM a la izquierda"
+  ],
+  "respuesta": "La curva IS a la derecha",
+  "explicacion": "La IS representa el mercado de bienes; la política fiscal la mueve. Suben el ingreso y la tasa de interés.",
+  "por_que_no": {
+   "La curva LM a la derecha": "La LM la mueve la política monetaria (oferta de dinero).",
+   "La curva LM a la izquierda": "La LM se mueve a la izquierda si baja la oferta de dinero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "is-lm",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 54,
+  "pregunta": "Si el Banco Central aumenta la oferta de dinero, en el modelo IS-LM:",
+  "opciones": [
+   "La LM se desplaza a la derecha y baja la tasa de interés",
+   "La IS se desplaza a la izquierda",
+   "La LM se desplaza a la izquierda y sube la tasa"
+  ],
+  "respuesta": "La LM se desplaza a la derecha y baja la tasa de interés",
+  "explicacion": "Más dinero abarata el crédito: baja la tasa, sube la inversión y el ingreso.",
+  "por_que_no": {
+   "La IS se desplaza a la izquierda": "La IS no la mueve la política monetaria.",
+   "La LM se desplaza a la izquierda y sube la tasa": "Eso pasaría con una política monetaria contractiva."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "is-lm",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 55,
+  "pregunta": "Relaciona. A) Curva IS B) Curva LM. 1) Equilibrio en el mercado de dinero 2) Equilibrio en el mercado de bienes",
+  "opciones": [
+   "A-2, B-1",
+   "A-1, B-2",
+   "A-2, B-2"
+  ],
+  "respuesta": "A-2, B-1",
+  "explicacion": "IS: inversión = ahorro (bienes). LM: demanda de dinero = oferta de dinero (liquidez y dinero).",
+  "por_que_no": {
+   "A-1, B-2": "Invierte los mercados.",
+   "A-2, B-2": "Cada curva representa un mercado distinto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "is-lm",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 1
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 56,
+  "pregunta": "Según el modelo Mundell-Fleming, con tipo de cambio fijo, ¿qué política es más eficaz para aumentar el ingreso?",
+  "opciones": [
+   "La política fiscal",
+   "La política monetaria",
+   "Ambas son igual de ineficaces"
+  ],
+  "respuesta": "La política fiscal",
+  "explicacion": "Con tipo de cambio fijo el banco central debe defender la paridad y pierde control de la cantidad de dinero; el gasto público sí mueve el ingreso.",
+  "por_que_no": {
+   "La política monetaria": "Con tipo fijo la política monetaria se neutraliza al defender el tipo de cambio.",
+   "Ambas son igual de ineficaces": "La fiscal sí es eficaz con tipo fijo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 57,
+  "pregunta": "Según Mundell-Fleming, con tipo de cambio flexible, ¿qué política es más eficaz?",
+  "opciones": [
+   "La política monetaria",
+   "La política fiscal",
+   "Ninguna"
+  ],
+  "respuesta": "La política monetaria",
+  "explicacion": "Con tipo flexible, la expansión monetaria baja la tasa, deprecia la moneda y sube las exportaciones netas.",
+  "por_que_no": {
+   "La política fiscal": "Con tipo flexible el gasto público sube la tasa, aprecia la moneda y desplaza exportaciones.",
+   "Ninguna": "La monetaria sí funciona con tipo flexible."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 58,
+  "pregunta": "¿Cuál es la meta de inflación del Banco de México?",
+  "opciones": [
+   "3 % con un intervalo de ± 1 punto",
+   "5 % sin intervalo",
+   "0 %"
+  ],
+  "respuesta": "3 % con un intervalo de ± 1 punto",
+  "explicacion": "Banxico adoptó objetivos de inflación en 2001; su meta es 3 % ± 1.",
+  "por_que_no": {
+   "5 % sin intervalo": "La meta es 3 %, no 5 %.",
+   "0 %": "Una inflación de 0 % no es la meta."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 59,
+  "pregunta": "Año en que el Banco de México obtuvo su autonomía.",
+  "opciones": [
+   "1994",
+   "2001",
+   "1982"
+  ],
+  "respuesta": "1994",
+  "explicacion": "La autonomía entró en vigor en 1994; en 2001 adoptó el esquema de objetivos de inflación.",
+  "por_que_no": {
+   "2001": "2001 es la adopción de objetivos de inflación.",
+   "1982": "1982 es la nacionalización de la banca."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 60,
+  "pregunta": "Combinación coordinada de política fiscal y monetaria para alcanzar objetivos macroeconómicos.",
+  "opciones": [
+   "Policy mix",
+   "Crowding out",
+   "Señoreaje"
+  ],
+  "respuesta": "Policy mix",
+  "explicacion": "Es la mezcla de políticas, como la que comparaste en tu Actividad 6 entre el desarrollo estabilizador y el periodo desde 1983.",
+  "por_que_no": {
+   "Crowding out": "El crowding out es el desplazamiento del gasto privado por el público.",
+   "Señoreaje": "El señoreaje es el ingreso por emitir dinero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 61,
+  "pregunta": "Si el PIB crece 3.5 % al año, ¿en cuántos años se duplica, según la regla del 70?",
+  "opciones": [
+   "20 años",
+   "35 años",
+   "7 años"
+  ],
+  "respuesta": "20 años",
+  "explicacion": "Años ≈ 70 / tasa = 70 / 3.5 = 20.",
+  "por_que_no": {
+   "35 años": "Divide 70 entre 2 en lugar de entre la tasa.",
+   "7 años": "7 años sería con una tasa de 10 %."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "crecimiento",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-06"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 62,
+  "pregunta": "Con el crecimiento promedio de 1.94 % de 1983–2020, ¿en cuántos años se duplicaría el PIB de México?",
+  "opciones": [
+   "Unos 36 años",
+   "Unos 12 años",
+   "Unos 19 años"
+  ],
+  "respuesta": "Unos 36 años",
+  "explicacion": "70 / 1.94 ≈ 36.1 años. Con 6.05 % bastaban unos 12 años (Actividad 5).",
+  "por_que_no": {
+   "Unos 12 años": "12 años corresponde a 6.05 %.",
+   "Unos 19 años": "19 años corresponde a una tasa cercana a 3.7 %."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "crecimiento",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-06"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 63,
+  "pregunta": "En la función de producción agregada Y = f(K, L), ¿qué representan K y L?",
+  "opciones": [
+   "Capital y trabajo",
+   "Consumo y ahorro",
+   "Conocimiento y tierra"
+  ],
+  "respuesta": "Capital y trabajo",
+  "explicacion": "La producción depende del capital (máquinas, edificios) y del trabajo (horas, trabajadores).",
+  "por_que_no": {
+   "Consumo y ahorro": "El consumo y el ahorro son usos del ingreso, no factores.",
+   "Conocimiento y tierra": "La tierra se suele incluir aparte; K es capital."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "crecimiento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 64,
+  "pregunta": "En el modelo de Solow, ¿qué ocurre en el estado estacionario?",
+  "opciones": [
+   "La inversión iguala a la depreciación y el capital por trabajador deja de cambiar",
+   "El ahorro es cero",
+   "El PIB deja de existir"
+  ],
+  "respuesta": "La inversión iguala a la depreciación y el capital por trabajador deja de cambiar",
+  "explicacion": "Δk = s·f(k) − δk = 0: lo que se invierte solo alcanza para reponer el capital desgastado.",
+  "por_que_no": {
+   "El ahorro es cero": "Sí hay ahorro; solo que alcanza justo para reponer el capital.",
+   "El PIB deja de existir": "El PIB sigue existiendo; solo deja de crecer por trabajador."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "solow",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 65,
+  "pregunta": "Según Solow, ¿qué permite un crecimiento sostenido del ingreso por trabajador en el largo plazo?",
+  "opciones": [
+   "El progreso tecnológico",
+   "Aumentar la tasa de ahorro cada año",
+   "Aumentar la población"
+  ],
+  "respuesta": "El progreso tecnológico",
+  "explicacion": "Más ahorro sube el nivel de capital, pero por los rendimientos decrecientes el crecimiento se agota; solo la tecnología lo sostiene.",
+  "por_que_no": {
+   "Aumentar la tasa de ahorro cada año": "El ahorro no puede subir para siempre y tiene rendimientos decrecientes.",
+   "Aumentar la población": "Más población reduce el capital por trabajador."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "solow",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 66,
+  "pregunta": "Nivel de capital del estado estacionario que maximiza el consumo por trabajador.",
+  "opciones": [
+   "Regla de oro",
+   "Trampa de liquidez",
+   "Convergencia condicional"
+  ],
+  "respuesta": "Regla de oro",
+  "explicacion": "Con una función Cobb-Douglas se alcanza cuando la tasa de ahorro es igual a la participación del capital (s = α).",
+  "por_que_no": {
+   "Trampa de liquidez": "La trampa de liquidez es cuando la política monetaria pierde efecto con tasas muy bajas.",
+   "Convergencia condicional": "La convergencia condicional dice que países con fundamentos parecidos tienden al mismo ingreso."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "solow",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 67,
   "pregunta": "¿Cuál es el PIB real de 2024, a precios de 2023?",
   "opciones": [
    "2,760",
@@ -601,7 +1521,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 27,
+  "num": 68,
   "pregunta": "¿Cuál es el deflactor del PIB en 2024?",
   "opciones": [
    "87",
@@ -626,7 +1546,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 28,
+  "num": 69,
   "pregunta": "¿Cuál fue la tasa de crecimiento del PIB real entre 2023 y 2024?",
   "opciones": [
    "38 %",
@@ -651,7 +1571,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 29,
+  "num": 70,
   "pregunta": "¿Qué estudia la macroeconomía?",
   "opciones": [
    "La economía en su conjunto: producción total, nivel general de precios, empleo y relaciones con el exterior",
@@ -674,7 +1594,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 30,
+  "num": 71,
   "pregunta": "En macroeconomía se habla de un \"agente representativo\". ¿A qué se refiere?",
   "opciones": [
    "Al diputado que aprueba el presupuesto",
@@ -697,7 +1617,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 31,
+  "num": 72,
   "pregunta": "¿Qué agente macroeconómico fija la tasa de interés y controla la cantidad de dinero?",
   "opciones": [
    "El gobierno, mediante la política fiscal",
@@ -720,7 +1640,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 32,
+  "num": 73,
   "pregunta": "Selecciona las DOS acciones que corresponden a la política fiscal.",
   "opciones": [
    "Cambiar el gasto público",
@@ -745,7 +1665,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 33,
+  "num": 74,
   "pregunta": "¿Cuál es la definición correcta del PIB?",
   "opciones": [
    "El total de bienes intermedios y finales vendidos en un año",
@@ -768,7 +1688,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 34,
+  "num": 75,
   "pregunta": "¿Por qué no se suma el valor de la harina y además el del pan al calcular el PIB?",
   "opciones": [
    "Porque la harina es un bien importado",
@@ -791,7 +1711,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 35,
+  "num": 76,
   "pregunta": "¿Cuál de las siguientes operaciones SÍ se incluye en el PIB de México de este año?",
   "opciones": [
    "Un auto ensamblado en Puebla este año por una empresa alemana",
@@ -814,7 +1734,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 36,
+  "num": 77,
   "pregunta": "Un agricultor vende maíz a un molino en $8; el molino vende la masa a una tortillería en $20; la tortillería vende las tortillas al consumidor en $35. ¿Cuánto aporta esta cadena al PIB?",
   "opciones": [
    "$35",
@@ -837,7 +1757,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 37,
+  "num": 78,
   "pregunta": "¿Qué suma el enfoque del ingreso para medir el PIB?",
   "opciones": [
    "Salarios, rentas, intereses y ganancias (más impuestos indirectos netos y depreciación)",
@@ -860,7 +1780,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 38,
+  "num": 79,
   "pregunta": "¿Por qué los tres enfoques de medición del PIB (gasto, ingreso y producción) deben dar el mismo resultado?",
   "opciones": [
    "Porque, por el flujo circular, lo que se gasta es igual a lo que se produce y a lo que se gana",
@@ -883,7 +1803,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 39,
+  "num": 80,
   "pregunta": "Dentro del componente de gasto de gobierno (G) del PIB, ¿qué NO se incluye?",
   "opciones": [
    "Las pensiones y los apoyos sociales (transferencias)",
@@ -906,7 +1826,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 40,
+  "num": 81,
   "pregunta": "¿En qué componente del PIB por el lado del gasto se registra la compra de una vivienda nueva por parte de una familia?",
   "opciones": [
    "Consumo (C)",
@@ -929,7 +1849,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 41,
+  "num": 82,
   "pregunta": "¿Cuál es el PIB de Valle Verde por el lado del gasto?",
   "opciones": [
    "950",
@@ -954,7 +1874,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 42,
+  "num": 83,
   "pregunta": "¿Cuál es el saldo de las exportaciones netas de Valle Verde y qué indica?",
   "opciones": [
    "+50: superávit comercial",
@@ -979,7 +1899,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 43,
+  "num": 84,
   "pregunta": "¿Cuál es el PIB per cápita de Valle Verde?",
   "opciones": [
    "300 pesos por persona",
@@ -1004,7 +1924,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 44,
+  "num": 85,
   "pregunta": "¿Por qué, para medir el crecimiento económico, se usa el PIB real y no el nominal?",
   "opciones": [
    "Porque el PIB nominal puede subir solo porque aumentaron los precios, sin que se produzca más",
@@ -1028,7 +1948,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 45,
+  "num": 86,
   "pregunta": "Si el PIB nominal creció 8 % y los precios (deflactor) subieron 5 %, ¿aproximadamente cuánto creció el PIB real?",
   "opciones": [
    "1.6 %",
@@ -1052,7 +1972,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 46,
+  "num": 87,
   "pregunta": "En 2025 el PIB nominal de un país fue de 4,500 y su PIB real (a precios de 2018) fue de 3,600. ¿Cuál es el deflactor del PIB en 2025?",
   "opciones": [
    "125",
@@ -1076,7 +1996,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 47,
+  "num": 88,
   "pregunta": "El PIB nominal de un año es de 2,400 y el deflactor del PIB es 120. ¿Cuál es el PIB real?",
   "opciones": [
    "2,880",
@@ -1100,7 +2020,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 48,
+  "num": 89,
   "pregunta": "¿Cuánto vale el deflactor del PIB en el año base?",
   "opciones": [
    "100",
@@ -1124,7 +2044,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 49,
+  "num": 90,
   "pregunta": "El PIB real de un país pasó de 2.50 billones en 2024 a 2.45 billones en 2025. ¿Cuál fue su tasa de crecimiento?",
   "opciones": [
    "2 %",
@@ -1148,7 +2068,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 50,
+  "num": 91,
   "pregunta": "Un año, el PIB real de un país creció 3 % y su población creció 1 %. ¿Aproximadamente cuánto creció el PIB per cápita?",
   "opciones": [
    "2 %",
@@ -1172,7 +2092,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 51,
+  "num": 92,
   "pregunta": "Las tasas de crecimiento del PIB real de un país en cuatro años fueron 2 %, −1 %, 3 % y 4 %. ¿Cuál fue su crecimiento promedio en el periodo?",
   "opciones": [
    "2 %",
@@ -1196,7 +2116,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 52,
+  "num": 93,
   "pregunta": "¿Qué aproxima el PIB per cápita?",
   "opciones": [
    "El salario mínimo del país",
@@ -1220,7 +2140,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 53,
+  "num": 94,
   "pregunta": "¿Cuál fue la tasa de inflación del año 2?",
   "opciones": [
    "5 %",
@@ -1245,7 +2165,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 54,
+  "num": 95,
   "pregunta": "¿Cuál fue la tasa de desempleo del año 2?",
   "opciones": [
    "4 %",
@@ -1270,7 +2190,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 55,
+  "num": 96,
   "pregunta": "Entre el año 1 y el año 2, ¿qué pasó con la tasa de desempleo?",
   "opciones": [
    "Subió, porque aumentó la PEA.",
@@ -1295,7 +2215,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 56,
+  "num": 97,
   "pregunta": "¿Qué fuentes oficiales se usan en México para medir la inflación y el desempleo?",
   "opciones": [
    "El INPC y la ENOE, ambos del INEGI",
@@ -1319,7 +2239,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 57,
+  "num": 98,
   "pregunta": "¿Qué es la inflación?",
   "opciones": [
    "El aumento generalizado y sostenido del nivel de precios",
@@ -1342,7 +2262,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 58,
+  "num": 99,
   "pregunta": "Según la ley de Okun, si la tasa de desempleo de un país aumenta, se espera que:",
   "opciones": [
    "El PIB real crezca más rápido",
@@ -1365,7 +2285,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 59,
+  "num": 100,
   "pregunta": "Una persona dejó de buscar empleo porque cree que no encontrará. Según la ENOE, ¿cómo se clasifica?",
   "opciones": [
    "Como desocupada, dentro de la PEA",
@@ -1389,7 +2309,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 60,
+  "num": 101,
   "pregunta": "Una economía tiene C = 600, I = 200, G = 150, X = 120 y M = 170. ¿Cuál es su PIB por el lado del gasto?",
   "opciones": [
    "1,240",
@@ -1413,7 +2333,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 61,
+  "num": 102,
   "pregunta": "¿Qué diferencia hay entre el PIB y el PNB (o INB)?",
   "opciones": [
    "El PNB excluye al gobierno",
@@ -1436,7 +2356,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 62,
+  "num": 103,
   "pregunta": "El PIB nominal crece 6 % y el deflactor del PIB sube 2 %. ¿Cuál es el crecimiento exacto del PIB real?",
   "opciones": [
    "4.0 %",
@@ -1460,7 +2380,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 63,
+  "num": 104,
   "pregunta": "El PIB real pasó de 1,000 a 1,100 en dos años. ¿Cuál fue la tasa de crecimiento promedio anual (compuesta)?",
   "opciones": [
    "10.00 %",
@@ -1484,7 +2404,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 64,
+  "num": 105,
   "pregunta": "¿Qué diferencia hay entre el deflactor del PIB y el INPC?",
   "opciones": [
    "El INPC incluye bienes de inversión y el deflactor no",
@@ -1507,7 +2427,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 65,
+  "num": 106,
   "pregunta": "El INPC pasó de 120 a 126 en un año. ¿Cuál fue la inflación?",
   "opciones": [
    "5 %",
@@ -1531,7 +2451,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 66,
+  "num": 107,
   "pregunta": "La población económicamente activa es de 60 millones y hay 52 millones de ocupados. ¿Cuál es la tasa de desempleo?",
   "opciones": [
    "15.4 %",
@@ -1555,7 +2475,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 67,
+  "num": 108,
   "pregunta": "Un trabajador recibió un aumento de 10 % en su salario nominal y la inflación fue de 4 %. ¿Cuánto cambió su salario real?",
   "opciones": [
    "Aumentó 2.5 %",
@@ -1579,7 +2499,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 68,
+  "num": 109,
   "pregunta": "Una persona deja su empleo para buscar uno mejor pagado y tarda dos meses en encontrarlo. ¿Qué tipo de desempleo es?",
   "opciones": [
    "Cíclico",
@@ -1602,7 +2522,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 69,
+  "num": 110,
   "pregunta": "¿Qué es la tasa natural de desempleo?",
   "opciones": [
    "La suma del desempleo friccional y estructural",
@@ -1625,7 +2545,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 70,
+  "num": 111,
   "pregunta": "Según la ley de Okun, el crecimiento del PIB = 3 % − 2 × (cambio en el desempleo). Si el desempleo sube de 4 % a 5 %, ¿cuánto crece el PIB?",
   "opciones": [
    "1 %",
@@ -1649,7 +2569,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 71,
+  "num": 112,
   "pregunta": "¿Por qué el INPC puede sobrestimar el aumento real del costo de vida?",
   "opciones": [
    "Porque incluye los bienes de inversión",
@@ -1672,7 +2592,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 72,
+  "num": 113,
   "pregunta": "¿Qué mide la tasa de participación laboral?",
   "opciones": [
    "El porcentaje de la población en edad de trabajar que está ocupada o busca empleo",
@@ -1695,7 +2615,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 73,
+  "num": 114,
   "pregunta": "¿Qué registra la cuenta corriente de la balanza de pagos?",
   "opciones": [
    "El comercio de bienes y servicios, el ingreso primario y las transferencias como las remesas",
@@ -1718,7 +2638,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 74,
+  "num": 115,
   "pregunta": "Una empresa estadounidense construye una planta en Nuevo León. ¿Dónde se registra?",
   "opciones": [
    "En la cuenta financiera, como inversión extranjera directa",
@@ -1741,7 +2661,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 75,
+  "num": 116,
   "pregunta": "Un país exporta bienes por 400 e importa por 430. ¿Cuál es su balanza comercial?",
   "opciones": [
    "Déficit de 30",
@@ -1764,7 +2684,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 76,
+  "num": 117,
   "pregunta": "Si un país tiene déficit en cuenta corriente, ¿cómo se compensa en la balanza de pagos?",
   "opciones": [
    "Con más exportaciones en el mismo registro",
@@ -1787,7 +2707,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 77,
+  "num": 118,
   "pregunta": "¿Qué relación hay entre el ahorro, la inversión y la cuenta corriente?",
   "opciones": [
    "Cuenta corriente = ahorro nacional − inversión",
@@ -1811,7 +2731,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 78,
+  "num": 119,
   "pregunta": "El ahorro nacional es 500 y la inversión es 560. ¿Cuál es el saldo de la cuenta corriente?",
   "opciones": [
    "Superávit de 1,060",
@@ -1835,7 +2755,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 79,
+  "num": 120,
   "pregunta": "El tipo de cambio pasa de 17 a 19 pesos por dólar. ¿Qué le ocurrió al peso?",
   "opciones": [
    "No cambió su valor",
@@ -1858,7 +2778,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 80,
+  "num": 121,
   "pregunta": "El tipo de cambio nominal es 18 pesos por dólar. Un año después la inflación en México fue 5 %, en EE. UU. 2 % y el tipo de cambio nominal no cambió. ¿Qué pasó con el tipo de cambio real (e = E·P*/P)?",
   "opciones": [
    "No cambió",
@@ -1882,7 +2802,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 81,
+  "num": 122,
   "pregunta": "¿Qué indica la paridad del poder de compra (PPC)?",
   "opciones": [
    "Que las tasas de interés de los países son iguales",
@@ -1906,7 +2826,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 82,
+  "num": 123,
   "pregunta": "Según la PPC relativa, si la inflación en México es de 6 % y la de EE. UU. de 2 %, ¿qué se espera del peso?",
   "opciones": [
    "Que se deprecie 8 %",
@@ -1930,7 +2850,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 83,
+  "num": 124,
   "pregunta": "Una depreciación real del peso, en general, tiende a:",
   "opciones": [
    "Reducir las exportaciones netas",
@@ -1953,7 +2873,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 84,
+  "num": 125,
   "pregunta": "¿Qué es la curva J?",
   "opciones": [
    "La relación entre inflación y desempleo",
@@ -1976,7 +2896,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 85,
+  "num": 126,
   "pregunta": "¿Qué organismo publica en México la balanza de pagos y cuál la balanza comercial de mercancías?",
   "opciones": [
    "La SHCP ambas",
@@ -1999,7 +2919,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 86,
+  "num": 127,
   "pregunta": "En una economía la propensión marginal a consumir es 0.6. Si el gobierno aumenta su gasto en 200 millones y todo lo demás permanece constante, ¿cuánto aumenta la producción de equilibrio según la cruz keynesiana?",
   "opciones": [
    "120 millones",
@@ -2023,7 +2943,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 87,
+  "num": 128,
   "pregunta": "En el modelo IS-LM, el banco central aumenta la oferta de dinero. ¿Qué ocurre en el corto plazo?",
   "opciones": [
    "La IS se desplaza a la derecha; suben la producción y la tasa de interés.",
@@ -2046,7 +2966,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 88,
+  "num": 129,
   "pregunta": "¿Qué ocurre típicamente durante una recesión?",
   "opciones": [
    "Cae el PIB real, sube el desempleo y caen la inversión y el consumo de bienes duraderos.",
@@ -2069,7 +2989,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 89,
+  "num": 130,
   "pregunta": "Un alza fuerte del precio internacional del petróleo eleva los costos de producción en muchos países. ¿Qué tipo de choque es?",
   "opciones": [
    "Un choque de demanda",
@@ -2092,7 +3012,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 90,
+  "num": 131,
   "pregunta": "Selecciona las DOS situaciones que son choques de demanda.",
   "opciones": [
    "Una crisis financiera que reduce el crédito y el gasto de los hogares",
@@ -2117,7 +3037,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 91,
+  "num": 132,
   "pregunta": "¿En qué años registró México las dos caídas recientes más fuertes del PIB, y cuál fue su causa principal?",
   "opciones": [
    "2009 por la crisis financiera mundial y 2020 por la pandemia",
@@ -2140,7 +3060,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 92,
+  "num": 133,
   "pregunta": "Ante una recesión, ¿qué agentes aplican la política fiscal y la política monetaria, respectivamente?",
   "opciones": [
    "El banco central y el gobierno",
@@ -2163,7 +3083,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 93,
+  "num": 134,
   "pregunta": "¿Qué es un déficit fiscal?",
   "opciones": [
    "Cuando los precios suben de forma generalizada",
@@ -2186,7 +3106,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 94,
+  "num": 135,
   "pregunta": "¿Cuál de las siguientes es una causa de inflación?",
   "opciones": [
    "La emisión de dinero para financiar el déficit del gobierno",
@@ -2209,7 +3129,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 95,
+  "num": 136,
   "pregunta": "Un país tiene un déficit externo en cuenta corriente durante muchos años. ¿Qué riesgo enfrenta?",
   "opciones": [
    "Que su inflación sea siempre negativa",
@@ -2232,7 +3152,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 96,
+  "num": 137,
   "pregunta": "Selecciona las DOS fuerzas que pueden generar desempleo.",
   "opciones": [
    "Una caída de la demanda (recesión)",
@@ -2257,7 +3177,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 97,
+  "num": 138,
   "pregunta": "¿Cómo están conectados el déficit fiscal y la inflación?",
   "opciones": [
    "Un déficit fiscal financiado con emisión de dinero genera inflación.",
@@ -2280,7 +3200,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 98,
+  "num": 139,
   "pregunta": "¿Cuál es la característica clave del corto plazo en macroeconomía?",
   "opciones": [
    "Los precios son flexibles y se ajustan por completo.",
@@ -2303,7 +3223,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 99,
+  "num": 140,
   "pregunta": "Según la neutralidad del dinero, en el largo plazo un aumento de la cantidad de dinero:",
   "opciones": [
    "Eleva la producción y el empleo de forma permanente",
@@ -2326,7 +3246,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 100,
+  "num": 141,
   "pregunta": "¿Qué modelo se usa para responder \"¿por qué unos países crecen más que otros?\"",
   "opciones": [
    "El modelo de Solow",
@@ -2349,7 +3269,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 101,
+  "num": 142,
   "pregunta": "¿Qué forma tiene la curva de oferta agregada en el mediano plazo?",
   "opciones": [
    "Con pendiente positiva: más producción va con precios más altos",
@@ -2372,7 +3292,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 102,
+  "num": 143,
   "pregunta": "Ante un choque de oferta negativo (alza del petróleo), suben a la vez la inflación y el desempleo. Si el banco central estimula la demanda, ¿qué ocurre?",
   "opciones": [
    "Baja el desempleo, pero sube aún más la inflación.",
@@ -2395,7 +3315,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 103,
+  "num": 144,
   "pregunta": "¿Qué pendiente tiene la curva de demanda agregada?",
   "opciones": [
    "Positiva",
@@ -2418,7 +3338,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 104,
+  "num": 145,
   "pregunta": "La oferta agregada de largo plazo (OALP) es vertical. ¿Qué significa?",
   "opciones": [
    "Que la demanda agregada no existe en el largo plazo",
@@ -2441,7 +3361,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 105,
+  "num": 146,
   "pregunta": "En el modelo OA-DA, cae la demanda agregada. ¿Qué ocurre en el corto plazo y en el largo plazo?",
   "opciones": [
    "Bajan los precios de inmediato y la producción no cambia en ningún plazo.",
@@ -2464,7 +3384,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 106,
+  "num": 147,
   "pregunta": "¿De dónde se deriva la curva de demanda agregada en el modelo IS-LM?",
   "opciones": [
    "Si sube el nivel de precios, aumenta el gasto público.",
@@ -2487,7 +3407,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 107,
+  "num": 148,
   "pregunta": "¿Cuál es la producción de equilibrio?",
   "opciones": [
    "2,250",
@@ -2512,7 +3432,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 108,
+  "num": 149,
   "pregunta": "¿Cuál es el valor del multiplicador del gasto en esta economía?",
   "opciones": [
    "1.25",
@@ -2537,7 +3457,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 109,
+  "num": 150,
   "pregunta": "Si el gasto público aumenta de 150 a 200, ¿cuál es la nueva producción de equilibrio?",
   "opciones": [
    "2,100",
@@ -2562,7 +3482,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 110,
+  "num": 151,
   "pregunta": "Partiendo del equilibrio original, ¿qué ocurre con la producción si los impuestos suben de 100 a 150?",
   "opciones": [
    "Baja 250",
@@ -2587,7 +3507,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 111,
+  "num": 152,
   "pregunta": "Con una propensión marginal a consumir de 0.75, ¿cuánto vale el multiplicador del gasto?",
   "opciones": [
    "0.25",
@@ -2611,7 +3531,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 112,
+  "num": 153,
   "pregunta": "Si los hogares deciden consumir una proporción mayor de cada peso adicional de ingreso (sube la PMC), el multiplicador del gasto:",
   "opciones": [
    "Disminuye",
@@ -2635,7 +3555,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 113,
+  "num": 154,
   "pregunta": "¿Cuál es el equilibrio del modelo?",
   "opciones": [
    "r = 8 % y Y = 600",
@@ -2659,7 +3579,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 114,
+  "num": 155,
   "pregunta": "Un aumento del gasto público desplaza la IS a Y = 1,100 − 50r. ¿Cuál es el nuevo equilibrio y por qué la producción aumenta menos de 100?",
   "opciones": [
    "r = 4 % y Y = 900: la tasa no cambia porque solo se movió la IS.",
@@ -2683,7 +3603,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 115,
+  "num": 156,
   "pregunta": "Partiendo del equilibrio original, el banco central aumenta la oferta de dinero y la LM pasa a Y = 700 + 50r. ¿Cuál es el nuevo equilibrio?",
   "opciones": [
    "r = 3 % y Y = 850",
@@ -2707,7 +3627,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 116,
+  "num": 157,
   "pregunta": "¿Por qué la curva IS tiene pendiente negativa?",
   "opciones": [
    "Porque una tasa de interés mayor aumenta el ahorro y la producción.",
@@ -2730,7 +3650,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 117,
+  "num": 158,
   "pregunta": "¿Por qué la curva LM tiene pendiente positiva?",
   "opciones": [
    "Porque, con oferta de dinero fija, más producción eleva la demanda de dinero y la tasa de interés.",
@@ -2753,7 +3673,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 118,
+  "num": 159,
   "pregunta": "Si Banxico baja la tasa de interés (aumenta la oferta de dinero), ¿qué curva se mueve y qué pasa con la producción?",
   "opciones": [
    "La LM a la derecha; sube la producción.",
@@ -2776,7 +3696,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 119,
+  "num": 160,
   "pregunta": "En el modelo IS-LM, el gobierno reduce los impuestos. ¿Qué efecto tiene en el corto plazo?",
   "opciones": [
    "La IS se desplaza a la izquierda; bajan la producción y la tasa de interés.",
@@ -2799,7 +3719,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 120,
+  "num": 161,
   "pregunta": "Según el enfoque neoclásico (clásico), ¿qué efecto tiene en el largo plazo un aumento de la demanda agregada?",
   "opciones": [
    "Aumenta la producción de forma permanente",
@@ -2822,7 +3742,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 121,
+  "num": 162,
   "pregunta": "La propensión marginal a consumir es 0.8. ¿Cuánto vale el multiplicador del gasto en una economía cerrada sin impuestos proporcionales?",
   "opciones": [
    "5",
@@ -2846,7 +3766,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 122,
+  "num": 163,
   "pregunta": "Con PMgC = 0.8, ¿cuánto vale el multiplicador de los impuestos (de suma fija)?",
   "opciones": [
    "−4",
@@ -2870,7 +3790,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 123,
+  "num": 164,
   "pregunta": "El gobierno aumenta su gasto en 100 y lo financia con un aumento de impuestos de 100. Según el multiplicador del presupuesto equilibrado, ¿cuánto cambia la producción?",
   "opciones": [
    "No cambia",
@@ -2894,7 +3814,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 124,
+  "num": 165,
   "pregunta": "Con PMgC = 0.8 y un impuesto proporcional al ingreso de 25 %, ¿cuánto vale el multiplicador del gasto?",
   "opciones": [
    "5",
@@ -2918,7 +3838,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 125,
+  "num": 166,
   "pregunta": "En una economía abierta, PMgC = 0.8 y la propensión marginal a importar es 0.2. ¿Cuánto vale el multiplicador del gasto (sin impuestos proporcionales)?",
   "opciones": [
    "5",
@@ -2942,7 +3862,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 126,
+  "num": 167,
   "pregunta": "¿Qué es la paradoja del ahorro?",
   "opciones": [
    "Ahorrar más siempre aumenta la producción en el corto plazo",
@@ -2965,7 +3885,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 127,
+  "num": 168,
   "pregunta": "¿Qué diferencia central hay entre los enfoques keynesiano y neoclásico?",
   "opciones": [
    "El neoclásico considera que la política fiscal siempre es eficaz",
@@ -2988,7 +3908,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 128,
+  "num": 169,
   "pregunta": "C = 50 + 0.75(Y − T), I = 100, G = 150 y T = 100. ¿Cuál es la producción de equilibrio?",
   "opciones": [
    "1,200",
@@ -3012,7 +3932,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 129,
+  "num": 170,
   "pregunta": "¿Qué es el efecto desplazamiento (crowding out)?",
   "opciones": [
    "La reducción de la inversión privada por el aumento de la tasa de interés que provoca el gasto público",
@@ -3035,7 +3955,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 130,
+  "num": 171,
   "pregunta": "¿En qué caso la política monetaria pierde eficacia en el modelo IS-LM?",
   "opciones": [
    "Cuando la LM es vertical",
@@ -3058,7 +3978,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 131,
+  "num": 172,
   "pregunta": "Si la inversión es muy sensible a la tasa de interés (IS casi horizontal), ¿qué política es más eficaz?",
   "opciones": [
    "La monetaria",
@@ -3081,7 +4001,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 132,
+  "num": 173,
   "pregunta": "La IS es Y = 1,200 − 100r y la LM es Y = 600 + 200r. ¿Cuál es el equilibrio?",
   "opciones": [
    "r = 3 y Y = 900",
@@ -3105,7 +4025,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 133,
+  "num": 174,
   "pregunta": "Un aumento del gasto desplaza la IS a Y = 1,500 − 100r; la LM sigue en Y = 600 + 200r. ¿Cuál es el nuevo equilibrio?",
   "opciones": [
    "r = 4 y Y = 1,100",
@@ -3129,7 +4049,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 134,
+  "num": 175,
   "pregunta": "Combinación de políticas: el gobierno sube el gasto y el banco central aumenta la oferta de dinero al mismo tiempo. ¿Qué ocurre?",
   "opciones": [
    "La producción baja",
@@ -3152,7 +4072,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 135,
+  "num": 176,
   "pregunta": "¿Qué representa cada punto de la curva LM?",
   "opciones": [
    "Combinaciones de ingreso y tasa de interés con las que el mercado de dinero está en equilibrio",
@@ -3175,7 +4095,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 136,
+  "num": 177,
   "pregunta": "Si la demanda de dinero no depende de la tasa de interés (LM vertical), ¿qué efecto tiene una política fiscal expansiva?",
   "opciones": [
    "Baja la tasa de interés",
@@ -3198,7 +4118,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 137,
+  "num": 178,
   "pregunta": "El coeficiente de reservas de los bancos es 10 % y el público no guarda efectivo. ¿Cuál es el multiplicador monetario simple?",
   "opciones": [
    "0.1",
@@ -3222,7 +4142,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 138,
+  "num": 179,
   "pregunta": "La razón efectivo/depósitos es 0.2 y la de reservas/depósitos es 0.1. Si la base monetaria es 500, ¿cuál es la oferta monetaria?",
   "opciones": [
    "5,000",
@@ -3246,7 +4166,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 139,
+  "num": 180,
   "pregunta": "¿Qué funciones cumple el dinero?",
   "opciones": [
    "Generar intereses y dividendos",
@@ -3269,7 +4189,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 140,
+  "num": 181,
   "pregunta": "Según la teoría cuantitativa (M·V = P·Y), si la cantidad de dinero crece 5 %, la velocidad 0 % y la producción real 3 %, ¿cuál es la inflación aproximada?",
   "opciones": [
    "5 %",
@@ -3293,7 +4213,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 141,
+  "num": 182,
   "pregunta": "La tasa de interés nominal es 11 % y la inflación esperada es 4 %. Según la ecuación de Fisher, ¿cuál es la tasa real aproximada?",
   "opciones": [
    "2.75 %",
@@ -3317,7 +4237,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 142,
+  "num": 183,
   "pregunta": "¿Qué hace el banco central cuando realiza una operación de mercado abierto de compra de bonos?",
   "opciones": [
    "Reduce la base monetaria",
@@ -3340,7 +4260,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 143,
+  "num": 184,
   "pregunta": "Con un régimen de objetivos de inflación, si la inflación esperada supera la meta, ¿qué suele hacer el banco central?",
   "opciones": [
    "Subir la tasa de interés de referencia",
@@ -3363,7 +4283,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 144,
+  "num": 185,
   "pregunta": "¿Qué es el señoreaje?",
   "opciones": [
    "El ingreso que obtiene el gobierno al emitir dinero",
@@ -3386,7 +4306,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 145,
+  "num": 186,
   "pregunta": "En el modelo Mundell-Fleming con tipo de cambio flexible y libre movilidad de capitales, ¿qué política es eficaz para cambiar la producción?",
   "opciones": [
    "La fiscal",
@@ -3409,7 +4329,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 146,
+  "num": 187,
   "pregunta": "En Mundell-Fleming con tipo de cambio fijo, ¿qué política es eficaz?",
   "opciones": [
    "La monetaria",
@@ -3432,7 +4352,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 147,
+  "num": 188,
   "pregunta": "¿Qué es la \"trinidad imposible\" (trilema) de la economía abierta?",
   "opciones": [
    "No se puede tener a la vez tipo de cambio fijo, libre movilidad de capitales y política monetaria independiente",
@@ -3455,7 +4375,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 148,
+  "num": 189,
   "pregunta": "La tasa en México es de 10 % y en EE. UU. de 4 %. Según la paridad descubierta de tasas de interés, ¿qué depreciación anual del peso esperan los inversionistas?",
   "opciones": [
    "2.5 %",
@@ -3479,7 +4399,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 149,
+  "num": 190,
   "pregunta": "¿Qué es una devaluación?",
   "opciones": [
    "Un aumento del tipo de cambio decidido por la autoridad en un régimen fijo",
@@ -3502,7 +4422,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 150,
+  "num": 191,
   "pregunta": "Para defender un tipo de cambio fijo ante una salida de capitales, el banco central:",
   "opciones": [
    "Vende reservas internacionales y compra moneda nacional",
@@ -3525,7 +4445,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 151,
+  "num": 192,
   "pregunta": "¿Cuál es un instrumento de política comercial?",
   "opciones": [
    "La tasa de interés de referencia",
@@ -3548,7 +4468,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 152,
+  "num": 193,
   "pregunta": "Con tipo de cambio flexible, un país impone un arancel. Según Mundell-Fleming, ¿qué ocurre con la producción?",
   "opciones": [
    "Disminuye fuertemente",
@@ -3571,7 +4491,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 153,
+  "num": 194,
   "pregunta": "¿Qué condición de Marshall-Lerner debe cumplirse para que una depreciación mejore la balanza comercial?",
   "opciones": [
    "Que la inflación sea cero",
@@ -3594,7 +4514,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 154,
+  "num": 195,
   "pregunta": "Banxico sube su tasa de interés y la Reserva Federal no cambia la suya. ¿Qué tiende a pasar con el peso?",
   "opciones": [
    "No cambia",
@@ -3617,7 +4537,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 155,
+  "num": 196,
   "pregunta": "Los ingresos del gobierno son 22 % del PIB, el gasto total 25.5 % y el pago de intereses 2.5 %. ¿Cuál es el balance primario?",
   "opciones": [
    "Déficit de 1 % del PIB",
@@ -3641,7 +4561,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 156,
+  "num": 197,
   "pregunta": "La deuda es 50 % del PIB, la tasa de interés real es 5 % y el crecimiento real 3 %. ¿Qué superávit primario estabiliza la razón deuda/PIB?",
   "opciones": [
    "1 % del PIB",
@@ -3665,7 +4585,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 157,
+  "num": 198,
   "pregunta": "¿Qué son los estabilizadores automáticos?",
   "opciones": [
    "Impuestos y gastos que se ajustan solos con el ciclo, como el ISR o el seguro de desempleo",
@@ -3688,7 +4608,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 158,
+  "num": 199,
   "pregunta": "¿Qué es una política fiscal contracíclica?",
   "opciones": [
    "Mantener siempre el mismo gasto",
@@ -3711,7 +4631,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 159,
+  "num": 200,
   "pregunta": "¿Qué afirma la equivalencia ricardiana?",
   "opciones": [
    "Que una baja de impuestos financiada con deuda no cambia el consumo, porque los hogares esperan impuestos futuros",
@@ -3734,7 +4654,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 160,
+  "num": 201,
   "pregunta": "¿Qué indica la curva de Phillips de corto plazo?",
   "opciones": [
    "La relación entre deuda e intereses",
@@ -3757,7 +4677,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 161,
+  "num": 202,
   "pregunta": "Según Friedman y Phelps, ¿cómo es la curva de Phillips de largo plazo?",
   "opciones": [
    "Con pendiente negativa constante",
@@ -3780,7 +4700,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 162,
+  "num": 203,
   "pregunta": "¿Qué rezagos dificultan la política fiscal discrecional?",
   "opciones": [
    "De reconocimiento, de decisión (aprobación legislativa) y de efecto",
@@ -3803,7 +4723,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 163,
+  "num": 204,
   "pregunta": "Si el PIB per cápita de un país crece a una tasa constante de 3.5 % anual, ¿aproximadamente en cuántos años se duplicará?",
   "opciones": [
    "20 años",
@@ -3827,7 +4747,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 164,
+  "num": 205,
   "pregunta": "En el modelo de Solow sin crecimiento de la población ni de la tecnología, la producción por trabajador es y = √k, la tasa de ahorro es s = 0.3 y la depreciación es δ = 0.1. ¿Cuál es el capital por trabajador de estado estacionario (k*)?",
   "opciones": [
    "k* = 3",
@@ -3851,7 +4771,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 165,
+  "num": 206,
   "pregunta": "Si el PIB de un país crece 2 % anual, ¿aproximadamente en cuántos años se duplica?",
   "opciones": [
    "35 años",
@@ -3875,7 +4795,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 166,
+  "num": 207,
   "pregunta": "La economía A crece 1 % anual y la economía B, 7 % anual. Según la regla del 70, ¿cuántas veces se duplica la economía B mientras la A se duplica una sola vez?",
   "opciones": [
    "70 veces",
@@ -3899,7 +4819,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 167,
+  "num": 208,
   "pregunta": "¿Por qué importan las diferencias pequeñas en la tasa de crecimiento económico?",
   "opciones": [
    "Porque se acumulan con el tiempo y generan diferencias enormes en el nivel de ingreso.",
@@ -3923,7 +4843,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 168,
+  "num": 209,
   "pregunta": "En la función de producción por trabajador y = f(k), ¿qué representa k?",
   "opciones": [
    "El número total de máquinas",
@@ -3947,7 +4867,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 169,
+  "num": 210,
   "pregunta": "¿Por qué, según la teoría del crecimiento, acumular capital no basta para crecer indefinidamente?",
   "opciones": [
    "Porque el capital se deprecia por completo cada año",
@@ -3970,7 +4890,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 170,
+  "num": 211,
   "pregunta": "Si la producción por trabajador es y = √k, ¿cuánto aumenta y cuando k pasa de 4 a 9, y cuánto cuando pasa de 9 a 16?",
   "opciones": [
    "Aumenta 1 y luego 2.",
@@ -3994,7 +4914,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 171,
+  "num": 212,
   "pregunta": "En la función de producción agregada Y = F(K, L), ¿qué factor se considera dado al analizar la relación entre capital, trabajo y producción?",
   "opciones": [
    "El trabajo",
@@ -4017,7 +4937,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 172,
+  "num": 213,
   "pregunta": "¿Cuál es el capital por trabajador de estado estacionario (k*)?",
   "opciones": [
    "k* = 4",
@@ -4042,7 +4962,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 173,
+  "num": 214,
   "pregunta": "En el estado estacionario, ¿cuál es el consumo por trabajador?",
   "opciones": [
    "1.6",
@@ -4067,7 +4987,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 174,
+  "num": 215,
   "pregunta": "Si hoy Tierra Alta tiene k = 1, ¿qué pasará con su capital por trabajador?",
   "opciones": [
    "Disminuirá, porque la depreciación supera a la inversión.",
@@ -4092,7 +5012,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 175,
+  "num": 216,
   "pregunta": "Si el crecimiento de la población subiera a n = 0.15, ¿qué pasaría con el estado estacionario?",
   "opciones": [
    "k* no cambiaría, porque n no aparece en la función de producción.",
@@ -4117,7 +5037,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 176,
+  "num": 217,
   "pregunta": "La tasa de ahorro que corresponde a la regla de oro en Tierra Alta es 0.5. Con s = 0.2, ¿qué se puede concluir?",
   "opciones": [
    "Tierra Alta ahorra demasiado y debería consumir más.",
@@ -4142,7 +5062,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 177,
+  "num": 218,
   "pregunta": "Según el modelo de Solow, ¿qué es lo único que permite que el ingreso por persona crezca de forma sostenida?",
   "opciones": [
    "El aumento de la tasa de ahorro",
@@ -4165,7 +5085,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 178,
+  "num": 219,
   "pregunta": "En el modelo de Solow, un país aumenta permanentemente su tasa de ahorro. ¿Qué ocurre?",
   "opciones": [
    "La producción por trabajador crece a mayor tasa para siempre.",
@@ -4188,7 +5108,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 179,
+  "num": 220,
   "pregunta": "¿Qué caracteriza al estado estacionario en el modelo de Solow?",
   "opciones": [
    "La inversión es igual a la depreciación (más la dilución por población), y k deja de cambiar.",
@@ -4212,7 +5132,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 180,
+  "num": 221,
   "pregunta": "Un gobierno amplía la cobertura de educación media superior y los programas de capacitación. ¿Sobre qué factor del crecimiento actúa principalmente?",
   "opciones": [
    "Tipo de cambio",
@@ -4235,7 +5155,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 181,
+  "num": 222,
   "pregunta": "Selecciona las DOS políticas que, según el modelo de Solow, pueden elevar el ingreso por persona.",
   "opciones": [
    "Incentivar la investigación y el desarrollo (innovación)",
@@ -4260,7 +5180,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 182,
+  "num": 223,
   "pregunta": "Un aumento del gasto público acompañado de un alza de tasas de interés de Banxico, ¿cómo interactúa?",
   "opciones": [
    "Las dos políticas se refuerzan y la producción sube con certeza.",
@@ -4283,7 +5203,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 183,
+  "num": 224,
   "pregunta": "¿Qué combinación de políticas da un fuerte impulso a la producción, pero con riesgo de inflación?",
   "opciones": [
    "Fiscal contractiva y monetaria restrictiva",
@@ -4306,7 +5226,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 184,
+  "num": 225,
   "pregunta": "¿Qué institución conduce la política fiscal en México?",
   "opciones": [
    "La Secretaría de Hacienda y Crédito Público (SHCP)",
@@ -4329,7 +5249,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 185,
+  "num": 226,
   "pregunta": "¿Cuál es el principal riesgo de una política fiscal expansiva sostenida?",
   "opciones": [
    "Un déficit y una deuda pública crecientes",
@@ -4352,7 +5272,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 186,
+  "num": 227,
   "pregunta": "Si el peso se deprecia frente al dólar, ¿qué ocurre con el comercio exterior de México?",
   "opciones": [
    "No cambia nada, porque el tipo de cambio no afecta los precios.",
@@ -4375,7 +5295,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 187,
+  "num": 228,
   "pregunta": "¿En qué cuenta de la balanza de pagos se registran las remesas que envían los migrantes desde EE. UU.?",
   "opciones": [
    "Cuenta financiera",
@@ -4398,7 +5318,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 188,
+  "num": 229,
   "pregunta": "Si Banxico sube su tasa de interés, ¿qué tiende a pasar con los flujos de capital y el peso?",
   "opciones": [
    "No hay efecto, porque el tipo de cambio es fijo.",
@@ -4421,7 +5341,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 189,
+  "num": 230,
   "pregunta": "Según el modelo Mundell-Fleming (economía pequeña, abierta y con libre movilidad de capitales), con tipo de cambio flexible:",
   "opciones": [
    "La política monetaria es muy eficaz y la fiscal poco eficaz.",
@@ -4444,7 +5364,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 190,
+  "num": 231,
   "pregunta": "Según Mundell-Fleming, ¿por qué la política monetaria no es eficaz con tipo de cambio fijo?",
   "opciones": [
    "Porque con tipo fijo la tasa de interés no existe.",
@@ -4467,7 +5387,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 191,
+  "num": 232,
   "pregunta": "Entre 1954 y 1976 México tuvo un tipo de cambio fijo de $12.50 por dólar. Según Mundell-Fleming, ¿cuál era la herramienta de política más eficaz?",
   "opciones": [
    "La política fiscal",
@@ -4490,7 +5410,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 192,
+  "num": 233,
   "pregunta": "¿Cuál es el objetivo prioritario del Banco de México según su mandato constitucional?",
   "opciones": [
    "Maximizar el empleo",
@@ -4513,7 +5433,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 193,
+  "num": 234,
   "pregunta": "¿Cuál es la meta de inflación del Banco de México?",
   "opciones": [
    "5 % anual exacto",
@@ -4536,7 +5456,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 194,
+  "num": 235,
   "pregunta": "¿Qué cambió con la autonomía del Banco de México en 1994?",
   "opciones": [
    "Comenzó a dirigir el crédito mediante el encaje legal.",
@@ -4559,7 +5479,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 195,
+  "num": 236,
   "pregunta": "¿Cuál es el principal instrumento operativo de la política monetaria de Banxico desde 2008?",
   "opciones": [
    "El encaje legal",
@@ -4582,7 +5502,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 196,
+  "num": 237,
   "pregunta": "El PIB crece 4 %, el capital 5 % y el trabajo 2 %. La participación del capital es 0.3. ¿Cuánto crece la productividad total de los factores (residuo de Solow)?",
   "opciones": [
    "1.1 %",
@@ -4606,7 +5526,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 197,
+  "num": 238,
   "pregunta": "¿Qué mide la productividad total de los factores (PTF)?",
   "opciones": [
    "El crecimiento del capital",
@@ -4630,7 +5550,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 198,
+  "num": 239,
   "pregunta": "Con Y = K^0.5·L^0.5, la producción por trabajador es y = k^0.5. Si k = 16, ¿cuánto vale y?",
   "opciones": [
    "8",
@@ -4654,7 +5574,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 199,
+  "num": 240,
   "pregunta": "¿Qué significa que la función de producción tenga rendimientos marginales decrecientes del capital?",
   "opciones": [
    "El capital no influye en la producción",
@@ -4677,7 +5597,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 200,
+  "num": 241,
   "pregunta": "Según la regla del 70, si el PIB per cápita crece 2.5 % al año, ¿en cuántos años se duplica?",
   "opciones": [
    "25 años",
@@ -4701,7 +5621,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 201,
+  "num": 242,
   "pregunta": "Un país crece 3 % anual durante 10 años. ¿Cuánto aumentó su PIB en total?",
   "opciones": [
    "30 %",
@@ -4725,7 +5645,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 202,
+  "num": 243,
   "pregunta": "¿Qué diferencia hay entre crecimiento y desarrollo económico?",
   "opciones": [
    "El desarrollo solo mide la industrialización",
@@ -4748,7 +5668,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 203,
+  "num": 244,
   "pregunta": "En Solow, y = k^0.5, s = 0.2, n = 0.05 y δ = 0.05. ¿Cuál es el capital por trabajador de estado estacionario?",
   "opciones": [
    "2",
@@ -4772,7 +5692,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 204,
+  "num": 245,
   "pregunta": "En el estado estacionario del modelo de Solow con progreso tecnológico a tasa g, ¿a qué tasa crece el producto por trabajador?",
   "opciones": [
    "Cero",
@@ -4795,7 +5715,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 205,
+  "num": 246,
   "pregunta": "¿Qué establece la regla de oro en el modelo de Solow?",
   "opciones": [
    "Que el capital debe ser igual a la producción",
@@ -4819,7 +5739,7 @@
  },
  {
   "area": "Macroeconomía",
-  "num": 206,
+  "num": 247,
   "pregunta": "Un aumento de la tasa de crecimiento de la población en el modelo de Solow provoca:",
   "opciones": [
    "Un crecimiento permanente más rápido del ingreso per cápita",

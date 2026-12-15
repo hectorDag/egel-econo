@@ -60,7 +60,15 @@
      "v": false,
      "por": "Se escriben con minúscula."
     }
-   ]
+   ],
+   "simple": [
+    "Los cuatro porqués: **¿por qué?** pregunta; **porque** da la causa; **el porqué** es un sustantivo (el motivo); **por que** = \"por el cual\".",
+    "Mayúsculas en nombres de eventos e instituciones (Juegos Olímpicos, Banco de México), pero no en artículos ni preposiciones."
+   ],
+   "vida_real": {
+    "titulo": "Truco rápido",
+    "texto": "Si puedes cambiarlo por \"la razón\", es \"porqué\" (el porqué = la razón). Si puedes cambiarlo por \"ya que\", es \"porque\". Si hay pregunta (aunque no tenga signos), es \"por qué\"."
+   }
   },
   {
    "tema": "gramatica",
@@ -121,6 +129,154 @@
      "v": false,
      "por": "Es un uso incorrecto."
     }
+   ],
+   "simple": [
+    "Revisa que sujeto y verbo concuerden (los datos muestran), no separes sujeto y verbo con coma y usa conectores para unir ideas (sin embargo, por lo tanto, además)."
+   ],
+   "vida_real": {
+    "titulo": "En un reporte de trabajo",
+    "texto": "\"Las ventas, aumentaron\" está mal (coma entre sujeto y verbo). \"Las ventas aumentaron; sin embargo, la utilidad bajó\" está bien."
+   }
+  },
+  {
+   "tema": "carta",
+   "titulo": "Carta de exposición de motivos",
+   "objetivo": "Redactar y revisar una carta de exposición de motivos para una beca o un empleo.",
+   "simple": [
+    "Es una carta para convencer a alguien de que te den una beca o un puesto. Va dirigida a una persona concreta, explica por qué quieres ese lugar y qué ofreces."
+   ],
+   "vida_real": {
+    "titulo": "Para una beca de posgrado",
+    "texto": "\"Guadalajara, Jal., 15 de marzo de 2027. Dra. Laura Méndez, Coordinadora del Programa de Becas, Universidad X. Estimada Dra. Méndez: Me dirijo a usted para…\" Fecha, destinatario, cargo, institución y saludo, en ese orden."
+   },
+   "secciones": [
+    {
+     "titulo": "Estructura",
+     "texto": "**Fecha** → **destinatario específico** → **cargo** → **empresa o institución** → **saludo** → motivos y méritos → despedida y firma."
+    },
+    {
+     "titulo": "Claves",
+     "texto": "Destinatario con nombre (más impacto), conocimiento de la vacante o del programa, redacción clara y sin faltas, tono positivo."
+    }
+   ],
+   "comprueba": [
+    {
+     "a": "\"A quien corresponda\" es la mejor forma de dirigir la carta.",
+     "v": false,
+     "por": "Tiene más impacto dirigirla a una persona concreta."
+    }
+   ],
+   "clave": [
+    "Fecha, destinatario, cargo, empresa, saludo.",
+    "Sirve para becas y empleos."
+   ],
+   "errores": [
+    "Olvidar la fecha o el nombre de la institución."
+   ]
+  },
+  {
+   "tema": "noticia",
+   "titulo": "La noticia",
+   "objetivo": "Identificar los elementos y características de la noticia.",
+   "simple": [
+    "Una noticia informa un hecho reciente. Su título atrapa, el balazo resume, el cuerpo cuenta los detalles y la firma dice quién la escribió."
+   ],
+   "vida_real": {
+    "titulo": "Un ejemplo",
+    "texto": "Titular: \"Banxico baja la tasa a 7 %\". Balazo: \"Es el tercer recorte del año ante la baja inflación\". Cuerpo: detalles, datos y declaraciones. Firma: nombre del periodista."
+   },
+   "secciones": [
+    {
+     "titulo": "Elementos",
+     "texto": "Titular, balazo, cuerpo, firma y elementos visuales (fotos, gráficas)."
+    },
+    {
+     "titulo": "Características",
+     "texto": "Inmediatez, veracidad, objetividad. Responde qué, quién, cómo, cuándo y dónde."
+    }
+   ],
+   "comprueba": [
+    {
+     "a": "El \"inicio\" es uno de los elementos formales de la noticia.",
+     "v": false,
+     "por": "Los elementos son titular, balazo, cuerpo, firma y elementos visuales."
+    }
+   ],
+   "clave": [
+    "Titular, balazo, cuerpo, firma, visuales."
+   ],
+   "errores": [
+    "Confundir balazo con titular."
+   ]
+  },
+  {
+   "tema": "protocolo",
+   "titulo": "Protocolo de investigación",
+   "objetivo": "Conocer el orden y el propósito de las partes de un protocolo de investigación.",
+   "simple": [
+    "El protocolo es el plan de tu investigación antes de hacerla: qué vas a investigar, por qué y cómo."
+   ],
+   "vida_real": {
+    "titulo": "Tu tesis",
+    "texto": "Antes de escribir la tesis, la universidad te pide un protocolo: portada, título, índice, introducción, planteamiento del problema, justificación, objetivos (generales, específicos y metodológicos), antecedentes y metodología."
+   },
+   "secciones": [
+    {
+     "titulo": "Orden de las primeras partes",
+     "texto": "Portada → título → índice → introducción → planteamiento → justificación → objetivos → antecedentes."
+    },
+    {
+     "titulo": "Objetivos",
+     "texto": "Tres tipos: **generales**, **específicos** y **metodológicos**. Se redactan con verbo en infinitivo."
+    }
+   ],
+   "comprueba": [
+    {
+     "a": "Los objetivos pueden ser generales, específicos y detallados.",
+     "v": false,
+     "por": "Son generales, específicos y metodológicos."
+    }
+   ],
+   "clave": [
+    "Empieza con portada; objetivos con verbo en infinitivo."
+   ],
+   "errores": [
+    "Confundir justificación con planteamiento."
+   ]
+  },
+  {
+   "tema": "citas",
+   "titulo": "Citas y plagio",
+   "objetivo": "Saber cuándo y cómo citar para evitar el plagio.",
+   "simple": [
+    "Citar es decir de quién es una idea. Si copias palabras, van entre comillas con la fuente; si cuentas la idea con tus palabras, también pones la fuente. Si no lo haces, es plagio."
+   ],
+   "vida_real": {
+    "titulo": "En tu Actividad 10",
+    "texto": "La guía pedía citar a Lemus (2016) y López (2020). Escribir \"(López, 2020)\" después de la idea es una cita en formato APA."
+   },
+   "secciones": [
+    {
+     "titulo": "Formas de citar",
+     "texto": "**Cita textual:** palabras exactas entre comillas. **Paráfrasis:** la idea con tus palabras. En ambas se da la fuente."
+    },
+    {
+     "titulo": "Estilos",
+     "texto": "APA, Harvard, Chicago, MLA, IEEE, Vancouver. \"Business\" no es un estilo de cita."
+    }
+   ],
+   "comprueba": [
+    {
+     "a": "La paráfrasis no necesita fuente porque usa tus propias palabras.",
+     "v": false,
+     "por": "La idea sigue siendo de otro autor: se cita."
+    }
+   ],
+   "clave": [
+    "Citar da crédito y evita el plagio."
+   ],
+   "errores": [
+    "Pensar que parafrasear libera de citar."
    ]
   }
  ],

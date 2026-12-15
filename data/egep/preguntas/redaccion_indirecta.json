@@ -485,6 +485,424 @@
  {
   "area": "Redacción indirecta",
   "num": 22,
+  "pregunta": "No entiendo ___ cambiaste de opinión.",
+  "opciones": [
+   "por qué",
+   "porque",
+   "porqué"
+  ],
+  "respuesta": "por qué",
+  "explicacion": "Es una pregunta indirecta: \"por qué\" (separado y con acento) también se usa sin signos de interrogación.",
+  "por_que_no": {
+   "porque": "\"Porque\" introduce una causa.",
+   "porqué": "\"Porqué\" es sustantivo y va con artículo: \"el porqué\"."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "completar",
+  "dificultad": 1
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 23,
+  "pregunta": "Quiero saber el ___ de tu renuncia.",
+  "opciones": [
+   "porqué",
+   "por qué",
+   "porque"
+  ],
+  "respuesta": "porqué",
+  "explicacion": "Lleva artículo (\"el\"): es sustantivo y significa \"el motivo\". Se escribe junto y con acento.",
+  "por_que_no": {
+   "por qué": "\"Por qué\" es interrogativo y no lleva artículo.",
+   "porque": "\"Porque\" introduce una causa, no va después de \"el\"."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "completar",
+  "dificultad": 2
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 24,
+  "pregunta": "¿Cuál de estas oraciones usa correctamente las mayúsculas?",
+  "opciones": [
+   "Asistí a la Feria Internacional del Libro de Guadalajara.",
+   "Asistí a la feria internacional del libro de Guadalajara.",
+   "Asistí a la Feria Internacional Del Libro De Guadalajara."
+  ],
+  "respuesta": "Asistí a la Feria Internacional del Libro de Guadalajara.",
+  "explicacion": "Los nombres de eventos llevan mayúscula en sus palabras significativas, no en artículos ni preposiciones.",
+  "por_que_no": {
+   "Asistí a la feria internacional del libro de Guadalajara.": "El nombre del evento debe ir con mayúsculas.",
+   "Asistí a la Feria Internacional Del Libro De Guadalajara.": "Las preposiciones (\"de\") y contracciones (\"del\") van en minúscula."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 25,
+  "pregunta": "¿Qué palabra está mal acentuada?",
+  "opciones": [
+   "Economia",
+   "Inversión",
+   "Análisis"
+  ],
+  "respuesta": "Economia",
+  "explicacion": "Lleva acento en la \"i\" para romper el diptongo: economía.",
+  "por_que_no": {
+   "Inversión": "\"Inversión\" es aguda terminada en \"n\": lleva acento.",
+   "Análisis": "\"Análisis\" es esdrújula: siempre lleva acento."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 26,
+  "pregunta": "Relaciona cada forma con su uso. A) Por qué B) Porque C) Porqué D) Por que. 1) Causa: \"llegué tarde ___ llovió\" 2) Pregunta: \"¿___ llegaste tarde?\" 3) Sustantivo: \"el ___ de su decisión\" 4) Preposición + relativo: \"el motivo por ___ luché\"",
+  "opciones": [
+   "A-2, B-1, C-3, D-4",
+   "A-1, B-2, C-3, D-4",
+   "A-2, B-1, C-4, D-3"
+  ],
+  "respuesta": "A-2, B-1, C-3, D-4",
+  "explicacion": "Por qué = pregunta; porque = causa; porqué = sustantivo; por que = \"por el cual\".",
+  "por_que_no": {
+   "A-1, B-2, C-3, D-4": "Invierte la pregunta y la causa.",
+   "A-2, B-1, C-4, D-3": "Invierte el sustantivo con el relativo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "ortografia",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 27,
+  "pregunta": "¿Cuál oración tiene un error de concordancia?",
+  "opciones": [
+   "La mayoría de los alumnos aprobaron el examen.",
+   "Los datos del INEGI muestra un aumento.",
+   "El equipo ganó el torneo."
+  ],
+  "respuesta": "Los datos del INEGI muestra un aumento.",
+  "explicacion": "El sujeto \"los datos\" es plural: debe ser \"muestran\".",
+  "por_que_no": {
+   "La mayoría de los alumnos aprobaron el examen.": "Con \"la mayoría de + plural\" se acepta el verbo en plural.",
+   "El equipo ganó el torneo.": "Sujeto y verbo en singular: correcto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 28,
+  "pregunta": "¿Cuál es el uso correcto de la coma?",
+  "opciones": [
+   "Sin embargo, el PIB creció.",
+   "El PIB, creció en 2023.",
+   "El Banco de México, subió la tasa."
+  ],
+  "respuesta": "Sin embargo, el PIB creció.",
+  "explicacion": "Después de un conector como \"sin embargo\" va coma.",
+  "por_que_no": {
+   "El PIB, creció en 2023.": "No se pone coma entre sujeto y verbo.",
+   "El Banco de México, subió la tasa.": "No se pone coma entre sujeto y verbo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 29,
+  "pregunta": "Ordena el inicio de una carta de exposición de motivos: 1) Saludo 2) Fecha 3) Nombre del destinatario 4) Cargo 5) Empresa o institución",
+  "opciones": [
+   "2, 3, 4, 5, 1",
+   "3, 2, 4, 5, 1",
+   "2, 5, 3, 4, 1"
+  ],
+  "respuesta": "2, 3, 4, 5, 1",
+  "explicacion": "Fecha → destinatario específico → cargo → empresa → saludo.",
+  "por_que_no": {
+   "3, 2, 4, 5, 1": "Empieza por el destinatario: la fecha va primero.",
+   "2, 5, 3, 4, 1": "Pone la empresa antes del destinatario."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "carta",
+  "tipo": "ordenamiento",
+  "formato": "ordenamiento",
+  "dificultad": 2
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 30,
+  "pregunta": "¿Por qué es mejor dirigir una carta de motivos a una persona con nombre y no \"A quien corresponda\"?",
+  "opciones": [
+   "Porque muestra interés e investigación, y tiene más impacto",
+   "Porque así lo exige la ley",
+   "Porque es más corta"
+  ],
+  "respuesta": "Porque muestra interés e investigación, y tiene más impacto",
+  "explicacion": "Una carta personalizada demuestra que conoces la institución y la vacante.",
+  "por_que_no": {
+   "Porque así lo exige la ley": "No hay una ley que lo exija.",
+   "Porque es más corta": "La longitud no cambia."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "carta",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 31,
+  "pregunta": "¿Qué NO debe incluir una carta de exposición de motivos para una beca?",
+  "opciones": [
+   "Quejas sobre otras instituciones",
+   "Tus logros relacionados con la beca",
+   "Por qué te interesa ese programa"
+  ],
+  "respuesta": "Quejas sobre otras instituciones",
+  "explicacion": "La carta debe ser positiva y enfocada en tus motivos y méritos.",
+  "por_que_no": {
+   "Tus logros relacionados con la beca": "Los logros sí deben incluirse: sustentan tu solicitud.",
+   "Por qué te interesa ese programa": "Es el centro de la carta."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "carta",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 32,
+  "pregunta": "Relaciona cada elemento de la noticia. A) Titular B) Balazo C) Cuerpo D) Firma. 1) Nombre de quien la escribe 2) Frase principal que atrae al lector 3) Desarrollo de la información 4) Texto breve bajo el título que adelanta lo más importante",
+  "opciones": [
+   "A-2, B-4, C-3, D-1",
+   "A-4, B-2, C-3, D-1",
+   "A-2, B-3, C-4, D-1"
+  ],
+  "respuesta": "A-2, B-4, C-3, D-1",
+  "explicacion": "Titular atrae; balazo resume; cuerpo desarrolla; firma identifica al autor.",
+  "por_que_no": {
+   "A-4, B-2, C-3, D-1": "Invierte titular y balazo.",
+   "A-2, B-3, C-4, D-1": "Invierte balazo y cuerpo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "noticia",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 33,
+  "pregunta": "Característica de la noticia según la cual debe publicarse poco tiempo después de que ocurre el hecho.",
+  "opciones": [
+   "Inmediatez",
+   "Brevedad",
+   "Subjetividad"
+  ],
+  "respuesta": "Inmediatez",
+  "explicacion": "Un hecho viejo deja de ser noticia.",
+  "por_que_no": {
+   "Brevedad": "La brevedad es extensión, no tiempo.",
+   "Subjetividad": "La noticia debe ser objetiva, no subjetiva."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "noticia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 34,
+  "pregunta": "Apartado del protocolo que explica por qué es importante y útil realizar la investigación.",
+  "opciones": [
+   "Justificación",
+   "Planteamiento del problema",
+   "Antecedentes"
+  ],
+  "respuesta": "Justificación",
+  "explicacion": "La justificación responde \"¿para qué y por qué vale la pena?\".",
+  "por_que_no": {
+   "Planteamiento del problema": "El planteamiento describe el problema a investigar.",
+   "Antecedentes": "Los antecedentes resumen estudios previos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "protocolo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 35,
+  "pregunta": "\"Calcular el efecto de las remesas en el consumo de los hogares de Zacatecas entre 2015 y 2024\" es un ejemplo de:",
+  "opciones": [
+   "Objetivo específico",
+   "Justificación",
+   "Título"
+  ],
+  "respuesta": "Objetivo específico",
+  "explicacion": "Empieza con un verbo en infinitivo y delimita qué, dónde y cuándo.",
+  "por_que_no": {
+   "Justificación": "La justificación explica la importancia.",
+   "Título": "El título nombra la investigación, no lo que se hará."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "protocolo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 36,
+  "pregunta": "Copiar un párrafo de un artículo en tu trabajo sin poner comillas ni la fuente es:",
+  "opciones": [
+   "Plagio",
+   "Paráfrasis",
+   "Cita textual"
+  ],
+  "respuesta": "Plagio",
+  "explicacion": "Presentar como propio el trabajo de otro es plagio.",
+  "por_que_no": {
+   "Paráfrasis": "La paráfrasis dice la idea con tus palabras y también se cita.",
+   "Cita textual": "La cita textual va entre comillas y con la fuente."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "citas",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 37,
+  "pregunta": "Explicar con tus propias palabras la idea de un autor e indicar la fuente se llama:",
+  "opciones": [
+   "Paráfrasis",
+   "Plagio",
+   "Cita textual"
+  ],
+  "respuesta": "Paráfrasis",
+  "explicacion": "Se reformula la idea sin copiarla y se da crédito.",
+  "por_que_no": {
+   "Plagio": "El plagio no da crédito.",
+   "Cita textual": "La cita textual copia las palabras exactas entre comillas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "citas",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 38,
+  "pregunta": "Elige la oración correcta.",
+  "opciones": [
+   "Tú sabes que tu examen es en febrero.",
+   "Tu sabes que tú examen es en febrero.",
+   "Tú sabes que tú examen es en febrero."
+  ],
+  "respuesta": "Tú sabes que tu examen es en febrero.",
+  "explicacion": "\"Tú\" con acento es pronombre (la persona); \"tu\" sin acento es posesivo (tu examen). Es acento diacrítico.",
+  "por_que_no": {
+   "Tu sabes que tú examen es en febrero.": "Invierte los dos usos.",
+   "Tú sabes que tú examen es en febrero.": "El posesivo \"tu examen\" no lleva acento."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 39,
+  "pregunta": "Elige la forma correcta: \"Vamos ___ si el profesor ya publicó las calificaciones.\"",
+  "opciones": [
+   "a ver",
+   "haber",
+   "aver"
+  ],
+  "respuesta": "a ver",
+  "explicacion": "\"A ver\" = preposición + verbo ver (vamos a mirar). \"Haber\" es el verbo auxiliar (va a haber examen).",
+  "por_que_no": {
+   "haber": "\"Haber\" es otro verbo: indica existencia o es auxiliar.",
+   "aver": "\"Aver\" no existe en español."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "completar",
+  "dificultad": 2
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 40,
+  "pregunta": "¿Qué conector expresa una consecuencia?",
+  "opciones": [
+   "Por lo tanto",
+   "Sin embargo",
+   "Además"
+  ],
+  "respuesta": "Por lo tanto",
+  "explicacion": "\"Por lo tanto\" introduce el resultado de lo anterior.",
+  "por_que_no": {
+   "Sin embargo": "\"Sin embargo\" expresa oposición.",
+   "Además": "\"Además\" suma información."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 41,
   "pregunta": "Vas a escribir un correo a la directora de tu facultad para solicitar una constancia de estudios. ¿Qué saludo es el más adecuado?",
   "opciones": [
    "Estimada Dra. Hernández:",
@@ -507,7 +925,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 23,
+  "num": 42,
   "pregunta": "En un informe para el consejo de una empresa, ¿cuál enunciado tiene el registro más adecuado?",
   "opciones": [
    "Las ventas disminuyeron 12 % en marzo respecto a febrero.",
@@ -530,7 +948,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 24,
+  "num": 43,
   "pregunta": "¿Cuál es la intención comunicativa principal del enunciado \"Inscríbete antes del viernes y obtén 20 % de descuento\"?",
   "opciones": [
    "Apelativa (persuadir)",
@@ -553,7 +971,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 25,
+  "num": 44,
   "pregunta": "¿Qué función del lenguaje predomina en \"El Banco de México dejó la tasa de interés en 8.5 %\"?",
   "opciones": [
    "Poética",
@@ -576,7 +994,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 26,
+  "num": 45,
   "pregunta": "¿Qué texto es más adecuado para pedir a tus compañeros de equipo que entreguen su parte del trabajo?",
   "opciones": [
    "Se informa que la sección deberá ser entregada conforme a la normatividad vigente aplicable al caso.",
@@ -599,7 +1017,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 27,
+  "num": 46,
   "pregunta": "¿Cuál oración es ambigua?",
   "opciones": [
    "El gerente habló con el analista en la oficina del analista.",
@@ -622,7 +1040,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 28,
+  "num": 47,
   "pregunta": "¿Qué palabra sustituye mejor a \"cosa\" en \"La inflación es una cosa que afecta el poder adquisitivo\", para un texto académico?",
   "opciones": [
    "onda",
@@ -645,7 +1063,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 29,
+  "num": 48,
   "pregunta": "¿Cuál es el orden más lógico de estas ideas para un párrafo?\n1. Por ello, el banco central subió la tasa de interés.\n2. En el último trimestre, la inflación superó la meta.\n3. Se espera que la medida reduzca la demanda y modere los precios.",
   "opciones": [
    "1, 2, 3",
@@ -668,7 +1086,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 30,
+  "num": 49,
   "pregunta": "¿Qué enunciado evita la redundancia?",
   "opciones": [
    "Subió arriba al tercer piso.",
@@ -691,7 +1109,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 31,
+  "num": 50,
   "pregunta": "En un ensayo académico, ¿cuál es la manera adecuada de introducir una idea de otro autor?",
   "opciones": [
    "Como dice todo el mundo, la desigualdad frena el crecimiento.",
@@ -714,7 +1132,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 32,
+  "num": 51,
   "pregunta": "¿Cuál oración presenta concordancia correcta entre sujeto y verbo?",
   "opciones": [
    "Los resultados del estudio fue positivo.",
@@ -737,7 +1155,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 33,
+  "num": 52,
   "pregunta": "¿Cuál oración es correcta?",
   "opciones": [
    "Hubieron muchos problemas en la junta.",
@@ -760,7 +1178,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 34,
+  "num": 53,
   "pregunta": "¿Cuál oración usa correctamente el gerundio?",
   "opciones": [
    "Estudió economía, obteniendo después una beca en 2020.",
@@ -783,7 +1201,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 35,
+  "num": 54,
   "pregunta": "¿Cuál oración usa correctamente la preposición «de» antes de «que»?",
   "opciones": [
    "Pienso de que la propuesta es buena.",
@@ -806,7 +1224,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 36,
+  "num": 55,
   "pregunta": "¿Cuál es el conector más adecuado? \"La empresa aumentó sus ventas; ______, sus utilidades disminuyeron por el alza de costos.\"",
   "opciones": [
    "es decir",
@@ -829,7 +1247,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 37,
+  "num": 56,
   "pregunta": "¿Cuál es el conector más adecuado? \"El peso se depreció frente al dólar; ______, los productos importados se encarecieron.\"",
   "opciones": [
    "no obstante",
@@ -852,7 +1270,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 38,
+  "num": 57,
   "pregunta": "¿En qué oración el pronombre está bien empleado?",
   "opciones": [
    "A los clientes le enviamos el estado de cuenta.",
@@ -875,7 +1293,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 39,
+  "num": 58,
   "pregunta": "¿Cuál oración tiene concordancia correcta de género y número?",
   "opciones": [
    "La mayoría de los datos son confiable.",
@@ -898,7 +1316,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 40,
+  "num": 59,
   "pregunta": "¿Qué palabra evita mejor la repetición? \"El banco aprobó el crédito. El banco cobrará una tasa de 14 %.\"",
   "opciones": [
    "\"La institución cobrará una tasa de 14 %.\"",
@@ -921,7 +1339,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 41,
+  "num": 60,
   "pregunta": "¿Qué oración tiene una construcción correcta?",
   "opciones": [
    "Con base en los resultados, decidimos invertir.",
@@ -944,7 +1362,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 42,
+  "num": 61,
   "pregunta": "¿Qué palabra está escrita correctamente?",
   "opciones": [
    "Exhorbitante",
@@ -967,7 +1385,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 43,
+  "num": 62,
   "pregunta": "¿En qué oración están bien escritas todas las palabras?",
   "opciones": [
    "Hay que valorar si la inversión es viable.",
@@ -990,7 +1408,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 44,
+  "num": 63,
   "pregunta": "¿Cuál oración usa correctamente \"porque\", \"por qué\", \"porqué\" o \"por que\"?",
   "opciones": [
    "No sé porque subieron los precios.",
@@ -1013,7 +1431,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 45,
+  "num": 64,
   "pregunta": "¿En qué oración la tilde diacrítica está bien usada?",
   "opciones": [
    "Él dijo que té enviaría el informe.",
@@ -1036,7 +1454,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 46,
+  "num": 65,
   "pregunta": "¿Cuál grupo de palabras está acentuado correctamente?",
   "opciones": [
    "análisis, económico, crédito",
@@ -1059,7 +1477,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 47,
+  "num": 66,
   "pregunta": "¿Cuál grupo de palabras está acentuado correctamente?",
   "opciones": [
    "examen, exámenes, inversión",
@@ -1082,7 +1500,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 48,
+  "num": 67,
   "pregunta": "¿Qué oración está bien puntuada?",
   "opciones": [
    "Los socios aprobaron el presupuesto.",
@@ -1105,7 +1523,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 49,
+  "num": 68,
   "pregunta": "¿Qué oración usa correctamente los dos puntos?",
   "opciones": [
    "El plan tiene: tres etapas, diagnóstico, diseño y evaluación.",
@@ -1128,7 +1546,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 50,
+  "num": 69,
   "pregunta": "¿Qué oración usa correctamente las comas en un inciso explicativo?",
   "opciones": [
    "La TIR que es una medida de rentabilidad, se compara con la TREMA.",
@@ -1151,7 +1569,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 51,
+  "num": 70,
   "pregunta": "¿Qué palabra se escribe con mayúscula inicial en un texto corrido?",
   "opciones": [
    "Los nombres de los meses del año, como \"Enero\"",
@@ -1174,7 +1592,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 52,
+  "num": 71,
   "pregunta": "¿Qué cierre es el más adecuado para un correo formal dirigido a una institución?",
   "opciones": [
    "Atentamente,",
@@ -1197,7 +1615,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 53,
+  "num": 72,
   "pregunta": "¿Cuál es la idea principal del siguiente párrafo? \"La inflación reduce el poder adquisitivo. Los hogares con ingresos fijos son los más afectados, pues sus salarios no se ajustan con rapidez. Por eso, la estabilidad de precios es una condición para el bienestar.\"",
   "opciones": [
    "Los hogares tienen ingresos fijos",
@@ -1220,7 +1638,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 54,
+  "num": 73,
   "pregunta": "¿Qué enunciado es más claro y preciso para un informe?",
   "opciones": [
    "Hubo como un aumento grande en las ventas",
@@ -1243,7 +1661,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 55,
+  "num": 74,
   "pregunta": "En un texto argumentativo, ¿qué función cumple la expresión \"en conclusión\"?",
   "opciones": [
    "Dar un ejemplo",
@@ -1266,7 +1684,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 56,
+  "num": 75,
   "pregunta": "¿Cuál oración elimina la ambigüedad de \"Vi al gerente con los binoculares\"?",
   "opciones": [
    "Al gerente lo vi con los binoculares en la mano",
@@ -1289,7 +1707,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 57,
+  "num": 76,
   "pregunta": "¿Cuál oración está bien construida?",
   "opciones": [
    "Hubieron muchas propuestas en la reunión",
@@ -1312,7 +1730,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 58,
+  "num": 77,
   "pregunta": "¿En qué oración el queísmo o el dequeísmo está corregido?",
   "opciones": [
    "Me di cuenta de que el informe tenía errores",
@@ -1335,7 +1753,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 59,
+  "num": 78,
   "pregunta": "¿Cuál es el conector adecuado? \"La tasa de interés subió; ______, el crédito se encareció.\"",
   "opciones": [
    "en cambio",
@@ -1358,7 +1776,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 60,
+  "num": 79,
   "pregunta": "¿Cuál oración usa correctamente el pronombre?",
   "opciones": [
    "A los inversionistas los preocupa la inflación",
@@ -1381,7 +1799,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 61,
+  "num": 80,
   "pregunta": "¿Cuál oración tiene concordancia correcta?",
   "opciones": [
    "La mayoría de los asistentes votó a favor",
@@ -1404,7 +1822,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 62,
+  "num": 81,
   "pregunta": "¿Qué oración está escrita correctamente?",
   "opciones": [
    "Hay que hacer el análisis antes de invertir",
@@ -1427,7 +1845,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 63,
+  "num": 82,
   "pregunta": "¿Qué grupo de palabras está escrito correctamente?",
   "opciones": [
    "exhaustivo, estranjero, exhibir",
@@ -1450,7 +1868,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 64,
+  "num": 83,
   "pregunta": "¿En qué oración se usa correctamente \"sino\" o \"si no\"?",
   "opciones": [
    "Sino estudias, no aprobarás",
@@ -1473,7 +1891,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 65,
+  "num": 84,
   "pregunta": "¿Qué palabra lleva tilde por ser esdrújula?",
   "opciones": [
    "económico",
@@ -1496,7 +1914,7 @@
  },
  {
   "area": "Redacción indirecta",
-  "num": 66,
+  "num": 85,
   "pregunta": "¿Qué oración usa correctamente el punto y coma?",
   "opciones": [
    "La empresa invirtió en tecnología; sin embargo, sus costos no bajaron",

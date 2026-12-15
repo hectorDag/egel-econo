@@ -64,7 +64,14 @@
      "v": false,
      "por": "Lo reduce: disminuyen las utilidades retenidas."
     }
-   ]
+   ],
+   "simple": [
+    "Los estados financieros son el \"expediente médico\" de una empresa: el balance es una foto (qué tiene y qué debe hoy); el de resultados y el de flujos son una película (qué pasó en el año)."
+   ],
+   "vida_real": {
+    "titulo": "Tus finanzas personales",
+    "texto": "Tu balance: tienes un auto de $150,000 y debes $50,000 → tu \"capital\" es $100,000. Tu estado de resultados: ganaste $200,000 en el año y gastaste $180,000 → \"utilidad\" de $20,000."
+   }
   },
   {
    "tema": "razones",
@@ -129,6 +136,324 @@
      "v": false,
      "por": "Eso es el análisis vertical."
     }
+   ],
+   "simple": [
+    "Una razón financiera es dividir dos números de los estados financieros para compararlos. Cada grupo responde una pregunta: ¿puede pagar lo de corto plazo? (liquidez), ¿cuánto debe? (endeudamiento), ¿cuánto gana? (rentabilidad), ¿qué tan rápido mueve sus activos? (actividad) y ¿cuánto vale en bolsa? (mercado)."
+   ],
+   "vida_real": {
+    "titulo": "La tiendita",
+    "texto": "Si la tiendita tiene $30,000 entre caja, cuentas por cobrar y mercancía, y debe $20,000 a proveedores este mes, su razón circulante es 1.5. Pero si $15,000 son mercancía que tarda en venderse, su prueba del ácido es (30,000 − 15,000)/20,000 = 0.75: con efectivo rápido no alcanzaría a pagar."
+   },
+   "tabla": {
+    "titulo": "Grupos de razones",
+    "encabezados": [
+     "Grupo",
+     "Pregunta",
+     "Ejemplos"
+    ],
+    "filas": [
+     [
+      "Liquidez",
+      "¿Paga lo de corto plazo?",
+      "Circulante, prueba del ácido"
+     ],
+     [
+      "Endeudamiento",
+      "¿Cuánto debe?",
+      "Deuda total, cobertura de intereses"
+     ],
+     [
+      "Rentabilidad",
+      "¿Cuánto gana?",
+      "Margen neto, ROA, ROE"
+     ],
+     [
+      "Actividad",
+      "¿Qué tan rápido usa sus activos?",
+      "Rotación de inventarios y de cuentas por cobrar"
+     ],
+     [
+      "Mercado",
+      "¿Cuánto vale en bolsa?",
+      "Precio/utilidad, capitalización"
+     ]
+    ]
+   }
+  },
+  {
+   "tema": "startups",
+   "titulo": "Finanzas de startups: burn rate, runway, CAC y LTV",
+   "objetivo": "Entender las métricas con que se mide la salud financiera de una startup.",
+   "simple": [
+    "Una startup casi siempre pierde dinero al principio. Lo importante es saber cuánto gasta al mes (burn rate), cuántos meses le alcanza el dinero (runway) y si cada cliente deja más de lo que cuesta conseguirlo (LTV contra CAC)."
+   ],
+   "vida_real": {
+    "titulo": "Una app de entregas",
+    "texto": "Tiene $6 millones en el banco y pierde $500,000 al mes: le quedan 12 meses para conseguir más inversión o ser rentable. Si conseguir cada cliente cuesta $300 en anuncios y cada cliente le deja $900 en su vida, la razón LTV/CAC es 3: el modelo funciona; solo necesita tiempo para crecer."
+   },
+   "secciones": [
+    {
+     "titulo": "Burn rate y runway",
+     "texto": "**Burn rate:** dinero que se gasta al mes por encima de lo que entra. **Runway** = efectivo / burn rate: meses de vida."
+    },
+    {
+     "titulo": "CAC y LTV",
+     "texto": "**CAC** (costo de adquisición de clientes): cuánto cuesta conseguir un cliente. **LTV** (valor de vida del cliente): cuánto deja ese cliente en toda su relación. Regla común: LTV/CAC > 3."
+    }
+   ],
+   "comprueba": [
+    {
+     "a": "Un runway de 6 meses significa que la startup tiene dinero para 6 meses al ritmo actual de gasto.",
+     "v": true,
+     "por": "Runway = efectivo / burn rate."
+    },
+    {
+     "a": "Si el CAC es mayor que el LTV, cada cliente nuevo genera ganancia.",
+     "v": false,
+     "por": "Al revés: cada cliente cuesta más de lo que deja."
+    }
+   ],
+   "clave": [
+    "Runway = efectivo / burn rate.",
+    "LTV/CAC > 3 es señal sana."
+   ],
+   "errores": [
+    "Confundir burn rate con ingresos.",
+    "Invertir el cociente LTV/CAC."
+   ]
+  },
+  {
+   "tema": "sistema",
+   "titulo": "Sistema financiero mexicano: autoridades e intermediarios",
+   "objetivo": "Identificar quién regula y quién participa en el sistema financiero mexicano.",
+   "simple": [
+    "El sistema financiero mueve el dinero de quien ahorra a quien lo necesita. Tiene reguladores (los \"árbitros\") e intermediarios (los \"jugadores\": bancos, casas de bolsa, Afores, aseguradoras)."
+   ],
+   "vida_real": {
+    "titulo": "Tu cuenta de nómina",
+    "texto": "Tu banco (intermediario) lo supervisa la CNBV. Tu Afore, la CONSAR. Tu seguro de auto, la CNSF. Si el banco te cobra algo indebido, te quejas en la CONDUSEF. Y Banxico decide la tasa de interés que influye en tu crédito."
+   },
+   "secciones": [
+    {
+     "titulo": "Autoridades",
+     "texto": "**SHCP** (encabeza), **Banxico** (política monetaria, autónomo), **CNBV** (bancos y valores), **CNSF** (seguros y fianzas), **CONSAR** (retiro), **CONDUSEF** (protege al usuario)."
+    },
+    {
+     "titulo": "Intermediarios",
+     "texto": "Banca múltiple, banca de desarrollo, casas de bolsa, Afores, aseguradoras, fondos de inversión, uniones de crédito, sofomes. Las casas de empeño las supervisa Profeco: no son parte del sistema financiero regulado."
+    }
+   ],
+   "tabla": {
+    "titulo": "¿Quién supervisa a quién?",
+    "encabezados": [
+     "Autoridad",
+     "Supervisa o hace"
+    ],
+    "filas": [
+     [
+      "CNBV",
+      "Bancos, casas de bolsa, sociedades de información crediticia"
+     ],
+     [
+      "CNSF",
+      "Aseguradoras y afianzadoras"
+     ],
+     [
+      "CONSAR",
+      "Afores"
+     ],
+     [
+      "CONDUSEF",
+      "Defiende al usuario"
+     ],
+     [
+      "Banxico",
+      "Política monetaria y sistema de pagos"
+     ]
+    ]
+   },
+   "comprueba": [
+    {
+     "a": "La CNBV supervisa a las Afores.",
+     "v": false,
+     "por": "Las Afores las supervisa la CONSAR."
+    },
+    {
+     "a": "Banxico es autónomo desde 1994.",
+     "v": true,
+     "por": "Su autonomía está en la Constitución."
+    }
+   ],
+   "clave": [
+    "SHCP arriba; comisiones supervisan; Banxico autónomo.",
+    "Intermediarios captan y canalizan recursos."
+   ],
+   "errores": [
+    "Confundir CNBV con CONDUSEF.",
+    "Incluir casas de empeño como intermediarios regulados."
+   ]
+  },
+  {
+   "tema": "mercados-fin",
+   "titulo": "Mercados e instrumentos financieros",
+   "objetivo": "Distinguir los tipos de mercado financiero y los instrumentos que se negocian en México.",
+   "simple": [
+    "Los mercados financieros ponen precio al dinero en el tiempo: ahí se compran y venden deudas, acciones, monedas y contratos.",
+    "Primario: la empresa vende por primera vez y recibe el dinero. Secundario: los inversionistas se revenden los títulos."
+   ],
+   "vida_real": {
+    "titulo": "Invertir tus primeros $1,000",
+    "texto": "Si compras CETES en cetesdirecto, entras al mercado de dinero. Si compras un ETF del IPC en una app de bolsa, entras al mercado de capitales (secundario). Si cambias dólares para un viaje, usas el mercado cambiario."
+   },
+   "secciones": [
+    {
+     "titulo": "Tipos de mercado",
+     "texto": "**Dinero** (deuda de corto plazo: CETES), **capitales** (acciones y deuda de largo plazo), **derivados** (futuros, opciones, swaps; MexDer), **cambiario** (divisas). Bolsas: **BMV** y **BIVA**."
+    },
+    {
+     "titulo": "Instrumentos",
+     "texto": "CETES, Bonos M, acciones, FIBRAS (bienes raíces), CKD y CERPI (proyectos y capital privado), ETF (replican índices), fondos de inversión (juntan dinero de muchos). El **leasing financiero** permite usar un activo antes de pagarlo."
+    }
+   ],
+   "comprueba": [
+    {
+     "a": "En el mercado secundario la empresa emisora recibe el dinero.",
+     "v": false,
+     "por": "En el secundario el dinero pasa entre inversionistas."
+    }
+   ],
+   "clave": [
+    "Dinero = corto plazo; capitales = largo plazo.",
+    "Primario = emisión; secundario = reventa."
+   ],
+   "errores": [
+    "Confundir mercado de dinero con mercado cambiario."
+   ]
+  },
+  {
+   "tema": "banca-desarrollo",
+   "titulo": "Banca de desarrollo, Fondo de Fondos e innovación",
+   "objetivo": "Conocer los bancos de desarrollo de México y su papel en el financiamiento a sectores prioritarios y a la innovación.",
+   "simple": [
+    "La banca de desarrollo es banca del gobierno que presta o garantiza créditos a sectores que la banca comercial atiende poco: pymes, exportadores, vivienda, campo, infraestructura."
+   ],
+   "vida_real": {
+    "titulo": "El taller que exporta",
+    "texto": "Un taller de muebles en Jalisco consigue un crédito con garantía de Nafin para comprar maquinaria y, cuando empieza a exportar, se financia con Bancomext."
+   },
+   "secciones": [
+    {
+     "titulo": "Quién es quién",
+     "texto": "**Nafin** (pymes), **Bancomext** (comercio exterior), **Banobras** (infraestructura), **SHF** (vivienda), **Banjército**, **Banco del Bienestar**; además **FIRA** y **Focir** para el campo."
+    },
+    {
+     "titulo": "Fondo de Fondos e innovación",
+     "texto": "Creado en 2006, invierte en fondos de capital privado y emprendedor (más de 1,100 mdd). México tiene poca innovación de frontera: solo 6.4 % de las patentes de 2024 fueron de mexicanos y la I+D es ≈ 0.3 % del PIB."
+    }
+   ],
+   "comprueba": [
+    {
+     "a": "Banobras financia vivienda.",
+     "v": false,
+     "por": "Banobras financia infraestructura; la vivienda es de SHF."
+    }
+   ],
+   "clave": [
+    "Nafin pymes, Bancomext exportación, Banobras infraestructura, SHF vivienda."
+   ],
+   "errores": [
+    "Confundir Nafin con Bancomext."
+   ]
+  },
+  {
+   "tema": "portafolio",
+   "titulo": "Riesgo, rendimiento y portafolio de dos activos",
+   "objetivo": "Calcular el rendimiento y el riesgo de un portafolio de dos activos y entender por qué diversificar reduce el riesgo.",
+   "simple": [
+    "El rendimiento de un portafolio es un promedio de sus activos. El riesgo, no: si los activos no se mueven igual, se compensan y el riesgo total baja. Eso es diversificar: \"no poner todos los huevos en la misma canasta\"."
+   ],
+   "vida_real": {
+    "titulo": "Paraguas y helados",
+    "texto": "Una tienda que vende paraguas y otra que vende helados. Si inviertes solo en paraguas, un año seco te hunde. Si inviertes en las dos, cuando llueve ganan los paraguas y cuando hace sol, los helados: tus ganancias se estabilizan. Su correlación es negativa."
+   },
+   "secciones": [
+    {
+     "titulo": "Rendimiento esperado",
+     "texto": "E(Rp) = wA·E(RA) + wB·E(RB)."
+    },
+    {
+     "titulo": "Riesgo y correlación",
+     "texto": "σp² = wA²σA² + wB²σB² + 2wAwBρσAσB. Con ρ = 1 no hay beneficio; con ρ < 1 el riesgo baja; con ρ = −1 puede llegar a cero.\nLa diversificación elimina el riesgo **propio** de cada empresa, pero no el **sistemático** (de todo el mercado)."
+    }
+   ],
+   "interactivo": "portafolio",
+   "ejemplo": {
+    "enunciado": "50 % en A (σ = 20 %) y 50 % en B (σ = 10 %), con ρ = 0. ¿σp?",
+    "pasos": [
+     "σp² = 0.25·0.04 + 0.25·0.01 + 0 = 0.0125.",
+     "σp = √0.0125 = 11.18 %.",
+     "Es menor que el promedio de las σ (15 %): beneficio de diversificar."
+    ]
+   },
+   "comprueba": [
+    {
+     "a": "La diversificación elimina el riesgo sistemático.",
+     "v": false,
+     "por": "Solo elimina el no sistemático."
+    }
+   ],
+   "clave": [
+    "E(Rp) es promedio ponderado.",
+    "El riesgo baja con correlación baja."
+   ],
+   "errores": [
+    "Promediar las σ como si ρ = 1."
+   ]
+  },
+  {
+   "tema": "capital-riesgo",
+   "titulo": "Capital de riesgo y su método de valuación",
+   "objetivo": "Conocer las etapas del capital de riesgo y aplicar el método del capital de riesgo para valuar una startup.",
+   "simple": [
+    "Un fondo de capital de riesgo invierte en startups a cambio de un porcentaje de la empresa. Como la mayoría fracasa, exige que las exitosas multipliquen su dinero muchas veces.",
+    "El método: estima cuánto valdrá la empresa al venderla, divídelo entre el múltiplo que exige el fondo y obtienes lo que vale hoy (post-money). La participación del fondo es lo que invierte entre ese valor."
+   ],
+   "vida_real": {
+    "titulo": "Una fintech mexicana",
+    "texto": "Un fondo cree que una fintech valdrá 100 mdd en 6 años y exige ganar 10 veces. Hoy la valúa en 10 mdd después de invertir. Si pone 2 mdd, pide 20 % de la empresa. En 2024 México recibió 635 mdd de venture capital en 76 rondas."
+   },
+   "secciones": [
+    {
+     "titulo": "Etapas",
+     "texto": "Pre-semilla → semilla → Serie A → Series B y C → salida (venta a otra empresa o salida a bolsa)."
+    },
+    {
+     "titulo": "El método",
+     "texto": "Post-money = valor de salida / múltiplo. Participación = inversión / post-money. Pre-money = post-money − inversión."
+    }
+   ],
+   "interactivo": "capital-riesgo",
+   "ejemplo": {
+    "enunciado": "Salida esperada 100 mdd, múltiplo 10×, inversión 2 mdd.",
+    "pasos": [
+     "Post-money = 100/10 = 10 mdd.",
+     "Participación = 2/10 = 20 %.",
+     "Pre-money = 10 − 2 = 8 mdd."
+    ]
+   },
+   "comprueba": [
+    {
+     "a": "Si el fondo exige un múltiplo más alto, pide un porcentaje menor de la empresa.",
+     "v": false,
+     "por": "Más múltiplo → menor post-money → mayor porcentaje."
+    }
+   ],
+   "clave": [
+    "Post = salida / múltiplo.",
+    "Participación = inversión / post."
+   ],
+   "errores": [
+    "Usar el valor de salida directamente como post-money."
    ]
   }
  ],
@@ -220,6 +545,57 @@
    "variables": "C: capital; i: tasa anual; t: días",
    "ejemplo": "50,000 × 0.09 × 91/360 = 1,137.50",
    "tema": "sistema"
+  },
+  {
+   "id": "F-EG-EFI-ERP",
+   "tema": "portafolio",
+   "nombre": "Rendimiento esperado del portafolio",
+   "expresion": "E(Rp) = wA·E(RA) + wB·E(RB)",
+   "palabras": "Promedio de los rendimientos, ponderado por cuánto pusiste en cada activo."
+  },
+  {
+   "id": "F-EG-EFI-SP",
+   "tema": "portafolio",
+   "nombre": "Riesgo del portafolio de dos activos",
+   "expresion": "σp² = wA²σA² + wB²σB² + 2·wA·wB·ρ·σA·σB",
+   "palabras": "El riesgo depende de cada activo y de qué tanto se mueven juntos (ρ). Con ρ bajo, el riesgo total baja: eso es diversificar.",
+   "truco": "Es como (a + b)² pero el término del medio lleva ρ."
+  },
+  {
+   "id": "F-EG-EFI-VC",
+   "tema": "capital-riesgo",
+   "nombre": "Método del capital de riesgo",
+   "expresion": "Post-money = valor de salida / múltiplo ; participación = inversión / post-money ; pre-money = post − inversión",
+   "palabras": "Lo que valdrá al venderse, \"descontado\" por el múltiplo que exige el fondo, es lo que vale hoy después de recibir el dinero."
+  },
+  {
+   "id": "F-EG-EFI-RUN",
+   "tema": "startups",
+   "nombre": "Runway",
+   "expresion": "Runway = efectivo / burn rate",
+   "palabras": "Cuántos meses aguanta la startup con el dinero que tiene, al ritmo que gasta."
+  },
+  {
+   "id": "F-EG-EFI-LIQ",
+   "tema": "razones",
+   "nombre": "Liquidez: circulante y prueba del ácido",
+   "expresion": "Circulante = AC / PC ; ácido = (AC − inventario) / PC",
+   "palabras": "Cuántos pesos de activos de corto plazo hay por cada peso de deudas de corto plazo. El ácido quita el inventario porque es lo más difícil de convertir en efectivo."
+  },
+  {
+   "id": "F-EG-EFI-RENT",
+   "tema": "razones",
+   "nombre": "Rentabilidad: margen, ROA y ROE",
+   "expresion": "Margen = UN / ventas ; ROA = UN / activo total ; ROE = UN / capital",
+   "palabras": "Cuánto se gana por cada peso vendido, por cada peso de activos y por cada peso que pusieron los dueños.",
+   "truco": "ROA: A de activos. ROE: E de equity (capital)."
+  },
+  {
+   "id": "F-EG-EFI-DEU",
+   "tema": "razones",
+   "nombre": "Deuda total",
+   "expresion": "Deuda total = pasivo total / activo total",
+   "palabras": "Qué parte de lo que tiene la empresa se pagó con dinero prestado."
   }
  ],
  "casos": [

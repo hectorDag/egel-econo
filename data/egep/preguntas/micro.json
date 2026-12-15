@@ -677,6 +677,941 @@
  {
   "area": "Microeconomía",
   "num": 30,
+  "pregunta": "Rama de la economía que estudia las decisiones de los agentes individuales, como un consumidor o una empresa, y cómo interactúan en los mercados.",
+  "opciones": [
+   "Microeconomía",
+   "Macroeconomía",
+   "Economía política"
+  ],
+  "respuesta": "Microeconomía",
+  "explicacion": "La microeconomía mira las decisiones individuales: qué compra una familia, cuánto produce una empresa.",
+  "por_que_no": {
+   "Macroeconomía": "La macroeconomía estudia los agregados: PIB, inflación y desempleo de todo un país.",
+   "Economía política": "La economía política clásica estudia la producción y la distribución entre clases sociales."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "fundamentos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Microeconomía",
+  "num": 31,
+  "pregunta": "¿Cuáles son los tres agentes económicos básicos del flujo circular ampliado?",
+  "opciones": [
+   "Familias, empresas y gobierno",
+   "Bancos, bolsas y aseguradoras",
+   "Consumidores, precios y mercados"
+  ],
+  "respuesta": "Familias, empresas y gobierno",
+  "explicacion": "Las familias consumen y ofrecen trabajo, las empresas producen y el gobierno cobra impuestos y gasta.",
+  "por_que_no": {
+   "Bancos, bolsas y aseguradoras": "Son intermediarios financieros, no los agentes básicos del modelo.",
+   "Consumidores, precios y mercados": "Los precios y los mercados son el lugar y la señal del intercambio, no agentes que deciden."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "fundamentos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Microeconomía",
+  "num": 32,
+  "pregunta": "En el flujo circular de la economía, ¿qué reciben las familias a cambio de ofrecer su trabajo, tierra y capital a las empresas?",
+  "opciones": [
+   "Bienes y servicios",
+   "Ingresos: salarios, rentas, intereses y ganancias",
+   "Impuestos y subsidios"
+  ],
+  "respuesta": "Ingresos: salarios, rentas, intereses y ganancias",
+  "explicacion": "En el mercado de factores las familias venden sus factores y reciben ingresos; con ese dinero compran bienes en el mercado de bienes.",
+  "por_que_no": {
+   "Bienes y servicios": "Los bienes y servicios los reciben en el mercado de bienes a cambio de su gasto, no por sus factores.",
+   "Impuestos y subsidios": "Los impuestos los paga la familia al gobierno; no son el pago por sus factores."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "fundamentos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 33,
+  "pregunta": "Según la economía política clásica, ¿qué distingue a la clase capitalista de la clase trabajadora?",
+  "opciones": [
+   "La propiedad de los medios de producción",
+   "El nivel de estudios",
+   "El lugar donde viven"
+  ],
+  "respuesta": "La propiedad de los medios de producción",
+  "explicacion": "La capitalista es dueña de los medios de producción y recibe ganancia, interés y renta; la trabajadora vende su fuerza de trabajo por un salario.",
+  "por_que_no": {
+   "El nivel de estudios": "La escolaridad no define la clase en los clásicos.",
+   "El lugar donde viven": "El lugar de residencia no define la clase social en la economía política."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "fundamentos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Microeconomía",
+  "num": 34,
+  "pregunta": "Concepto de Adam Smith según el cual, al buscar cada quien su propio interés en competencia, se coordinan las decisiones sin un planificador central.",
+  "opciones": [
+   "Mano invisible",
+   "Ventaja comparativa",
+   "Demanda efectiva"
+  ],
+  "respuesta": "Mano invisible",
+  "explicacion": "La competencia forma precios que guían a compradores y vendedores, como si una \"mano invisible\" coordinara el mercado.",
+  "por_que_no": {
+   "Ventaja comparativa": "La ventaja comparativa es de David Ricardo y explica el comercio internacional.",
+   "Demanda efectiva": "La demanda efectiva es una idea de Keynes sobre el gasto agregado."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "fundamentos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 35,
+  "pregunta": "Relaciona cada clase social con su tipo de ingreso. A) Capitalista B) Trabajadora C) Terrateniente. 1) Salario 2) Ganancia e interés 3) Renta de la tierra",
+  "opciones": [
+   "A-2, B-1, C-3",
+   "A-1, B-2, C-3",
+   "A-3, B-1, C-2"
+  ],
+  "respuesta": "A-2, B-1, C-3",
+  "explicacion": "El capitalista obtiene ganancia e interés por su capital; el trabajador, salario; el dueño de la tierra, renta.",
+  "por_que_no": {
+   "A-1, B-2, C-3": "Pone al capitalista con salario: el salario es del trabajador.",
+   "A-3, B-1, C-2": "Pone al capitalista con la renta de la tierra."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "fundamentos",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 36,
+  "pregunta": "Según la Actividad 1, una recesión de corto plazo se puede evitar aumentando la población, porque habrá más consumidores.",
+  "opciones": [
+   "Verdadero",
+   "Falso"
+  ],
+  "respuesta": "Falso",
+  "explicacion": "Un nacimiento tarda unos 18 años en llegar a la fuerza laboral; las recesiones son de corto plazo y se atienden con política fiscal y monetaria.",
+  "por_que_no": {
+   "Verdadero": "Es falso: el efecto de la población es de muy largo plazo y no corrige una caída de la demanda."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "fundamentos",
+  "tipo": "concepto",
+  "formato": "verdadero_falso",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 37,
+  "pregunta": "Supuesto de las preferencias según el cual el consumidor prefiere una canasta mezclada a una canasta con solo un bien.",
+  "opciones": [
+   "Convexidad",
+   "Transitividad",
+   "Completitud"
+  ],
+  "respuesta": "Convexidad",
+  "explicacion": "La convexidad refleja que preferimos \"un poco de todo\": por eso las curvas de indiferencia normales se doblan hacia el origen.",
+  "por_que_no": {
+   "Transitividad": "La transitividad dice que si A ≻ B y B ≻ C, entonces A ≻ C.",
+   "Completitud": "La completitud dice que se puede comparar cualquier par de canastas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "preferencias",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 38,
+  "pregunta": "Si Ana prefiere café a té y té a jugo, entonces prefiere café a jugo. ¿Qué supuesto se cumple?",
+  "opciones": [
+   "Transitividad",
+   "Monotonicidad",
+   "Convexidad"
+  ],
+  "respuesta": "Transitividad",
+  "explicacion": "Es la definición de transitividad: las preferencias son coherentes en cadena.",
+  "por_que_no": {
+   "Monotonicidad": "La monotonicidad dice que más es mejor.",
+   "Convexidad": "La convexidad habla de preferir mezclas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "preferencias",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 39,
+  "pregunta": "Para Luis el zapato izquierdo no sirve sin el derecho. ¿Qué forma tienen sus curvas de indiferencia?",
+  "opciones": [
+   "En forma de L (Leontief)",
+   "Rectas con pendiente negativa (lineales)",
+   "Convexas suaves (Cobb-Douglas)"
+  ],
+  "respuesta": "En forma de L (Leontief)",
+  "explicacion": "Son complementos perfectos: solo sirven en proporción fija, por eso la curva forma una L.",
+  "por_que_no": {
+   "Rectas con pendiente negativa (lineales)": "Las rectas son de sustitutos perfectos, como dos marcas de agua.",
+   "Convexas suaves (Cobb-Douglas)": "Las Cobb-Douglas son de bienes normales que se pueden mezclar en cualquier proporción."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "preferencias",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 40,
+  "pregunta": "Tasa a la que un consumidor está dispuesto a cambiar un bien por otro manteniéndose igual de satisfecho; es la pendiente de la curva de indiferencia.",
+  "opciones": [
+   "Tasa marginal de sustitución",
+   "Precio relativo",
+   "Utilidad marginal"
+  ],
+  "respuesta": "Tasa marginal de sustitución",
+  "explicacion": "La TMS mide cuánto del bien 2 daría por una unidad más del bien 1 sin cambiar su bienestar.",
+  "por_que_no": {
+   "Precio relativo": "El precio relativo es la pendiente de la recta presupuestal (lo que el mercado cobra), no de la curva de indiferencia.",
+   "Utilidad marginal": "La utilidad marginal es lo que agrega una unidad más de un solo bien."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "preferencias",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 41,
+  "pregunta": "Un estudiante tiene un ingreso de $3,000 y compra tacos (p₁ = $5) y libros (p₂ = $10). ¿Cuál es la cantidad máxima de tacos que puede comprar?",
+  "opciones": [
+   "600",
+   "300",
+   "200"
+  ],
+  "respuesta": "600",
+  "explicacion": "x₁ máx = m/p₁ = 3,000/5 = 600. Es donde la recta presupuestal toca el eje horizontal.",
+  "por_que_no": {
+   "300": "300 es el máximo de libros (m/p₂).",
+   "200": "Dividir entre la suma de precios (15) no tiene sentido económico."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "presupuesto",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MIC-02"
+ },
+ {
+  "area": "Microeconomía",
+  "num": 42,
+  "pregunta": "Con m = 1,200, p₁ = 4 y p₂ = 6, ¿cuál es la ecuación de la recta presupuestal despejada para x₂?",
+  "opciones": [
+   "x₂ = 200 − 0.67x₁",
+   "x₂ = 300 − 1.5x₁",
+   "x₂ = 200 − 1.5x₁"
+  ],
+  "respuesta": "x₂ = 200 − 0.67x₁",
+  "explicacion": "x₂ = m/p₂ − (p₁/p₂)x₁ = 1,200/6 − (4/6)x₁ = 200 − 0.67x₁.",
+  "por_que_no": {
+   "x₂ = 300 − 1.5x₁": "Usa m/p₁ = 300 como ordenada y p₂/p₁ como pendiente: invierte los precios.",
+   "x₂ = 200 − 1.5x₁": "La ordenada es correcta, pero la pendiente es p₁/p₂ = 0.67, no p₂/p₁ = 1.5."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "presupuesto",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MIC-02"
+ },
+ {
+  "area": "Microeconomía",
+  "num": 43,
+  "pregunta": "El precio del bien 1 es $8 y el gobierno cobra un impuesto a la cantidad de t = $2 por unidad. ¿Cuál es el nuevo precio que paga el consumidor?",
+  "opciones": [
+   "$10",
+   "$9.60",
+   "$6"
+  ],
+  "respuesta": "$10",
+  "explicacion": "Impuesto a la cantidad: p' = p + t = 8 + 2 = 10.",
+  "por_que_no": {
+   "$9.60": "$9.60 sería un impuesto ad valorem del 20 % (8 × 1.2).",
+   "$6": "Restar el impuesto es un subsidio, no un impuesto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "presupuesto",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MIC-03"
+ },
+ {
+  "area": "Microeconomía",
+  "num": 44,
+  "pregunta": "El precio del bien 2 es $40 y se aplica un IVA (impuesto ad valorem) de τ = 16 %. ¿Cuál es el nuevo precio?",
+  "opciones": [
+   "$46.40",
+   "$56",
+   "$40.16"
+  ],
+  "respuesta": "$46.40",
+  "explicacion": "Ad valorem: p' = p(1 + τ) = 40 × 1.16 = 46.40.",
+  "por_que_no": {
+   "$56": "Suma 16 pesos en lugar del 16 %.",
+   "$40.16": "Suma 0.16 pesos: el porcentaje se aplica sobre el precio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "presupuesto",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MIC-03"
+ },
+ {
+  "area": "Microeconomía",
+  "num": 45,
+  "pregunta": "Actividad 2: m = 2,000, p₁ = 2 y p₂ = 4. Se cobra t = 1 por unidad del bien 1, un ad valorem de 15 % al bien 2 y un impuesto al ingreso T = 500. ¿Cuál es la nueva recta presupuestal?",
+  "opciones": [
+   "x₂ = 326.09 − 0.652x₁",
+   "x₂ = 500 − 0.5x₁",
+   "x₂ = 375 − 0.75x₁"
+  ],
+  "respuesta": "x₂ = 326.09 − 0.652x₁",
+  "explicacion": "Nuevos valores: p₁' = 2 + 1 = 3; p₂' = 4 × 1.15 = 4.6; m' = 2,000 − 500 = 1,500. Entonces x₂ = 1,500/4.6 − (3/4.6)x₁ = 326.09 − 0.652x₁.",
+  "por_que_no": {
+   "x₂ = 500 − 0.5x₁": "Es la recta original, sin impuestos.",
+   "x₂ = 375 − 0.75x₁": "Aplica el impuesto al ingreso pero olvida el ad valorem del bien 2 (1,500/4 = 375 y 3/4 = 0.75)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "presupuesto",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-MIC-03"
+ },
+ {
+  "area": "Microeconomía",
+  "num": 46,
+  "pregunta": "Con los datos de la pregunta anterior (antes: m = 2,000, p₁ = 2, p₂ = 4; después: m = 1,500, p₁ = 3, p₂ = 4.6), ¿en qué porcentaje se reduce el conjunto presupuestal (área del triángulo)?",
+  "opciones": [
+   "67.4 %",
+   "25.0 %",
+   "32.6 %"
+  ],
+  "respuesta": "67.4 %",
+  "explicacion": "Área = (m/p₁)(m/p₂)/2. Antes: 1,000 × 500 / 2 = 250,000. Después: 500 × 326.09 / 2 = 81,522. 81,522 / 250,000 = 32.6 %, así que se reduce 67.4 %.",
+  "por_que_no": {
+   "25.0 %": "25 % es solo la caída del ingreso (500 de 2,000); falta el efecto de los precios.",
+   "32.6 %": "32.6 % es lo que queda del conjunto, no lo que se reduce."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "presupuesto",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3
+ },
+ {
+  "area": "Microeconomía",
+  "num": 47,
+  "pregunta": "¿Qué impuesto desplaza la recta presupuestal en forma paralela hacia el origen, sin cambiar su pendiente?",
+  "opciones": [
+   "Impuesto al ingreso (suma fija T)",
+   "Impuesto a la cantidad sobre el bien 1",
+   "Impuesto ad valorem sobre el bien 2"
+  ],
+  "respuesta": "Impuesto al ingreso (suma fija T)",
+  "explicacion": "Solo baja m; los precios relativos no cambian, así que la pendiente −p₁/p₂ queda igual.",
+  "por_que_no": {
+   "Impuesto a la cantidad sobre el bien 1": "Encarece solo el bien 1: la recta gira sobre el eje vertical.",
+   "Impuesto ad valorem sobre el bien 2": "Encarece solo el bien 2: la recta gira sobre el eje horizontal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "presupuesto",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 48,
+  "pregunta": "Si p₁ = 6 y p₂ = 3, ¿cuál es la pendiente de la recta presupuestal (precio relativo)?",
+  "opciones": [
+   "−2",
+   "−0.5",
+   "−3"
+  ],
+  "respuesta": "−2",
+  "explicacion": "Pendiente = −p₁/p₂ = −6/3 = −2: para comprar una unidad más del bien 1 hay que renunciar a 2 del bien 2.",
+  "por_que_no": {
+   "−0.5": "Es −p₂/p₁: invierte los precios.",
+   "−3": "No corresponde a ningún cociente de los precios dados."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "presupuesto",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 49,
+  "pregunta": "Bien cuya demanda disminuye cuando aumenta el ingreso del consumidor, como el transporte público o las sopas instantáneas.",
+  "opciones": [
+   "Bien inferior",
+   "Bien normal",
+   "Bien de lujo"
+  ],
+  "respuesta": "Bien inferior",
+  "explicacion": "Al subir el ingreso se sustituye por algo mejor: ∂q/∂m < 0.",
+  "por_que_no": {
+   "Bien normal": "En el normal la demanda sube con el ingreso.",
+   "Bien de lujo": "El de lujo es un bien normal cuya demanda sube más que proporcionalmente."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "eleccion",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Microeconomía",
+  "num": 50,
+  "pregunta": "Caso raro de bien inferior en el que, al subir su precio, la cantidad demandada aumenta porque el efecto ingreso supera al efecto sustitución.",
+  "opciones": [
+   "Bien Giffen",
+   "Bien público",
+   "Bien sustituto"
+  ],
+  "respuesta": "Bien Giffen",
+  "explicacion": "Ejemplo clásico: las papas en una familia muy pobre. Si suben, ya no alcanza para carne y se compran más papas.",
+  "por_que_no": {
+   "Bien público": "El bien público se define por no ser rival ni excluible, no por su reacción al precio.",
+   "Bien sustituto": "Un sustituto es otro bien que reemplaza al primero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "eleccion",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3
+ },
+ {
+  "area": "Microeconomía",
+  "num": 51,
+  "pregunta": "En el óptimo del consumidor la TMS es igual al precio relativo. Si p₁ = 20 y p₂ = 5, ¿cuál debe ser la TMS en el óptimo?",
+  "opciones": [
+   "4",
+   "0.25",
+   "100"
+  ],
+  "respuesta": "4",
+  "explicacion": "TMS = p₁/p₂ = 20/5 = 4: el consumidor valora una unidad del bien 1 igual que 4 del bien 2, igual que el mercado.",
+  "por_que_no": {
+   "0.25": "Es p₂/p₁: invierte el cociente.",
+   "100": "Multiplica los precios en lugar de dividirlos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "eleccion",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MIC-08"
+ },
+ {
+  "area": "Microeconomía",
+  "num": 52,
+  "pregunta": "Relaciona cada herramienta de dualidad con lo que permite obtener. A) Identidad de Roy B) Lema de Shephard. 1) La demanda hicksiana, derivando la función de gasto respecto al precio 2) La demanda marshalliana, a partir de la función de utilidad indirecta",
+  "opciones": [
+   "A-2, B-1",
+   "A-1, B-2",
+   "A-1, B-1"
+  ],
+  "respuesta": "A-2, B-1",
+  "explicacion": "Roy: q = −(∂V/∂p)/(∂V/∂m), demanda marshalliana. Shephard: q̄ = ∂e/∂p, demanda hicksiana (compensada).",
+  "por_que_no": {
+   "A-1, B-2": "Invierte las dos herramientas.",
+   "A-1, B-1": "Cada herramienta da una demanda distinta."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "eleccion",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 3
+ },
+ {
+  "area": "Microeconomía",
+  "num": 53,
+  "pregunta": "Cuando baja el precio de un bien, el cambio en la cantidad demandada que se debe solo a que ese bien se volvió relativamente más barato que los demás se llama:",
+  "opciones": [
+   "Efecto sustitución",
+   "Efecto ingreso",
+   "Efecto precio cruzado"
+  ],
+  "respuesta": "Efecto sustitución",
+  "explicacion": "Se aísla el cambio de precios relativos, manteniendo constante el poder de compra.",
+  "por_que_no": {
+   "Efecto ingreso": "El efecto ingreso es el cambio por el mayor poder adquisitivo real.",
+   "Efecto precio cruzado": "El precio cruzado relaciona el precio de un bien con la demanda de otro."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "eleccion",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 54,
+  "pregunta": "Estructura de mercado con pocas empresas grandes que se vigilan entre sí, como la telefonía celular en México.",
+  "opciones": [
+   "Oligopolio",
+   "Competencia perfecta",
+   "Monopolio puro"
+  ],
+  "respuesta": "Oligopolio",
+  "explicacion": "Pocas empresas con poder de mercado; las decisiones de una afectan a las otras (por eso se usa teoría de juegos).",
+  "por_que_no": {
+   "Competencia perfecta": "En competencia perfecta hay muchísimas empresas sin poder sobre el precio.",
+   "Monopolio puro": "En el monopolio hay una sola empresa."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "mercados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Microeconomía",
+  "num": 55,
+  "pregunta": "Mercado con muchas empresas que venden productos parecidos pero diferenciados por marca o estilo, como las cafeterías de una ciudad.",
+  "opciones": [
+   "Competencia monopolística",
+   "Oligopolio",
+   "Competencia perfecta"
+  ],
+  "respuesta": "Competencia monopolística",
+  "explicacion": "Cada empresa tiene un pequeño poder de mercado gracias a la diferenciación, pero hay libre entrada.",
+  "por_que_no": {
+   "Oligopolio": "El oligopolio tiene pocas empresas.",
+   "Competencia perfecta": "En competencia perfecta los productos son idénticos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "mercados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 56,
+  "pregunta": "Relaciona. A) Mercado potencial B) Mercado meta C) Mercado de servicios. 1) Clientes que la empresa elige atender 2) Personas que podrían interesarse en el producto 3) Se vende una actividad sin transferir la propiedad",
+  "opciones": [
+   "A-2, B-1, C-3",
+   "A-1, B-2, C-3",
+   "A-3, B-1, C-2"
+  ],
+  "respuesta": "A-2, B-1, C-3",
+  "explicacion": "El potencial es amplio (quienes podrían comprar); el meta es el segmento elegido; en servicios no se adquiere la propiedad.",
+  "por_que_no": {
+   "A-1, B-2, C-3": "Invierte el potencial y el meta.",
+   "A-3, B-1, C-2": "Pone el potencial como servicios."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "mercados",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 57,
+  "pregunta": "Una taquería tiene un costo fijo diario de $1,500 y un costo variable de $1,200 cuando hace 100 tacos. ¿Cuál es su costo medio (costo total por taco)?",
+  "opciones": [
+   "$27",
+   "$12",
+   "$15"
+  ],
+  "respuesta": "$27",
+  "explicacion": "CT = CF + CV = 1,500 + 1,200 = 2,700. CMe = CT/q = 2,700/100 = $27.",
+  "por_que_no": {
+   "$12": "$12 es solo el costo variable medio (1,200/100).",
+   "$15": "$15 es solo el costo fijo medio (1,500/100)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "costos",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-EG-MIC-CME"
+ },
+ {
+  "area": "Microeconomía",
+  "num": 58,
+  "pregunta": "Hacer 200 tacos cuesta $5,300 en total y hacer 201 cuesta $5,318. ¿Cuál es el costo marginal del taco 201?",
+  "opciones": [
+   "$18",
+   "$26.46",
+   "$5,318"
+  ],
+  "respuesta": "$18",
+  "explicacion": "CMg = ΔCT/Δq = (5,318 − 5,300)/1 = $18. Es lo que cuesta hacer ese taco extra.",
+  "por_que_no": {
+   "$26.46": "$26.46 es el costo medio de 201 tacos (5,318/201), no el costo del taco extra.",
+   "$5,318": "Es el costo total, no el adicional."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "costos",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-EG-MIC-CMG"
+ },
+ {
+  "area": "Microeconomía",
+  "num": 59,
+  "pregunta": "Regla para que una empresa en competencia perfecta maximice su ganancia:",
+  "opciones": [
+   "Producir donde el precio es igual al costo marginal (P = CMg)",
+   "Producir donde el costo medio es mínimo",
+   "Producir lo más posible"
+  ],
+  "respuesta": "Producir donde el precio es igual al costo marginal (P = CMg)",
+  "explicacion": "Mientras lo que te pagan por una unidad extra (P) sea mayor que lo que te cuesta (CMg), conviene producirla; te detienes cuando se igualan.",
+  "por_que_no": {
+   "Producir donde el costo medio es mínimo": "El mínimo del costo medio es lo más barato por unidad, pero no necesariamente lo más rentable.",
+   "Producir lo más posible": "Más allá de P = CMg cada unidad extra cuesta más de lo que se cobra y la ganancia baja."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "costos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-EG-MIC-PCMG"
+ },
+ {
+  "area": "Microeconomía",
+  "num": 60,
+  "pregunta": "Una taquería tiene CT = 1,500 + 10q + 0.02q², por lo que su costo marginal es CMg = 10 + 0.04q. Si vende cada taco en $25, ¿cuántos tacos le conviene hacer?",
+  "opciones": [
+   "375",
+   "625",
+   "250"
+  ],
+  "respuesta": "375",
+  "explicacion": "P = CMg → 25 = 10 + 0.04q → 0.04q = 15 → q = 375 tacos. Ahí gana 25 × 375 − (1,500 + 3,750 + 2,812.5) = $1,312.50.",
+  "por_que_no": {
+   "625": "625 resulta de dividir 25 entre 0.04 sin restar los 10 pesos del costo del primer taco.",
+   "250": "250 resulta de dividir 10 entre 0.04: confunde el costo inicial con el precio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "costos",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-EG-MIC-PCMG"
+ },
+ {
+  "area": "Microeconomía",
+  "num": 61,
+  "pregunta": "Una papelería vende cuadernos a $50; cada uno le cuesta $30 en materiales (costo variable unitario) y paga $8,000 al mes de renta. ¿Cuántos cuadernos debe vender al mes para no ganar ni perder?",
+  "opciones": [
+   "400",
+   "160",
+   "267"
+  ],
+  "respuesta": "400",
+  "explicacion": "Punto de equilibrio = CF / (P − CVu) = 8,000 / (50 − 30) = 400 cuadernos. Cada cuaderno deja $20 para pagar la renta.",
+  "por_que_no": {
+   "160": "160 = 8,000/50: olvida restar el costo de cada cuaderno.",
+   "267": "267 = 8,000/30: divide entre el costo en lugar del margen."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "costos",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-EG-MIC-PE"
+ },
+ {
+  "area": "Microeconomía",
+  "num": 62,
+  "pregunta": "¿Cuáles de estos costos de una taquería son costos fijos? (respuesta múltiple)",
+  "opciones": [
+   "La renta del local",
+   "Las tortillas",
+   "El permiso anual de funcionamiento",
+   "La carne"
+  ],
+  "respuesta": [
+   "La renta del local",
+   "El permiso anual de funcionamiento"
+  ],
+  "explicacion": "Los costos fijos no cambian con la cantidad de tacos: se pagan aunque no vendas ni uno.",
+  "por_que_no": {
+   "Las tortillas": "Las tortillas aumentan con cada taco: son costo variable.",
+   "La carne": "La carne aumenta con cada taco: es costo variable."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "costos",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 63,
+  "pregunta": "En el corto plazo, una empresa que tiene pérdidas debe seguir operando mientras el precio cubra su:",
+  "opciones": [
+   "Costo variable medio",
+   "Costo fijo total",
+   "Costo medio total"
+  ],
+  "respuesta": "Costo variable medio",
+  "explicacion": "Si cierra, igual paga el costo fijo. Si el precio cubre el costo variable, cada venta ayuda a pagar parte del fijo: pierde menos abierta. Por debajo del mínimo del CVMe conviene cerrar (punto de cierre).",
+  "por_que_no": {
+   "Costo fijo total": "El costo fijo se paga de todos modos, abra o cierre.",
+   "Costo medio total": "Si el precio cubre el costo medio total ya no hay pérdidas; la pregunta es qué pasa cuando no lo cubre."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "costos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3
+ },
+ {
+  "area": "Microeconomía",
+  "num": 64,
+  "pregunta": "La curva de costo marginal corta a la curva de costo medio en el punto mínimo de esta última.",
+  "opciones": [
+   "Verdadero",
+   "Falso"
+  ],
+  "respuesta": "Verdadero",
+  "explicacion": "Si el taco extra cuesta menos que el promedio, baja el promedio; si cuesta más, lo sube. Por eso se cruzan justo en el mínimo del costo medio.",
+  "por_que_no": {
+   "Falso": "Es verdadero: es una propiedad que siempre se cumple."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "costos",
+  "tipo": "concepto",
+  "formato": "verdadero_falso",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 65,
+  "pregunta": "Una fábrica contamina un río y afecta a los pescadores sin pagarles nada. ¿Qué falla de mercado es?",
+  "opciones": [
+   "Externalidad negativa",
+   "Bien público",
+   "Información asimétrica"
+  ],
+  "respuesta": "Externalidad negativa",
+  "explicacion": "Un costo recae sobre terceros que no participan en la transacción.",
+  "por_que_no": {
+   "Bien público": "El bien público es no rival y no excluible; aquí el problema es un costo a terceros.",
+   "Información asimétrica": "La información asimétrica es cuando una parte sabe más que la otra."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "fallas",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Microeconomía",
+  "num": 66,
+  "pregunta": "Características de un bien público puro, como el alumbrado público:",
+  "opciones": [
+   "No rival y no excluible",
+   "Rival y excluible",
+   "Rival y no excluible"
+  ],
+  "respuesta": "No rival y no excluible",
+  "explicacion": "Que uno lo use no reduce lo que queda para otros, y no se puede impedir que alguien lo use.",
+  "por_que_no": {
+   "Rival y excluible": "Rival y excluible describe a un bien privado, como una torta.",
+   "Rival y no excluible": "Rival y no excluible describe un recurso común, como los peces del mar."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "fallas",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 67,
+  "pregunta": "Quien vende un auto usado sabe que tiene fallas, pero el comprador no. ¿Qué falla de mercado es?",
+  "opciones": [
+   "Información asimétrica",
+   "Externalidad positiva",
+   "Monopolio natural"
+  ],
+  "respuesta": "Información asimétrica",
+  "explicacion": "Una de las partes sabe más que la otra (el \"mercado de limones\" de Akerlof).",
+  "por_que_no": {
+   "Externalidad positiva": "La externalidad positiva es un beneficio a terceros.",
+   "Monopolio natural": "El monopolio natural se da cuando una sola empresa produce más barato que varias."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "fallas",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 68,
+  "pregunta": "Situación en la que ningún jugador puede mejorar cambiando su estrategia, dado lo que hacen los demás.",
+  "opciones": [
+   "Equilibrio de Nash",
+   "Óptimo de Pareto",
+   "Estrategia dominada"
+  ],
+  "respuesta": "Equilibrio de Nash",
+  "explicacion": "Cada jugador ya da su mejor respuesta a la estrategia del otro.",
+  "por_que_no": {
+   "Óptimo de Pareto": "El óptimo de Pareto es cuando no se puede mejorar a uno sin empeorar a otro.",
+   "Estrategia dominada": "Una estrategia dominada es la que siempre da peor resultado."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "juegos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1
+ },
+ {
+  "area": "Microeconomía",
+  "num": 69,
+  "pregunta": "Subasta inglesa de una concesión: Empresa A está dispuesta a pagar hasta 50 mdp, Empresa B hasta 42 mdp y el incremento mínimo es de 3 mdp. ¿Quién gana y cuánto paga?",
+  "opciones": [
+   "A paga 45 mdp",
+   "A paga 50 mdp",
+   "B paga 45 mdp"
+  ],
+  "respuesta": "A paga 45 mdp",
+  "explicacion": "En la subasta inglesa gana quien más valora el bien y paga la segunda oferta más el incremento: 42 + 3 = 45.",
+  "por_que_no": {
+   "A paga 50 mdp": "A no necesita pagar su máximo: le basta superar a B por un incremento.",
+   "B paga 45 mdp": "B no puede ganar: su límite es menor que el de A."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "juegos",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 70,
+  "pregunta": "Dos gasolineras deciden precio. Si ambas bajan, cada una gana 2; si ambas mantienen, cada una gana 5; si una baja y la otra mantiene, la que baja gana 7 y la otra 1. ¿Cuál es el equilibrio de Nash?",
+  "opciones": [
+   "Ambas bajan el precio",
+   "Ambas mantienen el precio",
+   "Una baja y la otra mantiene"
+  ],
+  "respuesta": "Ambas bajan el precio",
+  "explicacion": "Bajar es estrategia dominante: si la otra mantiene, bajar da 7 > 5; si la otra baja, bajar da 2 > 1. Ambas bajan y ganan 2, aunque juntas estarían mejor manteniendo (dilema del prisionero).",
+  "por_que_no": {
+   "Ambas mantienen el precio": "Mantener no es estable: a cada una le conviene bajar para ganar 7.",
+   "Una baja y la otra mantiene": "A la que mantiene le conviene bajar: pasaría de 1 a 2."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "juegos",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3
+ },
+ {
+  "area": "Microeconomía",
+  "num": 71,
+  "pregunta": "¿Por qué la subasta inglesa produce un resultado eficiente en el sentido de Pareto?",
+  "opciones": [
+   "Porque el bien queda en manos de quien más lo valora",
+   "Porque el vendedor cobra el precio más alto posible",
+   "Porque todos los participantes ganan algo"
+  ],
+  "respuesta": "Porque el bien queda en manos de quien más lo valora",
+  "explicacion": "No hay otra asignación que mejore a alguien sin empeorar a otro.",
+  "por_que_no": {
+   "Porque el vendedor cobra el precio más alto posible": "El vendedor cobra la segunda oferta más un incremento, no el máximo posible.",
+   "Porque todos los participantes ganan algo": "Los perdedores no reciben nada."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Pregunta nueva estilo EPE (generada de las presentaciones y la guía de temas)",
+  "tema": "juegos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2
+ },
+ {
+  "area": "Microeconomía",
+  "num": 72,
   "pregunta": "Un consumidor tiene un ingreso de 2,000 u.m. y enfrenta los precios p1 = 2 y p2 = 4. ¿Cuál es la cantidad máxima del bien 2 que puede comprar?",
   "opciones": [
    "1,000",
@@ -700,7 +1635,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 31,
+  "num": 73,
   "pregunta": "Un consumidor dispone de m = 900 u.m.; los precios son p1 = 5 y p2 = 10. El gobierno aplica un impuesto ad valorem de 20 % al bien 2. ¿Cuál es ahora la cantidad máxima del bien 2 que puede comprar?",
   "opciones": [
    "75",
@@ -724,7 +1659,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 32,
+  "num": 74,
   "pregunta": "La utilidad total de una persona al comer rebanadas de pizza es: 1 rebanada = 12, 2 rebanadas = 21, 3 rebanadas = 27, 4 rebanadas = 30. ¿Cuál es la utilidad marginal de la tercera rebanada?",
   "opciones": [
    "27",
@@ -748,7 +1683,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 33,
+  "num": 75,
   "pregunta": "Una empresa en competencia perfecta vende su producto a P = 40 u.m. Su costo marginal es CMg = 4 + 2q. ¿Qué cantidad maximiza su beneficio?",
   "opciones": [
    "20",
@@ -772,7 +1707,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 34,
+  "num": 76,
   "pregunta": "Un consumidor prefiere los tacos a las tortas y las tortas a la pizza; por lo tanto, prefiere los tacos a la pizza. ¿Qué supuesto de las preferencias ilustra este caso?",
   "opciones": [
    "No saciedad",
@@ -795,7 +1730,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 35,
+  "num": 77,
   "pregunta": "Una persona con mucha sed disfruta enormemente el primer vaso de agua, pero cada vaso adicional le aporta menos satisfacción que el anterior. Esto ilustra:",
   "opciones": [
    "La ley de los rendimientos decrecientes",
@@ -818,7 +1753,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 36,
+  "num": 78,
   "pregunta": "La utilidad total de un estudiante por tazas de café al día es: 1 taza = 15, 2 tazas = 27, 3 tazas = 36, 4 tazas = 42, 5 tazas = 45. ¿Cuál es la utilidad marginal de la cuarta taza?",
   "opciones": [
    "10.5",
@@ -842,7 +1777,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 37,
+  "num": 79,
   "pregunta": "Cuando la utilidad marginal de un bien llega a cero, la utilidad total de ese bien:",
   "opciones": [
    "Es igual a cero",
@@ -866,7 +1801,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 38,
+  "num": 80,
   "pregunta": "¿Qué mide la tasa marginal de sustitución (TMS) entre el bien 1 y el bien 2?",
   "opciones": [
    "El precio del bien 1 expresado en unidades del bien 2 en el mercado",
@@ -889,7 +1824,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 39,
+  "num": 81,
   "pregunta": "En su canasta actual, un consumidor tiene TMS = 3, mientras que el precio relativo es p1/p2 = 2. Para aumentar su utilidad sin gastar más, debería:",
   "opciones": [
    "Mantener su canasta, porque ya está en el óptimo",
@@ -912,7 +1847,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 40,
+  "num": 82,
   "pregunta": "Un consumidor tiene tres curvas de indiferencia, U1 < U2 < U3. La canasta R está sobre U3 y la canasta S sobre U1. ¿Qué se puede afirmar?",
   "opciones": [
    "El consumidor es indiferente entre R y S.",
@@ -935,7 +1870,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 41,
+  "num": 83,
   "pregunta": "Las preferencias de un consumidor cumplen TMS = x2/x1. Su ingreso es m = 80 y los precios son p1 = 4 y p2 = 2. ¿Cuál es su canasta óptima (x1, x2)?",
   "opciones": [
    "(20, 10)",
@@ -958,7 +1893,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 42,
+  "num": 84,
   "pregunta": "Con m = 600, p1 = 3 y p2 = 2, ¿cuál es la ecuación de la recta presupuestal despejada para x2?",
   "opciones": [
    "x2 = 200 − 0.67x1",
@@ -982,7 +1917,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 43,
+  "num": 85,
   "pregunta": "Si p1 = 8 y p2 = 2, ¿qué indica el precio relativo p1/p2?",
   "opciones": [
    "Que para comprar una unidad más del bien 1 hay que renunciar a 4 unidades del bien 2",
@@ -1006,7 +1941,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 44,
+  "num": 86,
   "pregunta": "Con un ingreso de m = 100 y precios p1 = 5 y p2 = 10, ¿cuál de estas canastas (x1, x2) NO es alcanzable?",
   "opciones": [
    "(12, 5)",
@@ -1030,7 +1965,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 45,
+  "num": 87,
   "pregunta": "Si solo aumenta el precio del bien 2 (eje vertical), ¿qué ocurre con la recta presupuestal?",
   "opciones": [
    "Solo baja la intersección con el eje del bien 2 y la recta se vuelve más plana.",
@@ -1054,7 +1989,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 46,
+  "num": 88,
   "pregunta": "Si el ingreso del consumidor y los precios de ambos bienes se duplican al mismo tiempo, el conjunto presupuestal:",
   "opciones": [
    "Se duplica",
@@ -1078,7 +2013,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 47,
+  "num": 89,
   "pregunta": "Antes de los impuestos, ¿cuál es el precio relativo p1/p2 y cómo se interpreta?",
   "opciones": [
    "0.5: para consumir una unidad más del bien 1, Ana renuncia a 0.5 unidades del bien 2.",
@@ -1103,7 +2038,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 48,
+  "num": 90,
   "pregunta": "Con las tres medidas, ¿cuál es la cantidad máxima del bien 1 que Ana puede comprar?",
   "opciones": [
    "200",
@@ -1128,7 +2063,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 49,
+  "num": 91,
   "pregunta": "Con las tres medidas, ¿cuál es la cantidad máxima del bien 2 que Ana puede comprar?",
   "opciones": [
    "34.29",
@@ -1153,7 +2088,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 50,
+  "num": 92,
   "pregunta": "¿En qué porcentaje se redujo el área del conjunto presupuestal de Ana por las tres medidas?",
   "opciones": [
    "57.3 %",
@@ -1178,7 +2113,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 51,
+  "num": 93,
   "pregunta": "¿Qué efecto tiene un impuesto directo (de suma fija) al ingreso sobre la recta presupuestal?",
   "opciones": [
    "Hace la recta más inclinada, porque encarece el bien 1.",
@@ -1202,7 +2137,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 52,
+  "num": 94,
   "pregunta": "Con m = 500, p1 = 8 y p2 = 5, se aplica un impuesto a la cantidad de t = 2 u.m. por unidad del bien 1. ¿Cuál es la nueva cantidad máxima del bien 1?",
   "opciones": [
    "50",
@@ -1226,7 +2161,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 53,
+  "num": 95,
   "pregunta": "Con p1 = 10 y p2 = 4, se aplica un impuesto ad valorem de 10 % al bien 1. ¿Cuál es el nuevo precio relativo p1/p2?",
   "opciones": [
    "2.75",
@@ -1250,7 +2185,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 54,
+  "num": 96,
   "pregunta": "Un consumidor tiene m = 1,000, p1 = 4 y p2 = 5. Si paga un impuesto directo de T = 200, ¿cuál es su nueva cantidad máxima del bien 2?",
   "opciones": [
    "200",
@@ -1274,7 +2209,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 55,
+  "num": 97,
   "pregunta": "¿Cuál de los siguientes impuestos NO modifica el precio relativo de los bienes?",
   "opciones": [
    "Un impuesto a la cantidad sobre el bien 1",
@@ -1298,7 +2233,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 56,
+  "num": 98,
   "pregunta": "¿Cuál es el producto marginal del tercer trabajador?",
   "opciones": [
    "10",
@@ -1323,7 +2258,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 57,
+  "num": 99,
   "pregunta": "¿A partir de qué trabajador aparecen los rendimientos marginales decrecientes?",
   "opciones": [
    "A partir del segundo",
@@ -1348,7 +2283,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 58,
+  "num": 100,
   "pregunta": "¿Cuál es el producto medio cuando el taller tiene 5 trabajadores?",
   "opciones": [
    "7.6",
@@ -1373,7 +2308,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 59,
+  "num": 101,
   "pregunta": "¿Qué distingue al corto plazo del largo plazo en la teoría del productor?",
   "opciones": [
    "En el corto plazo todos los factores son variables.",
@@ -1396,7 +2331,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 60,
+  "num": 102,
   "pregunta": "Una empresa produce 50 unidades con 5 trabajadores y 58 unidades con 6 trabajadores (capital fijo). ¿Cuál es el producto marginal del sexto trabajador?",
   "opciones": [
    "8",
@@ -1420,7 +2355,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 61,
+  "num": 103,
   "pregunta": "La ley de los rendimientos marginales decrecientes establece que:",
   "opciones": [
    "Si un factor se mantiene fijo, a partir de cierto punto cada unidad adicional del factor variable aporta menos producto que la anterior.",
@@ -1443,7 +2378,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 62,
+  "num": 104,
   "pregunta": "¿Cuál de los siguientes es un costo fijo para una panadería?",
   "opciones": [
    "La harina que utiliza",
@@ -1467,7 +2402,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 63,
+  "num": 105,
   "pregunta": "El costo total de producir 10 unidades es 500 u.m., y el de producir 11 unidades es 530 u.m. ¿Cuál es el costo marginal de la unidad 11?",
   "opciones": [
    "30",
@@ -1491,7 +2426,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 64,
+  "num": 106,
   "pregunta": "Una empresa vende 100 unidades a P = 25. Su costo fijo es 800 y su costo variable es 1,200. ¿Cuál es su beneficio?",
   "opciones": [
    "1,300",
@@ -1515,7 +2450,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 65,
+  "num": 107,
   "pregunta": "Una empresa competitiva enfrenta un precio de 12. Su costo variable medio es 15 y su costo total medio es 20. En el corto plazo le conviene:",
   "opciones": [
    "Cerrar temporalmente, porque el precio no cubre el costo variable medio",
@@ -1539,7 +2474,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 66,
+  "num": 108,
   "pregunta": "¿Cuál es la regla general con la que cualquier empresa maximiza su beneficio?",
   "opciones": [
    "Producir donde el ingreso total sea máximo",
@@ -1563,7 +2498,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 67,
+  "num": 109,
   "pregunta": "¿Qué supuesto de las preferencias afirma que el consumidor siempre puede comparar dos canastas cualesquiera?",
   "opciones": [
    "Completitud",
@@ -1586,7 +2521,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 68,
+  "num": 110,
   "pregunta": "¿Por qué dos curvas de indiferencia de un mismo consumidor no pueden cortarse?",
   "opciones": [
    "Porque el ingreso es limitado",
@@ -1609,7 +2544,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 69,
+  "num": 111,
   "pregunta": "¿Por qué las curvas de indiferencia de bienes \"buenos\" tienen pendiente negativa?",
   "opciones": [
    "Porque los bienes son inferiores",
@@ -1632,7 +2567,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 70,
+  "num": 112,
   "pregunta": "Las preferencias de un consumidor son U = x1 + 2x2 (sustitutos perfectos). ¿Cuál es su tasa marginal de sustitución (TMS = UMg1/UMg2)?",
   "opciones": [
    "2, constante",
@@ -1656,7 +2591,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 71,
+  "num": 113,
   "pregunta": "Si un consumidor solo usa zapatos izquierdos y derechos en pares (U = mín{x1, x2}), ¿qué forma tienen sus curvas de indiferencia?",
   "opciones": [
    "Rectas con pendiente −1",
@@ -1679,7 +2614,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 72,
+  "num": 114,
   "pregunta": "Con U = x1^0.5 · x2^0.5, la TMS es x2/x1. ¿Cuál es la TMS en la canasta (x1, x2) = (4, 16)?",
   "opciones": [
    "1",
@@ -1703,7 +2638,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 73,
+  "num": 115,
   "pregunta": "Con U = x1 · x2, ¿cuál es la utilidad marginal del bien 1 en la canasta (3, 5)?",
   "opciones": [
    "3",
@@ -1727,7 +2662,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 74,
+  "num": 116,
   "pregunta": "La utilidad es ordinal. ¿Cuál de estas funciones representa las mismas preferencias que U = x1 · x2?",
   "opciones": [
    "V = 2 · x1 · x2 + 10",
@@ -1750,7 +2685,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 75,
+  "num": 117,
   "pregunta": "En un óptimo interior con preferencias convexas, ¿qué condición se cumple?",
   "opciones": [
    "UMg1 = UMg2",
@@ -1774,7 +2709,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 76,
+  "num": 118,
   "pregunta": "Con U = x1^0.3 · x2^0.7, el consumidor gasta 30 % de su ingreso en el bien 1. Si m = 1,000 y p1 = 10, ¿cuánto demanda del bien 1?",
   "opciones": [
    "70",
@@ -1798,7 +2733,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 77,
+  "num": 119,
   "pregunta": "Con la misma U = x1^0.3 · x2^0.7, m = 1,000 y p2 = 20, ¿cuánto demanda del bien 2?",
   "opciones": [
    "15",
@@ -1822,7 +2757,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 78,
+  "num": 120,
   "pregunta": "Con U = mín{x1, x2}, m = 120, p1 = 2 y p2 = 4, ¿cuál es la canasta óptima?",
   "opciones": [
    "(30, 15)",
@@ -1845,7 +2780,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 79,
+  "num": 121,
   "pregunta": "Con U = x1 + x2 (sustitutos perfectos), p1 = 3, p2 = 4 y m = 120, ¿qué compra el consumidor?",
   "opciones": [
    "40 del bien 1 y nada del bien 2",
@@ -1868,7 +2803,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 80,
+  "num": 122,
   "pregunta": "¿Qué es un bien normal?",
   "opciones": [
    "Uno que se demanda más cuando sube su precio",
@@ -1891,7 +2826,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 81,
+  "num": 123,
   "pregunta": "Al subir su ingreso, una familia compra menos frijol a granel y más carne. Para esa familia, el frijol a granel es un bien:",
   "opciones": [
    "Complementario de la carne",
@@ -1914,7 +2849,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 82,
+  "num": 124,
   "pregunta": "Cuando sube el precio de un bien, ¿qué signo tiene el efecto sustitución sobre su cantidad demandada?",
   "opciones": [
    "Depende de si el bien es normal o inferior",
@@ -1937,7 +2872,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 83,
+  "num": 125,
   "pregunta": "¿Qué condición debe cumplir un bien Giffen?",
   "opciones": [
    "Ser inferior y que su efecto ingreso supere al efecto sustitución",
@@ -1960,7 +2895,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 84,
+  "num": 126,
   "pregunta": "¿Qué relación muestra la curva de Engel?",
   "opciones": [
    "La cantidad demandada frente al precio del bien",
@@ -1983,7 +2918,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 85,
+  "num": 127,
   "pregunta": "¿De dónde se obtiene la curva de demanda individual de un bien?",
   "opciones": [
    "De la frontera de posibilidades de producción",
@@ -2006,7 +2941,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 86,
+  "num": 128,
   "pregunta": "Baja el precio del bien 1 y su consumo aumenta 10 unidades. El efecto sustitución es +6. ¿Cuánto es el efecto ingreso y qué tipo de bien es?",
   "opciones": [
    "+16; bien normal",
@@ -2029,7 +2964,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 87,
+  "num": 129,
   "pregunta": "Sube el precio del café. ¿Qué ocurre con la demanda de azúcar si ambos son complementarios?",
   "opciones": [
    "No cambia",
@@ -2052,7 +2987,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 88,
+  "num": 130,
   "pregunta": "¿En qué etapa de la producción opera una empresa racional en el corto plazo?",
   "opciones": [
    "Donde el producto marginal es positivo pero menor que el producto medio",
@@ -2076,7 +3011,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 89,
+  "num": 131,
   "pregunta": "Si el producto marginal del trabajo es mayor que el producto medio, ¿qué ocurre con el producto medio al contratar otro trabajador?",
   "opciones": [
    "Aumenta",
@@ -2100,7 +3035,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 90,
+  "num": 132,
   "pregunta": "¿Qué representa una isocuanta?",
   "opciones": [
    "Combinaciones de insumos con el mismo costo",
@@ -2123,7 +3058,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 91,
+  "num": 133,
   "pregunta": "El producto marginal del trabajo es 10 y el del capital es 5. ¿Cuál es la tasa marginal de sustitución técnica (TMST = PMgL/PMgK)?",
   "opciones": [
    "2",
@@ -2147,7 +3082,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 92,
+  "num": 134,
   "pregunta": "¿Qué rendimientos a escala tiene Q = 2K^0.3 · L^0.5?",
   "opciones": [
    "Decrecientes",
@@ -2171,7 +3106,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 93,
+  "num": 135,
   "pregunta": "Una empresa duplica todos sus insumos y su producción se triplica. ¿Qué tiene?",
   "opciones": [
    "Rendimientos constantes a escala",
@@ -2194,7 +3129,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 94,
+  "num": 136,
   "pregunta": "PMgL = 20 con salario w = 10, y PMgK = 30 con renta r = 30. ¿Qué debe hacer la empresa para minimizar costos?",
   "opciones": [
    "Usar más trabajo y menos capital",
@@ -2218,7 +3153,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 95,
+  "num": 137,
   "pregunta": "Con Q = 10 · L^0.5 · K^0.5, L = 9 y K = 4, ¿cuánto se produce?",
   "opciones": [
    "60",
@@ -2241,7 +3176,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 96,
+  "num": 138,
   "pregunta": "¿Qué diferencia hay entre los rendimientos marginales decrecientes y los rendimientos decrecientes a escala?",
   "opciones": [
    "Son lo mismo",
@@ -2264,7 +3199,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 97,
+  "num": 139,
   "pregunta": "CT = 200 + 10q + q². ¿Cuál es el costo total medio cuando q = 10?",
   "opciones": [
    "30",
@@ -2288,7 +3223,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 98,
+  "num": 140,
   "pregunta": "Con CT = 200 + 10q + q², ¿cuál es el costo marginal cuando q = 10?",
   "opciones": [
    "20",
@@ -2312,7 +3247,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 99,
+  "num": 141,
   "pregunta": "¿En qué punto corta la curva de costo marginal a la de costo total medio?",
   "opciones": [
    "En el mínimo del costo total medio",
@@ -2336,7 +3271,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 100,
+  "num": 142,
   "pregunta": "En competencia perfecta, ¿cuál es el precio mínimo para que una empresa no tenga pérdidas económicas?",
   "opciones": [
    "El mínimo del costo total medio",
@@ -2360,7 +3295,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 101,
+  "num": 143,
   "pregunta": "Una emprendedora ingresa 1,000,000 al año y tiene costos explícitos de 700,000. Dejó un empleo que le pagaba 400,000. ¿Cuáles son sus beneficios contable y económico?",
   "opciones": [
    "Contable 300,000; económico 300,000",
@@ -2383,7 +3318,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 102,
+  "num": 144,
   "pregunta": "¿Por qué un costo hundido no debe influir en la decisión de seguir o no con un proyecto?",
   "opciones": [
    "Porque es un costo variable",
@@ -2406,7 +3341,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 103,
+  "num": 145,
   "pregunta": "¿Qué indica que la curva de costo medio de largo plazo sea decreciente?",
   "opciones": [
    "Deseconomías de escala",
@@ -2429,7 +3364,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 104,
+  "num": 146,
   "pregunta": "¿Cuál es la curva de oferta de corto plazo de una empresa competitiva?",
   "opciones": [
    "Toda su curva de costo total medio",
@@ -2453,7 +3388,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 105,
+  "num": 147,
   "pregunta": "Según la teoría de la dualidad, minimizar el costo de producir cierta cantidad y maximizar la producción con cierto presupuesto:",
   "opciones": [
    "Dan resultados opuestos",
@@ -2477,7 +3412,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 106,
+  "num": 148,
   "pregunta": "En el mercado de jitomate, la demanda es Qd = 120 − 4P y la oferta es Qs = 20 + 6P. ¿Cuáles son el precio y la cantidad de equilibrio?",
   "opciones": [
    "P = 20 y Q = 40",
@@ -2501,7 +3436,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 107,
+  "num": 149,
   "pregunta": "Selecciona las DOS características que definen a un bien público puro, como el alumbrado de una calle.",
   "opciones": [
    "No rival en el consumo",
@@ -2526,7 +3461,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 108,
+  "num": 150,
   "pregunta": "Cuando aumenta el ingreso de los hogares de una ciudad, disminuye la demanda de viajes en transporte público. Para esos hogares, el transporte público es un bien:",
   "opciones": [
    "normal",
@@ -2549,7 +3484,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 109,
+  "num": 151,
   "pregunta": "Si sube el precio del café, ¿qué ocurre con la demanda de té, suponiendo que son bienes sustitutos?",
   "opciones": [
    "Aumenta: la curva de demanda de té se desplaza a la derecha.",
@@ -2572,7 +3507,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 110,
+  "num": 152,
   "pregunta": "El aumento en el precio de la gasolina reduce la demanda de autos grandes. ¿Qué relación hay entre la gasolina y esos autos?",
   "opciones": [
    "Son bienes complementarios.",
@@ -2595,7 +3530,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 111,
+  "num": 153,
   "pregunta": "¿Qué establece la ley de la demanda?",
   "opciones": [
    "Si aumenta el ingreso, aumenta la cantidad demandada de todos los bienes.",
@@ -2618,7 +3553,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 112,
+  "num": 154,
   "pregunta": "Los consumidores esperan que el precio de los boletos de avión suba el próximo mes. ¿Qué ocurre hoy con la demanda de boletos?",
   "opciones": [
    "No cambia, porque el precio actual es el mismo.",
@@ -2641,7 +3576,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 113,
+  "num": 155,
   "pregunta": "Selecciona las DOS situaciones que desplazan la curva de demanda de vivienda de una ciudad hacia la derecha.",
   "opciones": [
    "Llegan a vivir a la ciudad miles de nuevas familias.",
@@ -2666,7 +3601,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 114,
+  "num": 156,
   "pregunta": "Una nueva tecnología reduce el tiempo para fabricar teléfonos celulares. ¿Qué ocurre con la oferta de celulares?",
   "opciones": [
    "Aumenta: la curva de oferta se desplaza a la derecha.",
@@ -2689,7 +3624,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 115,
+  "num": 157,
   "pregunta": "Suben los salarios de los trabajadores de la industria textil. ¿Qué pasa con la oferta de ropa?",
   "opciones": [
    "Disminuye: la curva de oferta se desplaza a la izquierda.",
@@ -2712,7 +3647,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 116,
+  "num": 158,
   "pregunta": "El gobierno otorga un subsidio por unidad a los productores de maíz. ¿Qué efecto tiene sobre la oferta de maíz?",
   "opciones": [
    "Solo aumenta la demanda de maíz.",
@@ -2735,7 +3670,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 117,
+  "num": 159,
   "pregunta": "Los productores de aguacate esperan que el precio suba mucho el próximo mes. ¿Qué tiende a pasar hoy con la oferta?",
   "opciones": [
    "No cambia, porque la oferta solo depende del precio actual.",
@@ -2758,7 +3693,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 118,
+  "num": 160,
   "pregunta": "¿Cuáles son el precio y la cantidad de equilibrio?",
   "opciones": [
    "P = 20 y Q = 100",
@@ -2783,7 +3718,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 119,
+  "num": 161,
   "pregunta": "Si el precio fuera de 25 pesos por caja, ¿qué ocurriría en el mercado?",
   "opciones": [
    "Escasez de 60 mil cajas; el precio tendería a subir.",
@@ -2808,7 +3743,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 120,
+  "num": 162,
   "pregunta": "Una ola de contagios cambia la demanda a Qd = 236 − 5P (la oferta no cambia). ¿Cuál es el nuevo equilibrio?",
   "opciones": [
    "P = 20 y Q = 136",
@@ -2833,7 +3768,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 121,
+  "num": 163,
   "pregunta": "Con las funciones originales, el gobierno fija un precio máximo de 15 pesos por caja. ¿Qué consecuencia tiene?",
   "opciones": [
    "Ninguna, porque el precio máximo es menor que el de equilibrio",
@@ -2858,7 +3793,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 122,
+  "num": 164,
   "pregunta": "A un precio de 40 pesos, la cantidad ofrecida de un bien supera a la cantidad demandada. ¿Qué tiende a ocurrir?",
   "opciones": [
    "El precio tiende a subir por la escasez.",
@@ -2882,7 +3817,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 123,
+  "num": 165,
   "pregunta": "La demanda de un bien es Qd = 90 − 3P y la oferta es Qs = 2P − 10. ¿Cuál es la cantidad de equilibrio?",
   "opciones": [
    "30",
@@ -2906,7 +3841,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 124,
+  "num": 166,
   "pregunta": "Sube el precio de las tortillas y las familias compran menos. ¿Cómo se describe correctamente este cambio?",
   "opciones": [
    "Una disminución de la cantidad demandada (movimiento a lo largo de la curva)",
@@ -2929,7 +3864,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 125,
+  "num": 167,
   "pregunta": "Si disminuye la oferta de un bien (y la demanda no cambia), ¿qué ocurre con el equilibrio?",
   "opciones": [
    "Baja el precio y sube la cantidad.",
@@ -2952,7 +3887,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 126,
+  "num": 168,
   "pregunta": "Una sequía destruye parte de la cosecha de frijol. Al mismo tiempo no cambia nada del lado de los consumidores. ¿Qué pasa en el mercado de frijol?",
   "opciones": [
    "Baja la demanda de frijol y su precio.",
@@ -2975,7 +3910,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 127,
+  "num": 169,
   "pregunta": "En el mercado de autos eléctricos aumenta la demanda (más interés de los consumidores) y al mismo tiempo aumenta la oferta (nuevas fábricas). ¿Qué se puede afirmar con certeza sobre el nuevo equilibrio?",
   "opciones": [
    "La cantidad sube con certeza; el efecto sobre el precio es ambiguo.",
@@ -2998,7 +3933,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 128,
+  "num": 170,
   "pregunta": "¿Qué estructura de mercado se caracteriza por muchas empresas, producto diferenciado y barreras de entrada bajas, como los restaurantes?",
   "opciones": [
    "Competencia perfecta",
@@ -3021,7 +3956,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 129,
+  "num": 171,
   "pregunta": "En competencia perfecta, cada empresa es \"precio-aceptante\". Esto significa que:",
   "opciones": [
    "Acepta el precio que le fija el gobierno.",
@@ -3044,7 +3979,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 130,
+  "num": 172,
   "pregunta": "En comparación con la competencia perfecta, un monopolio:",
   "opciones": [
    "Produce más y cobra menos, gracias a sus economías de escala.",
@@ -3067,7 +4002,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 131,
+  "num": 173,
   "pregunta": "Tres empresas cementeras acuerdan en secreto subir sus precios al mismo tiempo. ¿Cómo se llama esta práctica y en qué estructura es más probable?",
   "opciones": [
    "Discriminación de precios, típica de la competencia perfecta",
@@ -3090,7 +4025,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 132,
+  "num": 174,
   "pregunta": "Selecciona las DOS fuentes posibles de un monopolio.",
   "opciones": [
    "Una patente o el control exclusivo de un recurso",
@@ -3115,7 +4050,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 133,
+  "num": 175,
   "pregunta": "En un mercado de competencia perfecta, las empresas obtienen beneficios extraordinarios. ¿Qué ocurre a largo plazo?",
   "opciones": [
    "Entran nuevas empresas, aumenta la oferta, baja el precio y el beneficio extraordinario desaparece.",
@@ -3138,7 +4073,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 134,
+  "num": 176,
   "pregunta": "Según la idea de la \"mano invisible\" de Adam Smith, ¿qué coordina las decisiones de productores y consumidores en una economía de libre mercado?",
   "opciones": [
    "Un plan central elaborado por el gobierno",
@@ -3161,7 +4096,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 135,
+  "num": 177,
   "pregunta": "Un sector registra ganancias muy altas durante varios años. Según el mecanismo de la competencia, ¿qué debería ocurrir?",
   "opciones": [
    "Los trabajadores se alejan del sector porque las ganancias son para los dueños.",
@@ -3184,7 +4119,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 136,
+  "num": 178,
   "pregunta": "¿Cuál de las siguientes situaciones es un límite del mecanismo de la competencia que justifica la intervención del Estado?",
   "opciones": [
    "La existencia de externalidades, bienes públicos o información asimétrica",
@@ -3207,7 +4142,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 137,
+  "num": 179,
   "pregunta": "Un servicio de streaming solo lo ven quienes pagan la suscripción, pero que una persona lo vea no impide que otros también lo vean. ¿Qué tipo de bien es?",
   "opciones": [
    "Bien de club",
@@ -3230,7 +4165,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 138,
+  "num": 180,
   "pregunta": "Los vecinos de una colonia se benefician de la vigilancia que paga la junta vecinal, pero muchos se niegan a cooperar porque igual reciben el servicio. Este es el problema:",
   "opciones": [
    "del riesgo moral",
@@ -3253,7 +4188,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 139,
+  "num": 181,
   "pregunta": "Después de contratar un seguro de auto con cobertura total, un conductor deja de cuidar su vehículo y lo estaciona en cualquier lugar. Este es un caso de:",
   "opciones": [
    "Selección adversa",
@@ -3276,7 +4211,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 140,
+  "num": 182,
   "pregunta": "En el mercado de autos usados, los compradores desconfían y ofrecen poco, por lo que los dueños de autos en buen estado ya no venden. ¿Qué medida ayuda más a corregir esta selección adversa?",
   "opciones": [
    "Fijar un precio máximo para los autos usados",
@@ -3299,7 +4234,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 141,
+  "num": 183,
   "pregunta": "Las aseguradoras de gastos médicos observan que las personas con mayor riesgo de enfermarse son las más interesadas en contratar un seguro. Para reducir este problema, ¿qué medida es más adecuada?",
   "opciones": [
    "Supervisar la conducta del asegurado después de contratar",
@@ -3322,7 +4257,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 142,
+  "num": 184,
   "pregunta": "¿Cuál es el ingreso marginal de una empresa en competencia perfecta?",
   "opciones": [
    "Cero",
@@ -3345,7 +4280,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 143,
+  "num": 185,
   "pregunta": "Una empresa competitiva tiene CT = 50 + 2q + q². Si el precio es 22, ¿cuánto produce y cuánto gana?",
   "opciones": [
    "q = 10 y beneficio de 220",
@@ -3369,7 +4304,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 144,
+  "num": 186,
   "pregunta": "Con CT = 50 + 2q + q², el costo variable medio es CVMe = 2 + q. ¿Por debajo de qué precio la empresa cierra en el corto plazo?",
   "opciones": [
    "22",
@@ -3393,7 +4328,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 145,
+  "num": 187,
   "pregunta": "Con CT = 50 + 2q + q², ¿cuál es aproximadamente el precio de equilibrio de largo plazo si todas las empresas tienen esos costos?",
   "opciones": [
    "2",
@@ -3417,7 +4352,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 146,
+  "num": 188,
   "pregunta": "¿Qué parte de la curva de costo marginal es la curva de oferta de corto plazo de una empresa competitiva?",
   "opciones": [
    "Toda la curva de costo marginal",
@@ -3440,7 +4375,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 147,
+  "num": 189,
   "pregunta": "En el largo plazo de competencia perfecta, ¿por qué el beneficio económico es cero?",
   "opciones": [
    "Porque las empresas se ponen de acuerdo",
@@ -3463,7 +4398,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 148,
+  "num": 190,
   "pregunta": "Una empresa competitiva tiene pérdidas en el corto plazo, pero el precio supera su costo variable medio. ¿Qué le conviene?",
   "opciones": [
    "Cerrar de inmediato",
@@ -3486,7 +4421,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 149,
+  "num": 191,
   "pregunta": "En una industria de costos constantes, aumenta la demanda. ¿Cómo es la curva de oferta de largo plazo?",
   "opciones": [
    "Vertical",
@@ -3509,7 +4444,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 150,
+  "num": 192,
   "pregunta": "¿Cuál NO es un supuesto de la competencia perfecta?",
   "opciones": [
    "Productos diferenciados por marca",
@@ -3532,7 +4467,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 151,
+  "num": 193,
   "pregunta": "¿Qué tipo de eficiencia logra el equilibrio de largo plazo en competencia perfecta?",
   "opciones": [
    "Solo asignativa",
@@ -3555,7 +4490,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 152,
+  "num": 194,
   "pregunta": "En un mercado competitivo hay 100 empresas idénticas y cada una ofrece q = 2P − 4. ¿Cuál es la oferta de mercado?",
   "opciones": [
    "Q = 200P − 400",
@@ -3578,7 +4513,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 153,
+  "num": 195,
   "pregunta": "Un monopolio enfrenta la demanda P = 100 − 2Q y tiene costo marginal constante de 20. ¿Qué cantidad y precio elige?",
   "opciones": [
    "Q = 25 y P = 50",
@@ -3602,7 +4537,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 154,
+  "num": 196,
   "pregunta": "Con P = 100 − 2Q y CMg = 20 (sin costos fijos), ¿cuál es el beneficio del monopolista?",
   "opciones": [
    "800",
@@ -3626,7 +4561,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 155,
+  "num": 197,
   "pregunta": "Con P = 100 − 2Q y CMg = 20, la cantidad competitiva sería 40 y la del monopolio es 20 (P = 60). ¿Cuál es la pérdida irrecuperable de eficiencia?",
   "opciones": [
    "200",
@@ -3650,7 +4585,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 156,
+  "num": 198,
   "pregunta": "¿Por qué el ingreso marginal de un monopolista es menor que el precio?",
   "opciones": [
    "Porque su costo marginal es creciente",
@@ -3673,7 +4608,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 157,
+  "num": 199,
   "pregunta": "¿En qué tramo de la curva de demanda produce siempre un monopolista que maximiza beneficios?",
   "opciones": [
    "En el tramo elástico",
@@ -3696,7 +4631,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 158,
+  "num": 200,
   "pregunta": "Un monopolista tiene costo marginal de 30 y enfrenta una elasticidad precio de −4. Según la regla del margen, ¿qué precio fija?",
   "opciones": [
    "37.5",
@@ -3720,7 +4655,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 159,
+  "num": 201,
   "pregunta": "¿Qué mide el índice de Lerner, (P − CMg)/P?",
   "opciones": [
    "La participación de mercado",
@@ -3743,7 +4678,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 160,
+  "num": 202,
   "pregunta": "Un cine cobra menos a estudiantes y adultos mayores que al público general. ¿Qué tipo de discriminación de precios es?",
   "opciones": [
    "De tercer grado",
@@ -3766,7 +4701,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 161,
+  "num": 203,
   "pregunta": "En la discriminación de tercer grado, ¿a qué grupo se le cobra el precio más alto?",
   "opciones": [
    "Al de demanda más elástica",
@@ -3789,7 +4724,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 162,
+  "num": 204,
   "pregunta": "Con discriminación perfecta (de primer grado), ¿qué pasa con la eficiencia y el excedente del consumidor?",
   "opciones": [
    "El excedente del consumidor es máximo",
@@ -3812,7 +4747,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 163,
+  "num": 205,
   "pregunta": "¿Qué es un monopolio natural?",
   "opciones": [
    "Un monopolio sobre un recurso natural",
@@ -3835,7 +4770,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 164,
+  "num": 206,
   "pregunta": "Si se regula a un monopolio natural para que cobre P = CMg, ¿qué problema surge?",
   "opciones": [
    "Cobra un precio mayor",
@@ -3858,7 +4793,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 165,
+  "num": 207,
   "pregunta": "Un monopolio tiene costo marginal constante. Si se le cobra un impuesto por unidad, ¿qué ocurre?",
   "opciones": [
    "El precio no cambia porque el monopolista absorbe todo",
@@ -3881,7 +4816,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 166,
+  "num": 208,
   "pregunta": "Dos empresas compiten a la Cournot. La demanda es P = 120 − Q y el costo marginal es cero. ¿Cuánto produce cada una y cuál es el precio?",
   "opciones": [
    "40 cada una; P = 40",
@@ -3905,7 +4840,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 167,
+  "num": 209,
   "pregunta": "Con la misma demanda (P = 120 − Q, CMg = 0), la empresa 1 es líder a la Stackelberg. ¿Cuánto producen la líder y la seguidora?",
   "opciones": [
    "60 y 30",
@@ -3929,7 +4864,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 168,
+  "num": 210,
   "pregunta": "Dos empresas con productos idénticos y el mismo costo marginal compiten en precios (Bertrand). ¿Cuál es el resultado?",
   "opciones": [
    "Un precio intermedio como en Cournot",
@@ -3952,7 +4887,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 169,
+  "num": 211,
   "pregunta": "¿Qué es un equilibrio de Nash?",
   "opciones": [
    "El resultado que maximiza el beneficio conjunto",
@@ -3975,7 +4910,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 170,
+  "num": 212,
   "pregunta": "Dos empresas eligen precio alto o bajo. Pagos (empresa 1, empresa 2): ambas alto (50, 50); 1 alto y 2 bajo (10, 70); 1 bajo y 2 alto (70, 10); ambas bajo (30, 30). ¿Cuál es el equilibrio de Nash?",
   "opciones": [
    "Ambas eligen precio alto",
@@ -3998,7 +4933,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 171,
+  "num": 213,
   "pregunta": "¿Qué es una estrategia dominante?",
   "opciones": [
    "La estrategia que eligen la mayoría de los jugadores",
@@ -4021,7 +4956,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 172,
+  "num": 214,
   "pregunta": "¿Por qué los cárteles tienden a ser inestables?",
   "opciones": [
    "Porque cada miembro gana produciendo más de su cuota",
@@ -4044,7 +4979,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 173,
+  "num": 215,
   "pregunta": "En un juego repetido indefinidamente, ¿qué puede sostener la cooperación entre empresas?",
   "opciones": [
    "Estrategias de castigo como \"ojo por ojo\"",
@@ -4067,7 +5002,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 174,
+  "num": 216,
   "pregunta": "En el largo plazo de la competencia monopolística, ¿cuál es el resultado?",
   "opciones": [
    "Beneficio extraordinario permanente",
@@ -4090,7 +5025,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 175,
+  "num": 217,
   "pregunta": "¿Qué es el \"exceso de capacidad\" en la competencia monopolística?",
   "opciones": [
    "Tener más empleados que en competencia",
@@ -4113,7 +5048,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 176,
+  "num": 218,
   "pregunta": "Una industria tiene cuatro empresas con participaciones de 40 %, 30 %, 20 % y 10 %. ¿Cuál es el índice Herfindahl-Hirschman?",
   "opciones": [
    "1,000",
@@ -4137,7 +5072,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 177,
+  "num": 219,
   "pregunta": "Comparando con Cournot (mismos datos), ¿cómo es la producción total en Stackelberg?",
   "opciones": [
    "Mayor, y el precio es menor",
@@ -4160,7 +5095,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 178,
+  "num": 220,
   "pregunta": "¿Qué caracteriza a un oligopolio?",
   "opciones": [
    "Muchas empresas pequeñas",
@@ -4183,7 +5118,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 179,
+  "num": 221,
   "pregunta": "Una fábrica contamina un río y no paga por ello. Sin intervención, el mercado de su producto:",
   "opciones": [
    "Produce más de lo socialmente eficiente",
@@ -4206,7 +5141,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 180,
+  "num": 222,
   "pregunta": "La demanda es P = 70 − Q y el costo marginal privado es CMg = 10 + Q. Cada unidad causa un daño ambiental de 6. ¿Cuál es la cantidad de mercado y cuál la socialmente óptima?",
   "opciones": [
    "30 y 33",
@@ -4230,7 +5165,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 181,
+  "num": 223,
   "pregunta": "¿Qué es un impuesto pigouviano?",
   "opciones": [
    "Un arancel a las importaciones",
@@ -4254,7 +5189,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 182,
+  "num": 224,
   "pregunta": "Según el teorema de Coase, ¿cuándo pueden las partes resolver una externalidad por sí mismas?",
   "opciones": [
    "Nunca",
@@ -4277,7 +5212,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 183,
+  "num": 225,
   "pregunta": "La vacunación protege también a quienes no se vacunan. Sin intervención, el mercado de vacunas:",
   "opciones": [
    "Produce más de lo óptimo",
@@ -4300,7 +5235,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 184,
+  "num": 226,
   "pregunta": "¿Qué tipo de bien es un camino rural sin peaje y casi sin tráfico?",
   "opciones": [
    "Un bien club: excluible y no rival",
@@ -4323,7 +5258,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 185,
+  "num": 227,
   "pregunta": "La sobrepesca en mares abiertos es un ejemplo de:",
   "opciones": [
    "La tragedia de los comunes",
@@ -4346,7 +5281,7 @@
  },
  {
   "area": "Microeconomía",
-  "num": 186,
+  "num": 228,
   "pregunta": "¿Qué mecanismo ayuda a reducir la selección adversa en el mercado de seguros?",
   "opciones": [
    "Exámenes médicos y primas según el riesgo",
