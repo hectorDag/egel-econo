@@ -88,6 +88,10 @@ Todo está en `data/examenes.json`:
 - **Temas**: agrega `{ "id": "nuevo-tema", "nombre": "…" }` a los `temas` de una subárea y usa ese `id` en las preguntas. Para que tenga lección, agrega una entrada en `lecciones` de la guía del área (copia la forma de una existente).
 - **Área nueva**: agrega un área con `id`, `nombre`, `formato: "epe"`, `archivo`, `guia`, `activa: true` y sus `subareas`, y crea sus dos archivos JSON (la lista de preguntas y la guía `{ "area": "…", "lecciones": [], "formulas": [], "casos": [] }`).
 
+## Al publicar cambios de código o estilos
+
+En `index.html`, los archivos `.css` y `.js` llevan `?v=AAAAMMDD`. Cambia ese número (en todos a la vez) cada vez que modifiques el código o los estilos, para que el navegador descargue la versión nueva en lugar de usar la guardada. Los JSON de preguntas no lo necesitan.
+
 ## Probar en tu computadora
 
 Si abres `index.html` con doble clic, el navegador no deja leer los JSON. Desde esta carpeta corre:
