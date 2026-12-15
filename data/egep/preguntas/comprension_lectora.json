@@ -1,0 +1,1979 @@
+[
+ {
+  "area": "Comprensión lectora",
+  "num": 1,
+  "pregunta": "Los ___ son parte principal del cuento: participan en la historia, interactúan y resuelven los conflictos.",
+  "opciones": [
+   "Antagonistas",
+   "Personajes",
+   "Descriptores"
+  ],
+  "respuesta": "Personajes",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Antagonistas": "Los antagonistas son un tipo de personaje, no todos.",
+   "Descriptores": "No corresponde a lo que describe el enunciado."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 1)",
+  "tema": "cuento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 2,
+  "pregunta": "¿Qué hecho NO sería nota informativa por no ser de interés público?",
+  "opciones": [
+   "Terremoto de 6.2 en Guerrero",
+   "Doble Hoy No Circula en CDMX",
+   "Que mi primo confesó su orientación sexual ayer"
+  ],
+  "respuesta": "Que mi primo confesó su orientación sexual ayer",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Terremoto de 6.2 en Guerrero": "Un terremoto es de interés público.",
+   "Doble Hoy No Circula en CDMX": "Una restricción vial es de interés público."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 2)",
+  "tema": "nota",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 3,
+  "pregunta": "Redacción clara y simple, oraciones cortas, tercera persona. ¿Cómo se llama?",
+  "opciones": [
+   "Lenguaje y estilo",
+   "Tema de interés",
+   "Objetividad"
+  ],
+  "respuesta": "Lenguaje y estilo",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Tema de interés": "El tema de interés es el asunto, no la forma de redactar.",
+   "Objetividad": "La objetividad es no opinar."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 3)",
+  "tema": "nota",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 4,
+  "pregunta": "¿Qué pregunta NO pertenece a la descripción y evaluación de la reseña?",
+  "opciones": [
+   "¿Qué perspectiva sigue la obra?",
+   "¿Dónde y cuándo se publicó la obra?",
+   "¿Hay puntos débiles o fuertes?"
+  ],
+  "respuesta": "¿Dónde y cuándo se publicó la obra?",
+  "explicacion": "Pertenece a la contextualización.",
+  "por_que_no": {
+   "¿Qué perspectiva sigue la obra?": "Pertenece a la descripción.",
+   "¿Hay puntos débiles o fuertes?": "Pertenece a la evaluación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 4)",
+  "tema": "resena",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 5,
+  "pregunta": "(Texto 'La llama doble') ¿Quién fue uno de los poetas jóvenes más reconocidos?",
+  "opciones": [
+   "Clímaco",
+   "Safo",
+   "Catulo"
+  ],
+  "respuesta": "Catulo",
+  "explicacion": "El texto dice 'Catulo fue uno de ellos'. Clímaco y Safo fueron sus modelos.",
+  "por_que_no": {
+   "Clímaco": "Clímaco fue modelo de Catulo, no el poeta joven.",
+   "Safo": "Safo fue modelo de Catulo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 5)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 6,
+  "pregunta": "Relaciona cada característica de la nota informativa con su descripción. 1 Actualidad 2 Veracidad 3 Lenguaje y estilo 4 Objetividad 5 Contenido 6 Temas de interés. a) La información se obtiene de primera mano y se comprueba. b) Narra hechos recientes. c) Trata asuntos de interés social. d) Responde qué, quién, cómo, cuándo y dónde. e) No incluye opiniones personales. f) Usa oraciones cortas y claras.",
+  "opciones": [
+   "1-b, 2-a, 3-f, 4-e, 5-d, 6-c",
+   "1-a, 2-b, 3-f, 4-e, 5-c, 6-d",
+   "1-b, 2-a, 3-e, 4-f, 5-d, 6-c"
+  ],
+  "respuesta": "1-b, 2-a, 3-f, 4-e, 5-d, 6-c",
+  "explicacion": "Actualidad = hechos recientes; veracidad = primera mano; lenguaje = simple; objetividad = sin opinión; contenido = qué, quién, cómo, cuándo, dónde; temas = interés social.",
+  "por_que_no": {
+   "1-a, 2-b, 3-f, 4-e, 5-c, 6-d": "Cambia actualidad con veracidad y contenido con temas de interés.",
+   "1-b, 2-a, 3-e, 4-f, 5-d, 6-c": "Cambia lenguaje y estilo con objetividad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 6)",
+  "tema": "nota",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 7,
+  "pregunta": "Relaciona cada característica de la reseña académica con su descripción. 1 Brevedad 2 Síntesis 3 Valoración sustentada 4 Exposición y argumentación. a) Presenta el contenido y defiende una postura con razones. b) Es un texto corto. c) Juzga la obra con fundamentos. d) Resume las ideas principales.",
+  "opciones": [
+   "1-b, 2-d, 3-c, 4-a",
+   "1-d, 2-b, 3-c, 4-a",
+   "1-b, 2-c, 3-d, 4-a"
+  ],
+  "respuesta": "1-b, 2-d, 3-c, 4-a",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "1-d, 2-b, 3-c, 4-a": "Cambia brevedad con síntesis: breve es corto; síntesis es resumir.",
+   "1-b, 2-c, 3-d, 4-a": "Cambia síntesis con valoración."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 7)",
+  "tema": "resena",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 8,
+  "pregunta": "¿Qué pregunta NO pertenece a la conclusión de la reseña?",
+  "opciones": [
+   "¿En qué año se realizó la obra?",
+   "¿Cuál es la visión general?",
+   "¿Es recomendable?"
+  ],
+  "respuesta": "¿En qué año se realizó la obra?",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "¿Cuál es la visión general?": "Es parte de la conclusión.",
+   "¿Es recomendable?": "Es parte de la conclusión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 8)",
+  "tema": "resena",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 9,
+  "pregunta": "Redactar de forma neutral, sin juicios ni opinión personal (opciones: contenido, veracidad, actualidad).",
+  "opciones": [
+   "Contenido",
+   "Veracidad",
+   "Actualidad"
+  ],
+  "respuesta": "Veracidad",
+  "explicacion": "La respuesta real es 'objetividad', pero no aparece entre las opciones; la más cercana es veracidad.",
+  "por_que_no": {
+   "Contenido": "El contenido responde qué, quién, cómo, cuándo y dónde.",
+   "Actualidad": "La actualidad es que el hecho sea reciente."
+  },
+  "respuesta_dudosa": true,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 9)",
+  "tema": "nota",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 10,
+  "pregunta": "Figura que cuenta la historia sin ser parte de ella.",
+  "opciones": [
+   "Personaje",
+   "Narrador",
+   "Protagonista"
+  ],
+  "respuesta": "Narrador",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Personaje": "El personaje participa en la historia.",
+   "Protagonista": "El protagonista es el personaje principal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 10)",
+  "tema": "cuento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 11,
+  "pregunta": "Recurso para sintetizar y valorar críticamente un producto cultural.",
+  "opciones": [
+   "Reseña académica",
+   "Nota periodística",
+   "Nota informativa"
+  ],
+  "respuesta": "Reseña académica",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Nota periodística": "La nota periodística informa un hecho.",
+   "Nota informativa": "La nota informativa informa un hecho reciente."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 11)",
+  "tema": "resena",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 12,
+  "pregunta": "Característica del cuento: relatos de poca extensión.",
+  "opciones": [
+   "Conflicto central",
+   "Descripción",
+   "Brevedad"
+  ],
+  "respuesta": "Brevedad",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Conflicto central": "El conflicto central es el problema de la historia.",
+   "Descripción": "La descripción presenta rasgos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 12)",
+  "tema": "cuento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 13,
+  "pregunta": "Texto con fin estético y creativo; importa el modo y la originalidad.",
+  "opciones": [
+   "Ensayo literario",
+   "Ensayo académico",
+   "Ensayo técnico"
+  ],
+  "respuesta": "Ensayo literario",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Ensayo académico": "El académico busca rigor, no estética.",
+   "Ensayo técnico": "El técnico es para especialistas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 13)",
+  "tema": "ensayo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 14,
+  "pregunta": "Formato de cita en psicología, educación, economía y derecho.",
+  "opciones": [
+   "Chicago",
+   "APA",
+   "Harvard"
+  ],
+  "respuesta": "APA",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Chicago": "Chicago se usa en historia y humanidades.",
+   "Harvard": "Harvard es un estilo autor-fecha general."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 14)",
+  "tema": "articulo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 15,
+  "pregunta": "Tiene como destinatario a un público general y no especializado, sin tecnicismos.",
+  "opciones": [
+   "Ensayo académico",
+   "Ensayo literario",
+   "Ensayo técnico"
+  ],
+  "respuesta": "Ensayo literario",
+  "explicacion": "El académico y el técnico son para lectores especializados.",
+  "por_que_no": {
+   "Ensayo académico": "El académico es para especialistas.",
+   "Ensayo técnico": "El técnico usa tecnicismos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 15)",
+  "tema": "ensayo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 16,
+  "pregunta": "Parte del ensayo literario donde se exponen detalles y argumentos a favor y en contra.",
+  "opciones": [
+   "Cierre",
+   "Introducción",
+   "Desarrollo"
+  ],
+  "respuesta": "Desarrollo",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Cierre": "El cierre es la reflexión final.",
+   "Introducción": "La introducción presenta tema y postura."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 16)",
+  "tema": "ensayo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 17,
+  "pregunta": "Temas sobre los que se puede generar una reseña académica.",
+  "opciones": [
+   "Video, canción, podcast",
+   "Libro, película, exposición de arte",
+   "Conferencia, revista, videojuego"
+  ],
+  "respuesta": "Libro, película, exposición de arte",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Video, canción, podcast": "Una reseña académica valora obras culturales formales; video, canción y podcast no son los ejemplos que da el curso.",
+   "Conferencia, revista, videojuego": "Conferencia, revista y videojuego no son los ejemplos que da el curso."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 17)",
+  "tema": "resena",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 18,
+  "pregunta": "¿Por qué el periodista debe obtener la información de primera mano?",
+  "opciones": [
+   "Es más fácil escribir",
+   "Se lee mejor",
+   "Para corroborar que el hecho sea real"
+  ],
+  "respuesta": "Para corroborar que el hecho sea real",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Es más fácil escribir": "No se trata de facilidad.",
+   "Se lee mejor": "No se trata de estilo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 18)",
+  "tema": "nota",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 19,
+  "pregunta": "Relato corto que pertenece al discurso literario de la ficción.",
+  "opciones": [
+   "Leyenda",
+   "Fábula",
+   "Cuento"
+  ],
+  "respuesta": "Cuento",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Leyenda": "La leyenda mezcla hechos y tradición.",
+   "Fábula": "La fábula tiene moraleja y animales."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 19)",
+  "tema": "cuento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 20,
+  "pregunta": "Síntesis concisa de lo que aparecerá en el artículo; puede incluir palabras clave.",
+  "opciones": [
+   "Introducción",
+   "Resumen",
+   "Bibliografía"
+  ],
+  "respuesta": "Resumen",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Introducción": "La introducción plantea el problema.",
+   "Bibliografía": "La bibliografía lista fuentes."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 20)",
+  "tema": "articulo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 21,
+  "pregunta": "Desenlace del artículo, contrastado con los objetivos.",
+  "opciones": [
+   "Introducción",
+   "Bibliografía",
+   "Conclusión"
+  ],
+  "respuesta": "Conclusión",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Introducción": "La introducción abre el artículo.",
+   "Bibliografía": "La bibliografía lista fuentes."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 21)",
+  "tema": "articulo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 22,
+  "pregunta": "¿Quiénes fueron los modelos poetas de Catulo?",
+  "opciones": [
+   "Clímaco y Safo",
+   "Cavafis y Dante",
+   "Hécale y Ovidio"
+  ],
+  "respuesta": "Clímaco y Safo",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Cavafis y Dante": "Cavafis y Dante son posteriores.",
+   "Hécale y Ovidio": "Hécale y Ovidio no se mencionan como modelos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 22)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 23,
+  "pregunta": "¿Por qué las patricias y las cortesanas son mujeres libres?",
+  "opciones": [
+   "Por ser virtuosas, heroicas e infames",
+   "Por su nacimiento, por sus medios y sus costumbres",
+   "Por ser desdichadas, ingenuas y cínicas"
+  ],
+  "respuesta": "Por su nacimiento, por sus medios y sus costumbres",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Por ser virtuosas, heroicas e infames": "El texto no las llama virtuosas ni infames.",
+   "Por ser desdichadas, ingenuas y cínicas": "El texto no las describe así."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 23)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 24,
+  "pregunta": "Su propósito es compartir resultados de un estudio como aporte a una disciplina.",
+  "opciones": [
+   "Artículo de investigación",
+   "Nota periodística",
+   "Nota informativa"
+  ],
+  "respuesta": "Artículo de investigación",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Nota periodística": "La nota periodística informa.",
+   "Nota informativa": "La nota informativa informa."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 24)",
+  "tema": "articulo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 25,
+  "pregunta": "Apartado del artículo donde se verifica a qué punto llevó y de qué sirvió.",
+  "opciones": [
+   "Resultados",
+   "Propuesta",
+   "Bibliografía"
+  ],
+  "respuesta": "Resultados",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Propuesta": "La propuesta plantea qué se hará.",
+   "Bibliografía": "La bibliografía lista fuentes."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 25)",
+  "tema": "articulo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 26,
+  "pregunta": "Parte del ensayo literario con la reflexión final que demuestra la tesis.",
+  "opciones": [
+   "Desarrollo",
+   "Introducción",
+   "Cierre"
+  ],
+  "respuesta": "Cierre",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Desarrollo": "El desarrollo expone argumentos.",
+   "Introducción": "La introducción presenta tema."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 26)",
+  "tema": "ensayo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 27,
+  "pregunta": "Lista de artículos, estudios y libros referenciados en el artículo.",
+  "opciones": [
+   "Introducción",
+   "Bibliografía",
+   "Conclusión"
+  ],
+  "respuesta": "Bibliografía",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Introducción": "La introducción presenta el tema.",
+   "Conclusión": "La conclusión cierra el artículo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 27)",
+  "tema": "articulo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 28,
+  "pregunta": "Parte del ensayo donde se señala el tema y la postura del autor.",
+  "opciones": [
+   "Desarrollo",
+   "Introducción",
+   "Cierre"
+  ],
+  "respuesta": "Introducción",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Desarrollo": "El desarrollo expone argumentos.",
+   "Cierre": "El cierre concluye."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 28)",
+  "tema": "ensayo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 29,
+  "pregunta": "Redactar de forma neutral, sin juicios ni opinión personal.",
+  "opciones": [
+   "Veracidad",
+   "Objetividad",
+   "Contenido"
+  ],
+  "respuesta": "Objetividad",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Veracidad": "La veracidad es que los hechos sean ciertos.",
+   "Contenido": "El contenido son las 5 preguntas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 29)",
+  "tema": "nota",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 30,
+  "pregunta": "¿Qué pregunta NO pertenece a la contextualización de la reseña?",
+  "opciones": [
+   "¿Quién es el autor?",
+   "¿Cuál es el tema?",
+   "¿Es recomendable?"
+  ],
+  "respuesta": "¿Es recomendable?",
+  "explicacion": "Pertenece a la conclusión.",
+  "por_que_no": {
+   "¿Quién es el autor?": "Pertenece a la contextualización.",
+   "¿Cuál es el tema?": "Pertenece a la contextualización."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 30)",
+  "tema": "resena",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 31,
+  "pregunta": "(Texto 'La educación durante la pandemia') ¿Por qué las clases en línea se volvieron tediosas?",
+  "opciones": [
+   "Los profesores no explicaban",
+   "Los padres no sabían enseñar",
+   "Era muy difícil entender las explicaciones"
+  ],
+  "respuesta": "Era muy difícil entender las explicaciones",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Los profesores no explicaban": "El texto no culpa a los profesores.",
+   "Los padres no sabían enseñar": "El texto no culpa a los padres."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 4, sección Redacción indirecta)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 32,
+  "pregunta": "(Noticia leones Singapur) ¿Qué síntomas presentaron los animales?",
+  "opciones": [
+   "Vómito y diarrea",
+   "Tos y estornudos",
+   "Fiebre y estornudos"
+  ],
+  "respuesta": "Tos y estornudos",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Vómito y diarrea": "El texto no menciona vómito.",
+   "Fiebre y estornudos": "El texto no menciona fiebre."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 11, sección Redacción indirecta)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 33,
+  "pregunta": "¿Razón de la suspensión de clases en marzo de 2020?",
+  "opciones": [
+   "Amenaza climatológica",
+   "Nuevo virus peligroso",
+   "Amenaza de guerra"
+  ],
+  "respuesta": "Nuevo virus peligroso",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Amenaza climatológica": "No hubo amenaza climática.",
+   "Amenaza de guerra": "No hubo guerra."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 12, sección Redacción indirecta)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 34,
+  "pregunta": "¿Qué actividades pidieron suspender en marzo de 2020?",
+  "opciones": [
+   "Comprar víveres",
+   "Acudir a la escuela y trabajo",
+   "Pasar tiempo con la familia"
+  ],
+  "respuesta": "Acudir a la escuela y trabajo",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Comprar víveres": "Comprar víveres sí se permitía.",
+   "Pasar tiempo con la familia": "Pasar tiempo en familia no se suspendió."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 13, sección Redacción indirecta)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 35,
+  "pregunta": "¿Cómo se percataron de que los leones estaban contagiados?",
+  "opciones": [
+   "Falleció una manada",
+   "Los leones presentaron síntomas",
+   "Singapur enfrenta la peor ola"
+  ],
+  "respuesta": "Los leones presentaron síntomas",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Falleció una manada": "No murió ninguna manada.",
+   "Singapur enfrenta la peor ola": "Es contexto, no la causa."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 16, sección Redacción indirecta)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 36,
+  "pregunta": "¿Cuántas piezas se presentarán en la exposición de Nancy Mayagoitia?",
+  "opciones": [
+   "40 obras",
+   "30 obras",
+   "15 obras"
+  ],
+  "respuesta": "30 obras",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "40 obras": "El texto dice 30.",
+   "15 obras": "El texto dice 30."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 17, sección Redacción indirecta)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 37,
+  "pregunta": "¿Por qué el zoológico de Singapur permanece abierto?",
+  "opciones": [
+   "Los animales tienen un bajo riesgo de contagio a los humanos",
+   "En EE. UU. siguen abiertos",
+   "No pueden sostenerlo cerrado"
+  ],
+  "respuesta": "Los animales tienen un bajo riesgo de contagio a los humanos",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "En EE. UU. siguen abiertos": "No es la razón dada.",
+   "No pueden sostenerlo cerrado": "No es la razón dada."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 24, sección Redacción indirecta)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 38,
+  "pregunta": "Fruta emblemática en las pinturas de Rufino Tamayo.",
+  "opciones": [
+   "Naranja",
+   "Melón",
+   "Sandía"
+  ],
+  "respuesta": "Sandía",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Naranja": "El texto no lo dice así; vuelve a la parte de la lectura que habla de ello.",
+   "Melón": "El texto no lo dice así; vuelve a la parte de la lectura que habla de ello."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 25, sección Redacción indirecta)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 39,
+  "pregunta": "¿De dónde era originario Rufino Tamayo?",
+  "opciones": [
+   "Yucatán",
+   "Oaxaca",
+   "Guerrero"
+  ],
+  "respuesta": "Oaxaca",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Yucatán": "El texto no lo dice así; vuelve a la parte de la lectura que habla de ello.",
+   "Guerrero": "El texto no lo dice así; vuelve a la parte de la lectura que habla de ello."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 29, sección Redacción indirecta)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 40,
+  "pregunta": "Según el texto, ¿cuánto tiempo al día pasan millones de personas trasladándose en las grandes zonas metropolitanas?",
+  "opciones": [
+   "Entre una y dos horas",
+   "Entre dos y cuatro horas",
+   "Más de cuatro horas"
+  ],
+  "respuesta": "Entre dos y cuatro horas",
+  "explicacion": "el primer párrafo lo dice de forma explícita.",
+  "por_que_no": {
+   "Entre una y dos horas": "el texto no menciona ese rango.",
+   "Más de cuatro horas": "el texto establece un máximo de cuatro horas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "LYC-CL-T01",
+  "origen": "LYC-CL-001"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 41,
+  "pregunta": "¿Por qué, según el texto, construir más vialidades no resuelve el problema a largo plazo?",
+  "opciones": [
+   "Porque las nuevas vialidades atraen más automóviles y el tráfico vuelve",
+   "Porque la gente prefiere el transporte público",
+   "Porque es demasiado caro para los gobiernos"
+  ],
+  "respuesta": "Porque las nuevas vialidades atraen más automóviles y el tráfico vuelve",
+  "explicacion": "el texto explica que, al cabo de unos años, el tráfico regresa.",
+  "por_que_no": {
+   "Porque la gente prefiere el transporte público": "el texto propone mejorar el transporte público, pero no dice que la gente lo prefiera.",
+   "Porque es demasiado caro para los gobiernos": "el texto no habla del costo de construirlas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T01",
+  "origen": "LYC-CL-002"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 42,
+  "pregunta": "¿Cuál es la idea principal del texto?",
+  "opciones": [
+   "Las estadísticas oficiales de transporte urbano son incorrectas.",
+   "El trabajo a distancia es la única solución real al problema del tráfico.",
+   "Los traslados largos son un costo importante que exige soluciones integrales."
+  ],
+  "respuesta": "Los traslados largos son un costo importante que exige soluciones integrales.",
+  "explicacion": "el texto expone el costo de los traslados y propone varias soluciones integrales.",
+  "por_que_no": {
+   "Las estadísticas oficiales de transporte urbano son incorrectas.": "el texto dice que el costo casi no aparece en las estadísticas, pero no las califica de incorrectas.",
+   "El trabajo a distancia es la única solución real al problema del tráfico.": "es solo una de varias propuestas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T01",
+  "origen": "LYC-CL-003"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 43,
+  "pregunta": "¿Qué función cumple la frase final \"pensar la ciudad no como un conjunto de calles, sino como un sistema de tiempos\"?",
+  "opciones": [
+   "Introduce un problema nuevo que no se había mencionado",
+   "Presenta un dato estadístico que respalda el argumento",
+   "Resume la postura del texto con una idea que sintetiza el argumento"
+  ],
+  "respuesta": "Resume la postura del texto con una idea que sintetiza el argumento",
+  "explicacion": "funciona como conclusión que condensa el enfoque del artículo.",
+  "por_que_no": {
+   "Introduce un problema nuevo que no se había mencionado": "retoma lo ya planteado, no introduce un tema nuevo.",
+   "Presenta un dato estadístico que respalda el argumento": "no es un dato, sino una reflexión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "LYC-CL-T01",
+  "origen": "LYC-CL-004"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 44,
+  "pregunta": "¿Qué fuentes de información combina la autora del libro reseñado?",
+  "opciones": [
+   "Registros del PIB y estados financieros",
+   "Censos agrícolas y reportes de empresas",
+   "Encuestas de uso del tiempo y entrevistas a familias"
+  ],
+  "respuesta": "Encuestas de uso del tiempo y entrevistas a familias",
+  "explicacion": "el primer párrafo lo indica.",
+  "por_que_no": {
+   "Registros del PIB y estados financieros": "el PIB se menciona como lo que no registra el trabajo de cuidados.",
+   "Censos agrícolas y reportes de empresas": "el texto no las menciona."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "LYC-CL-T02",
+  "origen": "LYC-CL-005"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 45,
+  "pregunta": "Según el reseñista, ¿cuál es una limitación del libro?",
+  "opciones": [
+   "Sus entrevistas se concentran en zonas urbanas",
+   "No incluye cifras nacionales",
+   "Usa un lenguaje demasiado técnico"
+  ],
+  "respuesta": "Sus entrevistas se concentran en zonas urbanas",
+  "explicacion": "por eso sus conclusiones no se pueden extender al ámbito rural.",
+  "por_que_no": {
+   "No incluye cifras nacionales": "el reseñista destaca que contrasta cifras nacionales con testimonios.",
+   "Usa un lenguaje demasiado técnico": "al contrario, elogia su claridad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T02",
+  "origen": "LYC-CL-006"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 46,
+  "pregunta": "¿Qué postura general tiene el autor de la reseña sobre el libro?",
+  "opciones": [
+   "Lo valora positivamente, aunque señala algunas limitaciones",
+   "Se limita a resumirlo sin opinar",
+   "Lo rechaza por sus errores metodológicos"
+  ],
+  "respuesta": "Lo valora positivamente, aunque señala algunas limitaciones",
+  "explicacion": "reconoce aciertos, apunta debilidades y lo recomienda.",
+  "por_que_no": {
+   "Se limita a resumirlo sin opinar": "emite juicios explícitos (\"principal acierto\", \"limitación\").",
+   "Lo rechaza por sus errores metodológicos": "señala limitaciones, pero concluye que es recomendable."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T02",
+  "origen": "LYC-CL-007"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 47,
+  "pregunta": "¿Qué conector introduce en el texto el paso de los aciertos a las críticas?",
+  "opciones": [
+   "\"Para ello\"",
+   "\"No obstante\"",
+   "\"En suma\""
+  ],
+  "respuesta": "\"No obstante\"",
+  "explicacion": "\"no obstante\" marca contraste y abre el párrafo de limitaciones.",
+  "por_que_no": {
+   "\"Para ello\"": "\"para ello\" introduce el método de la autora.",
+   "\"En suma\"": "\"en suma\" introduce la conclusión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T02",
+  "origen": "LYC-CL-008"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 48,
+  "pregunta": "¿Qué le pidió Don Aurelio a Lucía durante el primer mes?",
+  "opciones": [
+   "Que escuchara los relojes",
+   "Que atendiera a los clientes en la banqueta",
+   "Que limpiara los resortes"
+  ],
+  "respuesta": "Que escuchara los relojes",
+  "explicacion": "\"el viejo solo le pidió que escuchara\".",
+  "por_que_no": {
+   "Que atendiera a los clientes en la banqueta": "el texto solo dice que los clientes esperaban afuera.",
+   "Que limpiara los resortes": "eso es lo que ella creía que aprendería."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "LYC-CL-T03",
+  "origen": "LYC-CL-009"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 49,
+  "pregunta": "¿Qué significa, en el cuento, que Don Aurelio le dejara las llaves a Lucía?",
+  "opciones": [
+   "Que estaba enojado y quería dejar el oficio",
+   "Que el local iba a cerrar por falta de clientes",
+   "Que reconocía su aprendizaje y confiaba en ella"
+  ],
+  "respuesta": "Que reconocía su aprendizaje y confiaba en ella",
+  "explicacion": "ocurre justo después de que ella detecta la falla escuchando; es un gesto de confianza.",
+  "por_que_no": {
+   "Que estaba enojado y quería dejar el oficio": "nada en el texto indica enojo.",
+   "Que el local iba a cerrar por falta de clientes": "el texto no sugiere el cierre del taller."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T03",
+  "origen": "LYC-CL-010"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 50,
+  "pregunta": "La comparación \"como quien cojea\" sirve para:",
+  "opciones": [
+   "Indicar que Lucía estaba lastimada de una pierna",
+   "Describir una irregularidad en el sonido del reloj",
+   "Explicar por qué llovía esa tarde"
+  ],
+  "respuesta": "Describir una irregularidad en el sonido del reloj",
+  "explicacion": "compara el ritmo irregular del tictac con el paso de alguien que cojea.",
+  "por_que_no": {
+   "Indicar que Lucía estaba lastimada de una pierna": "la comparación se refiere al reloj, no a Lucía.",
+   "Explicar por qué llovía esa tarde": "no tiene relación con la lluvia."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T03",
+  "origen": "LYC-CL-011"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 51,
+  "pregunta": "¿Qué enseñanza transmite el cuento de manera implícita?",
+  "opciones": [
+   "Que la técnica se aprende rápido si se lee un manual",
+   "Que los relojes antiguos son mejores que los modernos",
+   "Que la paciencia y la atención son la base del oficio"
+  ],
+  "respuesta": "Que la paciencia y la atención son la base del oficio",
+  "explicacion": "Lucía solo descubre la falla después de un mes de escuchar con atención.",
+  "por_que_no": {
+   "Que la técnica se aprende rápido si se lee un manual": "el aprendizaje de Lucía es lento y basado en la práctica.",
+   "Que los relojes antiguos son mejores que los modernos": "el cuento no compara épocas de relojes."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "LYC-CL-T03",
+  "origen": "LYC-CL-012"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 52,
+  "pregunta": "Según el autor, ¿de qué depende la ganancia de las aplicaciones?",
+  "opciones": [
+   "Del precio que cobran a los usuarios",
+   "Del tiempo que nos ahorran",
+   "Del tiempo que nos retienen"
+  ],
+  "respuesta": "Del tiempo que nos retienen",
+  "explicacion": "\"no ganan por el tiempo que nos ahorran, sino por el tiempo que nos retienen\".",
+  "por_que_no": {
+   "Del precio que cobran a los usuarios": "el texto no habla de precios.",
+   "Del tiempo que nos ahorran": "el autor niega explícitamente esa idea."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T04",
+  "origen": "LYC-CL-013"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 53,
+  "pregunta": "¿Qué quiere decir el autor con que \"el usuario deja de ser cliente para convertirse en producto\"?",
+  "opciones": [
+   "Que la atención del usuario es lo que la industria comercializa",
+   "Que los usuarios venden artículos en las aplicaciones",
+   "Que las aplicaciones son gratuitas por generosidad"
+  ],
+  "respuesta": "Que la atención del usuario es lo que la industria comercializa",
+  "explicacion": "la atención capturada es lo que genera ganancias, por eso el usuario es \"el producto\".",
+  "por_que_no": {
+   "Que los usuarios venden artículos en las aplicaciones": "no se refiere a ventas de los usuarios.",
+   "Que las aplicaciones son gratuitas por generosidad": "el autor sugiere lo contrario, un interés económico."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T04",
+  "origen": "LYC-CL-014"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 54,
+  "pregunta": "¿Qué recurso usa el autor para mostrar que su propuesta no es radical?",
+  "opciones": [
+   "La cita de un especialista",
+   "Una estadística sobre el uso de teléfonos",
+   "Una comparación con renunciar a la imprenta"
+  ],
+  "respuesta": "Una comparación con renunciar a la imprenta",
+  "explicacion": "compara abandonar los dispositivos con renunciar a la imprenta para mostrar que sería ingenuo.",
+  "por_que_no": {
+   "La cita de un especialista": "no cita a nadie.",
+   "Una estadística sobre el uso de teléfonos": "el texto no presenta datos numéricos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "LYC-CL-T04",
+  "origen": "LYC-CL-015"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 55,
+  "pregunta": "¿Cuál es la propuesta central del ensayo?",
+  "opciones": [
+   "Prohibir las notificaciones",
+   "Recuperar la costumbre de hacer una sola cosa a la vez",
+   "Dejar de usar dispositivos electrónicos"
+  ],
+  "respuesta": "Recuperar la costumbre de hacer una sola cosa a la vez",
+  "explicacion": "lo dice de forma explícita en el último párrafo.",
+  "por_que_no": {
+   "Prohibir las notificaciones": "el autor no propone prohibiciones.",
+   "Dejar de usar dispositivos electrónicos": "el autor dice expresamente que no propone abandonarlos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T04",
+  "origen": "LYC-CL-016"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 56,
+  "pregunta": "¿Quiénes pueden participar en la convocatoria?",
+  "opciones": [
+   "Cualquier persona mayor de edad del estado",
+   "Personas de 18 a 29 años que residan en el municipio",
+   "Empresas con más de seis meses de operación, sin importar la edad de sus dueños"
+  ],
+  "respuesta": "Personas de 18 a 29 años que residan en el municipio",
+  "explicacion": "la convocatoria lo establece en su encabezado.",
+  "por_que_no": {
+   "Cualquier persona mayor de edad del estado": "se limita a un rango de edad y al municipio.",
+   "Empresas con más de seis meses de operación, sin importar la edad de sus dueños": "los seis meses son un requisito del proyecto, pero la edad también cuenta."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "LYC-CL-T05",
+  "origen": "LYC-CL-017"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 57,
+  "pregunta": "¿Qué documento NO se pide en el registro?",
+  "opciones": [
+   "Comprobante de domicilio",
+   "Carta de recomendación",
+   "Plan de negocio"
+  ],
+  "respuesta": "Carta de recomendación",
+  "explicacion": "la base 4 no la incluye.",
+  "por_que_no": {
+   "Comprobante de domicilio": "sí se pide en la base 4.",
+   "Plan de negocio": "sí se pide, con un máximo de diez cuartillas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "LYC-CL-T05",
+  "origen": "LYC-CL-018"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 58,
+  "pregunta": "Un equipo de cuatro amigos de 22 años con un negocio de ocho meses quiere participar. Según las bases, ¿pueden hacerlo así?",
+  "opciones": [
+   "No, porque los equipos pueden tener como máximo tres integrantes",
+   "Sí, porque cumplen la edad y la antigüedad",
+   "No, porque el negocio debe tener al menos un año"
+  ],
+  "respuesta": "No, porque los equipos pueden tener como máximo tres integrantes",
+  "explicacion": "la base 1 limita los equipos a tres personas.",
+  "por_que_no": {
+   "Sí, porque cumplen la edad y la antigüedad": "no cumplen el número de integrantes.",
+   "No, porque el negocio debe tener al menos un año": "se piden seis meses, y tienen ocho."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T05",
+  "origen": "LYC-CL-019"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 59,
+  "pregunta": "¿Qué rasgo del texto es propio del género convocatoria?",
+  "opciones": [
+   "La narración de una historia con personajes",
+   "El uso de bases numeradas con requisitos, fechas y premios",
+   "La opinión personal del autor sobre el emprendimiento"
+  ],
+  "respuesta": "El uso de bases numeradas con requisitos, fechas y premios",
+  "explicacion": "la convocatoria informa de manera ordenada quién, cómo y cuándo participar.",
+  "por_que_no": {
+   "La narración de una historia con personajes": "eso es propio del cuento.",
+   "La opinión personal del autor sobre el emprendimiento": "la convocatoria es un texto informativo, no de opinión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T05",
+  "origen": "LYC-CL-020"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 60,
+  "pregunta": "¿Cuántas estaciones tiene el sistema de bicicletas al iniciar?",
+  "opciones": [
+   "600",
+   "40",
+   "45"
+  ],
+  "respuesta": "40",
+  "explicacion": "se mencionan 40 estaciones.",
+  "por_que_no": {
+   "600": "600 es el número de bicicletas.",
+   "45": "45 son los minutos permitidos por viaje."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "LYC-CL-T06",
+  "origen": "LYC-CL-021"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 61,
+  "pregunta": "¿Qué preocupación expresaron algunos comerciantes?",
+  "opciones": [
+   "El costo de la inscripción anual",
+   "La eliminación de cajones de estacionamiento",
+   "La falta de bicicletas en las estaciones"
+  ],
+  "respuesta": "La eliminación de cajones de estacionamiento",
+  "explicacion": "lo dice el tercer párrafo.",
+  "por_que_no": {
+   "El costo de la inscripción anual": "el costo se menciona, pero no como queja.",
+   "La falta de bicicletas en las estaciones": "no se menciona esa queja."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T06",
+  "origen": "LYC-CL-022"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 62,
+  "pregunta": "¿Qué se puede inferir del dato de que los traslados cortos en auto son un tercio de los viajes del centro?",
+  "opciones": [
+   "Que los autos ya no circularán en el centro",
+   "Que el programa busca sustituir una parte importante de esos viajes",
+   "Que la mayoría de los viajes son en bicicleta"
+  ],
+  "respuesta": "Que el programa busca sustituir una parte importante de esos viajes",
+  "explicacion": "el dato justifica el objetivo de reducir esos traslados.",
+  "por_que_no": {
+   "Que los autos ya no circularán en el centro": "el texto no habla de prohibir autos.",
+   "Que la mayoría de los viajes son en bicicleta": "el texto no lo afirma."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T06",
+  "origen": "LYC-CL-023"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 63,
+  "pregunta": "¿Por qué este texto es una nota informativa y no un artículo de opinión?",
+  "opciones": [
+   "Porque presenta hechos y declaraciones atribuidas a fuentes, sin juicios del autor",
+   "Porque está escrito en primera persona",
+   "Porque propone soluciones al problema de la movilidad"
+  ],
+  "respuesta": "Porque presenta hechos y declaraciones atribuidas a fuentes, sin juicios del autor",
+  "explicacion": "informa qué, quién, cuándo, dónde y cómo, y atribuye las opiniones a sus fuentes.",
+  "por_que_no": {
+   "Porque está escrito en primera persona": "está en tercera persona.",
+   "Porque propone soluciones al problema de la movilidad": "no propone soluciones propias."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T06",
+  "origen": "LYC-CL-024"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 64,
+  "pregunta": "¿Cuántas mujeres formaron el grupo de comparación?",
+  "opciones": [
+   "210",
+   "18",
+   "420"
+  ],
+  "respuesta": "210",
+  "explicacion": "se compararon 210 beneficiarias con 210 no beneficiarias.",
+  "por_que_no": {
+   "18": "18 es el porcentaje de aumento de ingresos.",
+   "420": "420 es el total de negocios estudiados."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "LYC-CL-T07",
+  "origen": "LYC-CL-025"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 65,
+  "pregunta": "¿Por qué los autores recomiendan complementar el crédito con capacitación?",
+  "opciones": [
+   "Porque el crédito no tuvo efecto en los ingresos",
+   "Porque el crédito redujo el empleo de la región",
+   "Porque el efecto fue menor en negocios nuevos"
+  ],
+  "respuesta": "Porque el efecto fue menor en negocios nuevos",
+  "explicacion": "el impacto fue mayor en negocios con al menos un año; la capacitación ayudaría a las que inician.",
+  "por_que_no": {
+   "Porque el crédito no tuvo efecto en los ingresos": "sí aumentó los ingresos.",
+   "Porque el crédito redujo el empleo de la región": "no hubo diferencias significativas en empleo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "LYC-CL-T07",
+  "origen": "LYC-CL-026"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 66,
+  "pregunta": "¿Qué elementos propios de un resumen de investigación contiene el texto?",
+  "opciones": [
+   "Requisitos, fechas y premios",
+   "Personajes, conflicto y desenlace",
+   "Objetivo, método, resultados y conclusión"
+  ],
+  "respuesta": "Objetivo, método, resultados y conclusión",
+  "explicacion": "presenta qué se estudió, cómo, qué se encontró y qué se concluye.",
+  "por_que_no": {
+   "Requisitos, fechas y premios": "son elementos de una convocatoria.",
+   "Personajes, conflicto y desenlace": "son elementos de un cuento."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T07",
+  "origen": "LYC-CL-027"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 67,
+  "pregunta": "Según el texto, ¿qué beneficios atribuyen los defensores a la eliminación del efectivo?",
+  "opciones": [
+   "Menor evasión fiscal y menos delitos",
+   "Menores comisiones bancarias para todos",
+   "Mayor acceso a internet en zonas rurales"
+  ],
+  "respuesta": "Menor evasión fiscal y menos delitos",
+  "explicacion": "el primer párrafo menciona ambos beneficios.",
+  "por_que_no": {
+   "Menores comisiones bancarias para todos": "reducir comisiones es una propuesta del autor, no un beneficio que señalen los defensores.",
+   "Mayor acceso a internet en zonas rurales": "el acceso a internet aparece como una carencia, no como un beneficio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "LYC-CL-T08",
+  "origen": "LYC-CL-028"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 68,
+  "pregunta": "¿Cuál es la tesis del autor?",
+  "opciones": [
+   "El efectivo debe eliminarse cuanto antes para reducir delitos",
+   "Eliminar el efectivo sería precipitado sin inclusión financiera",
+   "Los pagos electrónicos son inseguros y deben evitarse siempre"
+  ],
+  "respuesta": "Eliminar el efectivo sería precipitado sin inclusión financiera",
+  "explicacion": "reconoce los beneficios, pero condiciona la medida a ampliar la inclusión financiera.",
+  "por_que_no": {
+   "El efectivo debe eliminarse cuanto antes para reducir delitos": "el autor se opone a eliminarlo de golpe.",
+   "Los pagos electrónicos son inseguros y deben evitarse siempre": "propone enseñar a usarlos con seguridad, no evitarlos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T08",
+  "origen": "LYC-CL-029"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 69,
+  "pregunta": "¿Qué estrategia argumentativa usa el autor en la frase \"Reconozco que esos beneficios son reales. Sin embargo, …\"?",
+  "opciones": [
+   "Concesión: admite un argumento contrario antes de refutarlo",
+   "Cita de autoridad: apoya su idea en un experto",
+   "Ejemplificación: narra un caso concreto"
+  ],
+  "respuesta": "Concesión: admite un argumento contrario antes de refutarlo",
+  "explicacion": "concede un punto a la postura contraria y luego introduce su objeción con \"sin embargo\".",
+  "por_que_no": {
+   "Cita de autoridad: apoya su idea en un experto": "no cita a ningún experto.",
+   "Ejemplificación: narra un caso concreto": "no narra un caso particular."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "LYC-CL-T08",
+  "origen": "LYC-CL-030"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 70,
+  "pregunta": "¿Qué población estudió la investigación?",
+  "opciones": [
+   "Migrantes que envían remesas desde el extranjero",
+   "Adolescentes de 12 a 17 años de hogares rurales",
+   "Profesores de escuelas rurales"
+  ],
+  "respuesta": "Adolescentes de 12 a 17 años de hogares rurales",
+  "explicacion": "el primer párrafo lo dice explícitamente.",
+  "por_que_no": {
+   "Migrantes que envían remesas desde el extranjero": "los migrantes envían las remesas, pero el estudio analiza a los adolescentes de los hogares receptores.",
+   "Profesores de escuelas rurales": "el texto no estudia a profesores."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "LYC-CL-T09",
+  "origen": "LYC-CL-101"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 71,
+  "pregunta": "Según el texto, ¿en qué caso desaparece el efecto de las remesas sobre la permanencia escolar?",
+  "opciones": [
+   "Cuando el adolescente es hombre",
+   "Cuando la remesa llega de forma irregular",
+   "Cuando la remesa es de monto bajo"
+  ],
+  "respuesta": "Cuando la remesa llega de forma irregular",
+  "explicacion": "el segundo párrafo indica que con remesas irregulares el efecto desaparece.",
+  "por_que_no": {
+   "Cuando el adolescente es hombre": "en los hombres el efecto es menor (6 puntos), pero existe.",
+   "Cuando la remesa es de monto bajo": "el texto no dice que el monto bajo elimine el efecto; al contrario, destaca la regularidad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T09",
+  "origen": "LYC-CL-102"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 72,
+  "pregunta": "¿Cuál es la idea central del resumen?",
+  "opciones": [
+   "La regularidad de las remesas favorece la permanencia escolar, sobre todo de las mujeres",
+   "Las remesas son la principal fuente de ingreso rural",
+   "Los adolescentes rurales abandonan la escuela para migrar"
+  ],
+  "respuesta": "La regularidad de las remesas favorece la permanencia escolar, sobre todo de las mujeres",
+  "explicacion": "integra el hallazgo principal, la diferencia por sexo y la conclusión sobre la regularidad.",
+  "por_que_no": {
+   "Las remesas son la principal fuente de ingreso rural": "el texto no compara fuentes de ingreso.",
+   "Los adolescentes rurales abandonan la escuela para migrar": "el texto no habla de los motivos del abandono."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T09",
+  "origen": "LYC-CL-103"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 73,
+  "pregunta": "¿Qué quieren decir los autores con que \"la regularidad del ingreso, más que su monto, parece ser la clave\"?",
+  "opciones": [
+   "Que el monto de las remesas no se pudo medir",
+   "Que las remesas grandes perjudican la educación",
+   "Que las familias planean gastos en educación cuando saben que el dinero llegará"
+  ],
+  "respuesta": "Que las familias planean gastos en educación cuando saben que el dinero llegará",
+  "explicacion": "la predictibilidad permite comprometer recursos periódicos, como colegiaturas o transporte.",
+  "por_que_no": {
+   "Que el monto de las remesas no se pudo medir": "el texto no dice que faltaran datos del monto.",
+   "Que las remesas grandes perjudican la educación": "el texto no afirma que las remesas grandes perjudiquen."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T09",
+  "origen": "LYC-CL-104"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 74,
+  "pregunta": "¿Para qué incluyen los autores la advertencia del tercer párrafo?",
+  "opciones": [
+   "Para reconocer una limitación: los hogares con remesas podrían ser distintos en otros aspectos",
+   "Para desacreditar sus propios resultados",
+   "Para presentar un nuevo hallazgo"
+  ],
+  "respuesta": "Para reconocer una limitación: los hogares con remesas podrían ser distintos en otros aspectos",
+  "explicacion": "señalan que no pueden descartar por completo otras diferencias, aunque usaron controles. Es honestidad metodológica.",
+  "por_que_no": {
+   "Para desacreditar sus propios resultados": "matizan, pero no descartan sus resultados.",
+   "Para presentar un nuevo hallazgo": "es una advertencia, no un hallazgo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "LYC-CL-T09",
+  "origen": "LYC-CL-105"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 75,
+  "pregunta": "¿Qué ejemplo ilustra mejor la recomendación final del texto?",
+  "opciones": [
+   "Un apoyo único de monto alto al inicio del ciclo escolar",
+   "Un programa que entrega una beca mensual fija en fechas conocidas",
+   "Una rifa de computadoras entre estudiantes"
+  ],
+  "respuesta": "Un programa que entrega una beca mensual fija en fechas conocidas",
+  "explicacion": "refleja los \"pagos periódicos y predecibles\" que recomiendan.",
+  "por_que_no": {
+   "Un apoyo único de monto alto al inicio del ciclo escolar": "un pago único no es periódico.",
+   "Una rifa de computadoras entre estudiantes": "una rifa no es predecible."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "LYC-CL-T09",
+  "origen": "LYC-CL-106"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 76,
+  "pregunta": "¿Qué dato del texto respalda que el efecto es mayor en mujeres?",
+  "opciones": [
+   "Los años en que se levantó la encuesta",
+   "El tamaño de la muestra de 1,200 hogares",
+   "La reducción de 12 puntos en mujeres frente a 6 en hombres"
+  ],
+  "respuesta": "La reducción de 12 puntos en mujeres frente a 6 en hombres",
+  "explicacion": "es la comparación directa entre ambos grupos.",
+  "por_que_no": {
+   "Los años en que se levantó la encuesta": "los años no indican diferencias por sexo.",
+   "El tamaño de la muestra de 1,200 hogares": "el tamaño de la muestra no compara por sexo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T09",
+  "origen": "LYC-CL-107"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 77,
+  "pregunta": "¿Qué rasgo hace que el texto sea un resumen de artículo de investigación y no una nota informativa?",
+  "opciones": [
+   "Presenta objetivo, datos, resultados, limitaciones y conclusiones",
+   "Narra un suceso reciente con testigos",
+   "Expresa la opinión personal de un columnista"
+  ],
+  "respuesta": "Presenta objetivo, datos, resultados, limitaciones y conclusiones",
+  "explicacion": "es la estructura típica de un texto académico de investigación.",
+  "por_que_no": {
+   "Narra un suceso reciente con testigos": "eso describe una nota informativa o crónica.",
+   "Expresa la opinión personal de un columnista": "eso describe un artículo de opinión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "LYC-CL-T09",
+  "origen": "LYC-CL-108"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 78,
+  "pregunta": "¿Dónde anotaba don Abel lo que le fiaban los vecinos?",
+  "opciones": [
+   "En la caja registradora",
+   "En una tableta",
+   "En una libreta de pasta verde"
+  ],
+  "respuesta": "En una libreta de pasta verde",
+  "explicacion": "el primer párrafo lo menciona.",
+  "por_que_no": {
+   "En la caja registradora": "el texto no la menciona.",
+   "En una tableta": "la tableta llegó después y quedó en su caja."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "LYC-CL-T10",
+  "origen": "LYC-CL-109"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 79,
+  "pregunta": "¿Qué ventaja principal destacó el joven sobre la aplicación?",
+  "opciones": [
+   "Atraer más clientes jóvenes",
+   "Dejar de perder dinero en fiados",
+   "Abrir la tienda más temprano"
+  ],
+  "respuesta": "Dejar de perder dinero en fiados",
+  "explicacion": "dice \"sobre todo, dejar de perder dinero en fiados\".",
+  "por_que_no": {
+   "Atraer más clientes jóvenes": "el texto no lo menciona.",
+   "Abrir la tienda más temprano": "no tiene relación con la aplicación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T10",
+  "origen": "LYC-CL-110"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 80,
+  "pregunta": "¿Qué significa la frase \"la confianza también era una forma de dinero\"?",
+  "opciones": [
+   "Que la confianza se podía vender",
+   "Que don Abel aceptaba cualquier moneda",
+   "Que la relación de confianza con los vecinos permitía intercambios sin efectivo inmediato"
+  ],
+  "respuesta": "Que la relación de confianza con los vecinos permitía intercambios sin efectivo inmediato",
+  "explicacion": "el fiado funciona como crédito basado en la confianza.",
+  "por_que_no": {
+   "Que la confianza se podía vender": "es una metáfora, no una transacción.",
+   "Que don Abel aceptaba cualquier moneda": "el texto no habla de monedas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T10",
+  "origen": "LYC-CL-111"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 81,
+  "pregunta": "¿Qué quiere decir don Abel al final con \"Primero enséñele a la aplicación a reconocer a doña Lupe\"?",
+  "opciones": [
+   "Que la aplicación no puede medir la confianza que él conoce de cada vecino",
+   "Que doña Lupe quiere aprender a usar la tableta",
+   "Que la aplicación tiene un error técnico"
+  ],
+  "respuesta": "Que la aplicación no puede medir la confianza que él conoce de cada vecino",
+  "explicacion": "con ironía señala que un sistema no captura la historia de pago de su clientela.",
+  "por_que_no": {
+   "Que doña Lupe quiere aprender a usar la tableta": "doña Lupe no aparece interesada en la tecnología.",
+   "Que la aplicación tiene un error técnico": "no se menciona un error técnico."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "LYC-CL-T10",
+  "origen": "LYC-CL-112"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 82,
+  "pregunta": "¿Qué función cumple el detalle de que doña Lupe pagó en 1998 un fiado de 1986?",
+  "opciones": [
+   "Explicar cómo funciona la aplicación",
+   "Demostrar que el fiado causa pérdidas",
+   "Mostrar con humor que los vecinos sí pagan, aunque tarden"
+  ],
+  "respuesta": "Mostrar con humor que los vecinos sí pagan, aunque tarden",
+  "explicacion": "refuerza la idea de don Abel de que la gente paga cuando puede.",
+  "por_que_no": {
+   "Explicar cómo funciona la aplicación": "no se refiere a la aplicación.",
+   "Demostrar que el fiado causa pérdidas": "el pago, con gallina incluida, sugiere lo contrario."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "LYC-CL-T10",
+  "origen": "LYC-CL-113"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 83,
+  "pregunta": "¿Por qué el narrador menciona que la tableta seguía \"todavía en su caja\"?",
+  "opciones": [
+   "Para describir el tamaño de la tienda",
+   "Para indicar que la tableta estaba descompuesta",
+   "Para sugerir que don Abel no estaba convencido de usarla"
+  ],
+  "respuesta": "Para sugerir que don Abel no estaba convencido de usarla",
+  "explicacion": "el detalle insinúa su resistencia sin decirla directamente.",
+  "por_que_no": {
+   "Para describir el tamaño de la tienda": "no describe la tienda.",
+   "Para indicar que la tableta estaba descompuesta": "no hay indicio de falla."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "LYC-CL-T10",
+  "origen": "LYC-CL-114"
+ },
+ {
+  "area": "Comprensión lectora",
+  "num": 84,
+  "pregunta": "¿Qué situación real ilustra el conflicto del cuento?",
+  "opciones": [
+   "Un pequeño comercio que debe decidir entre sus prácticas tradicionales y la digitalización",
+   "Un banco que sube sus tasas de interés",
+   "Una empresa que exporta sus productos"
+  ],
+  "respuesta": "Un pequeño comercio que debe decidir entre sus prácticas tradicionales y la digitalización",
+  "explicacion": "el cuento contrasta el fiado basado en confianza con la tecnología financiera.",
+  "por_que_no": {
+   "Un banco que sube sus tasas de interés": "don Abel no cobra intereses y no es un banco.",
+   "Una empresa que exporta sus productos": "no hay comercio exterior."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "lectura",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "LYC-CL-T10",
+  "origen": "LYC-CL-115"
+ }
+]

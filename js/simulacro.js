@@ -27,7 +27,7 @@ const Simulacro = {
     for (const s of Progreso.e.simulacros) for (const id of s.ids) usadas[id] = (usadas[id] || 0) + 1;
     const ids = [], faltantes = [];
     for (const c of this.cuotas(tipo)) {
-      const unidades = U.barajar(Datos.unidades(Datos.preguntas.filter(p => p.clave === c.clave)))
+      const unidades = U.barajar(Datos.unidades(Datos.preguntas.filter(p => p.clave === c.clave && !p.dudosa)))
         .sort((a, b) => (usadas[a[0].id] || 0) - (usadas[b[0].id] || 0));
       let n = 0;
       for (const u of unidades) {
@@ -49,22 +49,25 @@ const Simulacro = {
   },
 
   calificar(sim) {
-    const porSub = {};
+    const porSub = {}, porArea = {};
     let ok = 0;
     const fallidas = [];
     for (const id of sim.ids) {
       const p = Datos.porId[id]; if (!p) continue;
       const bien = this.esCorrecta(p, sim.respuestas[id]);
       const s = porSub[p.clave] || (porSub[p.clave] = { n: 0, ok: 0 });
-      s.n++; if (bien) { s.ok++; ok++; } else fallidas.push(id);
+      const a = porArea[p.area] || (porArea[p.area] = { n: 0, ok: 0 });
+      s.n++; a.n++; if (bien) { s.ok++; a.ok++; ok++; } else fallidas.push(id);
       Progreso.registrarRespuesta(p, bien, 'simulacro');
     }
     const res = {
-      fecha: U.hoy(), tipo: sim.tipo, n: sim.ids.length, ok, porSub, fallidas,
+      fecha: U.hoy(), examen: Datos.examen.id, tipo: sim.tipo, n: sim.ids.length, ok, porSub, porArea, fallidas,
       ids: sim.ids, respuestas: sim.respuestas, segundos: Math.round(sim.segundosUsados)
     };
     Progreso.e.simulacros.push(res);
     Progreso.e.simEnCurso = null;
+    Progreso.dia().simulacro = true;
+    Progreso.revisarMision();
     Progreso.guardar();
     return res;
   }

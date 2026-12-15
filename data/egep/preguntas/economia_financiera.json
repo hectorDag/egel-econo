@@ -1,0 +1,3578 @@
+[
+ {
+  "area": "Economía financiera",
+  "num": 1,
+  "pregunta": "Vehículo que aglutina dinero de varios inversores; su valor depende de los activos que contiene.",
+  "opciones": [
+   "Fondos de inversión",
+   "Bonos",
+   "Activo financiero"
+  ],
+  "respuesta": "Fondos de inversión",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Bonos": "Un bono es un solo título de deuda, no un vehículo que junta a muchos inversionistas.",
+   "Activo financiero": "\"Activo financiero\" es la categoría general, no el vehículo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 18, sección Macroeconomía)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 2,
+  "pregunta": "Indicadores que relacionan el precio de la acción con algún valor de los estados financieros.",
+  "opciones": [
+   "Estado de resultados del proyecto",
+   "Evaluación financiera",
+   "Razones financieras"
+  ],
+  "respuesta": "Razones financieras",
+  "explicacion": "Razones de mercado.",
+  "por_que_no": {
+   "Estado de resultados del proyecto": "El estado de resultados es un documento, no un indicador con el precio de la acción.",
+   "Evaluación financiera": "La evaluación financiera es un análisis completo del proyecto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 1, sección Proyectos de inversión)",
+  "tema": "razones",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 3,
+  "pregunta": "Relaciona razones financieras: A) Estáticas B) Dinámicas C) Mezcladas. (1) de un estado 'pasivo' (2) de un estado 'activo' (3) de ambos",
+  "opciones": [
+   "A-1, B-2, C-3",
+   "A-3, B-1, C-2",
+   "A-1, B-3, C-2"
+  ],
+  "respuesta": "A-1, B-2, C-3",
+  "explicacion": "Estáticas = balance (estado estático); dinámicas = estado de resultados; mezcladas = ambos. El enunciado dice 'pasivo/activo' por error de redacción.",
+  "por_que_no": {
+   "A-3, B-1, C-2": "Pone las estáticas como mezcladas.",
+   "A-1, B-3, C-2": "Pone las dinámicas como mezcladas."
+  },
+  "respuesta_dudosa": true,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 12, sección Proyectos de inversión)",
+  "tema": "razones",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 4,
+  "pregunta": "En el mercado cambiario de divisas se compran y venden:",
+  "opciones": [
+   "Acciones",
+   "Instrumentos de deuda",
+   "Monedas y billetes"
+  ],
+  "respuesta": "Monedas y billetes",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Acciones": "Las acciones se negocian en el mercado de capitales.",
+   "Instrumentos de deuda": "Los instrumentos de deuda se negocian en el mercado de dinero o de deuda."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 1)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 5,
+  "pregunta": "Razones de rentabilidad.",
+  "opciones": [
+   "Precio/utilidades, valor de mercado, capitalización",
+   "Rotación de inventario, cuentas por cobrar, activos",
+   "Margen de utilidad neta, rendimiento sobre los activos y rendimiento sobre el capital"
+  ],
+  "respuesta": "Margen de utilidad neta, rendimiento sobre los activos y rendimiento sobre el capital",
+  "explicacion": "Margen neto, ROA y ROE.",
+  "por_que_no": {
+   "Precio/utilidades, valor de mercado, capitalización": "Son razones de mercado.",
+   "Rotación de inventario, cuentas por cobrar, activos": "Son razones de actividad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 2)",
+  "tema": "razones",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 6,
+  "pregunta": "Grado con el que se cubren los intereses a partir de la utilidad antes de intereses.",
+  "opciones": [
+   "Razón de deuda total",
+   "Razón de cobertura de interés",
+   "Razón de cobertura de efectivo"
+  ],
+  "respuesta": "Razón de cobertura de interés",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Razón de deuda total": "La deuda total compara pasivo con activo.",
+   "Razón de cobertura de efectivo": "La cobertura de efectivo usa flujos de efectivo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 3)",
+  "tema": "razones",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 7,
+  "pregunta": "Institución que promueve el sano desarrollo del sistema financiero para que funcione sin alteraciones sustantivas, sea accesible y opere en un ambiente competitivo y eficiente.",
+  "opciones": [
+   "Bolsa Mexicana de Valores",
+   "CNBV",
+   "Banco de México"
+  ],
+  "respuesta": "Banco de México",
+  "explicacion": "Es la definición de la finalidad de Banxico. La CNBV supervisa (ver pregunta 11).",
+  "por_que_no": {
+   "Bolsa Mexicana de Valores": "La BMV es un mercado, no regula el sistema.",
+   "CNBV": "La CNBV supervisa, pero la finalidad de desarrollo del sistema es de Banxico."
+  },
+  "respuesta_dudosa": true,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 4)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 8,
+  "pregunta": "Fijar el precio de unas monedas respecto a otras es función del:",
+  "opciones": [
+   "Mercado de deudas",
+   "Mercado de divisas",
+   "Mercado accionario"
+  ],
+  "respuesta": "Mercado de divisas",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Mercado de deudas": "El mercado de deuda negocia bonos.",
+   "Mercado accionario": "El accionario negocia acciones."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 5)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 9,
+  "pregunta": "Razón rápida que omite el inventario.",
+  "opciones": [
+   "Prueba del ácido",
+   "Razón circulante",
+   "Razón de deuda total"
+  ],
+  "respuesta": "Prueba del ácido",
+  "explicacion": "(Activo circulante − inventario) / pasivo circulante.",
+  "por_que_no": {
+   "Razón circulante": "La razón circulante sí incluye el inventario.",
+   "Razón de deuda total": "La deuda total mide endeudamiento."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 8)",
+  "tema": "razones",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 10,
+  "pregunta": "Una de las razones principales por las que existen los mercados financieros:",
+  "opciones": [
+   "Aumentar costos de intermediación",
+   "Fijar los precios de los productos financieros en función de su oferta y demanda",
+   "Comprar acciones"
+  ],
+  "respuesta": "Fijar los precios de los productos financieros en función de su oferta y demanda",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Aumentar costos de intermediación": "Los mercados reducen los costos de intermediación.",
+   "Comprar acciones": "Comprar acciones es una operación, no una razón de existir."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 9)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 11,
+  "pregunta": "Bancos, sociedades de información crediticia y casas de bolsa son supervisados por:",
+  "opciones": [
+   "BMV",
+   "Comisión Nacional Bancaria y de Valores",
+   "Banco de México"
+  ],
+  "respuesta": "Comisión Nacional Bancaria y de Valores",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "BMV": "La BMV es supervisada, no supervisora.",
+   "Banco de México": "Banxico regula la política monetaria y los pagos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 11)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 12,
+  "pregunta": "Razones de mercado (empresas que cotizan en bolsa).",
+  "opciones": [
+   "Precio/utilidades, valor de mercado y capitalización de mercado",
+   "Rotaciones",
+   "Margen, ROA, ROE"
+  ],
+  "respuesta": "Precio/utilidades, valor de mercado y capitalización de mercado",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Rotaciones": "Son razones de actividad.",
+   "Margen, ROA, ROE": "Son razones de rentabilidad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 12)",
+  "tema": "razones",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 13,
+  "pregunta": "Mercado donde se emiten y negocian títulos de deuda.",
+  "opciones": [
+   "Mercado de deuda",
+   "Mercado de acciones",
+   "Mercado cambiario"
+  ],
+  "respuesta": "Mercado de deuda",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Mercado de acciones": "El de acciones negocia propiedad, no deuda.",
+   "Mercado cambiario": "El cambiario negocia divisas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 16)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 14,
+  "pregunta": "Espacio físico o virtual donde se intercambian instrumentos financieros y se definen volúmenes y precios.",
+  "opciones": [
+   "Bancos",
+   "Bolsa de valores",
+   "Mercados financieros"
+  ],
+  "respuesta": "Mercados financieros",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Bancos": "Los bancos son intermediarios.",
+   "Bolsa de valores": "La bolsa es un tipo de mercado financiero, no la definición general."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 17)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 15,
+  "pregunta": "La BMV y el NASDAQ son ejemplo de:",
+  "opciones": [
+   "Mercados accionarios",
+   "Mercados de divisas",
+   "Mercados de deudas"
+  ],
+  "respuesta": "Mercados accionarios",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Mercados de divisas": "Las divisas se negocian entre bancos y casas de cambio.",
+   "Mercados de deudas": "La deuda se negocia en el mercado de dinero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 18)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 16,
+  "pregunta": "Grupo de razones sobre la liquidez (capacidad para pagar cuentas).",
+  "opciones": [
+   "Razones de solvencia",
+   "Razones de rentabilidad",
+   "Razones de valor de mercado"
+  ],
+  "respuesta": "Razones de solvencia",
+  "explicacion": "Única opción relacionada con capacidad de pago.",
+  "por_que_no": {
+   "Razones de rentabilidad": "La rentabilidad mide ganancias.",
+   "Razones de valor de mercado": "Las de mercado relacionan el precio de la acción."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 19)",
+  "tema": "razones",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 17,
+  "pregunta": "La evaluación de tendencias de la posición financiera en el tiempo es objetivo del:",
+  "opciones": [
+   "Administración del activo",
+   "Análisis de estados financieros",
+   "Sistema de control interno"
+  ],
+  "respuesta": "Análisis de estados financieros",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Administración del activo": "Administrar el activo no evalúa tendencias.",
+   "Sistema de control interno": "El control interno protege los activos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 20)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 18,
+  "pregunta": "Fuente opcional de financiamiento que permite disponer de activos antes de pagarlos.",
+  "opciones": [
+   "Fideicomiso",
+   "VPN",
+   "Leasing financiero"
+  ],
+  "respuesta": "Leasing financiero",
+  "explicacion": "Arrendamiento financiero.",
+  "por_que_no": {
+   "Fideicomiso": "El fideicomiso administra bienes para un fin.",
+   "VPN": "El VPN es un indicador."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 22)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 19,
+  "pregunta": "Activo circulante $500,000; pasivo de corto plazo $425,000 (más datos de largo plazo). ¿Razón circulante?",
+  "opciones": [
+   "0.85 veces",
+   "4.13 veces",
+   "1.17 veces"
+  ],
+  "respuesta": "1.17 veces",
+  "explicacion": "500,000 / 425,000 = 1.176. Los datos de largo plazo son distractores.",
+  "por_que_no": {
+   "0.85 veces": "0.85 = 425,000/500,000: invierte el cociente.",
+   "4.13 veces": "4.13 mezcla datos de largo plazo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 25)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 20,
+  "pregunta": "Intermediarios que forman parte del sistema financiero (respuesta múltiple).",
+  "opciones": [
+   "Aseguradoras",
+   "Casas de empeño",
+   "Lotería nacional",
+   "Casas de bolsa"
+  ],
+  "respuesta": [
+   "Aseguradoras",
+   "Casas de bolsa"
+  ],
+  "explicacion": "Aseguradoras y casas de bolsa son intermediarios supervisados por la CNSF y la CNBV.",
+  "por_que_no": {
+   "Casas de empeño": "Las casas de empeño las supervisa Profeco, no son parte del sistema financiero.",
+   "Lotería nacional": "La Lotería Nacional es un juego de azar del gobierno."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Actividad automatizada, Semana 6 (UVM, dic 2026) (núm. 2, sección Actividad automatizada (teoría de juegos y mercados financieros))",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 21,
+  "pregunta": "Títulos colocados previamente que el inversionista compra a través de un intermediario.",
+  "opciones": [
+   "Brokers",
+   "Mercado secundario",
+   "Casas de empeño",
+   "Casas de cambio"
+  ],
+  "respuesta": "Mercado secundario",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Brokers": "Los brokers son intermediarios, no un mercado.",
+   "Casas de empeño": "Las casas de empeño prestan con prenda.",
+   "Casas de cambio": "Las casas de cambio venden divisas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Actividad automatizada, Semana 6 (UVM, dic 2026) (núm. 3, sección Actividad automatizada (teoría de juegos y mercados financieros))",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 22,
+  "pregunta": "Los mercados financieros intercambian activos para movilizar dinero a través del tiempo.",
+  "opciones": [
+   "Verdadero",
+   "Falso"
+  ],
+  "respuesta": "Verdadero",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Falso": "Es verdadero: mueven dinero de quien ahorra a quien invierte, en el tiempo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Actividad automatizada, Semana 6 (UVM, dic 2026) (núm. 7, sección Actividad automatizada (teoría de juegos y mercados financieros))",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "verdadero_falso",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 23,
+  "pregunta": "Interés pactado que pagará el título.",
+  "opciones": [
+   "Colocación",
+   "Tasa",
+   "Riesgo",
+   "Cotización"
+  ],
+  "respuesta": "Tasa",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Colocación": "La colocación es la venta inicial del título.",
+   "Riesgo": "El riesgo es la posibilidad de pérdida.",
+   "Cotización": "La cotización es el precio en el mercado."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Actividad automatizada, Semana 6 (UVM, dic 2026) (núm. 8, sección Actividad automatizada (teoría de juegos y mercados financieros))",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 24,
+  "pregunta": "La tasa de interés es la recompensa por mantener el dinero en el sistema financiero.",
+  "opciones": [
+   "Verdadero",
+   "Falso"
+  ],
+  "respuesta": "Verdadero",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Falso": "Es verdadero: el interés paga por posponer el consumo y prestar el dinero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Actividad automatizada, Semana 6 (UVM, dic 2026) (núm. 9, sección Actividad automatizada (teoría de juegos y mercados financieros))",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "verdadero_falso",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Economía financiera",
+  "num": 25,
+  "pregunta": "¿Cuál es la razón circulante de la empresa?",
+  "opciones": [
+   "2.0",
+   "1.0",
+   "0.5"
+  ],
+  "respuesta": "2.0",
+  "explicacion": "activo circulante / pasivo circulante = (120 + 280 + 400)/(300 + 100) = 800/400 = 2.0.",
+  "por_que_no": {
+   "1.0": "1.0 es la prueba ácida, que excluye los inventarios.",
+   "0.5": "0.5 invierte el cociente (pasivo circulante / activo circulante)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "PRO-3.1-C01",
+  "formula": "F-PRO-03",
+  "origen": "PRO-3.1-001"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 26,
+  "pregunta": "¿Cuál es la prueba ácida?",
+  "opciones": [
+   "1.0",
+   "2.0",
+   "0.3"
+  ],
+  "respuesta": "1.0",
+  "explicacion": "(activo circulante − inventarios)/pasivo circulante = (800 − 400)/400 = 1.0.",
+  "por_que_no": {
+   "2.0": "2.0 es la razón circulante; incluye inventarios.",
+   "0.3": "0.3 = 120/400 solo considera el efectivo (razón de efectivo)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "PRO-3.1-C01",
+  "formula": "F-PRO-03",
+  "origen": "PRO-3.1-002"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 27,
+  "pregunta": "¿Qué proporción de los activos está financiada con pasivos (razón de endeudamiento)?",
+  "opciones": [
+   "50 %",
+   "100 %",
+   "30 %"
+  ],
+  "respuesta": "50 %",
+  "explicacion": "pasivo total / activo total = 1,000/2,000 = 50 %.",
+  "por_que_no": {
+   "100 %": "100 % es la razón pasivo/capital (1,000/1,000), no pasivo/activo.",
+   "30 %": "30 % = 600/2,000 solo considera la deuda de largo plazo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "PRO-3.1-C01",
+  "formula": "F-PRO-03",
+  "origen": "PRO-3.1-003"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 28,
+  "pregunta": "¿Cuál es el capital de trabajo neto de la empresa?",
+  "opciones": [
+   "800 mil pesos",
+   "400 mil pesos",
+   "1,000 mil pesos"
+  ],
+  "respuesta": "400 mil pesos",
+  "explicacion": "capital de trabajo = activo circulante − pasivo circulante = 800 − 400 = 400.",
+  "por_que_no": {
+   "800 mil pesos": "800 es el activo circulante total.",
+   "1,000 mil pesos": "1,000 es el capital contable, que es otro concepto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "PRO-3.1-C01",
+  "formula": "F-PRO-01",
+  "origen": "PRO-3.1-004"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 29,
+  "pregunta": "¿Cuál es la utilidad neta?",
+  "opciones": [
+   "560",
+   "700",
+   "490"
+  ],
+  "respuesta": "490",
+  "explicacion": "utilidad bruta 2,000; UAII = 2,000 − 1,200 = 800; UAI = 800 − 100 = 700; utilidad neta = 700 × (1 − 0.30) = 490.",
+  "por_que_no": {
+   "560": "560 = 800 × 0.7 aplica el impuesto antes de restar los intereses.",
+   "700": "700 es la utilidad antes de impuestos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "PRO-3.1-C02",
+  "formula": "F-PRO-02",
+  "origen": "PRO-3.1-005"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 30,
+  "pregunta": "¿Cuál es el margen bruto?",
+  "opciones": [
+   "16 %",
+   "40 %",
+   "9.8 %"
+  ],
+  "respuesta": "40 %",
+  "explicacion": "utilidad bruta / ventas = 2,000/5,000 = 40 %.",
+  "por_que_no": {
+   "16 %": "16 % = 800/5,000 es el margen de operación.",
+   "9.8 %": "9.8 % = 490/5,000 es el margen neto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "PRO-3.1-C02",
+  "formula": "F-PRO-03",
+  "origen": "PRO-3.1-006"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 31,
+  "pregunta": "Según el método DuPont, ¿cuál es el rendimiento sobre el capital (ROE) y de qué se compone?",
+  "opciones": [
+   "10 %: margen neto × rotación de activos",
+   "9.8 %: utilidad neta / ventas",
+   "20 %: margen neto (9.8 %) × rotación de activos (≈1.02) × multiplicador de capital (2)"
+  ],
+  "respuesta": "20 %: margen neto (9.8 %) × rotación de activos (≈1.02) × multiplicador de capital (2)",
+  "explicacion": "ROE = 490/2,450 = 20 %, y DuPont lo descompone en 0.098 × 1.0204 × 2 ≈ 0.20.",
+  "por_que_no": {
+   "10 %: margen neto × rotación de activos": "10 % es el ROA (490/4,900); falta el apalancamiento.",
+   "9.8 %: utilidad neta / ventas": "9.8 % es el margen neto, solo uno de los tres componentes del ROE."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "PRO-3.1-C02",
+  "formula": "F-PRO-03",
+  "origen": "PRO-3.1-007"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 32,
+  "pregunta": "Por el método indirecto, ¿cuál es el flujo de efectivo de la operación, si el capital de trabajo no cambió?",
+  "opciones": [
+   "490",
+   "690",
+   "290"
+  ],
+  "respuesta": "690",
+  "explicacion": "utilidad neta + depreciación = 490 + 200 = 690.",
+  "por_que_no": {
+   "490": "la utilidad neta no es igual al flujo de efectivo; la depreciación se restó pero no salió dinero.",
+   "290": "290 resta la depreciación por segunda vez en lugar de sumarla."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "PRO-3.1-C02",
+  "formula": "F-PRO-02",
+  "origen": "PRO-3.1-008"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 33,
+  "pregunta": "¿Qué estado financiero muestra los recursos de la empresa (activos), sus obligaciones (pasivos) y su capital en una fecha determinada?",
+  "opciones": [
+   "Estado de flujo de efectivo",
+   "Estado de resultados",
+   "Estado de situación financiera (balance general)"
+  ],
+  "respuesta": "Estado de situación financiera (balance general)",
+  "explicacion": "es una \"fotografía\" a una fecha: activo = pasivo + capital.",
+  "por_que_no": {
+   "Estado de flujo de efectivo": "el flujo de efectivo muestra entradas y salidas de dinero en un periodo.",
+   "Estado de resultados": "el estado de resultados muestra ingresos y gastos de un periodo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-01",
+  "origen": "PRO-3.1-009"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 34,
+  "pregunta": "¿Cuál es la ecuación contable fundamental?",
+  "opciones": [
+   "Activo = Pasivo + Capital contable",
+   "Activo = Ingresos − Gastos",
+   "Capital = Activo + Pasivo"
+  ],
+  "respuesta": "Activo = Pasivo + Capital contable",
+  "explicacion": "todo lo que tiene la empresa se financia con recursos de terceros (pasivo) o de los dueños (capital).",
+  "por_que_no": {
+   "Activo = Ingresos − Gastos": "ingresos menos gastos es la utilidad.",
+   "Capital = Activo + Pasivo": "el capital es el activo menos el pasivo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-01",
+  "origen": "PRO-3.1-010"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 35,
+  "pregunta": "¿Qué organismo emite en México las Normas de Información Financiera (NIF)?",
+  "opciones": [
+   "El CINIF (Consejo Mexicano de Normas de Información Financiera)",
+   "El SAT",
+   "La Bolsa Mexicana de Valores"
+  ],
+  "respuesta": "El CINIF (Consejo Mexicano de Normas de Información Financiera)",
+  "explicacion": "el CINIF emite las NIF que rigen la preparación de los estados financieros.",
+  "por_que_no": {
+   "El SAT": "el SAT aplica las leyes fiscales, no emite normas contables.",
+   "La Bolsa Mexicana de Valores": "la BMV pide información financiera a las emisoras, pero no emite las NIF."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.1-011"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 36,
+  "pregunta": "Selecciona las DOS cuentas que pertenecen al activo.",
+  "opciones": [
+   "Inventarios",
+   "Proveedores",
+   "Maquinaria y equipo"
+  ],
+  "respuesta": [
+   "Inventarios",
+   "Maquinaria y equipo"
+  ],
+  "explicacion": "son bienes de la empresa que se espera vender; es activo circulante. es un bien de uso duradero; es activo no circulante (fijo).",
+  "por_que_no": {
+   "Proveedores": "es una obligación de pago con terceros; es pasivo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.1-012"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 37,
+  "pregunta": "Una empresa tiene activos por 3,500 y pasivos por 2,100. ¿Cuál es su capital contable?",
+  "opciones": [
+   "5,600",
+   "1,400",
+   "0.6"
+  ],
+  "respuesta": "1,400",
+  "explicacion": "capital = activo − pasivo = 3,500 − 2,100 = 1,400.",
+  "por_que_no": {
+   "5,600": "5,600 suma activos y pasivos.",
+   "0.6": "0.6 = 2,100/3,500 es la razón de endeudamiento."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-01",
+  "origen": "PRO-3.1-013"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 38,
+  "pregunta": "¿Cómo se clasifica un préstamo bancario que la empresa debe pagar en 18 meses?",
+  "opciones": [
+   "Pasivo no circulante (largo plazo)",
+   "Pasivo circulante (corto plazo)",
+   "Capital contable"
+  ],
+  "respuesta": "Pasivo no circulante (largo plazo)",
+  "explicacion": "vence en más de un año, así que es de largo plazo (salvo la porción que venza dentro de los próximos 12 meses).",
+  "por_que_no": {
+   "Pasivo circulante (corto plazo)": "el pasivo circulante vence en 12 meses o menos (o en el ciclo de operación).",
+   "Capital contable": "es una deuda con un tercero, no aportación de los dueños."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.1-014"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 39,
+  "pregunta": "¿Qué representan las utilidades retenidas dentro del capital contable?",
+  "opciones": [
+   "Las deudas con los accionistas",
+   "El efectivo que la empresa tiene en el banco",
+   "Las ganancias acumuladas que no se han repartido como dividendos"
+  ],
+  "respuesta": "Las ganancias acumuladas que no se han repartido como dividendos",
+  "explicacion": "son utilidades reinvertidas en la empresa; son una fuente interna de financiamiento.",
+  "por_que_no": {
+   "Las deudas con los accionistas": "no son un pasivo.",
+   "El efectivo que la empresa tiene en el banco": "las utilidades retenidas no son necesariamente efectivo; pueden estar invertidas en otros activos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.1-015"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 40,
+  "pregunta": "¿Qué mide el estado de resultados?",
+  "opciones": [
+   "La posición de activos y pasivos en una fecha",
+   "Los ingresos, costos y gastos de un periodo, y la utilidad o pérdida que resulta",
+   "Las aportaciones de los socios"
+  ],
+  "respuesta": "Los ingresos, costos y gastos de un periodo, y la utilidad o pérdida que resulta",
+  "explicacion": "muestra el desempeño de la empresa durante un periodo.",
+  "por_que_no": {
+   "La posición de activos y pasivos en una fecha": "eso lo muestra el balance general.",
+   "Las aportaciones de los socios": "eso se ve en el estado de cambios en el capital contable."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-02",
+  "origen": "PRO-3.1-016"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 41,
+  "pregunta": "Una empresa vende 800, su costo de ventas es 500, sus gastos de operación son 150 y paga 30 de intereses. ¿Cuál es su utilidad de operación (UAII)?",
+  "opciones": [
+   "150",
+   "120",
+   "300"
+  ],
+  "respuesta": "150",
+  "explicacion": "UAII = 800 − 500 − 150 = 150; los intereses se restan después.",
+  "por_que_no": {
+   "120": "120 ya resta los intereses; es la utilidad antes de impuestos.",
+   "300": "300 es la utilidad bruta (800 − 500)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-02",
+  "origen": "PRO-3.1-017"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 42,
+  "pregunta": "¿Por qué la depreciación aparece como gasto en el estado de resultados aunque no implique una salida de efectivo en el periodo?",
+  "opciones": [
+   "Porque distribuye el costo de un activo fijo a lo largo de su vida útil",
+   "Porque es un pago que se hace al SAT",
+   "Porque representa la compra de maquinaria nueva"
+  ],
+  "respuesta": "Porque distribuye el costo de un activo fijo a lo largo de su vida útil",
+  "explicacion": "reconoce el desgaste del activo en cada periodo; el desembolso ocurrió al comprarlo.",
+  "por_que_no": {
+   "Porque es un pago que se hace al SAT": "no es un pago de impuestos, aunque sí reduce la base gravable.",
+   "Porque representa la compra de maquinaria nueva": "la compra de maquinaria es inversión, no gasto del periodo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-04",
+  "origen": "PRO-3.1-018"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 43,
+  "pregunta": "¿En qué sección del estado de flujo de efectivo se registra la compra de maquinaria?",
+  "opciones": [
+   "Actividades de inversión",
+   "Actividades de financiamiento",
+   "Actividades de operación"
+  ],
+  "respuesta": "Actividades de inversión",
+  "explicacion": "adquirir activos de largo plazo es una actividad de inversión.",
+  "por_que_no": {
+   "Actividades de financiamiento": "financiamiento registra préstamos, aportaciones y dividendos.",
+   "Actividades de operación": "operación incluye cobros a clientes y pagos a proveedores y empleados."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "PRO-3.1-019"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 44,
+  "pregunta": "Selecciona las DOS operaciones que son actividades de financiamiento.",
+  "opciones": [
+   "Obtener un préstamo bancario",
+   "Cobrar a clientes",
+   "Pagar dividendos a los accionistas"
+  ],
+  "respuesta": [
+   "Obtener un préstamo bancario",
+   "Pagar dividendos a los accionistas"
+  ],
+  "explicacion": "es una fuente de recursos de terceros. es un pago a los dueños; se clasifica como financiamiento.",
+  "por_que_no": {
+   "Cobrar a clientes": "es una actividad de operación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.1-020"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 45,
+  "pregunta": "Una empresa reporta utilidades, pero tiene problemas para pagar a sus proveedores. ¿Cuál es la explicación más probable?",
+  "opciones": [
+   "Tiene demasiado capital contable",
+   "Su depreciación es muy alta",
+   "Sus ventas son a crédito y aún no cobra a sus clientes, o ha acumulado inventarios"
+  ],
+  "respuesta": "Sus ventas son a crédito y aún no cobra a sus clientes, o ha acumulado inventarios",
+  "explicacion": "la utilidad contable no es efectivo; si el dinero está en cuentas por cobrar o inventarios, falta liquidez.",
+  "por_que_no": {
+   "Tiene demasiado capital contable": "tener mucho capital no causa falta de liquidez.",
+   "Su depreciación es muy alta": "la depreciación no consume efectivo; al contrario, se suma en el flujo de operación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.1-021"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 46,
+  "pregunta": "¿Qué mide la razón circulante?",
+  "opciones": [
+   "La liquidez: capacidad de pagar las deudas de corto plazo con los activos de corto plazo",
+   "La rentabilidad sobre la inversión de los accionistas",
+   "El nivel de endeudamiento de largo plazo"
+  ],
+  "respuesta": "La liquidez: capacidad de pagar las deudas de corto plazo con los activos de corto plazo",
+  "explicacion": "compara el activo circulante con el pasivo circulante.",
+  "por_que_no": {
+   "La rentabilidad sobre la inversión de los accionistas": "eso es el ROE.",
+   "El nivel de endeudamiento de largo plazo": "el endeudamiento se mide con pasivo/activo o pasivo/capital."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-03",
+  "origen": "PRO-3.1-022"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 47,
+  "pregunta": "El costo de ventas anual es 6,000 y el inventario promedio es 1,500. ¿Cuál es la rotación de inventarios y cuántos días tarda en venderse el inventario?",
+  "opciones": [
+   "4 veces; unos 91 días",
+   "0.25 veces; 1,460 días",
+   "4 veces; 4 días"
+  ],
+  "respuesta": "4 veces; unos 91 días",
+  "explicacion": "rotación = 6,000/1,500 = 4 veces al año; días = 365/4 ≈ 91.",
+  "por_que_no": {
+   "0.25 veces; 1,460 días": "invierte el cociente.",
+   "4 veces; 4 días": "la rotación es correcta, pero los días se obtienen dividiendo 365 entre la rotación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-03",
+  "origen": "PRO-3.1-023"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 48,
+  "pregunta": "El análisis vertical de los estados financieros consiste en:",
+  "opciones": [
+   "Calcular el valor presente de los flujos",
+   "Comparar una misma cuenta a lo largo de varios años",
+   "Expresar cada cuenta como porcentaje de una cifra base del mismo periodo (activo total o ventas)"
+  ],
+  "respuesta": "Expresar cada cuenta como porcentaje de una cifra base del mismo periodo (activo total o ventas)",
+  "explicacion": "por ejemplo, cada gasto como % de las ventas o cada activo como % del activo total.",
+  "por_que_no": {
+   "Calcular el valor presente de los flujos": "eso es evaluación de proyectos, no análisis de estados financieros.",
+   "Comparar una misma cuenta a lo largo de varios años": "eso es el análisis horizontal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.1-024"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 49,
+  "pregunta": "Las ventas de una empresa pasaron de 2,000 en 2024 a 2,300 en 2025. Según el análisis horizontal, ¿cuál fue la variación?",
+  "opciones": [
+   "13 %",
+   "15 %",
+   "300 %"
+  ],
+  "respuesta": "15 %",
+  "explicacion": "(2,300 − 2,000)/2,000 = 15 %.",
+  "por_que_no": {
+   "13 %": "13 % = 300/2,300 usa el año final como base.",
+   "300 %": "300 es la variación absoluta, no porcentual."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.1-025"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 50,
+  "pregunta": "Un equipo cuesta 250,000, tiene un valor de rescate de 50,000 y una vida útil de 5 años. Con el método de línea recta, ¿cuál es la depreciación anual?",
+  "opciones": [
+   "40,000",
+   "50,000",
+   "60,000"
+  ],
+  "respuesta": "40,000",
+  "explicacion": "(250,000 − 50,000)/5 = 40,000 por año.",
+  "por_que_no": {
+   "50,000": "50,000 = 250,000/5 ignora el valor de rescate.",
+   "60,000": "60,000 = (250,000 + 50,000)/5 suma el valor de rescate."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-04",
+  "origen": "PRO-3.1-026"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 51,
+  "pregunta": "Con los datos anteriores (costo 250,000, rescate 50,000, 5 años, línea recta), ¿cuál es el valor en libros del equipo al final del segundo año?",
+  "opciones": [
+   "80,000",
+   "170,000",
+   "200,000"
+  ],
+  "respuesta": "170,000",
+  "explicacion": "250,000 − 2 × 40,000 = 170,000.",
+  "por_que_no": {
+   "80,000": "80,000 es la depreciación acumulada, no el valor en libros.",
+   "200,000": "200,000 es el monto depreciable total (costo − rescate)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-04",
+  "origen": "PRO-3.1-027"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 52,
+  "pregunta": "¿Qué diferencia hay entre depreciación y amortización?",
+  "opciones": [
+   "Son lo mismo con otro nombre",
+   "La depreciación se aplica a activos fijos tangibles; la amortización, a activos intangibles o cargos diferidos",
+   "La depreciación es para terrenos y la amortización para edificios"
+  ],
+  "respuesta": "La depreciación se aplica a activos fijos tangibles; la amortización, a activos intangibles o cargos diferidos",
+  "explicacion": "por ejemplo, se deprecia una máquina y se amortiza una patente o los gastos de instalación.",
+  "por_que_no": {
+   "Son lo mismo con otro nombre": "se aplican a tipos de activos distintos.",
+   "La depreciación es para terrenos y la amortización para edificios": "los terrenos no se deprecian, porque no se desgastan."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-04",
+  "origen": "PRO-3.1-028"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 53,
+  "pregunta": "¿En qué parte del balance general se registran las cuentas por pagar a proveedores?",
+  "opciones": [
+   "Capital contable",
+   "Activo circulante",
+   "Pasivo a corto plazo"
+  ],
+  "respuesta": "Pasivo a corto plazo",
+  "explicacion": "son obligaciones que se pagan en menos de un año.",
+  "por_que_no": {
+   "Capital contable": "el capital es lo que aportan y acumulan los dueños.",
+   "Activo circulante": "el activo registra recursos, no deudas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-01",
+  "origen": "PRO-3.1-101"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 54,
+  "pregunta": "Ventas 1,200; costo de ventas 450; gastos de operación 200; intereses 50; tasa de impuestos 30 %. ¿Cuál es la utilidad neta?",
+  "opciones": [
+   "500",
+   "350",
+   "385"
+  ],
+  "respuesta": "350",
+  "explicacion": "utilidad antes de impuestos = 1,200 − 450 − 200 − 50 = 500; neta = 500 × 0.7 = 350.",
+  "por_que_no": {
+   "500": "500 es la utilidad antes de impuestos.",
+   "385": "calcula el impuesto sobre la utilidad de operación sin restar intereses."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-02",
+  "origen": "PRO-3.1-102"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 55,
+  "pregunta": "¿Qué diferencia hay entre el balance general y el estado de resultados?",
+  "opciones": [
+   "El balance muestra solo el efectivo",
+   "Son el mismo estado con distinto nombre",
+   "El balance muestra la posición en una fecha; el de resultados, los ingresos y gastos de un periodo"
+  ],
+  "respuesta": "El balance muestra la posición en una fecha; el de resultados, los ingresos y gastos de un periodo",
+  "explicacion": "el balance es una \"fotografía\"; el de resultados, una \"película\" del periodo.",
+  "por_que_no": {
+   "El balance muestra solo el efectivo": "eso lo muestra el estado de flujo de efectivo.",
+   "Son el mismo estado con distinto nombre": "tienen funciones distintas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.1-103"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 56,
+  "pregunta": "¿Qué es la UAII (utilidad antes de intereses e impuestos)?",
+  "opciones": [
+   "Las ventas menos los impuestos",
+   "La utilidad neta más los dividendos",
+   "La utilidad de operación: ventas menos costo de ventas y gastos de operación"
+  ],
+  "respuesta": "La utilidad de operación: ventas menos costo de ventas y gastos de operación",
+  "explicacion": "mide lo que genera la operación del negocio, antes de cómo se financia.",
+  "por_que_no": {
+   "Las ventas menos los impuestos": "no resta los costos.",
+   "La utilidad neta más los dividendos": "no se relaciona con los dividendos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-02",
+  "origen": "PRO-3.1-104"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 57,
+  "pregunta": "Una empresa paga dividendos en efectivo. ¿Qué cuentas del balance disminuyen?",
+  "opciones": [
+   "Efectivo y utilidades retenidas",
+   "Pasivo y activo fijo",
+   "Inventarios y proveedores"
+  ],
+  "respuesta": "Efectivo y utilidades retenidas",
+  "explicacion": "sale efectivo y se reparte parte de las utilidades acumuladas.",
+  "por_que_no": {
+   "Pasivo y activo fijo": "no se relaciona con deudas ni activo fijo.",
+   "Inventarios y proveedores": "no afecta esas cuentas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-01",
+  "origen": "PRO-3.1-105"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 58,
+  "pregunta": "¿Cuáles son las tres secciones del estado de flujo de efectivo?",
+  "opciones": [
+   "Ingresos, costos y gastos",
+   "Activo, pasivo y capital",
+   "Operación, inversión y financiamiento"
+  ],
+  "respuesta": "Operación, inversión y financiamiento",
+  "explicacion": "clasifican las entradas y salidas de efectivo según su origen.",
+  "por_que_no": {
+   "Ingresos, costos y gastos": "son partes del estado de resultados.",
+   "Activo, pasivo y capital": "son las secciones del balance."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "PRO-3.1-106"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 59,
+  "pregunta": "Utilidad neta 300; depreciación 80; aumento de cuentas por cobrar 40; aumento de proveedores 25. ¿Cuál es el flujo de operación (método indirecto)?",
+  "opciones": [
+   "445",
+   "365",
+   "315"
+  ],
+  "respuesta": "365",
+  "explicacion": "300 + 80 − 40 + 25 = 365. El aumento de clientes resta efectivo y el de proveedores lo suma.",
+  "por_que_no": {
+   "445": "suma el aumento de cuentas por cobrar.",
+   "315": "resta el aumento de proveedores."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-02",
+  "origen": "PRO-3.1-107"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 60,
+  "pregunta": "En el método indirecto, ¿por qué se suma la depreciación a la utilidad neta?",
+  "opciones": [
+   "Porque es un ingreso extraordinario",
+   "Porque es un gasto que no implica salida de efectivo",
+   "Porque aumenta las ventas"
+  ],
+  "respuesta": "Porque es un gasto que no implica salida de efectivo",
+  "explicacion": "redujo la utilidad, pero el efectivo no salió.",
+  "por_que_no": {
+   "Porque es un ingreso extraordinario": "no es un ingreso.",
+   "Porque aumenta las ventas": "no tiene relación con las ventas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.1-108"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 61,
+  "pregunta": "El pago de dividendos a los accionistas se registra en:",
+  "opciones": [
+   "Actividades de operación",
+   "Actividades de financiamiento",
+   "Actividades de inversión"
+  ],
+  "respuesta": "Actividades de financiamiento",
+  "explicacion": "es una salida de efectivo hacia quienes financian a la empresa.",
+  "por_que_no": {
+   "Actividades de operación": "no forma parte de la operación del negocio (según NIF B-2, puede presentarse en financiamiento).",
+   "Actividades de inversión": "no es compra ni venta de activos de largo plazo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.1-109"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 62,
+  "pregunta": "Un vehículo cuesta 120,000, su valor de rescate es 20,000 y su vida útil 4 años. ¿Cuál es la depreciación anual en línea recta?",
+  "opciones": [
+   "25,000",
+   "30,000",
+   "20,000"
+  ],
+  "respuesta": "25,000",
+  "explicacion": "(120,000 − 20,000)/4 = 25,000.",
+  "por_que_no": {
+   "30,000": "no resta el valor de rescate.",
+   "20,000": "no corresponde."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-04",
+  "origen": "PRO-3.1-110"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 63,
+  "pregunta": "Con los datos anteriores (costo 120,000, depreciación anual 25,000), ¿cuál es el valor en libros al final del año 2?",
+  "opciones": [
+   "95,000",
+   "70,000",
+   "50,000"
+  ],
+  "respuesta": "70,000",
+  "explicacion": "120,000 − 2 × 25,000 = 70,000.",
+  "por_que_no": {
+   "95,000": "solo resta un año.",
+   "50,000": "es la depreciación acumulada, no el valor en libros."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-04",
+  "origen": "PRO-3.1-111"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 64,
+  "pregunta": "Con el método de suma de dígitos, un activo con base depreciable de 100,000 y vida de 4 años, ¿cuánto se deprecia el primer año?",
+  "opciones": [
+   "40,000",
+   "25,000",
+   "10,000"
+  ],
+  "respuesta": "40,000",
+  "explicacion": "suma de dígitos = 4 + 3 + 2 + 1 = 10; año 1 = 4/10 × 100,000 = 40,000.",
+  "por_que_no": {
+   "25,000": "25,000 es línea recta.",
+   "10,000": "10,000 usa 1/10."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-PRO-04",
+  "origen": "PRO-3.1-112"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 65,
+  "pregunta": "¿Qué efecto tiene un método de depreciación acelerada sobre los impuestos en los primeros años?",
+  "opciones": [
+   "Los reduce, porque aumenta el gasto deducible al inicio",
+   "Los aumenta",
+   "No los afecta"
+  ],
+  "respuesta": "Los reduce, porque aumenta el gasto deducible al inicio",
+  "explicacion": "difiere el pago de impuestos, lo que mejora el flujo de efectivo inicial.",
+  "por_que_no": {
+   "Los aumenta": "ocurre lo contrario.",
+   "No los afecta": "la depreciación es deducible."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.1-113"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 66,
+  "pregunta": "Una empresa pide un préstamo bancario de largo plazo. ¿En qué sección del flujo de efectivo aparece?",
+  "opciones": [
+   "Inversión, como salida",
+   "Operación, como ingreso",
+   "Financiamiento, como entrada de efectivo"
+  ],
+  "respuesta": "Financiamiento, como entrada de efectivo",
+  "explicacion": "obtener deuda es una fuente de financiamiento.",
+  "por_que_no": {
+   "Inversión, como salida": "no es compra de activos.",
+   "Operación, como ingreso": "no es un ingreso de la operación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.1-114"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 67,
+  "pregunta": "La utilidad neta es 150 y los activos totales 1,000. ¿Cuál es el rendimiento sobre activos (ROA)?",
+  "opciones": [
+   "6.7 %",
+   "15 %",
+   "1.5 %"
+  ],
+  "respuesta": "15 %",
+  "explicacion": "ROA = 150/1,000 = 15 %.",
+  "por_que_no": {
+   "6.7 %": "invierte el cociente.",
+   "1.5 %": "error de decimales."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-03",
+  "origen": "PRO-3.1-115"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 68,
+  "pregunta": "Las ventas a crédito anuales son 3,600 y las cuentas por cobrar 500. ¿Cuál es el periodo promedio de cobro (año de 360 días)?",
+  "opciones": [
+   "36 días",
+   "7.2 días",
+   "50 días"
+  ],
+  "respuesta": "50 días",
+  "explicacion": "ventas diarias = 3,600/360 = 10; periodo = 500/10 = 50 días.",
+  "por_que_no": {
+   "36 días": "no corresponde.",
+   "7.2 días": "7.2 es la rotación (3,600/500), no los días."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-03",
+  "origen": "PRO-3.1-116"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 69,
+  "pregunta": "Una razón de endeudamiento que pasa de 40 % a 70 % en dos años indica:",
+  "opciones": [
+   "Mayor liquidez",
+   "Mayor riesgo financiero, porque más activos se financian con deuda",
+   "Mejor rentabilidad"
+  ],
+  "respuesta": "Mayor riesgo financiero, porque más activos se financian con deuda",
+  "explicacion": "aumentan los compromisos de pago y el apalancamiento.",
+  "por_que_no": {
+   "Mayor liquidez": "la liquidez se mide con razones de corto plazo.",
+   "Mejor rentabilidad": "no indica por sí sola más rentabilidad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-03",
+  "origen": "PRO-3.1-117"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 70,
+  "pregunta": "¿Cuál es la razón circulante de Grupo Textil Norte?",
+  "opciones": [
+   "1.0",
+   "2.0",
+   "0.5"
+  ],
+  "respuesta": "2.0",
+  "explicacion": "AC/PC = (150 + 350 + 500)/(300 + 200) = 1,000/500 = 2.0.",
+  "por_que_no": {
+   "1.0": "1.0 es la prueba ácida, que excluye inventarios.",
+   "0.5": "0.5 invierte la razón (PC/AC)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "EFE-1.1-C01",
+  "formula": "F-EFE-1.1-01",
+  "origen": "EFE-1.1-001"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 71,
+  "pregunta": "¿Cuál es la prueba ácida de la empresa?",
+  "opciones": [
+   "2.0",
+   "0.3",
+   "1.0"
+  ],
+  "respuesta": "1.0",
+  "explicacion": "(1,000 − 500)/500 = 1.0.",
+  "por_que_no": {
+   "2.0": "2.0 es la razón circulante, que incluye inventarios.",
+   "0.3": "0.3 = 150/500 es la razón de efectivo, que solo considera el efectivo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "EFE-1.1-C01",
+  "formula": "F-EFE-1.1-01",
+  "origen": "EFE-1.1-002"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 72,
+  "pregunta": "¿Qué porcentaje del activo total está financiado con pasivos?",
+  "opciones": [
+   "33.3 %",
+   "50 %",
+   "100 %"
+  ],
+  "respuesta": "50 %",
+  "explicacion": "(500 + 1,000)/3,000 = 50 %.",
+  "por_que_no": {
+   "33.3 %": "33.3 % = 1,000/3,000 solo considera la deuda de largo plazo.",
+   "100 %": "100 % es la razón pasivo/capital (1,500/1,500), no pasivo/activo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "EFE-1.1-C01",
+  "formula": "F-EFE-1.1-02",
+  "origen": "EFE-1.1-003"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 73,
+  "pregunta": "¿Cuál es la utilidad neta de Grupo Textil Norte?",
+  "opciones": [
+   "525",
+   "630",
+   "750"
+  ],
+  "respuesta": "525",
+  "explicacion": "UAII = 4,500 − 2,700 − 900 = 900; UAI = 900 − 150 = 750; UN = 750 × (1 − 0.30) = 525.",
+  "por_que_no": {
+   "630": "630 = 900 × 0.70 aplica el ISR a la UAII sin restar los intereses.",
+   "750": "750 es la utilidad antes de impuestos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "EFE-1.1-C01",
+  "origen": "EFE-1.1-004"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 74,
+  "pregunta": "¿Cuál es el rendimiento sobre el capital (ROE)?",
+  "opciones": [
+   "35 %",
+   "17.5 %",
+   "11.7 %"
+  ],
+  "respuesta": "35 %",
+  "explicacion": "ROE = 525/1,500 = 35 %.",
+  "por_que_no": {
+   "17.5 %": "17.5 % = 525/3,000 es el ROA.",
+   "11.7 %": "11.7 % = 525/4,500 es el margen neto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "EFE-1.1-C01",
+  "formula": "F-EFE-1.1-03",
+  "origen": "EFE-1.1-005"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 75,
+  "pregunta": "Según el método DuPont, ¿qué combinación explica el ROE de la empresa?",
+  "opciones": [
+   "Margen neto 20 % × rotación de activos 1.5 × multiplicador de capital 1.0",
+   "Margen neto 11.67 % × rotación de activos 1.5 × multiplicador de capital 2.0",
+   "Margen bruto 40 % × rotación de activos 1.5 × multiplicador de capital 2.0"
+  ],
+  "respuesta": "Margen neto 11.67 % × rotación de activos 1.5 × multiplicador de capital 2.0",
+  "explicacion": "525/4,500 × 4,500/3,000 × 3,000/1,500 = 0.1167 × 1.5 × 2 = 35 %.",
+  "por_que_no": {
+   "Margen neto 20 % × rotación de activos 1.5 × multiplicador de capital 1.0": "el margen neto no es 20 % y el multiplicador es 2, porque el activo duplica al capital.",
+   "Margen bruto 40 % × rotación de activos 1.5 × multiplicador de capital 2.0": "DuPont usa el margen neto, no el bruto; con 40 % daría 120 %."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "EFE-1.1-C01",
+  "formula": "F-EFE-1.1-03",
+  "origen": "EFE-1.1-006"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 76,
+  "pregunta": "¿Cuántas veces cubre la utilidad de operación los gastos por intereses?",
+  "opciones": [
+   "6 veces",
+   "5 veces",
+   "12 veces"
+  ],
+  "respuesta": "6 veces",
+  "explicacion": "900/150 = 6 veces.",
+  "por_que_no": {
+   "5 veces": "5 = 750/150 usa la utilidad antes de impuestos, que ya descontó los intereses.",
+   "12 veces": "12 = 1,800/150 usa la utilidad bruta."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "EFE-1.1-C01",
+  "formula": "F-EFE-1.1-02",
+  "origen": "EFE-1.1-007"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 77,
+  "pregunta": "¿Cuál es la rotación de inventarios y su equivalente en días (año de 365 días)?",
+  "opciones": [
+   "9 veces; 40.6 días",
+   "5.4 veces; 67.6 días",
+   "1.5 veces; 243.3 días"
+  ],
+  "respuesta": "5.4 veces; 67.6 días",
+  "explicacion": "2,700/500 = 5.4 veces; 365/5.4 ≈ 67.6 días.",
+  "por_que_no": {
+   "9 veces; 40.6 días": "9 = 4,500/500 usa ventas en lugar de costo de ventas.",
+   "1.5 veces; 243.3 días": "1.5 es la rotación del activo total."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "EFE-1.1-C01",
+  "formula": "F-EFE-1.1-04",
+  "origen": "EFE-1.1-008"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 78,
+  "pregunta": "¿Cuál es el periodo promedio de cobro (año de 365 días)?",
+  "opciones": [
+   "47.3 días",
+   "28.4 días",
+   "12.9 días"
+  ],
+  "respuesta": "28.4 días",
+  "explicacion": "350/(4,500/365) = 350/12.33 ≈ 28.4 días.",
+  "por_que_no": {
+   "47.3 días": "47.3 = 350/(2,700/365) usa costo de ventas; las cuentas por cobrar se relacionan con las ventas.",
+   "12.9 días": "12.9 es la rotación de clientes (4,500/350), en veces, no en días."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "EFE-1.1-C01",
+  "formula": "F-EFE-1.1-04",
+  "origen": "EFE-1.1-009"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 79,
+  "pregunta": "En un análisis vertical del estado de resultados, ¿qué porcentaje representa el costo de ventas?",
+  "opciones": [
+   "40 %",
+   "150 %",
+   "60 %"
+  ],
+  "respuesta": "60 %",
+  "explicacion": "2,700/4,500 = 60 % de las ventas, que son la base (100 %).",
+  "por_que_no": {
+   "40 %": "40 % es el margen bruto.",
+   "150 %": "1.5 es la rotación del activo total (4,500/3,000), no un porcentaje del análisis vertical."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "EFE-1.1-C01",
+  "origen": "EFE-1.1-010"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 80,
+  "pregunta": "¿Cuál es el capital de trabajo neto de la empresa?",
+  "opciones": [
+   "500",
+   "1,000",
+   "−500"
+  ],
+  "respuesta": "500",
+  "explicacion": "AC − PC = 1,000 − 500 = 500.",
+  "por_que_no": {
+   "1,000": "1,000 es el activo circulante.",
+   "−500": "el signo es al revés (PC − AC)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "razones",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "EFE-1.1-C01",
+  "formula": "F-EFE-1.1-01",
+  "origen": "EFE-1.1-011"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 81,
+  "pregunta": "¿Qué estado financiero muestra los activos, pasivos y capital contable de una entidad a una fecha determinada?",
+  "opciones": [
+   "Estado de resultado integral",
+   "Estado de situación financiera",
+   "Estado de flujos de efectivo"
+  ],
+  "respuesta": "Estado de situación financiera",
+  "explicacion": "también llamado balance general; es una \"fotografía\" a una fecha.",
+  "por_que_no": {
+   "Estado de resultado integral": "muestra ingresos, costos y gastos de un periodo.",
+   "Estado de flujos de efectivo": "muestra entradas y salidas de efectivo de un periodo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "EFE-1.1-012"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 82,
+  "pregunta": "¿Cuál es el propósito de los estados financieros consolidados?",
+  "opciones": [
+   "Sumar los estados de empresas competidoras del mismo sector",
+   "Presentar a la controladora y sus subsidiarias como una sola entidad económica",
+   "Mostrar solo la información de la subsidiaria más grande"
+  ],
+  "respuesta": "Presentar a la controladora y sus subsidiarias como una sola entidad económica",
+  "explicacion": "eliminan operaciones entre compañías del grupo y presentan su situación conjunta.",
+  "por_que_no": {
+   "Sumar los estados de empresas competidoras del mismo sector": "la consolidación aplica a entidades bajo control común, no a competidores.",
+   "Mostrar solo la información de la subsidiaria más grande": "incluyen a todas las subsidiarias controladas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "EFE-1.1-013"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 83,
+  "pregunta": "¿Qué estado financiero explica las variaciones de las utilidades retenidas, aportaciones y reservas durante el periodo?",
+  "opciones": [
+   "Estado de cambios en el capital contable",
+   "Estado de resultado integral",
+   "Estado de situación financiera"
+  ],
+  "respuesta": "Estado de cambios en el capital contable",
+  "explicacion": "detalla los movimientos de las cuentas de capital (aportaciones, dividendos, resultado del ejercicio).",
+  "por_que_no": {
+   "Estado de resultado integral": "solo llega hasta la utilidad del periodo.",
+   "Estado de situación financiera": "muestra saldos a una fecha, no sus movimientos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "EFE-1.1-014"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 84,
+  "pregunta": "En un periodo de inflación, una empresa mantiene más activos monetarios (efectivo, cuentas por cobrar) que pasivos monetarios. ¿Qué efecto tiene?",
+  "opciones": [
+   "Sufre una pérdida por posición monetaria",
+   "Obtiene una ganancia por posición monetaria",
+   "No hay efecto, porque las cifras monetarias no cambian"
+  ],
+  "respuesta": "Sufre una pérdida por posición monetaria",
+  "explicacion": "los activos monetarios pierden poder adquisitivo con la inflación.",
+  "por_que_no": {
+   "Obtiene una ganancia por posición monetaria": "la ganancia ocurre cuando los pasivos monetarios superan a los activos monetarios.",
+   "No hay efecto, porque las cifras monetarias no cambian": "su valor nominal no cambia, pero su poder adquisitivo sí."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "EFE-1.1-015"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 85,
+  "pregunta": "Las ventas de una empresa pasaron de 4,000 a 4,500 miles de pesos. En un análisis horizontal, ¿cuál es la variación?",
+  "opciones": [
+   "12.5 %",
+   "11.1 %",
+   "500 %"
+  ],
+  "respuesta": "12.5 %",
+  "explicacion": "(4,500 − 4,000)/4,000 = 12.5 %; la base es el año anterior.",
+  "por_que_no": {
+   "11.1 %": "11.1 % = 500/4,500 usa el año actual como base.",
+   "500 %": "500 es la variación absoluta en miles, no un porcentaje."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "EFE-1.1-016"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 86,
+  "pregunta": "¿En qué se diferencia el análisis horizontal del vertical?",
+  "opciones": [
+   "Son el mismo análisis con distinto nombre",
+   "El horizontal solo se aplica al balance y el vertical solo al estado de resultados",
+   "El horizontal compara una cuenta entre periodos; el vertical expresa cada cuenta como porcentaje de una base del mismo periodo"
+  ],
+  "respuesta": "El horizontal compara una cuenta entre periodos; el vertical expresa cada cuenta como porcentaje de una base del mismo periodo",
+  "explicacion": "el horizontal mide tendencias; el vertical, estructura.",
+  "por_que_no": {
+   "Son el mismo análisis con distinto nombre": "responden preguntas distintas.",
+   "El horizontal solo se aplica al balance y el vertical solo al estado de resultados": "ambos se aplican a cualquier estado financiero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "estados",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "EFE-1.1-017"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 87,
+  "pregunta": "Compraste una acción en 100 pesos, recibiste un dividendo de 2 pesos y la vendiste en 110 al cabo de un año. ¿Cuál fue tu rendimiento?",
+  "opciones": [
+   "12 %",
+   "10 %",
+   "2 %"
+  ],
+  "respuesta": "12 %",
+  "explicacion": "(110 − 100 + 2)/100 = 12 %.",
+  "por_que_no": {
+   "10 %": "10 % solo considera la ganancia de capital.",
+   "2 %": "2 % solo considera el dividendo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "IYF-2.1-001"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 88,
+  "pregunta": "¿Cuál es el rendimiento esperado de la acción?",
+  "opciones": [
+   "8.33 %",
+   "10 %",
+   "12 %"
+  ],
+  "respuesta": "10 %",
+  "explicacion": "0.3 × 20 % + 0.5 × 10 % + 0.2 × (−5 %) = 6 % + 5 % − 1 % = 10 %.",
+  "por_que_no": {
+   "8.33 %": "8.33 % es el promedio simple de los tres rendimientos, sin ponderar por probabilidad.",
+   "12 %": "12 % ignora el signo negativo de la recesión (6 + 5 + 1)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "IYF-2.1-C01",
+  "formula": "F-IYF-2.1-01",
+  "origen": "IYF-2.1-002"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 89,
+  "pregunta": "¿Cuál es la desviación estándar del rendimiento?",
+  "opciones": [
+   "75 %",
+   "12.5 %",
+   "8.66 %"
+  ],
+  "respuesta": "8.66 %",
+  "explicacion": "σ² = 0.3(10)² + 0.5(0)² + 0.2(−15)² = 30 + 0 + 45 = 75; σ = √75 ≈ 8.66 %.",
+  "por_que_no": {
+   "75 %": "75 es la varianza (en %²), no la desviación estándar.",
+   "12.5 %": "12.5 % es la mitad del rango (20 − (−5))/2, no la desviación estándar ponderada."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "IYF-2.1-C01",
+  "formula": "F-IYF-2.1-01",
+  "origen": "IYF-2.1-003"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 90,
+  "pregunta": "¿Cuál es el coeficiente de variación de la acción?",
+  "opciones": [
+   "1.15",
+   "0.87",
+   "7.5"
+  ],
+  "respuesta": "0.87",
+  "explicacion": "CV = 8.66/10 ≈ 0.87.",
+  "por_que_no": {
+   "1.15": "1.15 invierte la razón (10/8.66).",
+   "7.5": "7.5 = 75/10 usa la varianza."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "IYF-2.1-C01",
+  "formula": "F-IYF-2.1-01",
+  "origen": "IYF-2.1-004"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 91,
+  "pregunta": "La inversión A rinde 10 % con σ = 8 %; la B rinde 15 % con σ = 15 %. ¿Cuál tiene menor riesgo por unidad de rendimiento?",
+  "opciones": [
+   "Ambas tienen el mismo riesgo relativo",
+   "B, con CV de 1.0",
+   "A, con CV de 0.8"
+  ],
+  "respuesta": "A, con CV de 0.8",
+  "explicacion": "CV(A) = 8/10 = 0.8 y CV(B) = 15/15 = 1.0; A tiene menos riesgo por unidad de rendimiento.",
+  "por_que_no": {
+   "Ambas tienen el mismo riesgo relativo": "sus CV son distintos.",
+   "B, con CV de 1.0": "el CV de B es mayor."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-IYF-2.1-01",
+  "origen": "IYF-2.1-005"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 92,
+  "pregunta": "Los rendimientos anuales de un fondo fueron 5 %, 10 % y 15 %. ¿Cuál es la desviación estándar muestral?",
+  "opciones": [
+   "4.08 %",
+   "5 %",
+   "25 %"
+  ],
+  "respuesta": "5 %",
+  "explicacion": "media 10 %; s² = (25 + 0 + 25)/(3 − 1) = 25; s = 5 %.",
+  "por_que_no": {
+   "4.08 %": "4.08 % divide entre n = 3 (desviación poblacional).",
+   "25 %": "25 es la varianza."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.1-006"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 93,
+  "pregunta": "Una inversión ganó 20 % el primer año y perdió 10 % el segundo. ¿Cuál fue su rendimiento promedio geométrico anual?",
+  "opciones": [
+   "5.00 %",
+   "10.00 %",
+   "3.92 %"
+  ],
+  "respuesta": "3.92 %",
+  "explicacion": "√(1.20 × 0.90) − 1 = √1.08 − 1 ≈ 3.92 %.",
+  "por_que_no": {
+   "5.00 %": "5 % es el promedio aritmético, que sobrestima el rendimiento compuesto.",
+   "10.00 %": "10 % = 20 % − 10 % es la suma, no el promedio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "IYF-2.1-007"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 94,
+  "pregunta": "Un instrumento paga 11 % nominal y la inflación es 4 %. ¿Cuál es el rendimiento real exacto (ecuación de Fisher)?",
+  "opciones": [
+   "6.73 %",
+   "7.00 %",
+   "15.44 %"
+  ],
+  "respuesta": "6.73 %",
+  "explicacion": "(1.11/1.04) − 1 ≈ 6.73 %.",
+  "por_que_no": {
+   "7.00 %": "7 % es la aproximación (11 − 4).",
+   "15.44 %": "15.44 % = 1.11 × 1.04 − 1 multiplica en lugar de dividir."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.1-008"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 95,
+  "pregunta": "Un inversionista estadounidense compra un instrumento en pesos que rinde 10 %. Durante el año, el peso se deprecia 5 % frente al dólar. ¿Cuál es su rendimiento aproximado en dólares?",
+  "opciones": [
+   "4.76 %",
+   "15.00 %",
+   "10.00 %"
+  ],
+  "respuesta": "4.76 %",
+  "explicacion": "(1.10/1.05) − 1 ≈ 4.76 %.",
+  "por_que_no": {
+   "15.00 %": "la depreciación del peso reduce el rendimiento en dólares; no lo aumenta.",
+   "10.00 %": "ignora el efecto del tipo de cambio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "IYF-2.1-009"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 96,
+  "pregunta": "Inviertes 60 % en un activo que rinde 12 % y 40 % en otro que rinde 8 %. ¿Cuál es el rendimiento esperado del portafolio?",
+  "opciones": [
+   "10.4 %",
+   "10 %",
+   "20 %"
+  ],
+  "respuesta": "10.4 %",
+  "explicacion": "0.6 × 12 % + 0.4 × 8 % = 7.2 % + 3.2 % = 10.4 %.",
+  "por_que_no": {
+   "10 %": "10 % es el promedio simple.",
+   "20 %": "suma los rendimientos sin ponderar."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-IYF-2.1-02",
+  "origen": "IYF-2.1-010"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 97,
+  "pregunta": "Un portafolio tiene 50 % en A (σ = 20 %) y 50 % en B (σ = 10 %), con correlación 0. ¿Cuál es su desviación estándar?",
+  "opciones": [
+   "11.18 %",
+   "15.00 %",
+   "125 %"
+  ],
+  "respuesta": "11.18 %",
+  "explicacion": "σp² = 0.25 × 400 + 0.25 × 100 = 125; σp = √125 ≈ 11.18 %.",
+  "por_que_no": {
+   "15.00 %": "15 % es el promedio ponderado de las σ, que solo aplica si ρ = 1.",
+   "125 %": "125 es la varianza en %²."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-IYF-2.1-02",
+  "origen": "IYF-2.1-011"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 98,
+  "pregunta": "¿Con qué coeficiente de correlación entre dos activos es posible, en teoría, eliminar por completo el riesgo del portafolio?",
+  "opciones": [
+   "+1",
+   "0",
+   "−1"
+  ],
+  "respuesta": "−1",
+  "explicacion": "con correlación perfecta negativa se pueden combinar los pesos para lograr σp = 0.",
+  "por_que_no": {
+   "+1": "con ρ = +1 no hay beneficio de diversificación.",
+   "0": "con ρ = 0 el riesgo se reduce, pero no se elimina."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-IYF-2.1-02",
+  "origen": "IYF-2.1-012"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 99,
+  "pregunta": "La correlación entre A y B es 0.5, σA = 20 % y σB = 10 %. ¿Cuál es su covarianza?",
+  "opciones": [
+   "0.005 (50 %²)",
+   "0.02 (200 %²)",
+   "0.01 (100 %²)"
+  ],
+  "respuesta": "0.01 (100 %²)",
+  "explicacion": "Cov = 0.5 × 0.20 × 0.10 = 0.01.",
+  "por_que_no": {
+   "0.005 (50 %²)": "divide entre 2 innecesariamente.",
+   "0.02 (200 %²)": "0.02 = 0.20 × 0.10 omite multiplicar por la correlación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-IYF-2.1-02",
+  "origen": "IYF-2.1-013"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 100,
+  "pregunta": "La covarianza entre dos activos es 0.006, σA = 0.20 y σB = 0.10. ¿Cuál es su coeficiente de correlación?",
+  "opciones": [
+   "3.33",
+   "0.00012",
+   "0.3"
+  ],
+  "respuesta": "0.3",
+  "explicacion": "ρ = 0.006/(0.20 × 0.10) = 0.3.",
+  "por_que_no": {
+   "3.33": "invierte la razón; además ρ no puede ser mayor que 1.",
+   "0.00012": "multiplica en lugar de dividir."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-IYF-2.1-02",
+  "origen": "IYF-2.1-014"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 101,
+  "pregunta": "Con σA = 20 %, σB = 10 % y correlación 0, ¿qué peso en A minimiza la varianza del portafolio?",
+  "opciones": [
+   "50 %",
+   "20 %",
+   "80 %"
+  ],
+  "respuesta": "20 %",
+  "explicacion": "wA = σB²/(σA² + σB²) = 100/(400 + 100) = 20 %.",
+  "por_que_no": {
+   "50 %": "con riesgos distintos, la mezcla 50/50 no es la de mínima varianza.",
+   "80 %": "80 % es el peso de B, el activo menos riesgoso."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-IYF-2.1-02",
+  "origen": "IYF-2.1-015"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 102,
+  "pregunta": "¿Qué tipo de riesgo puede eliminarse mediante la diversificación?",
+  "opciones": [
+   "El riesgo sistemático o de mercado",
+   "El riesgo no sistemático o específico de cada empresa",
+   "Ambos por completo"
+  ],
+  "respuesta": "El riesgo no sistemático o específico de cada empresa",
+  "explicacion": "los eventos propios de cada empresa se compensan en un portafolio amplio.",
+  "por_que_no": {
+   "El riesgo sistemático o de mercado": "el riesgo sistemático afecta a todo el mercado y no se diversifica.",
+   "Ambos por completo": "el sistemático permanece."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.1-016"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 103,
+  "pregunta": "¿Qué representa la frontera eficiente de Markowitz?",
+  "opciones": [
+   "Los portafolios con el máximo rendimiento esperado para cada nivel de riesgo",
+   "Los activos individuales con mayor rendimiento histórico del mercado",
+   "Los portafolios que eliminan por completo el riesgo de mercado"
+  ],
+  "respuesta": "Los portafolios con el máximo rendimiento esperado para cada nivel de riesgo",
+  "explicacion": "un inversionista racional solo elegiría portafolios sobre esa curva.",
+  "por_que_no": {
+   "Los activos individuales con mayor rendimiento histórico del mercado": "considera combinaciones de riesgo y rendimiento, no solo rendimiento.",
+   "Los portafolios que eliminan por completo el riesgo de mercado": "con activos riesgosos el riesgo no es cero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.1-017"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 104,
+  "pregunta": "En una gráfica de riesgo (eje X: desviación estándar) contra rendimiento (eje Y), ¿qué indica que un activo esté más a la derecha que otro con el mismo rendimiento?",
+  "opciones": [
+   "Que tiene mayor liquidez y se vende con más facilidad",
+   "Que es más eficiente, porque ofrece mayor rendimiento",
+   "Que tiene más riesgo por el mismo rendimiento y es menos atractivo"
+  ],
+  "respuesta": "Que tiene más riesgo por el mismo rendimiento y es menos atractivo",
+  "explicacion": "a igual rendimiento, se prefiere el de menor riesgo.",
+  "por_que_no": {
+   "Que tiene mayor liquidez y se vende con más facilidad": "la gráfica no mide liquidez.",
+   "Que es más eficiente, porque ofrece mayor rendimiento": "sería dominado por el activo menos riesgoso."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "portafolio",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "IYF-2.1-018"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 105,
+  "pregunta": "¿Qué distingue al mercado de dinero del mercado de capitales?",
+  "opciones": [
+   "El mercado de capitales negocia solo divisas y metales",
+   "El mercado de dinero opera solo con billetes y monedas",
+   "El de dinero negocia deuda de corto plazo; el de capitales, de largo plazo y acciones"
+  ],
+  "respuesta": "El de dinero negocia deuda de corto plazo; el de capitales, de largo plazo y acciones",
+  "explicacion": "por ejemplo, Cetes y papel comercial frente a bonos de largo plazo y acciones.",
+  "por_que_no": {
+   "El mercado de capitales negocia solo divisas y metales": "las divisas se negocian en el mercado cambiario.",
+   "El mercado de dinero opera solo con billetes y monedas": "negocia títulos de deuda de corto plazo, no efectivo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "IYF-2.3-001"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 106,
+  "pregunta": "¿Qué ocurre en el mercado primario de valores?",
+  "opciones": [
+   "Los inversionistas intercambian títulos ya emitidos",
+   "El emisor coloca títulos nuevos y recibe los recursos",
+   "Solo se negocian derivados"
+  ],
+  "respuesta": "El emisor coloca títulos nuevos y recibe los recursos",
+  "explicacion": "es donde la empresa o el gobierno obtienen financiamiento.",
+  "por_que_no": {
+   "Los inversionistas intercambian títulos ya emitidos": "eso ocurre en el mercado secundario.",
+   "Solo se negocian derivados": "los derivados tienen su propio mercado."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "IYF-2.3-002"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 107,
+  "pregunta": "¿Cuáles son las bolsas de valores que operan actualmente en México?",
+  "opciones": [
+   "MexDer y Banxico",
+   "BMV y BIVA",
+   "CNBV y Condusef"
+  ],
+  "respuesta": "BMV y BIVA",
+  "explicacion": "la Bolsa Mexicana de Valores y la Bolsa Institucional de Valores.",
+  "por_que_no": {
+   "MexDer y Banxico": "MexDer es la bolsa de derivados y Banxico es el banco central.",
+   "CNBV y Condusef": "son autoridades, no bolsas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "IYF-2.3-003"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 108,
+  "pregunta": "¿Qué caracteriza al mercado extrabursátil (OTC)?",
+  "opciones": [
+   "Opera solo fuera del horario de la bolsa",
+   "Las operaciones se pactan directamente entre las partes, fuera de una bolsa",
+   "Está prohibido en México por falta de regulación"
+  ],
+  "respuesta": "Las operaciones se pactan directamente entre las partes, fuera de una bolsa",
+  "explicacion": "los contratos pueden ser a la medida, pero con mayor riesgo de contraparte.",
+  "por_que_no": {
+   "Opera solo fuera del horario de la bolsa": "no depende del horario.",
+   "Está prohibido en México por falta de regulación": "opera de forma regulada (por ejemplo, forwards y swaps bancarios)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.3-004"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 109,
+  "pregunta": "Un inversionista entrega 1,000,000 de pesos en un reporto a 7 días con un premio de 10 % anual (base 360). ¿Cuánto premio recibe?",
+  "opciones": [
+   "1,944.44",
+   "100,000.00",
+   "19,444.44"
+  ],
+  "respuesta": "1,944.44",
+  "explicacion": "1,000,000 × 0.10 × 7/360 ≈ 1,944.44.",
+  "por_que_no": {
+   "100,000.00": "aplica la tasa anual completa.",
+   "19,444.44": "error de un orden de magnitud (usa 70 días)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.3-005"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 110,
+  "pregunta": "¿Qué es una operación de reporto?",
+  "opciones": [
+   "Un reporte financiero trimestral de una emisora",
+   "Una compra de títulos con compromiso de revenderlos después",
+   "Una opción de compra sobre acciones de una emisora"
+  ],
+  "respuesta": "Una compra de títulos con compromiso de revenderlos después",
+  "explicacion": "el reportador compra los títulos y el reportado se obliga a recomprarlos más un premio.",
+  "por_que_no": {
+   "Un reporte financiero trimestral de una emisora": "no es un informe.",
+   "Una opción de compra sobre acciones de una emisora": "es una operación de crédito garantizada con títulos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.3-006"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 111,
+  "pregunta": "¿Cómo se colocan principalmente los valores gubernamentales como los Cetes en el mercado primario?",
+  "opciones": [
+   "Mediante subastas que realiza Banxico como agente financiero del gobierno",
+   "Mediante venta directa en tiendas departamentales",
+   "Mediante sorteo entre inversionistas"
+  ],
+  "respuesta": "Mediante subastas que realiza Banxico como agente financiero del gobierno",
+  "explicacion": "los participantes presentan posturas de monto y tasa.",
+  "por_que_no": {
+   "Mediante venta directa en tiendas departamentales": "no es el mecanismo de colocación primaria.",
+   "Mediante sorteo entre inversionistas": "no existe ese mecanismo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.3-007"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 112,
+  "pregunta": "¿Qué es una colocación sindicada?",
+  "opciones": [
+   "La colocación de una emisión por un grupo de intermediarios",
+   "Una emisión exclusiva para sindicatos de trabajadores",
+   "Un préstamo directo entre dos personas físicas"
+  ],
+  "respuesta": "La colocación de una emisión por un grupo de intermediarios",
+  "explicacion": "el sindicato colocador distribuye la emisión entre inversionistas.",
+  "por_que_no": {
+   "Una emisión exclusiva para sindicatos de trabajadores": "el término se refiere al grupo de intermediarios.",
+   "Un préstamo directo entre dos personas físicas": "no es un préstamo personal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.3-008"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 113,
+  "pregunta": "¿Cómo se llama la primera venta de acciones de una empresa al público inversionista?",
+  "opciones": [
+   "Recompra de acciones",
+   "Oferta pública inicial (OPI)",
+   "Split"
+  ],
+  "respuesta": "Oferta pública inicial (OPI)",
+  "explicacion": "con la OPI la empresa empieza a cotizar en bolsa.",
+  "por_que_no": {
+   "Recompra de acciones": "en una recompra la empresa compra sus propias acciones.",
+   "Split": "un split divide las acciones existentes."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "IYF-2.3-009"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 114,
+  "pregunta": "¿En qué se diferencia una orden de mercado de una orden limitada?",
+  "opciones": [
+   "Son iguales; solo cambia el nombre",
+   "La limitada se ejecuta siempre de inmediato al precio vigente",
+   "La de mercado prioriza ejecutarse; la limitada, el precio"
+  ],
+  "respuesta": "La de mercado prioriza ejecutarse; la limitada, el precio",
+  "explicacion": "la orden de mercado prioriza la ejecución; la limitada, el precio.",
+  "por_que_no": {
+   "Son iguales; solo cambia el nombre": "difieren en precio y certeza de ejecución.",
+   "La limitada se ejecuta siempre de inmediato al precio vigente": "la limitada puede no ejecutarse si el precio no se alcanza."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.3-010"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 115,
+  "pregunta": "¿En qué consiste una venta en corto?",
+  "opciones": [
+   "Vender rápidamente antes del cierre de la sesión",
+   "Vender títulos de deuda de corto plazo",
+   "Vender títulos prestados esperando recomprarlos más baratos"
+  ],
+  "respuesta": "Vender títulos prestados esperando recomprarlos más baratos",
+  "explicacion": "el vendedor gana si el precio baja y pierde si sube.",
+  "por_que_no": {
+   "Vender rápidamente antes del cierre de la sesión": "no se refiere al horario.",
+   "Vender títulos de deuda de corto plazo": "no se refiere al plazo del instrumento."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "IYF-2.3-011"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 116,
+  "pregunta": "¿Qué es un ADR (American Depositary Receipt)?",
+  "opciones": [
+   "Un índice de las principales acciones de Nueva York",
+   "Un bono del gobierno de EU a largo plazo",
+   "Un certificado para negociar en EU acciones extranjeras"
+  ],
+  "respuesta": "Un certificado para negociar en EU acciones extranjeras",
+  "explicacion": "un banco depositario emite el ADR respaldado por acciones del emisor extranjero.",
+  "por_que_no": {
+   "Un índice de las principales acciones de Nueva York": "es un título negociable, no un índice.",
+   "Un bono del gobierno de EU a largo plazo": "no es deuda gubernamental."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.3-016"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 117,
+  "pregunta": "¿Qué es un ETF?",
+  "opciones": [
+   "Un fondo que replica un índice y cotiza como una acción",
+   "Un crédito bancario empresarial de largo plazo",
+   "Un contrato de futuro sobre petróleo o metales"
+  ],
+  "respuesta": "Un fondo que replica un índice y cotiza como una acción",
+  "explicacion": "ofrece diversificación con bajo costo y liquidez diaria.",
+  "por_que_no": {
+   "Un crédito bancario empresarial de largo plazo": "no es un crédito.",
+   "Un contrato de futuro sobre petróleo o metales": "aunque algunos replican materias primas, un ETF no es un futuro."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.3-017"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 118,
+  "pregunta": "¿Qué es un CPO (certificado de participación ordinario) en el mercado mexicano?",
+  "opciones": [
+   "Un certificado de depósito bancario a plazo fijo",
+   "Un título emitido por un fideicomiso que representa acciones u otros bienes",
+   "Un bono del gobierno indexado"
+  ],
+  "respuesta": "Un título emitido por un fideicomiso que representa acciones u otros bienes",
+  "explicacion": "por ejemplo, permite a inversionistas participar en acciones con derechos limitados.",
+  "por_que_no": {
+   "Un certificado de depósito bancario a plazo fijo": "no es un pagaré bancario.",
+   "Un bono del gobierno indexado": "no es deuda gubernamental."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.3-018"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 119,
+  "pregunta": "¿En qué invierte principalmente una FIBRA?",
+  "opciones": [
+   "En materias primas agrícolas",
+   "En bonos del gobierno federal",
+   "En bienes raíces que generan rentas"
+  ],
+  "respuesta": "En bienes raíces que generan rentas",
+  "explicacion": "los fideicomisos de inversión en bienes raíces reparten la mayor parte de su resultado fiscal.",
+  "por_que_no": {
+   "En materias primas agrícolas": "no es su activo principal.",
+   "En bonos del gobierno federal": "no es su activo principal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.3-019"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 120,
+  "pregunta": "¿Qué es el Costo Anual Total (CAT) de un crédito?",
+  "opciones": [
+   "Solo la tasa de interés nominal anual del crédito",
+   "Un porcentaje anual que incluye intereses, comisiones y cargos",
+   "El monto total del crédito más sus intereses"
+  ],
+  "respuesta": "Un porcentaje anual que incluye intereses, comisiones y cargos",
+  "explicacion": "permite comparar el costo real de distintos créditos.",
+  "por_que_no": {
+   "Solo la tasa de interés nominal anual del crédito": "el CAT incluye más que la tasa de interés.",
+   "El monto total del crédito más sus intereses": "es un porcentaje, no un monto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "IYF-2.4-001"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 121,
+  "pregunta": "Dos bancos ofrecen un crédito personal por el mismo monto y plazo: uno con CAT de 35 % y otro con CAT de 42 %. ¿Cuál conviene?",
+  "opciones": [
+   "Es indiferente",
+   "El de CAT de 42 %",
+   "El de CAT de 35 %"
+  ],
+  "respuesta": "El de CAT de 35 %",
+  "explicacion": "un CAT menor significa un costo total más bajo.",
+  "por_que_no": {
+   "Es indiferente": "el costo es distinto.",
+   "El de CAT de 42 %": "es más caro."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "IYF-2.4-002"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 122,
+  "pregunta": "Inviertes 50,000 pesos en un pagaré bancario a 91 días con tasa de 9 % anual (base 360). ¿Cuánto interés bruto recibes?",
+  "opciones": [
+   "4,500.00",
+   "1,137.50",
+   "1,121.92"
+  ],
+  "respuesta": "1,137.50",
+  "explicacion": "50,000 × 0.09 × 91/360 = 1,137.50.",
+  "por_que_no": {
+   "4,500.00": "aplica la tasa anual completa.",
+   "1,121.92": "1,121.92 usa base 365; la convención bancaria en México es base 360."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-IYF-2.4-01",
+  "origen": "IYF-2.4-003"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 123,
+  "pregunta": "El saldo de tu tarjeta es de 10,000 pesos y pagas 2,000. Si la tasa es 3 % mensual, ¿cuánto interés (sin IVA) se cobra el siguiente mes sobre el saldo restante?",
+  "opciones": [
+   "300",
+   "240",
+   "60"
+  ],
+  "respuesta": "240",
+  "explicacion": "(10,000 − 2,000) × 0.03 = 240.",
+  "por_que_no": {
+   "300": "300 calcula el interés sobre el saldo antes del pago.",
+   "60": "60 es el interés sobre el pago realizado."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.4-004"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 124,
+  "pregunta": "¿Qué protege el IPAB?",
+  "opciones": [
+   "Las inversiones en acciones de la bolsa",
+   "Los depósitos bancarios hasta 400,000 UDIS",
+   "Las aportaciones de los trabajadores a las Afores"
+  ],
+  "respuesta": "Los depósitos bancarios hasta 400,000 UDIS",
+  "explicacion": "el seguro de depósito cubre cuentas de ahorro, cheques y pagarés hasta ese límite.",
+  "por_que_no": {
+   "Las inversiones en acciones de la bolsa": "las acciones no están garantizadas.",
+   "Las aportaciones de los trabajadores a las Afores": "las Afores tienen otro esquema de protección y supervisión (Consar)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.4-005"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 125,
+  "pregunta": "¿Qué es el SPEI?",
+  "opciones": [
+   "Un seguro de depósito para cuentas de ahorro",
+   "El sistema de transferencias interbancarias de Banxico",
+   "Un tipo de bono gubernamental de corto plazo"
+  ],
+  "respuesta": "El sistema de transferencias interbancarias de Banxico",
+  "explicacion": "permite transferencias entre cuentas de distintos bancos en segundos.",
+  "por_que_no": {
+   "Un seguro de depósito para cuentas de ahorro": "el seguro de depósito lo administra el IPAB.",
+   "Un tipo de bono gubernamental de corto plazo": "no es un instrumento de inversión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.4-006"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 126,
+  "pregunta": "¿Qué indicador debe consultar un ahorrador para comparar el rendimiento neto de inflación y comisiones de productos de depósito?",
+  "opciones": [
+   "La GAT real",
+   "El CAT",
+   "El tipo de cambio"
+  ],
+  "respuesta": "La GAT real",
+  "explicacion": "la Ganancia Anual Total real descuenta la inflación estimada y considera las comisiones.",
+  "por_que_no": {
+   "El CAT": "el CAT se usa en créditos.",
+   "El tipo de cambio": "no mide el rendimiento del depósito."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.4-007"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 127,
+  "pregunta": "Un fondo de inversión tiene activos netos de 50,000,000 de pesos y 10,000,000 de acciones en circulación. ¿Cuál es el precio por acción?",
+  "opciones": [
+   "0.20",
+   "5.00",
+   "50.00"
+  ],
+  "respuesta": "5.00",
+  "explicacion": "50,000,000/10,000,000 = 5.00 pesos.",
+  "por_que_no": {
+   "0.20": "invierte la razón.",
+   "50.00": "error de un orden de magnitud."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "IYF-2.4-018"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 128,
+  "pregunta": "El precio de una acción de un fondo pasó de 5.00 a 5.40 en un año. ¿Cuál fue su rendimiento?",
+  "opciones": [
+   "40 %",
+   "7.4 %",
+   "8 %"
+  ],
+  "respuesta": "8 %",
+  "explicacion": "(5.40 − 5.00)/5.00 = 8 %.",
+  "por_que_no": {
+   "40 %": "confunde 0.40 pesos con 40 %.",
+   "7.4 %": "usa el precio final como base."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "IYF-2.4-019"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 129,
+  "pregunta": "¿Qué diferencia hay entre la gestión activa y la pasiva de un fondo?",
+  "opciones": [
+   "La activa nunca cobra comisiones y la pasiva sí",
+   "La pasiva busca superar al índice; la activa, replicarlo",
+   "La activa busca superar a un índice; la pasiva, replicarlo"
+  ],
+  "respuesta": "La activa busca superar a un índice; la pasiva, replicarlo",
+  "explicacion": "la gestión pasiva suele tener costos más bajos.",
+  "por_que_no": {
+   "La activa nunca cobra comisiones y la pasiva sí": "la activa suele cobrar comisiones más altas.",
+   "La pasiva busca superar al índice; la activa, replicarlo": "es al revés."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.4-020"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 130,
+  "pregunta": "Un fondo obtuvo un rendimiento bruto de 10 % y cobra una comisión anual de 1.5 % sobre activos. ¿Cuál es el rendimiento neto aproximado para el inversionista?",
+  "opciones": [
+   "11.5 %",
+   "10 %",
+   "8.5 %"
+  ],
+  "respuesta": "8.5 %",
+  "explicacion": "10 % − 1.5 % ≈ 8.5 %.",
+  "por_que_no": {
+   "11.5 %": "la comisión se resta, no se suma.",
+   "10 %": "ignora la comisión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.4-021"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 131,
+  "pregunta": "¿Qué tipo de fondo es más adecuado para un inversionista conservador que puede necesitar su dinero en cualquier momento?",
+  "opciones": [
+   "Fondo de deuda de corto plazo con liquidez diaria",
+   "Fondo de renta variable de mercados emergentes",
+   "Fondo de capital privado"
+  ],
+  "respuesta": "Fondo de deuda de corto plazo con liquidez diaria",
+  "explicacion": "combina bajo riesgo con liquidez.",
+  "por_que_no": {
+   "Fondo de renta variable de mercados emergentes": "es volátil y no corresponde a su perfil.",
+   "Fondo de capital privado": "es poco líquido y de largo plazo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "mercados-fin",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "IYF-2.4-022"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 132,
+  "pregunta": "¿Cuál es el objetivo prioritario del Banco de México según la Constitución?",
+  "opciones": [
+   "Maximizar el crecimiento del PIB y del empleo mediante crédito directo a las empresas",
+   "Procurar la estabilidad del poder adquisitivo de la moneda",
+   "Recaudar impuestos y administrar el presupuesto de egresos de la federación"
+  ],
+  "respuesta": "Procurar la estabilidad del poder adquisitivo de la moneda",
+  "explicacion": "es su mandato prioritario; además promueve el sano desarrollo del sistema financiero y el buen funcionamiento de los pagos.",
+  "por_que_no": {
+   "Maximizar el crecimiento del PIB y del empleo mediante crédito directo a las empresas": "no es su mandato prioritario.",
+   "Recaudar impuestos y administrar el presupuesto de egresos de la federación": "la recaudación corresponde a la SHCP mediante el SAT."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MLR-3.1-001"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 133,
+  "pregunta": "¿Qué organismo regula y supervisa a los bancos y a las casas de bolsa en México?",
+  "opciones": [
+   "Consar",
+   "CNSF",
+   "CNBV"
+  ],
+  "respuesta": "CNBV",
+  "explicacion": "la Comisión Nacional Bancaria y de Valores supervisa a las entidades bancarias y bursátiles, entre otras.",
+  "por_que_no": {
+   "Consar": "la Consar supervisa el sistema de ahorro para el retiro.",
+   "CNSF": "la CNSF supervisa seguros y fianzas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MLR-3.1-002"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 134,
+  "pregunta": "¿Qué autoridad supervisa a las aseguradoras y afianzadoras?",
+  "opciones": [
+   "CNBV",
+   "CNSF",
+   "Condusef"
+  ],
+  "respuesta": "CNSF",
+  "explicacion": "la Comisión Nacional de Seguros y Fianzas.",
+  "por_que_no": {
+   "CNBV": "la CNBV supervisa el sector bancario y bursátil.",
+   "Condusef": "Condusef protege a los usuarios, no supervisa la solvencia de las aseguradoras."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MLR-3.1-003"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 135,
+  "pregunta": "Un usuario quiere presentar una queja porque su banco le cobró una comisión que no reconoce. ¿A qué organismo debe acudir si el banco no lo resuelve?",
+  "opciones": [
+   "Banxico",
+   "IPAB",
+   "Condusef"
+  ],
+  "respuesta": "Condusef",
+  "explicacion": "la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros atiende quejas y concilia.",
+  "por_que_no": {
+   "Banxico": "Banxico no atiende quejas individuales de usuarios.",
+   "IPAB": "el IPAB administra el seguro de depósitos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MLR-3.1-004"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 136,
+  "pregunta": "¿Qué organismo regula y supervisa a las Afores?",
+  "opciones": [
+   "Consar",
+   "CNSF",
+   "IPAB"
+  ],
+  "respuesta": "Consar",
+  "explicacion": "la Comisión Nacional del Sistema de Ahorro para el Retiro.",
+  "por_que_no": {
+   "CNSF": "supervisa seguros y fianzas.",
+   "IPAB": "administra el seguro de depósitos bancarios."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MLR-3.1-005"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 137,
+  "pregunta": "¿Qué papel tiene la SHCP en el sistema financiero?",
+  "opciones": [
+   "Es el banco central autónomo que fija la tasa de interés objetivo",
+   "Es la autoridad hacendaria de la que dependen la CNBV, la CNSF y la Consar",
+   "Es una asociación de bancos privados que se autorregula sin participación del gobierno"
+  ],
+  "respuesta": "Es la autoridad hacendaria de la que dependen la CNBV, la CNSF y la Consar",
+  "explicacion": "CNBV, CNSF y Consar son órganos desconcentrados de la SHCP.",
+  "por_que_no": {
+   "Es el banco central autónomo que fija la tasa de interés objetivo": "el banco central es Banxico, que es autónomo.",
+   "Es una asociación de bancos privados que se autorregula sin participación del gobierno": "es una dependencia del gobierno federal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MLR-3.1-006"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 138,
+  "pregunta": "¿Qué función tiene el IPAB?",
+  "opciones": [
+   "Garantizar los depósitos bancarios hasta un límite",
+   "Fijar la tasa de interés objetivo y regular la cantidad de dinero en circulación",
+   "Autorizar la emisión de acciones e inscribirlas en el Registro Nacional de Valores"
+  ],
+  "respuesta": "Garantizar los depósitos bancarios hasta un límite",
+  "explicacion": "protege el ahorro bancario hasta 400,000 UDIS por persona por banco.",
+  "por_que_no": {
+   "Fijar la tasa de interés objetivo y regular la cantidad de dinero en circulación": "eso lo hace Banxico.",
+   "Autorizar la emisión de acciones e inscribirlas en el Registro Nacional de Valores": "la inscripción de valores corresponde a la CNBV."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MLR-3.1-007"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 139,
+  "pregunta": "Una casa de bolsa incumple de forma reiterada las reglas de operación del mercado de valores. ¿Qué autoridad puede imponerle sanciones administrativas?",
+  "opciones": [
+   "Condusef",
+   "CNBV",
+   "AMIB, con multas de carácter penal"
+  ],
+  "respuesta": "CNBV",
+  "explicacion": "la CNBV supervisa y sanciona a los intermediarios bursátiles.",
+  "por_que_no": {
+   "Condusef": "Condusef atiende a los usuarios, pero no supervisa las reglas del mercado de valores.",
+   "AMIB, con multas de carácter penal": "la AMIB es autorregulatoria; no impone sanciones penales."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MLR-3.1-008"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 140,
+  "pregunta": "¿Qué operación es característica de un banco múltiple?",
+  "opciones": [
+   "Administrar las cuentas individuales de los trabajadores para su retiro",
+   "Captar depósitos del público y otorgar créditos",
+   "Emitir pólizas de seguro y pagar indemnizaciones por siniestros"
+  ],
+  "respuesta": "Captar depósitos del público y otorgar créditos",
+  "explicacion": "la intermediación de captación y colocación es su función esencial.",
+  "por_que_no": {
+   "Administrar las cuentas individuales de los trabajadores para su retiro": "eso lo hacen las Afores.",
+   "Emitir pólizas de seguro y pagar indemnizaciones por siniestros": "eso lo hacen las aseguradoras."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MLR-3.1-009"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 141,
+  "pregunta": "¿Qué entidad actúa como intermediario en el mercado de valores, ejecutando operaciones de compra y venta de valores por cuenta de sus clientes?",
+  "opciones": [
+   "Afianzadora",
+   "Almacén general de depósito",
+   "Casa de bolsa"
+  ],
+  "respuesta": "Casa de bolsa",
+  "explicacion": "la casa de bolsa intermedia en el mercado de valores.",
+  "por_que_no": {
+   "Afianzadora": "otorga fianzas.",
+   "Almacén general de depósito": "guarda mercancías y emite certificados de depósito."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MLR-3.1-010"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 142,
+  "pregunta": "¿Qué hace una afianzadora?",
+  "opciones": [
+   "Garantiza ante un tercero que su cliente cumplirá una obligación",
+   "Presta dinero a cambio de dejar en prenda un bien mueble del cliente",
+   "Administra fondos de inversión y distribuye sus acciones al público"
+  ],
+  "respuesta": "Garantiza ante un tercero que su cliente cumplirá una obligación",
+  "explicacion": "por ejemplo, una fianza de cumplimiento en un contrato de obra pública.",
+  "por_que_no": {
+   "Presta dinero a cambio de dejar en prenda un bien mueble del cliente": "eso se parece al préstamo prendario.",
+   "Administra fondos de inversión y distribuye sus acciones al público": "eso lo hace una operadora de fondos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MLR-3.1-011"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 143,
+  "pregunta": "¿Qué son las sociedades cooperativas de ahorro y préstamo (Socaps)?",
+  "opciones": [
+   "Bancos de desarrollo que canalizan recursos federales a sectores prioritarios",
+   "Entidades de ahorro y crédito popular formadas por sus socios",
+   "Casas de cambio que compran y venden divisas al público en general"
+  ],
+  "respuesta": "Entidades de ahorro y crédito popular formadas por sus socios",
+  "explicacion": "atienden principalmente a sectores de menores ingresos y están reguladas.",
+  "por_que_no": {
+   "Bancos de desarrollo que canalizan recursos federales a sectores prioritarios": "los bancos de desarrollo son entidades del gobierno federal.",
+   "Casas de cambio que compran y venden divisas al público en general": "las casas de cambio compran y venden divisas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MLR-3.1-012"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 144,
+  "pregunta": "¿Qué documentos emite un almacén general de depósito?",
+  "opciones": [
+   "Pólizas de seguro sobre las mercancías almacenadas",
+   "Certificados de depósito y bonos de prenda",
+   "Cetes y otros títulos gubernamentales a descuento"
+  ],
+  "respuesta": "Certificados de depósito y bonos de prenda",
+  "explicacion": "el certificado acredita la propiedad de la mercancía y el bono de prenda permite usarla como garantía de crédito.",
+  "por_que_no": {
+   "Pólizas de seguro sobre las mercancías almacenadas": "las emiten las aseguradoras.",
+   "Cetes y otros títulos gubernamentales a descuento": "los emite el gobierno federal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MLR-3.1-013"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 145,
+  "pregunta": "¿Qué caracteriza a una Sofom (sociedad financiera de objeto múltiple)?",
+  "opciones": [
+   "Otorga crédito, arrendamiento o factoraje sin captar depósitos del público",
+   "Capta depósitos de ahorro del público y los presta, igual que un banco múltiple",
+   "Solo opera compraventa de divisas en ventanilla, sin otorgar créditos"
+  ],
+  "respuesta": "Otorga crédito, arrendamiento o factoraje sin captar depósitos del público",
+  "explicacion": "se fondea con recursos propios, bancarios o del mercado, no con depósitos del público.",
+  "por_que_no": {
+   "Capta depósitos de ahorro del público y los presta, igual que un banco múltiple": "no puede captar depósitos del público.",
+   "Solo opera compraventa de divisas en ventanilla, sin otorgar créditos": "eso describe a una casa de cambio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MLR-3.1-014"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 146,
+  "pregunta": "¿Qué es una unión de crédito?",
+  "opciones": [
+   "Una organización que da crédito y servicios a sus socios",
+   "Un banco de desarrollo del gobierno federal que opera en segundo piso",
+   "Un fondo de inversión que administra carteras de valores del público"
+  ],
+  "respuesta": "Una organización que da crédito y servicios a sus socios",
+  "explicacion": "suele agrupar productores o empresas de un mismo sector.",
+  "por_que_no": {
+   "Un banco de desarrollo del gobierno federal que opera en segundo piso": "no es una entidad gubernamental de fomento.",
+   "Un fondo de inversión que administra carteras de valores del público": "no administra carteras de valores para el público."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MLR-3.1-015"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 147,
+  "pregunta": "¿Cuál es la actividad principal de una casa de cambio?",
+  "opciones": [
+   "Comprar y vender divisas",
+   "Otorgar créditos hipotecarios",
+   "Emitir acciones"
+  ],
+  "respuesta": "Comprar y vender divisas",
+  "explicacion": "realiza operaciones de compraventa de divisas con el público.",
+  "por_que_no": {
+   "Otorgar créditos hipotecarios": "no es su actividad.",
+   "Emitir acciones": "no es su actividad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "sistema",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MLR-3.1-016"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 148,
+  "pregunta": "¿Qué distingue a la banca de desarrollo de la banca comercial?",
+  "opciones": [
+   "No puede otorgar créditos; solo ofrece asesoría técnica",
+   "Busca exclusivamente maximizar utilidades para sus accionistas privados",
+   "Atiende sectores prioritarios con recursos del Estado"
+  ],
+  "respuesta": "Atiende sectores prioritarios con recursos del Estado",
+  "explicacion": "su objetivo es de fomento, aunque debe preservar su sostenibilidad financiera.",
+  "por_que_no": {
+   "No puede otorgar créditos; solo ofrece asesoría técnica": "otorga crédito directo o de segundo piso.",
+   "Busca exclusivamente maximizar utilidades para sus accionistas privados": "ese es el objetivo de la banca comercial."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "banca-desarrollo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MLR-3.1-021"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 149,
+  "pregunta": "Una empresa exportadora busca financiamiento y garantías para vender al extranjero. ¿Qué banco de desarrollo es el más afín?",
+  "opciones": [
+   "Sociedad Hipotecaria Federal",
+   "Banobras",
+   "Bancomext"
+  ],
+  "respuesta": "Bancomext",
+  "explicacion": "el Banco Nacional de Comercio Exterior apoya el comercio exterior.",
+  "por_que_no": {
+   "Sociedad Hipotecaria Federal": "SHF impulsa el mercado de vivienda.",
+   "Banobras": "Banobras financia infraestructura y servicios públicos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "banca-desarrollo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MLR-3.1-022"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 150,
+  "pregunta": "¿Qué significa que un banco de desarrollo opere como banca de segundo piso?",
+  "opciones": [
+   "Atiende directamente a cada cliente final en sus propias sucursales",
+   "Canaliza recursos a través de otros intermediarios financieros",
+   "Solo presta a gobiernos estatales y municipales"
+  ],
+  "respuesta": "Canaliza recursos a través de otros intermediarios financieros",
+  "explicacion": "por ejemplo, fondea a bancos comerciales para que presten a las pymes.",
+  "por_que_no": {
+   "Atiende directamente a cada cliente final en sus propias sucursales": "es una expresión técnica.",
+   "Solo presta a gobiernos estatales y municipales": "no es su característica."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "banca-desarrollo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MLR-3.1-023"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 151,
+  "pregunta": "¿Qué tipos de instituciones de tecnología financiera (ITF) contempla la Ley Fintech de 2018?",
+  "opciones": [
+   "De financiamiento colectivo y de fondos de pago electrónico",
+   "Bancos de desarrollo digitales y Afores en línea",
+   "Casas de bolsa digitales y aseguradoras en línea"
+  ],
+  "respuesta": "De financiamiento colectivo y de fondos de pago electrónico",
+  "explicacion": "las ITF requieren autorización de la CNBV.",
+  "por_que_no": {
+   "Bancos de desarrollo digitales y Afores en línea": "no son ITF.",
+   "Casas de bolsa digitales y aseguradoras en línea": "no son ITF."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "startups",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MLR-3.1-027"
+ },
+ {
+  "area": "Economía financiera",
+  "num": 152,
+  "pregunta": "Una plataforma digital reúne a muchos inversionistas para financiar proyectos de pequeñas empresas. ¿Qué figura de la Ley Fintech corresponde?",
+  "opciones": [
+   "Casa de cambio",
+   "Institución de fondos de pago electrónico",
+   "Institución de financiamiento colectivo (crowdfunding)"
+  ],
+  "respuesta": "Institución de financiamiento colectivo (crowdfunding)",
+  "explicacion": "puede ser de deuda, de capital o de copropiedad o regalías.",
+  "por_que_no": {
+   "Casa de cambio": "no corresponde.",
+   "Institución de fondos de pago electrónico": "esa figura administra fondos para pagos y transferencias."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "startups",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MLR-3.1-028"
+ }
+]

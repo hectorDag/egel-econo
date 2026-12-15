@@ -14,7 +14,9 @@ const App = {
         Abre la app desde su enlace de GitHub Pages o con un servidor local (ver README).</p></div>`;
       return;
     }
+    Datos.migrarProgreso();
     Plan.asegurar();
+    document.title = 'Estudio · ' + Datos.examen.nombre;
     window.addEventListener('hashchange', () => this.ruta());
     document.addEventListener('keydown', e => {
       if (e.target.matches('input, select, textarea') || e.ctrlKey || e.metaKey || e.altKey) return;
@@ -50,7 +52,10 @@ const App = {
   barra() {
     const r = Repaso.resumen(), n = Progreso.nivel();
     U.el('#badge-repaso').textContent = r.hoy || '';
+    const err = Progreso.erroresPendientes(U.hoy()).length;
+    U.el('#badge-errores').textContent = err || '';
     U.el('#pie-nav').innerHTML = `<div>🔥 Racha: <b>${Progreso.racha()}</b> ${Progreso.racha() === 1 ? 'día' : 'días'}</div><div>⭐ Nivel ${n.nivel} · ${n.total} XP</div>
+      <div>${Progreso.dia().mision ? '✔ Misión de hoy cumplida' : '○ Misión de hoy pendiente'}</div>
       <div class="pie-examen">${U.esc(Datos.examen.nombre)}</div>`;
   }
 };

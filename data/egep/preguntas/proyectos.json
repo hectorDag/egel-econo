@@ -1,0 +1,3907 @@
+[
+ {
+  "area": "Proyectos de inversión",
+  "num": 1,
+  "pregunta": "Fases del ciclo de un proyecto de inversión pública.",
+  "opciones": [
+   "Crear, ampliar, mejorar, modernizar o recuperar",
+   "Estática, dinámica y mezcla",
+   "Preinversión, inversión, postinversión"
+  ],
+  "respuesta": "Preinversión, inversión, postinversión",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Crear, ampliar, mejorar, modernizar o recuperar": "Eso es la finalidad del proyecto, no sus fases.",
+   "Estática, dinámica y mezcla": "Eso clasifica las razones financieras."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 3)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 2,
+  "pregunta": "¿Cuál es el objeto de la evaluación del proyecto de inversión?",
+  "opciones": [
+   "Conocer su rentabilidad social y económica",
+   "Tener un análisis de riesgo",
+   "Tener un análisis costo beneficio"
+  ],
+  "respuesta": "Conocer su rentabilidad social y económica",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Tener un análisis de riesgo": "El análisis de riesgo es una parte de la evaluación, no su objeto.",
+   "Tener un análisis costo beneficio": "El costo-beneficio es una herramienta, no el objetivo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 4)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 3,
+  "pregunta": "Cantidad económica que se dispone en un proyecto para que genere ganancias.",
+  "opciones": [
+   "Presupuesto",
+   "Costo-beneficio",
+   "Inversión"
+  ],
+  "respuesta": "Inversión",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Presupuesto": "El presupuesto detalla ingresos y egresos esperados.",
+   "Costo-beneficio": "El costo-beneficio es un indicador."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 5)",
+  "tema": "conceptos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 4,
+  "pregunta": "Idea que persigue un inversionista de invertir hoy para obtener un rendimiento en un tiempo determinado.",
+  "opciones": [
+   "Valor real",
+   "Valor presente",
+   "Valor futuro"
+  ],
+  "respuesta": "Valor futuro",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Valor real": "\"Valor real\" no es la idea del inversionista.",
+   "Valor presente": "El valor presente es lo que vale hoy una cantidad futura."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 6)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 5,
+  "pregunta": "Tasa de descuento que hace VPN = 0; debe ser mayor que la tasa mínima exigida.",
+  "opciones": [
+   "TSR",
+   "TIR",
+   "Tasa promedio de rendimiento"
+  ],
+  "respuesta": "TIR",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "TSR": "La TSR no considera el valor del dinero en el tiempo.",
+   "Tasa promedio de rendimiento": "La tasa promedio de rendimiento tampoco descuenta flujos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 7)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 6,
+  "pregunta": "Llevadas a cabo por particulares para ganar dinero (compra de activos o de capital).",
+  "opciones": [
+   "Inversiones privadas",
+   "Inversiones públicas",
+   "Inversión inmobiliaria"
+  ],
+  "respuesta": "Inversiones privadas",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Inversiones públicas": "Las públicas las hace el gobierno.",
+   "Inversión inmobiliaria": "La inmobiliaria es un tipo de activo, no quién invierte."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 8)",
+  "tema": "conceptos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 7,
+  "pregunta": "Criterios que deben obedecer todas las inversiones.",
+  "opciones": [
+   "Prefactibilidad y factibilidad",
+   "Ser rentables, tienen un riesgo asociado, son temporales",
+   "Preinversión y perfil"
+  ],
+  "respuesta": "Ser rentables, tienen un riesgo asociado, son temporales",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Prefactibilidad y factibilidad": "Son etapas de la preinversión.",
+   "Preinversión y perfil": "Son etapas de la preinversión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 9)",
+  "tema": "conceptos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 8,
+  "pregunta": "Conocer ventas necesarias para cubrir costos, identificar costos fijos y variables y fijar precios mínimos son ventajas de:",
+  "opciones": [
+   "Utilidad del punto de equilibrio",
+   "Criterio de aceptación o rechazo",
+   "TSR"
+  ],
+  "respuesta": "Utilidad del punto de equilibrio",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Criterio de aceptación o rechazo": "El criterio de aceptación es la regla para decidir (por ejemplo, VPN ≥ 0).",
+   "TSR": "La TSR mide el rendimiento simple de la inversión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 10)",
+  "tema": "sin-valor",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 9,
+  "pregunta": "Precio de referencia que aparece en los títulos al momento de su emisión.",
+  "opciones": [
+   "Valor futuro",
+   "Valor nominal",
+   "Valor presente"
+  ],
+  "respuesta": "Valor nominal",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Valor futuro": "El valor futuro es lo que valdrá el dinero después.",
+   "Valor presente": "El valor presente es lo que vale hoy un flujo futuro."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 11)",
+  "tema": "sin-valor",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 10,
+  "pregunta": "Tipos de inversión según el titular a quien se destinan los fondos.",
+  "opciones": [
+   "Divisas e inmobiliaria",
+   "Inversiones públicas, inversiones privadas",
+   "Acciones y participaciones"
+  ],
+  "respuesta": "Inversiones públicas, inversiones privadas",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Divisas e inmobiliaria": "Divisas e inmobiliaria son tipos de activo.",
+   "Acciones y participaciones": "Acciones y participaciones son instrumentos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 13)",
+  "tema": "conceptos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 11,
+  "pregunta": "Documento que muestra en detalle los ingresos y egresos esperados durante la vida del proyecto.",
+  "opciones": [
+   "Estado de resultados del proyecto",
+   "Evaluación financiera",
+   "Presupuesto"
+  ],
+  "respuesta": "Presupuesto",
+  "explicacion": "El estado de resultados proyectado también podría aceptarse.",
+  "por_que_no": {
+   "Estado de resultados del proyecto": "El estado de resultados muestra la utilidad, no todos los ingresos y egresos de la vida del proyecto.",
+   "Evaluación financiera": "La evaluación financiera usa el presupuesto, pero es un análisis."
+  },
+  "respuesta_dudosa": true,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 14)",
+  "tema": "sin-valor",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 12,
+  "pregunta": "Etapas del flujo de un proceso de contabilidad de proyectos.",
+  "opciones": [
+   "Iniciación, presupuesto, administración, ejecución, mantenimiento, análisis e informes",
+   "Crear, ampliar, mejorar...",
+   "Estática, dinámica y mezcla"
+  ],
+  "respuesta": "Iniciación, presupuesto, administración, ejecución, mantenimiento, análisis e informes",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Crear, ampliar, mejorar...": "Eso es la finalidad de un proyecto público.",
+   "Estática, dinámica y mezcla": "Eso clasifica razones financieras."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 15)",
+  "tema": "ciclo",
+  "tipo": "ordenamiento",
+  "formato": "ordenamiento",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 13,
+  "pregunta": "Medidas cuantificables para evaluar el desempeño según los objetivos del proyecto.",
+  "opciones": [
+   "Inflación",
+   "PIB",
+   "KPI (indicadores clave de rendimiento)"
+  ],
+  "respuesta": "KPI (indicadores clave de rendimiento)",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Inflación": "La inflación mide el alza de precios.",
+   "PIB": "El PIB mide la producción del país."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 16)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 14,
+  "pregunta": "Indicadores que no consideran el valor del dinero en el tiempo.",
+  "opciones": [
+   "VPN, TIR, costo-beneficio",
+   "TSR, VPN, periodo de recuperación",
+   "Periodo de recuperación, tasa simple de rendimiento, tasa promedio de rendimiento"
+  ],
+  "respuesta": "Periodo de recuperación, tasa simple de rendimiento, tasa promedio de rendimiento",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "VPN, TIR, costo-beneficio": "VPN, TIR y B/C sí descuentan flujos.",
+   "TSR, VPN, periodo de recuperación": "El VPN sí considera el valor del dinero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 17)",
+  "tema": "sin-valor",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 15,
+  "pregunta": "Finalidad de un proyecto de inversión pública.",
+  "opciones": [
+   "Generar un KPI",
+   "Crear, ampliar, mejorar, modernizar o recuperar la capacidad productora de bienes o servicios",
+   "Tener un punto de equilibrio"
+  ],
+  "respuesta": "Crear, ampliar, mejorar, modernizar o recuperar la capacidad productora de bienes o servicios",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Generar un KPI": "El KPI es una medida de desempeño.",
+   "Tener un punto de equilibrio": "El punto de equilibrio es un análisis de costos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 18)",
+  "tema": "conceptos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 16,
+  "pregunta": "Pasos de la fase de preinversión.",
+  "opciones": [
+   "Perfil, prefactibilidad y factibilidad",
+   "Estudios definitivos, expediente técnico y ejecución",
+   "Operación y mantenimiento, evaluación ex post"
+  ],
+  "respuesta": "Perfil, prefactibilidad y factibilidad",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Estudios definitivos, expediente técnico y ejecución": "Son etapas de la fase de inversión.",
+   "Operación y mantenimiento, evaluación ex post": "Son etapas de la postinversión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 19)",
+  "tema": "ciclo",
+  "tipo": "ordenamiento",
+  "formato": "ordenamiento",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 17,
+  "pregunta": "Método que precisa en cuántos años los flujos igualarán la inversión inicial.",
+  "opciones": [
+   "Costo-beneficio",
+   "Periodo de recuperación (PR)",
+   "TSR"
+  ],
+  "respuesta": "Periodo de recuperación (PR)",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Costo-beneficio": "El costo-beneficio compara beneficios contra costos.",
+   "TSR": "La TSR es un porcentaje de rendimiento."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 20)",
+  "tema": "sin-valor",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 18,
+  "pregunta": "Métodos para obtener la TIR.",
+  "opciones": [
+   "Método gráfico y método de interpolación",
+   "Métodos que no consideran el valor del dinero",
+   "Métodos que sí lo consideran"
+  ],
+  "respuesta": "Método gráfico y método de interpolación",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Métodos que no consideran el valor del dinero": "Eso es una clasificación de indicadores, no un método para la TIR.",
+   "Métodos que sí lo consideran": "Eso es una clasificación de indicadores."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 21)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 19,
+  "pregunta": "Diferencia entre los flujos netos descontados y el valor actual de la inversión, expresada en dinero.",
+  "opciones": [
+   "Punto de equilibrio",
+   "TSR",
+   "Valor presente neto (VPN) / Valor actual neto (VAN)"
+  ],
+  "respuesta": "Valor presente neto (VPN) / Valor actual neto (VAN)",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Punto de equilibrio": "El punto de equilibrio es en unidades o ventas.",
+   "TSR": "La TSR es un porcentaje."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 22)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 20,
+  "pregunta": "¿Qué es el crowding out?",
+  "opciones": [
+   "Estímulos del gasto público",
+   "Proceso iterativo de alternativas",
+   "Impacto adverso de la expansión del gasto público sobre el gasto privado"
+  ],
+  "respuesta": "Impacto adverso de la expansión del gasto público sobre el gasto privado",
+  "explicacion": "Efecto desplazamiento.",
+  "por_que_no": {
+   "Estímulos del gasto público": "Es lo contrario: el crowding out reduce el gasto privado.",
+   "Proceso iterativo de alternativas": "Eso describe un método de cálculo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 23)",
+  "tema": "conceptos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 21,
+  "pregunta": "Conjunto de recursos intelectuales y económicos para visualizar el crecimiento de una entidad.",
+  "opciones": [
+   "Alcance del proyecto",
+   "Análisis costo-beneficio",
+   "Proyecto de inversión"
+  ],
+  "respuesta": "Proyecto de inversión",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Alcance del proyecto": "El alcance delimita qué incluye el proyecto.",
+   "Análisis costo-beneficio": "El costo-beneficio es una técnica de evaluación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 24)",
+  "tema": "conceptos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 22,
+  "pregunta": "Perfiles de riesgo: a) Conservador b) Moderado c) Agresivo. (1) inversiones seguras y poco rentables (2) medianamente seguras y más rentables (3) mucho riesgo por grandes beneficios",
+  "opciones": [
+   "a-3 b-2 c-1",
+   "a-1 b-2 c-3",
+   "a-2 b-3 c-1"
+  ],
+  "respuesta": "a-1 b-2 c-3",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "a-3 b-2 c-1": "Pone al conservador con mucho riesgo.",
+   "a-2 b-3 c-1": "Pone al conservador con riesgo medio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 25)",
+  "tema": "riesgo",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 23,
+  "pregunta": "La TIR es una herramienta para evaluar proyectos siempre y cuando:",
+  "opciones": [
+   "Los flujos sean constantes",
+   "Se compare con la tasa de rendimiento mínima exigible",
+   "Su resultado sea positivo"
+  ],
+  "respuesta": "Se compare con la tasa de rendimiento mínima exigible",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Los flujos sean constantes": "La TIR sirve con flujos variables.",
+   "Su resultado sea positivo": "Una TIR positiva no basta: debe superar la tasa mínima."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 6, sección Economía financiera)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 24,
+  "pregunta": "Inversión inicial $1,000,000; tasa 5%; flujos: 260,000; 310,000; 330,000; 404,000; 500,000. ¿VPN?",
+  "opciones": [
+   "Cero",
+   "−$538,032.35",
+   "$538,032.35"
+  ],
+  "respuesta": "$538,032.35",
+  "explicacion": "Calculado: $537,999.48 (la diferencia es por redondeo); el VPN es positivo.",
+  "por_que_no": {
+   "Cero": "Cero sería si 5 % fuera la TIR.",
+   "−$538,032.35": "El VPN es positivo porque los flujos superan la inversión aun descontados."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 7, sección Economía financiera)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 25,
+  "pregunta": "Tasa máxima de rendimiento que produce una alternativa de inversión.",
+  "opciones": [
+   "Flujo neto esperado",
+   "Tasa interna de rendimiento",
+   "Punto de equilibrio"
+  ],
+  "respuesta": "Tasa interna de rendimiento",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Flujo neto esperado": "El flujo neto es dinero, no una tasa.",
+   "Punto de equilibrio": "El punto de equilibrio es en unidades."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 10, sección Economía financiera)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 26,
+  "pregunta": "Estudio que cuantifica las necesidades financieras y recursos del proyecto.",
+  "opciones": [
+   "Estudio de mercado",
+   "Estudio financiero",
+   "Estudio técnico"
+  ],
+  "respuesta": "Estudio financiero",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Estudio de mercado": "El de mercado estima la demanda.",
+   "Estudio técnico": "El técnico define cómo producir."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 13, sección Economía financiera)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 27,
+  "pregunta": "Estudios para identificar la factibilidad de un proyecto.",
+  "opciones": [
+   "Legal, organizacional y puestos",
+   "Tecnología, maquinaria y procesos",
+   "Estudio de mercado, técnico, administrativo y financiero"
+  ],
+  "respuesta": "Estudio de mercado, técnico, administrativo y financiero",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Legal, organizacional y puestos": "Son aspectos del estudio administrativo.",
+   "Tecnología, maquinaria y procesos": "Son aspectos del estudio técnico."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 14, sección Economía financiera)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 28,
+  "pregunta": "Estudio que establece la viabilidad técnica de fabricar los productos.",
+  "opciones": [
+   "Estudio técnico",
+   "Estudio de mercado",
+   "Estudio financiero"
+  ],
+  "respuesta": "Estudio técnico",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Estudio de mercado": "El de mercado estima cuánto se venderá.",
+   "Estudio financiero": "El financiero cuantifica el dinero necesario."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 15, sección Economía financiera)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 29,
+  "pregunta": "Unidad mínima económica de planeación, conjunto de actividades concatenadas para decidir sobre la inversión.",
+  "opciones": [
+   "Proyecto de inversión",
+   "Plan de negocios",
+   "Mercado"
+  ],
+  "respuesta": "Proyecto de inversión",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Plan de negocios": "Un plan de negocios es un documento comercial.",
+   "Mercado": "El mercado es donde se intercambian bienes."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 21, sección Economía financiera)",
+  "tema": "conceptos",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 30,
+  "pregunta": "Un proyecto es aceptable cuando el VPN es:",
+  "opciones": [
+   "Mayor o igual que cero",
+   "Menor que cero",
+   "Igual al índice de rendimiento"
+  ],
+  "respuesta": "Mayor o igual que cero",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Menor que cero": "Un VPN negativo indica pérdida.",
+   "Igual al índice de rendimiento": "El índice de rendimiento es otro indicador."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 23, sección Economía financiera)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 31,
+  "pregunta": "Estudio que estima la cantidad de productos que los clientes adquirirán.",
+  "opciones": [
+   "Estudio financiero",
+   "Estudio de mercado",
+   "Estudio técnico"
+  ],
+  "respuesta": "Estudio de mercado",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Estudio financiero": "El financiero cuantifica el dinero.",
+   "Estudio técnico": "El técnico define cómo producir."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 24, sección Economía financiera)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 32,
+  "pregunta": "Se invierten 10,000 pesos a una tasa de interés simple de 12 % anual durante 3 años. ¿Cuál es el monto al final?",
+  "opciones": [
+   "13,600",
+   "14,049.28",
+   "3,600"
+  ],
+  "respuesta": "13,600",
+  "explicacion": "M = C(1 + i·n) = 10,000(1 + 0.12 × 3) = 13,600.",
+  "por_que_no": {
+   "14,049.28": "14,049.28 es el monto con interés compuesto, 10,000(1.12)³.",
+   "3,600": "3,600 es solo el interés, no el monto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-05",
+  "origen": "PRO-3.2-001"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 33,
+  "pregunta": "¿Cuántos años se necesitan para que 5,000 pesos generen 1,500 de interés a una tasa simple de 10 % anual?",
+  "opciones": [
+   "3 años",
+   "0.3 años",
+   "30 años"
+  ],
+  "respuesta": "3 años",
+  "explicacion": "I = C·i·n → n = 1,500/(5,000 × 0.10) = 3 años.",
+  "por_que_no": {
+   "0.3 años": "0.3 = 1,500/5,000 es la proporción del interés sobre el capital, no el tiempo.",
+   "30 años": "30 = 1,500/50 usa la tasa como 1 % en lugar de 10 %."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-05",
+  "origen": "PRO-3.2-002"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 34,
+  "pregunta": "Se invierten 10,000 pesos a 10 % anual compuesto durante 3 años. ¿Cuál es el valor futuro?",
+  "opciones": [
+   "13,310",
+   "13,000",
+   "3,310"
+  ],
+  "respuesta": "13,310",
+  "explicacion": "VF = 10,000(1.10)³ = 13,310.",
+  "por_que_no": {
+   "13,000": "13,000 es el monto con interés simple.",
+   "3,310": "3,310 es solo el interés ganado."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-05",
+  "origen": "PRO-3.2-003"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 35,
+  "pregunta": "Se depositan 20,000 pesos a una tasa nominal de 12 % anual capitalizable mensualmente durante 2 años. ¿Cuál es el monto final?",
+  "opciones": [
+   "25,394.69",
+   "25,088.00",
+   "24,800.00"
+  ],
+  "respuesta": "25,394.69",
+  "explicacion": "tasa mensual 1 %, 24 periodos: 20,000(1.01)²⁴ ≈ 25,394.69.",
+  "por_que_no": {
+   "25,088.00": "25,088 = 20,000(1.12)² capitaliza anualmente e ignora la capitalización mensual.",
+   "24,800.00": "24,800 = 20,000(1 + 0.12 × 2) es interés simple."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-05",
+  "origen": "PRO-3.2-004"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 36,
+  "pregunta": "¿Aproximadamente cuántos años tarda en duplicarse un capital invertido a 8 % anual compuesto?",
+  "opciones": [
+   "12.5 años",
+   "9 años",
+   "16 años"
+  ],
+  "respuesta": "9 años",
+  "explicacion": "(1.08)ⁿ = 2 → n = ln 2 / ln 1.08 ≈ 9.0 años (la \"regla del 72\" da 72/8 = 9).",
+  "por_que_no": {
+   "12.5 años": "12.5 = 100/8 es el tiempo con interés simple.",
+   "16 años": "no corresponde al cálculo; con interés compuesto el capital se duplica antes que con interés simple."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-05",
+  "origen": "PRO-3.2-005"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 37,
+  "pregunta": "Selecciona las DOS condiciones que aumentan el valor futuro de una inversión, todo lo demás constante.",
+  "opciones": [
+   "Una tasa de interés mayor",
+   "Un plazo más corto",
+   "Una capitalización más frecuente (por ejemplo, mensual en vez de anual)"
+  ],
+  "respuesta": [
+   "Una tasa de interés mayor",
+   "Una capitalización más frecuente (por ejemplo, mensual en vez de anual)"
+  ],
+  "explicacion": "VF = VP(1 + i)ⁿ crece con i. los intereses empiezan a generar intereses antes.",
+  "por_que_no": {
+   "Un plazo más corto": "con menos periodos el capital crece menos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-05",
+  "origen": "PRO-3.2-006"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 38,
+  "pregunta": "Una tarjeta de crédito cobra una tasa nominal de 12 % anual capitalizable mensualmente. ¿Cuál es la tasa efectiva anual?",
+  "opciones": [
+   "12 %",
+   "12.68 %",
+   "1 %"
+  ],
+  "respuesta": "12.68 %",
+  "explicacion": "(1 + 0.12/12)¹² − 1 ≈ 12.68 %.",
+  "por_que_no": {
+   "12 %": "12 % es la tasa nominal; no considera la capitalización mensual.",
+   "1 %": "1 % es la tasa mensual."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-06",
+  "origen": "PRO-3.2-012"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 39,
+  "pregunta": "Un pagaré ofrece una tasa nominal de 11 % anual y la inflación esperada es 4 %. ¿Cuál es la tasa real (ecuación de Fisher)?",
+  "opciones": [
+   "6.73 %",
+   "15 %",
+   "2.75 %"
+  ],
+  "respuesta": "6.73 %",
+  "explicacion": "(1.11/1.04) − 1 ≈ 6.73 % (la aproximación 11 − 4 = 7 % es cercana).",
+  "por_que_no": {
+   "15 %": "15 % suma la inflación en lugar de descontarla.",
+   "2.75 %": "2.75 = 11/4 divide las tasas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-06",
+  "origen": "PRO-3.2-013"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 40,
+  "pregunta": "El banco A paga 10 % anual capitalizable trimestralmente y el banco B paga 10.3 % anual efectivo. ¿Cuál conviene a un ahorrador?",
+  "opciones": [
+   "El banco A, porque su tasa efectiva es ≈10.38 %",
+   "Son iguales",
+   "El banco B, porque 10.3 % > 10 %"
+  ],
+  "respuesta": "El banco A, porque su tasa efectiva es ≈10.38 %",
+  "explicacion": "(1 + 0.10/4)⁴ − 1 ≈ 10.38 % > 10.3 %.",
+  "por_que_no": {
+   "Son iguales": "las tasas efectivas son distintas.",
+   "El banco B, porque 10.3 % > 10 %": "compara una tasa nominal con una efectiva."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-PRO-06",
+  "origen": "PRO-3.2-014"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 41,
+  "pregunta": "¿Qué tasa mensual equivale a una tasa efectiva anual de 12 %?",
+  "opciones": [
+   "1 %",
+   "0.949 %",
+   "1.12 %"
+  ],
+  "respuesta": "0.949 %",
+  "explicacion": "(1.12)^(1/12) − 1 ≈ 0.949 % mensual.",
+  "por_que_no": {
+   "1 %": "12/12 = 1 % mensual da una efectiva anual de 12.68 %, mayor que 12 %.",
+   "1.12 %": "no corresponde a ninguna conversión válida."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-PRO-06",
+  "origen": "PRO-3.2-015"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 42,
+  "pregunta": "¿Cuál es la diferencia entre el interés simple y el compuesto?",
+  "opciones": [
+   "En el simple la tasa es mayor.",
+   "El simple se usa solo para préstamos y el compuesto para inversiones.",
+   "En el compuesto, los intereses se suman al capital y generan nuevos intereses."
+  ],
+  "respuesta": "En el compuesto, los intereses se suman al capital y generan nuevos intereses.",
+  "explicacion": "el simple se calcula siempre sobre el capital inicial; el compuesto capitaliza los intereses.",
+  "por_que_no": {
+   "En el simple la tasa es mayor.": "la diferencia no está en el nivel de la tasa.",
+   "El simple se usa solo para préstamos y el compuesto para inversiones.": "ambos pueden usarse en préstamos e inversiones."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-05",
+  "origen": "PRO-3.2-030"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 43,
+  "pregunta": "¿Cuál es el monto de 20,000 pesos invertidos 6 meses a 8 % anual simple?",
+  "opciones": [
+   "21,600",
+   "20,800",
+   "20,400"
+  ],
+  "respuesta": "20,800",
+  "explicacion": "M = 20,000 × (1 + 0.08 × 0.5) = 20,800.",
+  "por_que_no": {
+   "21,600": "usa un año completo.",
+   "20,400": "usa 3 meses."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-05",
+  "origen": "PRO-3.2-101"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 44,
+  "pregunta": "¿Qué capital hay que invertir hoy a 10 % anual simple para tener 10,000 en 2 años?",
+  "opciones": [
+   "8,264.46",
+   "8,333.33",
+   "8,000.00"
+  ],
+  "respuesta": "8,333.33",
+  "explicacion": "C = 10,000/(1 + 0.10 × 2) = 8,333.33.",
+  "por_que_no": {
+   "8,264.46": "8,264.46 descuenta con interés compuesto.",
+   "8,000.00": "resta 20 % del monto (descuento comercial)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-05",
+  "origen": "PRO-3.2-102"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 45,
+  "pregunta": "¿Cuál es el valor futuro de 5,000 pesos a 6 % anual compuesto durante 5 años?",
+  "opciones": [
+   "6,691.13",
+   "6,500.00",
+   "6,312.38"
+  ],
+  "respuesta": "6,691.13",
+  "explicacion": "5,000 × 1.06⁵ = 6,691.13.",
+  "por_que_no": {
+   "6,500.00": "6,500 es interés simple.",
+   "6,312.38": "usa 4 años."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-05",
+  "origen": "PRO-3.2-103"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 46,
+  "pregunta": "¿A qué tasa anual compuesta se duplica un capital en 6 años?",
+  "opciones": [
+   "16.67 %",
+   "12.25 %",
+   "11.67 %"
+  ],
+  "respuesta": "12.25 %",
+  "explicacion": "2^(1/6) − 1 = 12.25 %.",
+  "por_que_no": {
+   "16.67 %": "100/6 = 16.67 % es la tasa simple.",
+   "11.67 %": "usa la regla del 70 (70/6), que es una aproximación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-PRO-05",
+  "origen": "PRO-3.2-104"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 47,
+  "pregunta": "Se invierten 10,000 pesos a 12 % nominal anual capitalizable trimestralmente durante 2 años. ¿Cuál es el monto?",
+  "opciones": [
+   "12,667.70",
+   "12,544.00",
+   "12,400.00"
+  ],
+  "respuesta": "12,667.70",
+  "explicacion": "10,000 × (1 + 0.03)⁸ = 12,667.70.",
+  "por_que_no": {
+   "12,544.00": "12,544 capitaliza anualmente (1.12²).",
+   "12,400.00": "12,400 es interés simple."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-05",
+  "origen": "PRO-3.2-105"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 48,
+  "pregunta": "Con la misma tasa nominal, ¿qué produce más intereses en un año?",
+  "opciones": [
+   "Ambas producen lo mismo",
+   "Capitalizar anualmente",
+   "Capitalizar mensualmente"
+  ],
+  "respuesta": "Capitalizar mensualmente",
+  "explicacion": "con más periodos de capitalización se gana interés sobre interés más veces.",
+  "por_que_no": {
+   "Ambas producen lo mismo": "la frecuencia sí importa.",
+   "Capitalizar anualmente": "produce menos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.2-106"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 49,
+  "pregunta": "¿Cuál es el valor presente de 1,000 pesos que se recibirán en 3 años a 5 % anual compuesto?",
+  "opciones": [
+   "863.84",
+   "850.00",
+   "869.57"
+  ],
+  "respuesta": "863.84",
+  "explicacion": "1,000/1.05³ = 863.84.",
+  "por_que_no": {
+   "850.00": "850 es descuento simple (1,000 × (1 − 0.15)).",
+   "869.57": "869.57 es 1,000/1.15 (interés simple)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-05",
+  "origen": "PRO-3.2-107"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 50,
+  "pregunta": "En una ecuación de valor, ¿qué se necesita para comparar cantidades en distintas fechas?",
+  "opciones": [
+   "Sumarlas directamente",
+   "Llevarlas a una misma fecha focal con la tasa de interés",
+   "Convertirlas a dólares"
+  ],
+  "respuesta": "Llevarlas a una misma fecha focal con la tasa de interés",
+  "explicacion": "el dinero tiene distinto valor según el momento.",
+  "por_que_no": {
+   "Sumarlas directamente": "sumar cantidades de distintas fechas ignora el valor del dinero en el tiempo.",
+   "Convertirlas a dólares": "la moneda no es el problema."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-05",
+  "origen": "PRO-3.2-108"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 51,
+  "pregunta": "¿Cuál es la tasa efectiva anual de una tasa nominal de 18 % capitalizable mensualmente?",
+  "opciones": [
+   "18.00 %",
+   "19.56 %",
+   "19.25 %"
+  ],
+  "respuesta": "19.56 %",
+  "explicacion": "(1 + 0.18/12)¹² − 1 = 19.56 %.",
+  "por_que_no": {
+   "18.00 %": "es la nominal.",
+   "19.25 %": "capitaliza trimestralmente ((1.045)⁴ − 1 = 19.25 %)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-06",
+  "origen": "PRO-3.2-109"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 52,
+  "pregunta": "Una inversión rinde 10 % nominal y la inflación es 4 %. ¿Cuál es la tasa real exacta?",
+  "opciones": [
+   "14.40 %",
+   "6.00 %",
+   "5.77 %"
+  ],
+  "respuesta": "5.77 %",
+  "explicacion": "(1.10/1.04) − 1 = 5.77 %.",
+  "por_que_no": {
+   "14.40 %": "multiplica en lugar de dividir.",
+   "6.00 %": "6 % es la aproximación (10 − 4)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-06",
+  "origen": "PRO-3.2-110"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 53,
+  "pregunta": "Un pagaré de 100,000 pesos vence en 91 días y se descuenta a una tasa de descuento de 10 % anual (año de 360 días). ¿Cuánto se recibe hoy?",
+  "opciones": [
+   "90,000.00",
+   "97,506.85",
+   "97,472.22"
+  ],
+  "respuesta": "97,472.22",
+  "explicacion": "D = 100,000 × 0.10 × 91/360 = 2,527.78; se recibe 97,472.22.",
+  "por_que_no": {
+   "90,000.00": "aplica el descuento de un año completo.",
+   "97,506.85": "97,506.85 usa año de 365 días."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-PRO-06",
+  "origen": "PRO-3.2-111"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 54,
+  "pregunta": "¿Qué diferencia hay entre una tasa de interés y una tasa de descuento?",
+  "opciones": [
+   "Son lo mismo",
+   "La de interés se aplica sobre el capital inicial; la de descuento, sobre el valor final",
+   "La de descuento siempre es mayor"
+  ],
+  "respuesta": "La de interés se aplica sobre el capital inicial; la de descuento, sobre el valor final",
+  "explicacion": "por eso, para el mismo plazo, una tasa de descuento d equivale a una de interés mayor: i = d/(1 − d·t).",
+  "por_que_no": {
+   "Son lo mismo": "se aplican sobre bases distintas.",
+   "La de descuento siempre es mayor": "para obtener el mismo rendimiento la de descuento es menor."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-06",
+  "origen": "PRO-3.2-112"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 55,
+  "pregunta": "Una tasa de descuento de 10 % anual a 6 meses, ¿a qué tasa de interés simple anual equivale?",
+  "opciones": [
+   "10.00 %",
+   "10.53 %",
+   "9.52 %"
+  ],
+  "respuesta": "10.53 %",
+  "explicacion": "i = d/(1 − d·t) = 0.10/(1 − 0.05) = 10.53 %.",
+  "por_que_no": {
+   "10.00 %": "no son iguales.",
+   "9.52 %": "9.52 % es la conversión inversa (de interés a descuento)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-PRO-06",
+  "origen": "PRO-3.2-113"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 56,
+  "pregunta": "Un Cete de valor nominal 10 pesos a 28 días se compra en 9.98 pesos. ¿Cuál es su tasa de rendimiento anual (año de 360 días)?",
+  "opciones": [
+   "2.57 %",
+   "2.58 %",
+   "0.20 %"
+  ],
+  "respuesta": "2.58 %",
+  "explicacion": "(10/9.98 − 1) × 360/28 = 0.2004 % × 12.857 = 2.58 %.",
+  "por_que_no": {
+   "2.57 %": "2.57 % es la tasa de descuento: (0.02/10) × 360/28.",
+   "0.20 %": "0.20 % es el rendimiento del periodo, sin anualizar."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-PRO-06",
+  "origen": "PRO-3.2-114"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 57,
+  "pregunta": "¿Qué indica la tasa efectiva anual?",
+  "opciones": [
+   "La tasa menos la inflación",
+   "La tasa antes de capitalizar",
+   "El rendimiento real del año considerando la capitalización"
+  ],
+  "respuesta": "El rendimiento real del año considerando la capitalización",
+  "explicacion": "permite comparar tasas con distinta frecuencia de capitalización.",
+  "por_que_no": {
+   "La tasa menos la inflación": "esa es la tasa real.",
+   "La tasa antes de capitalizar": "esa es la nominal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-06",
+  "origen": "PRO-3.2-115"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 58,
+  "pregunta": "¿Qué es la tasa de rendimiento de una inversión?",
+  "opciones": [
+   "El precio de compra",
+   "La ganancia obtenida en relación con lo invertido, expresada en porcentaje por periodo",
+   "La tasa que fija Banxico"
+  ],
+  "respuesta": "La ganancia obtenida en relación con lo invertido, expresada en porcentaje por periodo",
+  "explicacion": "compara lo recibido con lo pagado.",
+  "por_que_no": {
+   "El precio de compra": "es un monto, no una tasa.",
+   "La tasa que fija Banxico": "la tasa de referencia es otra cosa."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.2-116"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 59,
+  "pregunta": "Un crédito cobra 1 % mensual efectivo. ¿Cuál es la tasa efectiva anual?",
+  "opciones": [
+   "13.00 %",
+   "12.00 %",
+   "12.68 %"
+  ],
+  "respuesta": "12.68 %",
+  "explicacion": "1.01¹² − 1 = 12.68 %.",
+  "por_que_no": {
+   "13.00 %": "no corresponde.",
+   "12.00 %": "multiplica 1 % × 12 sin capitalizar."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-06",
+  "origen": "PRO-3.2-117"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 60,
+  "pregunta": "Si la inflación supera la tasa nominal de un ahorro, ¿qué ocurre?",
+  "opciones": [
+   "La tasa real es positiva",
+   "La tasa real es negativa: el poder de compra del ahorro disminuye",
+   "No pasa nada"
+  ],
+  "respuesta": "La tasa real es negativa: el poder de compra del ahorro disminuye",
+  "explicacion": "los precios suben más que el rendimiento.",
+  "por_que_no": {
+   "La tasa real es positiva": "es negativa.",
+   "No pasa nada": "se pierde poder adquisitivo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-PRO-06",
+  "origen": "PRO-3.2-118"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 61,
+  "pregunta": "¿Qué es el CAT en un crédito en México?",
+  "opciones": [
+   "El costo anual total, que incluye intereses, comisiones y otros cargos",
+   "La tasa de interés nominal",
+   "La inflación anual"
+  ],
+  "respuesta": "El costo anual total, que incluye intereses, comisiones y otros cargos",
+  "explicacion": "permite comparar créditos; lo regula Banxico.",
+  "por_que_no": {
+   "La tasa de interés nominal": "el CAT incluye más que la tasa.",
+   "La inflación anual": "no es un indicador de precios."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.2-119"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 62,
+  "pregunta": "¿Cuál es el orden correcto de las etapas de preinversión de un proyecto?",
+  "opciones": [
+   "Perfil → prefactibilidad → factibilidad",
+   "Factibilidad → perfil → prefactibilidad",
+   "Prefactibilidad → factibilidad → perfil"
+  ],
+  "respuesta": "Perfil → prefactibilidad → factibilidad",
+  "explicacion": "el estudio se profundiza y se vuelve más costoso y preciso en cada etapa, reduciendo la incertidumbre.",
+  "por_que_no": {
+   "Factibilidad → perfil → prefactibilidad": "la factibilidad es la etapa más detallada y va al final.",
+   "Prefactibilidad → factibilidad → perfil": "el perfil es el primer nivel de estudio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "PRO-3.3-001"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 63,
+  "pregunta": "¿Qué caracteriza al estudio a nivel de perfil?",
+  "opciones": [
+   "Se hace después de construir el proyecto",
+   "Requiere ingeniería de detalle y cotizaciones firmes",
+   "Usa información secundaria y estimaciones gruesas para descartar alternativas poco viables"
+  ],
+  "respuesta": "Usa información secundaria y estimaciones gruesas para descartar alternativas poco viables",
+  "explicacion": "es la primera aproximación, barata y rápida, para decidir si vale la pena profundizar.",
+  "por_que_no": {
+   "Se hace después de construir el proyecto": "eso sería una evaluación ex post.",
+   "Requiere ingeniería de detalle y cotizaciones firmes": "eso corresponde a la factibilidad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-002"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 64,
+  "pregunta": "¿Qué es la evaluación ex post de un proyecto?",
+  "opciones": [
+   "La evaluación que se hace antes de decidir la inversión",
+   "La revisión de los resultados e impactos reales una vez que el proyecto opera",
+   "El cálculo del VPN en la etapa de perfil"
+  ],
+  "respuesta": "La revisión de los resultados e impactos reales una vez que el proyecto opera",
+  "explicacion": "compara lo logrado con lo planeado para aprender y rendir cuentas.",
+  "por_que_no": {
+   "La evaluación que se hace antes de decidir la inversión": "esa es la evaluación ex ante.",
+   "El cálculo del VPN en la etapa de perfil": "el VPN en preinversión es evaluación ex ante."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-003"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 65,
+  "pregunta": "¿En qué se diferencia la evaluación social de la evaluación privada de un proyecto?",
+  "opciones": [
+   "La social solo se aplica a empresas privadas",
+   "La social mide el efecto sobre el bienestar de toda la sociedad; la privada, la rentabilidad para el inversionista",
+   "No hay diferencia; usan los mismos precios y flujos"
+  ],
+  "respuesta": "La social mide el efecto sobre el bienestar de toda la sociedad; la privada, la rentabilidad para el inversionista",
+  "explicacion": "la social usa precios sociales e incluye externalidades; la privada usa precios de mercado y flujos del inversionista.",
+  "por_que_no": {
+   "La social solo se aplica a empresas privadas": "la evaluación social se usa sobre todo en proyectos públicos.",
+   "No hay diferencia; usan los mismos precios y flujos": "difieren en los precios, los flujos y la tasa de descuento."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "PRO-3.3-004"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 66,
+  "pregunta": "En la evaluación social de un proyecto, ¿cómo se tratan los impuestos y subsidios que paga o recibe el proyecto?",
+  "opciones": [
+   "Se suman como beneficios sociales",
+   "Se excluyen, porque son transferencias entre agentes de la sociedad y no usan recursos reales",
+   "Se cuentan dos veces para reflejar su importancia"
+  ],
+  "respuesta": "Se excluyen, porque son transferencias entre agentes de la sociedad y no usan recursos reales",
+  "explicacion": "lo que paga el proyecto lo recibe el gobierno; para la sociedad en conjunto se compensan.",
+  "por_que_no": {
+   "Se suman como beneficios sociales": "un impuesto no crea riqueza para la sociedad; solo la cambia de manos.",
+   "Se cuentan dos veces para reflejar su importancia": "contarlas dos veces sería un error."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-005"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 67,
+  "pregunta": "Un proyecto tiene un VPN privado negativo, pero un VPN social positivo. ¿Qué indica esto?",
+  "opciones": [
+   "Que es socialmente deseable, pero un inversionista privado no lo haría sin apoyo; puede justificar la participación del Estado",
+   "Que hay un error de cálculo, porque ambos deben coincidir",
+   "Que el proyecto no conviene a nadie"
+  ],
+  "respuesta": "Que es socialmente deseable, pero un inversionista privado no lo haría sin apoyo; puede justificar la participación del Estado",
+  "explicacion": "es el caso típico de bienes públicos o proyectos con externalidades positivas.",
+  "por_que_no": {
+   "Que hay un error de cálculo, porque ambos deben coincidir": "pueden diferir porque usan precios y flujos distintos.",
+   "Que el proyecto no conviene a nadie": "genera bienestar para la sociedad aunque no sea rentable para un privado."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-006"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 68,
+  "pregunta": "En una región con alto desempleo, ¿cómo suele ser el precio social (precio sombra) de la mano de obra no calificada respecto al salario de mercado?",
+  "opciones": [
+   "Mayor que el salario de mercado",
+   "Menor que el salario de mercado",
+   "Igual al salario mínimo por ley"
+  ],
+  "respuesta": "Menor que el salario de mercado",
+  "explicacion": "si el trabajador estaba desempleado, la sociedad sacrifica poca producción al contratarlo.",
+  "por_que_no": {
+   "Mayor que el salario de mercado": "el costo de oportunidad de un trabajador desempleado es bajo.",
+   "Igual al salario mínimo por ley": "el precio social se basa en el costo de oportunidad, no en la ley."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-007"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 69,
+  "pregunta": "¿Qué es una externalidad positiva de un proyecto?",
+  "opciones": [
+   "Una ganancia del inversionista",
+   "Un beneficio que reciben terceros sin pagar por él, como la reducción de contaminación de un nuevo transporte público",
+   "Un costo que paga el gobierno"
+  ],
+  "respuesta": "Un beneficio que reciben terceros sin pagar por él, como la reducción de contaminación de un nuevo transporte público",
+  "explicacion": "no se refleja en los precios de mercado, pero sí en la evaluación social.",
+  "por_que_no": {
+   "Una ganancia del inversionista": "la ganancia del inversionista es un beneficio privado.",
+   "Un costo que paga el gobierno": "un costo para el gobierno no es una externalidad positiva."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "PRO-3.3-008"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 70,
+  "pregunta": "Selecciona los DOS beneficios que son típicos de un proyecto de carretera en la evaluación social.",
+  "opciones": [
+   "Ahorro en tiempo de viaje de los usuarios",
+   "Pago de impuestos de la constructora",
+   "Ahorro en costos de operación de los vehículos"
+  ],
+  "respuesta": [
+   "Ahorro en tiempo de viaje de los usuarios",
+   "Ahorro en costos de operación de los vehículos"
+  ],
+  "explicacion": "el tiempo tiene un valor social. menos combustible, llantas y mantenimiento son recursos reales liberados.",
+  "por_que_no": {
+   "Pago de impuestos de la constructora": "los impuestos son transferencias; no son beneficio social."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-009"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 71,
+  "pregunta": "¿Qué es la tasa social de descuento?",
+  "opciones": [
+   "La tasa con la que se descuentan los flujos de los proyectos públicos, que refleja el costo de oportunidad para la sociedad de los recursos",
+   "La tasa de inflación anual",
+   "La tasa que cobran los bancos comerciales por créditos a proyectos públicos"
+  ],
+  "respuesta": "La tasa con la que se descuentan los flujos de los proyectos públicos, que refleja el costo de oportunidad para la sociedad de los recursos",
+  "explicacion": "en México la establece la SHCP para la evaluación socioeconómica de los programas y proyectos de inversión.",
+  "por_que_no": {
+   "La tasa de inflación anual": "la inflación no es la tasa de descuento.",
+   "La tasa que cobran los bancos comerciales por créditos a proyectos públicos": "no es una tasa de mercado de un banco en particular."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-010"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 72,
+  "pregunta": "¿Cuál es el valor presente neto social (VPNS) del libramiento?",
+  "opciones": [
+   "250.00 millones",
+   "68.62 millones",
+   "568.62 millones"
+  ],
+  "respuesta": "68.62 millones",
+  "explicacion": "VP de beneficios = 150 × [1 − (1.1)⁻⁵]/0.1 ≈ 568.62; VPNS = 568.62 − 500 = 68.62.",
+  "por_que_no": {
+   "250.00 millones": "250 = 150 × 5 − 500 no descuenta los beneficios.",
+   "568.62 millones": "568.62 es el valor presente de los beneficios sin restar la inversión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "PRO-3.3-C01",
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-011"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 73,
+  "pregunta": "Con base en el VPNS, ¿qué se recomienda?",
+  "opciones": [
+   "Rechazar el proyecto, porque los beneficios anuales (150) son menores que la inversión (500)",
+   "Aceptar el proyecto, porque el VPNS es positivo: aumenta el bienestar social",
+   "Posponer la decisión hasta tener la TIR privada"
+  ],
+  "respuesta": "Aceptar el proyecto, porque el VPNS es positivo: aumenta el bienestar social",
+  "explicacion": "un VPNS mayor que cero indica que los beneficios sociales superan los costos.",
+  "por_que_no": {
+   "Rechazar el proyecto, porque los beneficios anuales (150) son menores que la inversión (500)": "hay que comparar valores presentes de todos los años, no un solo año.",
+   "Posponer la decisión hasta tener la TIR privada": "la decisión social no depende de la rentabilidad privada."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "PRO-3.3-C01",
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-012"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 74,
+  "pregunta": "¿Cuál es la relación beneficio-costo del libramiento?",
+  "opciones": [
+   "1.14",
+   "1.50",
+   "0.88"
+  ],
+  "respuesta": "1.14",
+  "explicacion": "B/C = VP de beneficios / VP de costos = 568.62/500 ≈ 1.14 > 1.",
+  "por_que_no": {
+   "1.50": "1.50 = 750/500 no descuenta los beneficios.",
+   "0.88": "0.88 invierte el cociente (costos/beneficios)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "PRO-3.3-C01",
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-013"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 75,
+  "pregunta": "La TIR social del libramiento es aproximadamente 15.2 %. ¿Cómo se interpreta?",
+  "opciones": [
+   "El proyecto se rechaza, porque la TIR es mayor que 10 %",
+   "El proyecto se acepta, porque su TIR social supera la tasa social de descuento (10 %)",
+   "La TIR no sirve para proyectos públicos"
+  ],
+  "respuesta": "El proyecto se acepta, porque su TIR social supera la tasa social de descuento (10 %)",
+  "explicacion": "si TIR > tasa de descuento, el VPN a esa tasa es positivo; ambos criterios coinciden.",
+  "por_que_no": {
+   "El proyecto se rechaza, porque la TIR es mayor que 10 %": "una TIR mayor que la tasa de descuento es favorable.",
+   "La TIR no sirve para proyectos públicos": "la TIR social es un indicador habitual en la evaluación socioeconómica."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "PRO-3.3-C01",
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-014"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 76,
+  "pregunta": "¿Cuál es la regla de decisión con la relación beneficio-costo (B/C)?",
+  "opciones": [
+   "Aceptar si B/C > 1",
+   "Aceptar si B/C < 1",
+   "Aceptar si B/C = 0"
+  ],
+  "respuesta": "Aceptar si B/C > 1",
+  "explicacion": "los beneficios descontados superan los costos descontados.",
+  "por_que_no": {
+   "Aceptar si B/C < 1": "con B/C < 1 los costos superan a los beneficios.",
+   "Aceptar si B/C = 0": "B/C = 0 significa que no hay beneficios."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-015"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 77,
+  "pregunta": "¿Cuál es el costo anual equivalente (CAE) de la alternativa A?",
+  "opciones": [
+   "200.00",
+   "262.75",
+   "1,100.00"
+  ],
+  "respuesta": "262.75",
+  "explicacion": "CAE = 1,000 × 0.16275 + 100 = 262.75.",
+  "por_que_no": {
+   "200.00": "200 = 1,000/10 + 100 reparte la inversión sin considerar el costo del capital.",
+   "1,100.00": "1,100 suma la inversión y un año de operación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "PRO-3.3-C02",
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-016"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 78,
+  "pregunta": "¿Qué alternativa es más costo-eficiente?",
+  "opciones": [
+   "A, porque su CAE (262.75) es menor que el de B (277.65)",
+   "B, porque su inversión es menor",
+   "Son iguales, porque dan el mismo servicio"
+  ],
+  "respuesta": "A, porque su CAE (262.75) es menor que el de B (277.65)",
+  "explicacion": "CAE de B = 600 × 0.16275 + 180 = 277.65; A cuesta menos por año equivalente.",
+  "por_que_no": {
+   "B, porque su inversión es menor": "hay que considerar también los costos de operación de todos los años.",
+   "Son iguales, porque dan el mismo servicio": "dar el mismo servicio es justo lo que permite compararlas por costo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "PRO-3.3-C02",
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-017"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 79,
+  "pregunta": "¿Cuándo se usa el análisis costo-eficiencia en lugar del costo-beneficio?",
+  "opciones": [
+   "Cuando no se conocen los costos",
+   "Cuando el proyecto es privado",
+   "Cuando los beneficios son difíciles de valorar en dinero, pero las alternativas logran el mismo objetivo"
+  ],
+  "respuesta": "Cuando los beneficios son difíciles de valorar en dinero, pero las alternativas logran el mismo objetivo",
+  "explicacion": "por ejemplo, en salud o educación se elige la alternativa de menor costo por unidad de resultado.",
+  "por_que_no": {
+   "Cuando no se conocen los costos": "el método se basa precisamente en comparar costos.",
+   "Cuando el proyecto es privado": "es una herramienta típica de proyectos públicos y sociales."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-018"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 80,
+  "pregunta": "Un programa de vacunación A cuesta 2 millones y vacuna a 10,000 niños; el programa B cuesta 3 millones y vacuna a 20,000. ¿Cuál es más costo-eficiente?",
+  "opciones": [
+   "A, porque cuesta menos en total",
+   "Son iguales",
+   "B, porque su costo por niño vacunado es 150 pesos frente a 200 de A"
+  ],
+  "respuesta": "B, porque su costo por niño vacunado es 150 pesos frente a 200 de A",
+  "explicacion": "A = 2,000,000/10,000 = 200 por niño; B = 3,000,000/20,000 = 150.",
+  "por_que_no": {
+   "A, porque cuesta menos en total": "el costo total no considera cuántos resultados se obtienen.",
+   "Son iguales": "el costo por niño es distinto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-019"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 81,
+  "pregunta": "¿Cuáles son los niveles de objetivos de la Matriz de Indicadores para Resultados (MIR) en la metodología de marco lógico, de mayor a menor?",
+  "opciones": [
+   "Diagnóstico, presupuesto, ejecución y auditoría",
+   "Actividades, componentes, propósito y fin",
+   "Fin, propósito, componentes y actividades"
+  ],
+  "respuesta": "Fin, propósito, componentes y actividades",
+  "explicacion": "el fin es el objetivo superior; el propósito, el efecto directo en la población; los componentes, los bienes y servicios; las actividades, las tareas para producirlos.",
+  "por_que_no": {
+   "Diagnóstico, presupuesto, ejecución y auditoría": "no son los niveles de la MIR.",
+   "Actividades, componentes, propósito y fin": "es el orden inverso (de menor a mayor)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "PRO-3.3-020"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 82,
+  "pregunta": "En la metodología de marco lógico, ¿cómo se construye el árbol de objetivos?",
+  "opciones": [
+   "Copiando los indicadores de otros programas",
+   "Listando los recursos disponibles",
+   "Convirtiendo las causas y efectos negativos del árbol de problemas en medios y fines positivos"
+  ],
+  "respuesta": "Convirtiendo las causas y efectos negativos del árbol de problemas en medios y fines positivos",
+  "explicacion": "el problema central se convierte en el propósito; las causas, en medios; los efectos, en fines.",
+  "por_que_no": {
+   "Copiando los indicadores de otros programas": "el árbol se construye a partir del problema específico.",
+   "Listando los recursos disponibles": "los recursos se definen después."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-021"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 83,
+  "pregunta": "En la MIR de un programa de becas, \"Becas entregadas a estudiantes de bajos ingresos\" corresponde al nivel de:",
+  "opciones": [
+   "Componente",
+   "Fin",
+   "Actividad"
+  ],
+  "respuesta": "Componente",
+  "explicacion": "es el bien o servicio que el programa entrega.",
+  "por_que_no": {
+   "Fin": "el fin sería algo como \"contribuir a elevar la escolaridad de la población\".",
+   "Actividad": "una actividad sería, por ejemplo, \"validar las solicitudes de beca\"."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-022"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 84,
+  "pregunta": "En la MIR, ¿qué son los supuestos?",
+  "opciones": [
+   "Los montos del presupuesto",
+   "Los indicadores de cada nivel",
+   "Factores externos, fuera del control del programa, que deben cumplirse para lograr los objetivos"
+  ],
+  "respuesta": "Factores externos, fuera del control del programa, que deben cumplirse para lograr los objetivos",
+  "explicacion": "por ejemplo, \"las familias permiten que sus hijos asistan a la escuela\".",
+  "por_que_no": {
+   "Los montos del presupuesto": "el presupuesto no es un supuesto.",
+   "Los indicadores de cada nivel": "los indicadores son otra columna de la matriz."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-023"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 85,
+  "pregunta": "Un indicador que mide el grado en que un programa cumple sus metas (por ejemplo, porcentaje de viviendas conectadas a la red de agua respecto a la meta) es de:",
+  "opciones": [
+   "Eficacia",
+   "Eficiencia",
+   "Economía"
+  ],
+  "respuesta": "Eficacia",
+  "explicacion": "la eficacia mide el logro de objetivos.",
+  "por_que_no": {
+   "Eficiencia": "la eficiencia relaciona productos con insumos o costos.",
+   "Economía": "la economía mide la capacidad de movilizar y administrar recursos financieros."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "PRO-3.3-024"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 86,
+  "pregunta": "\"Costo promedio por consulta médica otorgada\" es un indicador de:",
+  "opciones": [
+   "Eficacia",
+   "Calidad",
+   "Eficiencia"
+  ],
+  "respuesta": "Eficiencia",
+  "explicacion": "relaciona los recursos usados con los productos entregados.",
+  "por_que_no": {
+   "Eficacia": "no mide si se cumplió una meta.",
+   "Calidad": "la calidad mide atributos del servicio, como la satisfacción o el tiempo de espera."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-025"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 87,
+  "pregunta": "\"Porcentaje de usuarios satisfechos con la atención\" es un indicador de:",
+  "opciones": [
+   "Calidad",
+   "Eficiencia",
+   "Economía"
+  ],
+  "respuesta": "Calidad",
+  "explicacion": "mide la capacidad de responder a las necesidades de los usuarios.",
+  "por_que_no": {
+   "Eficiencia": "no relaciona insumos con productos.",
+   "Economía": "la economía se refiere al manejo de recursos financieros."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-026"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 88,
+  "pregunta": "En la evaluación de un proyecto, ¿qué es la situación \"sin proyecto\" optimizada?",
+  "opciones": [
+   "La situación cuando el proyecto ya fue construido",
+   "Lo que ocurriría sin el proyecto, considerando mejoras de bajo costo que podrían hacerse de todos modos",
+   "Un escenario donde el gobierno no gasta nada"
+  ],
+  "respuesta": "Lo que ocurriría sin el proyecto, considerando mejoras de bajo costo que podrían hacerse de todos modos",
+  "explicacion": "así se atribuyen al proyecto solo los beneficios que realmente genera.",
+  "por_que_no": {
+   "La situación cuando el proyecto ya fue construido": "esa es la situación con proyecto.",
+   "Un escenario donde el gobierno no gasta nada": "es un escenario de referencia, no la ausencia total de gasto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-027"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 89,
+  "pregunta": "Para un bien que se importa, ¿cómo se aproxima su precio social en la evaluación de proyectos?",
+  "opciones": [
+   "Con su precio internacional (CIF) convertido a pesos con el tipo de cambio social, sin aranceles",
+   "Con el precio de mercado nacional, incluyendo aranceles e IVA",
+   "Con el costo de producirlo en el país, aunque no se produzca"
+  ],
+  "respuesta": "Con su precio internacional (CIF) convertido a pesos con el tipo de cambio social, sin aranceles",
+  "explicacion": "los aranceles e impuestos son transferencias; el costo real para el país es el precio en frontera.",
+  "por_que_no": {
+   "Con el precio de mercado nacional, incluyendo aranceles e IVA": "incluir impuestos y aranceles sobreestima el costo social.",
+   "Con el costo de producirlo en el país, aunque no se produzca": "si no se produce en el país, el costo relevante es el de importarlo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "PRO-3.3-028"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 90,
+  "pregunta": "Un proyecto de presa genera electricidad, pero desplaza a una comunidad y afecta un ecosistema. En la evaluación social, estos efectos:",
+  "opciones": [
+   "Se incluyen como costos sociales (externalidades), aunque haya que valorarlos con métodos indirectos",
+   "Solo se incluyen si la comunidad presenta una demanda judicial",
+   "Se ignoran, porque no tienen precio de mercado"
+  ],
+  "respuesta": "Se incluyen como costos sociales (externalidades), aunque haya que valorarlos con métodos indirectos",
+  "explicacion": "los costos de reubicación y ambientales reducen el beneficio neto social.",
+  "por_que_no": {
+   "Solo se incluyen si la comunidad presenta una demanda judicial": "se incluyen por su efecto sobre el bienestar, no por un proceso legal.",
+   "Se ignoran, porque no tienen precio de mercado": "la evaluación social debe considerar todos los efectos sobre el bienestar."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "PRO-3.3-029"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 91,
+  "pregunta": "Dos proyectos públicos mutuamente excluyentes tienen VPN social de 80 y 120 millones, con TIR social de 25 % y 18 %. ¿Cuál debe elegirse?",
+  "opciones": [
+   "Ninguno",
+   "El de VPN de 80, porque su TIR es mayor",
+   "El de VPN de 120, porque aporta más bienestar neto"
+  ],
+  "respuesta": "El de VPN de 120, porque aporta más bienestar neto",
+  "explicacion": "el VPN mide directamente el aumento de bienestar; es el criterio preferido.",
+  "por_que_no": {
+   "Ninguno": "ambos tienen VPN positivo.",
+   "El de VPN de 80, porque su TIR es mayor": "entre excluyentes, la TIR puede dar una ordenación equivocada por diferencias de escala."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-030"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 92,
+  "pregunta": "¿Cuáles son las grandes fases del ciclo de vida de un proyecto?",
+  "opciones": [
+   "Diagnóstico, contabilidad y auditoría",
+   "Planeación, venta y cierre",
+   "Preinversión, inversión (ejecución), operación y evaluación ex post"
+  ],
+  "respuesta": "Preinversión, inversión (ejecución), operación y evaluación ex post",
+  "explicacion": "la preinversión incluye perfil, prefactibilidad y factibilidad.",
+  "por_que_no": {
+   "Diagnóstico, contabilidad y auditoría": "no corresponden.",
+   "Planeación, venta y cierre": "no son las fases del ciclo de proyectos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "PRO-3.3-101"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 93,
+  "pregunta": "¿Qué diferencia hay entre el estudio de prefactibilidad y el de factibilidad?",
+  "opciones": [
+   "La prefactibilidad es más detallada",
+   "La factibilidad usa información más precisa y detallada, con menor margen de error",
+   "Son idénticos"
+  ],
+  "respuesta": "La factibilidad usa información más precisa y detallada, con menor margen de error",
+  "explicacion": "cada etapa reduce la incertidumbre con más costo de estudio.",
+  "por_que_no": {
+   "La prefactibilidad es más detallada": "es al revés.",
+   "Son idénticos": "tienen distinta profundidad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-102"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 94,
+  "pregunta": "En la metodología de marco lógico, ¿qué se construye primero?",
+  "opciones": [
+   "El presupuesto",
+   "La MIR",
+   "El árbol de problemas"
+  ],
+  "respuesta": "El árbol de problemas",
+  "explicacion": "se identifica el problema central, sus causas y efectos; luego se convierte en árbol de objetivos.",
+  "por_que_no": {
+   "El presupuesto": "el presupuesto viene después.",
+   "La MIR": "la MIR es el resultado final."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-103"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 95,
+  "pregunta": "En el árbol de problemas, ¿qué se ubica en las raíces?",
+  "opciones": [
+   "Las causas del problema central",
+   "Los efectos del problema",
+   "Los indicadores"
+  ],
+  "respuesta": "Las causas del problema central",
+  "explicacion": "las raíces son causas y las ramas, efectos.",
+  "por_que_no": {
+   "Los efectos del problema": "los efectos van en las ramas.",
+   "Los indicadores": "los indicadores se definen en la MIR."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-104"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 96,
+  "pregunta": "En la MIR, ¿qué nivel describe el cambio que se espera en la población objetivo como resultado directo del programa?",
+  "opciones": [
+   "Las actividades",
+   "El propósito",
+   "Los componentes"
+  ],
+  "respuesta": "El propósito",
+  "explicacion": "el propósito es el resultado directo; el fin es la contribución a un objetivo superior.",
+  "por_que_no": {
+   "Las actividades": "las actividades son las tareas para producir los componentes.",
+   "Los componentes": "los componentes son los bienes y servicios que entrega el programa."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-105"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 97,
+  "pregunta": "¿Qué columnas tiene la Matriz de Indicadores para Resultados?",
+  "opciones": [
+   "Activo, pasivo y capital",
+   "Resumen narrativo, indicadores, medios de verificación y supuestos",
+   "Ingresos, costos y utilidades"
+  ],
+  "respuesta": "Resumen narrativo, indicadores, medios de verificación y supuestos",
+  "explicacion": "cada nivel de objetivo se describe con esas cuatro columnas.",
+  "por_que_no": {
+   "Activo, pasivo y capital": "son cuentas del balance.",
+   "Ingresos, costos y utilidades": "son conceptos del estado de resultados."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-106"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 98,
+  "pregunta": "¿Qué es la lógica vertical de la MIR?",
+  "opciones": [
+   "La relación entre presupuesto y gasto",
+   "El orden alfabético de los indicadores",
+   "La relación causa-efecto entre actividades, componentes, propósito y fin, junto con los supuestos"
+  ],
+  "respuesta": "La relación causa-efecto entre actividades, componentes, propósito y fin, junto con los supuestos",
+  "explicacion": "si se hacen las actividades y se cumplen los supuestos, se producen los componentes, y así hacia arriba.",
+  "por_que_no": {
+   "La relación entre presupuesto y gasto": "no es un concepto presupuestal.",
+   "El orden alfabético de los indicadores": "no es un orden formal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "PRO-3.3-107"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 99,
+  "pregunta": "¿Para qué sirven los medios de verificación en la MIR?",
+  "opciones": [
+   "Para indicar las fuentes de información con que se miden los indicadores",
+   "Para fijar el presupuesto",
+   "Para elegir a los beneficiarios"
+  ],
+  "respuesta": "Para indicar las fuentes de información con que se miden los indicadores",
+  "explicacion": "dan transparencia y permiten comprobar los avances.",
+  "por_que_no": {
+   "Para fijar el presupuesto": "no son presupuestales.",
+   "Para elegir a los beneficiarios": "no definen la población objetivo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-108"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 100,
+  "pregunta": "En un mercado con competencia imperfecta (por ejemplo, un monopolio que vende un insumo), ¿cómo se valora socialmente el insumo que usa un proyecto?",
+  "opciones": [
+   "Con su costo marginal de producción o de oportunidad, no con el precio de mercado que incluye el margen",
+   "Siempre con el precio de mercado",
+   "Con un valor de cero"
+  ],
+  "respuesta": "Con su costo marginal de producción o de oportunidad, no con el precio de mercado que incluye el margen",
+  "explicacion": "el margen monopólico es una transferencia, no un costo para la sociedad.",
+  "por_que_no": {
+   "Siempre con el precio de mercado": "el precio de mercado está distorsionado.",
+   "Con un valor de cero": "el insumo sí tiene costo social."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "PRO-3.3-109"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 101,
+  "pregunta": "Si un proyecto compra un insumo cuya oferta es totalmente inelástica, ¿cómo se valora socialmente?",
+  "opciones": [
+   "Por el valor que tenía para los usuarios que dejan de usarlo (precio de demanda)",
+   "Por su costo de producción",
+   "Por cero"
+  ],
+  "respuesta": "Por el valor que tenía para los usuarios que dejan de usarlo (precio de demanda)",
+  "explicacion": "como no se puede producir más, el proyecto lo quita a otros usuarios; el costo social es su disposición a pagar.",
+  "por_que_no": {
+   "Por su costo de producción": "con oferta fija no hay producción adicional.",
+   "Por cero": "tiene un costo de oportunidad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "PRO-3.3-110"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 102,
+  "pregunta": "¿Qué es el precio social de la divisa?",
+  "opciones": [
+   "El tipo de cambio oficial",
+   "El valor para la sociedad de una unidad de moneda extranjera, que puede diferir del tipo de cambio de mercado",
+   "El precio de las importaciones"
+  ],
+  "respuesta": "El valor para la sociedad de una unidad de moneda extranjera, que puede diferir del tipo de cambio de mercado",
+  "explicacion": "corrige distorsiones como aranceles y subsidios al comercio.",
+  "por_que_no": {
+   "El tipo de cambio oficial": "el oficial puede no reflejar el valor social.",
+   "El precio de las importaciones": "no es el precio de un bien."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-111"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 103,
+  "pregunta": "Para la evaluación social, ¿qué son las transferencias?",
+  "opciones": [
+   "Los beneficios de los usuarios",
+   "Los costos de inversión",
+   "Pagos que solo pasan recursos de un agente a otro, como impuestos y subsidios, y no se cuentan como costo o beneficio"
+  ],
+  "respuesta": "Pagos que solo pasan recursos de un agente a otro, como impuestos y subsidios, y no se cuentan como costo o beneficio",
+  "explicacion": "no cambian la cantidad de recursos de la sociedad.",
+  "por_que_no": {
+   "Los beneficios de los usuarios": "los beneficios a usuarios sí se cuentan.",
+   "Los costos de inversión": "la inversión sí es un costo real."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-112"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 104,
+  "pregunta": "Un proyecto de riego permite producir más maíz. Si el mercado de maíz es pequeño y el precio baja, ¿cómo se mide el beneficio social?",
+  "opciones": [
+   "Solo con el ingreso adicional de los agricultores",
+   "Con el cambio en los excedentes del consumidor y del productor",
+   "Con el aumento de impuestos"
+  ],
+  "respuesta": "Con el cambio en los excedentes del consumidor y del productor",
+  "explicacion": "cuando el proyecto cambia el precio, se mide el área bajo la demanda (disposición a pagar).",
+  "por_que_no": {
+   "Solo con el ingreso adicional de los agricultores": "ignora la ganancia de los consumidores.",
+   "Con el aumento de impuestos": "los impuestos son transferencias."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-113"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 105,
+  "pregunta": "Un proyecto público cuesta 100 y genera beneficios netos sociales de 30 al año durante 5 años. Con una tasa social de descuento de 10 %, ¿cuál es el VPN social?",
+  "opciones": [
+   "−13.72",
+   "50.00",
+   "13.72"
+  ],
+  "respuesta": "13.72",
+  "explicacion": "30 × [1 − 1.1⁻⁵]/0.1 − 100 = 113.72 − 100 = 13.72.",
+  "por_que_no": {
+   "−13.72": "el signo es positivo.",
+   "50.00": "suma los flujos sin descontar."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-114"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 106,
+  "pregunta": "Con los mismos datos (VP de beneficios 113.72 y costo 100), ¿cuál es la relación beneficio-costo?",
+  "opciones": [
+   "0.88",
+   "1.14",
+   "13.72"
+  ],
+  "respuesta": "1.14",
+  "explicacion": "B/C = 113.72/100 = 1.14 > 1: el proyecto conviene.",
+  "por_que_no": {
+   "0.88": "invierte el cociente.",
+   "13.72": "es el VPN."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-115"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 107,
+  "pregunta": "Una planta potabilizadora cuesta 1,000, dura 10 años y tiene costos de operación de 50 al año. Con tasa social de 10 %, ¿cuál es su costo anual equivalente?",
+  "opciones": [
+   "212.75",
+   "150.00",
+   "162.75"
+  ],
+  "respuesta": "212.75",
+  "explicacion": "CAE = 1,000 × 0.10/(1 − 1.1⁻¹⁰) + 50 = 162.75 + 50 = 212.75.",
+  "por_que_no": {
+   "150.00": "divide la inversión entre 10 años sin intereses.",
+   "162.75": "olvida sumar el costo de operación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-116"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 108,
+  "pregunta": "¿Qué representa la tasa social de descuento?",
+  "opciones": [
+   "La tasa de los Cetes",
+   "El costo de oportunidad para la sociedad de los recursos que usa el proyecto",
+   "La inflación"
+  ],
+  "respuesta": "El costo de oportunidad para la sociedad de los recursos que usa el proyecto",
+  "explicacion": "en México la SHCP la fija para evaluar proyectos de inversión pública.",
+  "por_que_no": {
+   "La tasa de los Cetes": "es una tasa de mercado.",
+   "La inflación": "es una tasa de precios."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-117"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 109,
+  "pregunta": "¿Por qué conviene el CAE para comparar alternativas con distinta vida útil?",
+  "opciones": [
+   "Porque ignora la inversión",
+   "Porque convierte todos los costos en un monto anual comparable",
+   "Porque usa solo el último año"
+  ],
+  "respuesta": "Porque convierte todos los costos en un monto anual comparable",
+  "explicacion": "el VP de alternativas con vidas distintas no es comparable directamente.",
+  "por_que_no": {
+   "Porque ignora la inversión": "la inversión se anualiza, no se ignora.",
+   "Porque usa solo el último año": "considera toda la vida útil."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-118"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 110,
+  "pregunta": "¿Qué mide un indicador de eficacia?",
+  "opciones": [
+   "La satisfacción de los usuarios",
+   "El costo por unidad producida",
+   "El grado de cumplimiento de los objetivos o metas"
+  ],
+  "respuesta": "El grado de cumplimiento de los objetivos o metas",
+  "explicacion": "compara lo logrado con lo programado.",
+  "por_que_no": {
+   "La satisfacción de los usuarios": "eso es calidad.",
+   "El costo por unidad producida": "eso es eficiencia."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "PRO-3.3-119"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 111,
+  "pregunta": "¿Qué mide un indicador de eficiencia?",
+  "opciones": [
+   "La capacidad de generar ingresos propios",
+   "El cumplimiento de metas",
+   "La relación entre los recursos utilizados y los productos obtenidos"
+  ],
+  "respuesta": "La relación entre los recursos utilizados y los productos obtenidos",
+  "explicacion": "por ejemplo, costo por beneficiario atendido.",
+  "por_que_no": {
+   "La capacidad de generar ingresos propios": "eso es economía.",
+   "El cumplimiento de metas": "eso es eficacia."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "PRO-3.3-120"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 112,
+  "pregunta": "¿Qué mide un indicador de economía, según Armijo (CEPAL)?",
+  "opciones": [
+   "La capacidad de generar y movilizar recursos financieros",
+   "La satisfacción del usuario",
+   "El cumplimiento de metas"
+  ],
+  "respuesta": "La capacidad de generar y movilizar recursos financieros",
+  "explicacion": "por ejemplo, la ejecución presupuestal o la recuperación de costos.",
+  "por_que_no": {
+   "La satisfacción del usuario": "eso es calidad.",
+   "El cumplimiento de metas": "eso es eficacia."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-121"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 113,
+  "pregunta": "\"Tiempo promedio de espera para recibir una consulta\" es un indicador de:",
+  "opciones": [
+   "Economía",
+   "Calidad",
+   "Eficacia"
+  ],
+  "respuesta": "Calidad",
+  "explicacion": "la oportunidad en la atención es un atributo de calidad.",
+  "por_que_no": {
+   "Economía": "no mide recursos financieros.",
+   "Eficacia": "no compara con una meta de cobertura."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-122"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 114,
+  "pregunta": "Un programa planeó entregar 5,000 becas y entregó 4,500. ¿Cuál es su indicador de eficacia?",
+  "opciones": [
+   "111 %",
+   "90 %",
+   "10 %"
+  ],
+  "respuesta": "90 %",
+  "explicacion": "4,500/5,000 = 90 % de cumplimiento.",
+  "por_que_no": {
+   "111 %": "invierte el cociente.",
+   "10 %": "es el porcentaje no cumplido."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-123"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 115,
+  "pregunta": "El programa gastó 9 millones de pesos para entregar 4,500 becas. ¿Cuál es el costo promedio por beca y qué dimensión mide?",
+  "opciones": [
+   "500 pesos; calidad",
+   "2,000 pesos; eficacia",
+   "2,000 pesos; eficiencia"
+  ],
+  "respuesta": "2,000 pesos; eficiencia",
+  "explicacion": "9,000,000/4,500 = 2,000; relaciona recursos y productos.",
+  "por_que_no": {
+   "500 pesos; calidad": "el cálculo es incorrecto.",
+   "2,000 pesos; eficacia": "el número es correcto, pero la eficacia mide cumplimiento de metas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-09",
+  "origen": "PRO-3.3-124"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 116,
+  "pregunta": "¿Qué ámbito de control mide un indicador de resultado final (impacto)?",
+  "opciones": [
+   "Las actividades realizadas",
+   "Los insumos usados",
+   "Los cambios en el bienestar de la población que se atribuyen al programa"
+  ],
+  "respuesta": "Los cambios en el bienestar de la población que se atribuyen al programa",
+  "explicacion": "corresponde al nivel de fin o propósito.",
+  "por_que_no": {
+   "Las actividades realizadas": "eso es un indicador de procesos.",
+   "Los insumos usados": "eso es un indicador de insumos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-125"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 117,
+  "pregunta": "¿Qué características debe tener un buen indicador según la metodología CREMA?",
+  "opciones": [
+   "Claro, relevante, económico, monitoreable y adecuado",
+   "Caro, rápido y exacto",
+   "Complejo y extenso"
+  ],
+  "respuesta": "Claro, relevante, económico, monitoreable y adecuado",
+  "explicacion": "son los criterios que usa el CONEVAL para validar indicadores.",
+  "por_que_no": {
+   "Caro, rápido y exacto": "no son los criterios.",
+   "Complejo y extenso": "se buscan indicadores sencillos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-126"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 118,
+  "pregunta": "En la MIR, un indicador de nivel componente suele medir:",
+  "opciones": [
+   "El presupuesto aprobado",
+   "El impacto de largo plazo",
+   "La cantidad o calidad de los bienes y servicios que entrega el programa"
+  ],
+  "respuesta": "La cantidad o calidad de los bienes y servicios que entrega el programa",
+  "explicacion": "por ejemplo, \"porcentaje de becas entregadas a tiempo\".",
+  "por_que_no": {
+   "El presupuesto aprobado": "el presupuesto no es un indicador de componente.",
+   "El impacto de largo plazo": "el impacto se mide en el fin."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-127"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 119,
+  "pregunta": "¿Qué es la línea base de un indicador?",
+  "opciones": [
+   "El valor del indicador antes de que el programa inicie, que sirve de punto de comparación",
+   "La meta final",
+   "El presupuesto mínimo"
+  ],
+  "respuesta": "El valor del indicador antes de que el programa inicie, que sirve de punto de comparación",
+  "explicacion": "permite medir el avance.",
+  "por_que_no": {
+   "La meta final": "la meta es el valor al que se quiere llegar.",
+   "El presupuesto mínimo": "no es un concepto presupuestal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-128"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 120,
+  "pregunta": "¿Para qué sirve la planificación estratégica en el sector público?",
+  "opciones": [
+   "Para definir misión, objetivos y prioridades y vincularlos con el presupuesto y los indicadores",
+   "Para sustituir la contabilidad",
+   "Para fijar precios de mercado"
+  ],
+  "respuesta": "Para definir misión, objetivos y prioridades y vincularlos con el presupuesto y los indicadores",
+  "explicacion": "es la base del presupuesto basado en resultados.",
+  "por_que_no": {
+   "Para sustituir la contabilidad": "no sustituye la contabilidad.",
+   "Para fijar precios de mercado": "no fija precios."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.3-129"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 121,
+  "pregunta": "Un hospital atiende más pacientes por médico, pero aumentan las quejas por mala atención. ¿Qué indican sus indicadores?",
+  "opciones": [
+   "Empeora la eficacia y mejora la economía",
+   "Mejoran la eficiencia y la calidad",
+   "Mejora la eficiencia y empeora la calidad"
+  ],
+  "respuesta": "Mejora la eficiencia y empeora la calidad",
+  "explicacion": "más producción por recurso, pero menor satisfacción.",
+  "por_que_no": {
+   "Empeora la eficacia y mejora la economía": "no se habla de metas ni de recursos financieros.",
+   "Mejoran la eficiencia y la calidad": "las quejas indican peor calidad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "social",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "PRO-3.3-130"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 122,
+  "pregunta": "¿Cuál es el VPN del proyecto a la TREMA de 12 %?",
+  "opciones": [
+   "500.00",
+   "1,133.28",
+   "133.28"
+  ],
+  "respuesta": "133.28",
+  "explicacion": "300/1.12 + 400/1.12² + 500/1.12³ + 300/1.12⁴ − 1,000 ≈ 1,133.28 − 1,000 = 133.28.",
+  "por_que_no": {
+   "500.00": "500 = 1,500 − 1,000 suma los flujos sin descontarlos.",
+   "1,133.28": "1,133.28 es el valor presente de los flujos, sin restar la inversión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "PRO-3.4-C01",
+  "formula": "F-PRO-10",
+  "origen": "PRO-3.4-001"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 123,
+  "pregunta": "La TIR del proyecto es aproximadamente 18.0 %. ¿Qué decisión se toma y por qué?",
+  "opciones": [
+   "Rechazar, porque la TIR es menor que 20 %",
+   "Aceptar, porque la TIR (18.0 %) supera la TREMA (12 %), lo que coincide con un VPN positivo",
+   "Aceptar solo si la TIR fuera igual a la TREMA"
+  ],
+  "respuesta": "Aceptar, porque la TIR (18.0 %) supera la TREMA (12 %), lo que coincide con un VPN positivo",
+  "explicacion": "si TIR > TREMA, el proyecto rinde más que el mínimo exigido.",
+  "por_que_no": {
+   "Rechazar, porque la TIR es menor que 20 %": "la referencia es la TREMA de los inversionistas, no un 20 % arbitrario.",
+   "Aceptar solo si la TIR fuera igual a la TREMA": "con TIR = TREMA el VPN sería cero (indiferencia)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "PRO-3.4-C01",
+  "formula": "F-PRO-10",
+  "origen": "PRO-3.4-002"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 124,
+  "pregunta": "¿Cuál es el periodo de recuperación simple (sin descontar) de la inversión?",
+  "opciones": [
+   "2 años",
+   "3.3 años",
+   "2.6 años"
+  ],
+  "respuesta": "2.6 años",
+  "explicacion": "en 2 años se recuperan 700; faltan 300 de los 500 del año 3: 2 + 300/500 = 2.6 años.",
+  "por_que_no": {
+   "2 años": "al final del año 2 solo se han recuperado 700 de 1,000.",
+   "3.3 años": "no corresponde a la acumulación de los flujos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "PRO-3.4-C01",
+  "formula": "F-PRO-11",
+  "origen": "PRO-3.4-003"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 125,
+  "pregunta": "¿Cuál es el índice de rentabilidad (VP de los flujos / inversión)?",
+  "opciones": [
+   "1.13",
+   "0.13",
+   "1.50"
+  ],
+  "respuesta": "1.13",
+  "explicacion": "IR = 1,133.28/1,000 ≈ 1.13 > 1, coherente con el VPN positivo.",
+  "por_que_no": {
+   "0.13": "0.13 = VPN/inversión; al índice le falta sumar 1.",
+   "1.50": "1.50 = 1,500/1,000 no descuenta los flujos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "PRO-3.4-C01",
+  "formula": "F-PRO-11",
+  "origen": "PRO-3.4-004"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 126,
+  "pregunta": "¿Qué significa que un proyecto tenga un VPN igual a cero?",
+  "opciones": [
+   "Que pierde dinero",
+   "Que no genera ningún flujo de efectivo",
+   "Que rinde exactamente la tasa de descuento (TREMA): recupera la inversión y el costo de oportunidad, sin excedente"
+  ],
+  "respuesta": "Que rinde exactamente la tasa de descuento (TREMA): recupera la inversión y el costo de oportunidad, sin excedente",
+  "explicacion": "con VPN = 0, la TIR es igual a la tasa de descuento.",
+  "por_que_no": {
+   "Que pierde dinero": "no pierde dinero; gana exactamente lo mínimo exigido.",
+   "Que no genera ningún flujo de efectivo": "sí genera flujos, pero solo alcanzan para cubrir la inversión y la tasa exigida."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-10",
+  "origen": "PRO-3.4-005"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 127,
+  "pregunta": "¿Qué es la TIR de un proyecto?",
+  "opciones": [
+   "La tasa de interés que cobra el banco",
+   "La tasa de descuento que hace que el VPN sea igual a cero",
+   "La utilidad neta dividida entre las ventas"
+  ],
+  "respuesta": "La tasa de descuento que hace que el VPN sea igual a cero",
+  "explicacion": "es el rendimiento que genera el propio proyecto.",
+  "por_que_no": {
+   "La tasa de interés que cobra el banco": "la tasa del banco es un costo de financiamiento.",
+   "La utilidad neta dividida entre las ventas": "eso es el margen neto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-10",
+  "origen": "PRO-3.4-006"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 128,
+  "pregunta": "Al aumentar la tasa de descuento, el VPN de un proyecto convencional (inversión inicial y luego flujos positivos):",
+  "opciones": [
+   "Disminuye",
+   "No cambia",
+   "Aumenta"
+  ],
+  "respuesta": "Disminuye",
+  "explicacion": "por eso el VPN cruza el cero justo en la TIR.",
+  "por_que_no": {
+   "No cambia": "el VPN depende de la tasa.",
+   "Aumenta": "los flujos futuros valen menos hoy con una tasa mayor."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-10",
+  "origen": "PRO-3.4-007"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 129,
+  "pregunta": "Un proyecto requiere 500 hoy y genera 200 al final de cada uno de los siguientes 3 años. Con una TREMA de 10 %, ¿cuál es su VPN y qué se decide?",
+  "opciones": [
+   "−2.63: rechazar, porque no alcanza a cubrir la TREMA",
+   "100.00: aceptar",
+   "497.37: aceptar"
+  ],
+  "respuesta": "−2.63: rechazar, porque no alcanza a cubrir la TREMA",
+  "explicacion": "200 × [1 − (1.1)⁻³]/0.1 ≈ 497.37; VPN = 497.37 − 500 ≈ −2.63 < 0.",
+  "por_que_no": {
+   "100.00: aceptar": "100 = 600 − 500 no descuenta los flujos.",
+   "497.37: aceptar": "497.37 es el VP de los flujos, sin restar la inversión."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-10",
+  "origen": "PRO-3.4-008"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 130,
+  "pregunta": "Selecciona las DOS limitaciones conocidas de la TIR.",
+  "opciones": [
+   "Puede haber varias TIR si los flujos cambian de signo más de una vez.",
+   "No considera el valor del dinero en el tiempo.",
+   "Puede ordenar mal proyectos mutuamente excluyentes de distinta escala."
+  ],
+  "respuesta": [
+   "Puede haber varias TIR si los flujos cambian de signo más de una vez.",
+   "Puede ordenar mal proyectos mutuamente excluyentes de distinta escala."
+  ],
+  "explicacion": "con flujos no convencionales puede haber más de una tasa que anule el VPN. por eso, entre excluyentes, se prefiere el VPN.",
+  "por_que_no": {
+   "No considera el valor del dinero en el tiempo.": "la TIR sí descuenta los flujos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 3,
+  "formula": "F-PRO-10",
+  "origen": "PRO-3.4-009"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 131,
+  "pregunta": "¿Cuál es la principal debilidad del periodo de recuperación simple (PRI)?",
+  "opciones": [
+   "Siempre da el mismo resultado que el VPN",
+   "Ignora el valor del dinero en el tiempo y los flujos posteriores a la recuperación",
+   "Es muy difícil de calcular"
+  ],
+  "respuesta": "Ignora el valor del dinero en el tiempo y los flujos posteriores a la recuperación",
+  "explicacion": "un proyecto puede recuperarse rápido y generar poco después, o al revés.",
+  "por_que_no": {
+   "Siempre da el mismo resultado que el VPN": "puede contradecir al VPN.",
+   "Es muy difícil de calcular": "es el indicador más sencillo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-11",
+  "origen": "PRO-3.4-010"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 132,
+  "pregunta": "Una inversión de 90,000 genera flujos constantes de 30,000 al año. ¿Cuál es su periodo de recuperación simple?",
+  "opciones": [
+   "0.33 años",
+   "3 años",
+   "2.7 años"
+  ],
+  "respuesta": "3 años",
+  "explicacion": "90,000/30,000 = 3 años.",
+  "por_que_no": {
+   "0.33 años": "invierte el cociente.",
+   "2.7 años": "no corresponde a los datos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-11",
+  "origen": "PRO-3.4-011"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 133,
+  "pregunta": "¿Qué estudio de un proyecto de inversión determina la demanda, la oferta, el precio y la comercialización del producto?",
+  "opciones": [
+   "Estudio técnico",
+   "Estudio financiero",
+   "Estudio de mercado"
+  ],
+  "respuesta": "Estudio de mercado",
+  "explicacion": "cuantifica cuánto se puede vender y a qué precio.",
+  "por_que_no": {
+   "Estudio técnico": "el técnico define tamaño, localización, proceso e ingeniería.",
+   "Estudio financiero": "el financiero ordena los costos e ingresos y calcula la rentabilidad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "PRO-3.4-012"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 134,
+  "pregunta": "Definir el tamaño óptimo de la planta, su localización y el proceso productivo corresponde al estudio:",
+  "opciones": [
+   "Organizacional",
+   "Técnico",
+   "De mercado"
+  ],
+  "respuesta": "Técnico",
+  "explicacion": "el estudio técnico resuelve dónde, cuánto, cuándo, cómo y con qué producir.",
+  "por_que_no": {
+   "Organizacional": "el organizacional define la estructura y el personal.",
+   "De mercado": "el de mercado estima la demanda."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "PRO-3.4-013"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 135,
+  "pregunta": "¿Por qué el estudio de mercado suele hacerse antes que el técnico y el financiero?",
+  "opciones": [
+   "Porque es el más barato",
+   "Porque la demanda estimada determina el tamaño del proyecto y los ingresos esperados",
+   "Porque la ley lo exige"
+  ],
+  "respuesta": "Porque la demanda estimada determina el tamaño del proyecto y los ingresos esperados",
+  "explicacion": "si no hay mercado suficiente, no tiene sentido diseñar la planta ni calcular la rentabilidad.",
+  "por_que_no": {
+   "Porque es el más barato": "el orden responde a la lógica del proyecto, no a su costo.",
+   "Porque la ley lo exige": "no es un requisito legal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.4-014"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 136,
+  "pregunta": "Selecciona los DOS elementos que forman parte del estudio financiero de un proyecto.",
+  "opciones": [
+   "La inversión inicial y el capital de trabajo",
+   "La encuesta a consumidores potenciales",
+   "El estado de resultados proforma y los flujos de efectivo"
+  ],
+  "respuesta": [
+   "La inversión inicial y el capital de trabajo",
+   "El estado de resultados proforma y los flujos de efectivo"
+  ],
+  "explicacion": "el estudio financiero cuantifica la inversión total. con los estados proforma se obtienen los flujos para calcular VPN y TIR.",
+  "por_que_no": {
+   "La encuesta a consumidores potenciales": "la encuesta es parte del estudio de mercado."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.4-015"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 137,
+  "pregunta": "Al construir el flujo de efectivo de un proyecto, ¿cómo se trata la depreciación?",
+  "opciones": [
+   "Se resta dos veces",
+   "Se ignora por completo",
+   "Se resta para calcular el impuesto y luego se suma, porque no es salida de efectivo"
+  ],
+  "respuesta": "Se resta para calcular el impuesto y luego se suma, porque no es salida de efectivo",
+  "explicacion": "la depreciación reduce el ISR (escudo fiscal), pero no es un desembolso.",
+  "por_que_no": {
+   "Se resta dos veces": "restarla dos veces subestimaría el flujo.",
+   "Se ignora por completo": "ignorarla haría que se calcularan mal los impuestos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-10",
+  "origen": "PRO-3.4-016"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 138,
+  "pregunta": "Un proyecto tiene ingresos anuales de 1,000, costos de operación de 600 y depreciación de 100. Con ISR de 30 %, ¿cuál es su flujo neto de efectivo anual?",
+  "opciones": [
+   "300",
+   "210",
+   "310"
+  ],
+  "respuesta": "310",
+  "explicacion": "utilidad neta = (1,000 − 600 − 100)(0.7) = 210; flujo = 210 + 100 = 310.",
+  "por_que_no": {
+   "300": "300 = 1,000 − 600 − 100 es la utilidad antes de impuestos.",
+   "210": "210 es la utilidad neta; falta sumar la depreciación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-10",
+  "origen": "PRO-3.4-017"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 139,
+  "pregunta": "El año pasado una empresa pagó 50,000 por un estudio de mercado para el proyecto que ahora evalúa. ¿Cómo se trata ese gasto en el flujo del proyecto?",
+  "opciones": [
+   "No se incluye: es un costo hundido que ya se pagó, se haga o no el proyecto",
+   "Se incluye como inversión inicial",
+   "Se incluye como ingreso"
+  ],
+  "respuesta": "No se incluye: es un costo hundido que ya se pagó, se haga o no el proyecto",
+  "explicacion": "los costos hundidos son irrelevantes para decidir.",
+  "por_que_no": {
+   "Se incluye como inversión inicial": "solo cuentan los flujos que cambian con la decisión.",
+   "Se incluye como ingreso": "no es ingreso."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.4-018"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 140,
+  "pregunta": "Al final del horizonte de evaluación, ¿qué se suma al último flujo del proyecto?",
+  "opciones": [
+   "Toda la inversión inicial",
+   "El valor de rescate de los activos y la recuperación del capital de trabajo",
+   "Los costos hundidos"
+  ],
+  "respuesta": "El valor de rescate de los activos y la recuperación del capital de trabajo",
+  "explicacion": "los activos conservan valor y el capital de trabajo invertido se recupera.",
+  "por_que_no": {
+   "Toda la inversión inicial": "la inversión no se recupera completa, salvo lo que valgan los activos.",
+   "Los costos hundidos": "los costos hundidos no se consideran."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.4-019"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 141,
+  "pregunta": "Un proyecto tiene costos fijos anuales de 200,000, precio de venta de 50 y costo variable unitario de 30. ¿Cuál es su punto de equilibrio en unidades?",
+  "opciones": [
+   "10,000",
+   "6,667",
+   "4,000"
+  ],
+  "respuesta": "10,000",
+  "explicacion": "PE = CF/(P − CVu) = 200,000/(50 − 30) = 10,000 unidades.",
+  "por_que_no": {
+   "6,667": "6,667 = 200,000/30 divide entre el costo variable.",
+   "4,000": "4,000 = 200,000/50 ignora el costo variable."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-13",
+  "origen": "PRO-3.4-024"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 142,
+  "pregunta": "Con los mismos datos (CF = 200,000, P = 50, CVu = 30), ¿cuántas unidades debe vender para obtener una utilidad de 60,000?",
+  "opciones": [
+   "11,200",
+   "12,000",
+   "13,000"
+  ],
+  "respuesta": "13,000",
+  "explicacion": "(200,000 + 60,000)/20 = 13,000 unidades.",
+  "por_que_no": {
+   "11,200": "11,200 no corresponde a la fórmula.",
+   "12,000": "12,000 = 10,000 + 2,000 suma unidades sin aplicar el margen de contribución."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-13",
+  "origen": "PRO-3.4-025"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 143,
+  "pregunta": "¿Para qué sirve el análisis de sensibilidad en la evaluación de un proyecto?",
+  "opciones": [
+   "Para ver cómo cambian el VPN o la TIR si varían variables clave como el precio, la demanda o los costos",
+   "Para calcular los impuestos",
+   "Para elegir el nombre del producto"
+  ],
+  "respuesta": "Para ver cómo cambian el VPN o la TIR si varían variables clave como el precio, la demanda o los costos",
+  "explicacion": "identifica las variables más críticas y el riesgo del proyecto.",
+  "por_que_no": {
+   "Para calcular los impuestos": "los impuestos se calculan en el estudio financiero.",
+   "Para elegir el nombre del producto": "no tiene que ver con el nombre."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.4-026"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 144,
+  "pregunta": "En el análisis de escenarios, un proyecto tiene VPN de 500 (optimista), 120 (más probable) y −300 (pesimista). ¿Qué conclusión es la más adecuada?",
+  "opciones": [
+   "El proyecto es rentable en todos los casos",
+   "El proyecto debe rechazarse porque existe un escenario negativo",
+   "El proyecto es rentable en el escenario más probable, pero tiene riesgo de pérdida; conviene evaluar la probabilidad del escenario pesimista"
+  ],
+  "respuesta": "El proyecto es rentable en el escenario más probable, pero tiene riesgo de pérdida; conviene evaluar la probabilidad del escenario pesimista",
+  "explicacion": "los escenarios muestran el rango de resultados y ayudan a medir el riesgo.",
+  "por_que_no": {
+   "El proyecto es rentable en todos los casos": "en el escenario pesimista el VPN es negativo.",
+   "El proyecto debe rechazarse porque existe un escenario negativo": "casi todo proyecto tiene algún escenario negativo; importa su probabilidad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "PRO-3.4-027"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 145,
+  "pregunta": "¿Qué estudio del proyecto define la estructura de la organización, el personal y los aspectos legales?",
+  "opciones": [
+   "El estudio de mercado",
+   "El estudio organizacional y legal",
+   "El estudio técnico"
+  ],
+  "respuesta": "El estudio organizacional y legal",
+  "explicacion": "determina la estructura administrativa y el marco legal.",
+  "por_que_no": {
+   "El estudio de mercado": "el de mercado estudia oferta, demanda y precios.",
+   "El estudio técnico": "el técnico define tamaño, localización y proceso."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "PRO-3.4-101"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 146,
+  "pregunta": "Ingresos 1,000; costos de operación 600; depreciación 100; ISR 30 %. ¿Cuál es el flujo neto de efectivo de operación?",
+  "opciones": [
+   "210",
+   "310",
+   "280"
+  ],
+  "respuesta": "310",
+  "explicacion": "utilidad = 300; después de impuestos 210; se suma la depreciación: 310.",
+  "por_que_no": {
+   "210": "no suma la depreciación.",
+   "280": "calcula impuestos sin descontar la depreciación (400 × 0.7)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-10",
+  "origen": "PRO-3.4-102"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 147,
+  "pregunta": "¿Por qué se incluye el capital de trabajo en la inversión inicial de un proyecto?",
+  "opciones": [
+   "Porque es un gasto de publicidad",
+   "Porque se deprecia",
+   "Porque se necesitan recursos para inventarios y cuentas por cobrar antes de recibir ingresos"
+  ],
+  "respuesta": "Porque se necesitan recursos para inventarios y cuentas por cobrar antes de recibir ingresos",
+  "explicacion": "se recupera al final del horizonte.",
+  "por_que_no": {
+   "Porque es un gasto de publicidad": "no es un gasto de operación.",
+   "Porque se deprecia": "el capital de trabajo no se deprecia."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.4-103"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 148,
+  "pregunta": "Un terreno que la empresa ya posee y que podría rentar en 20,000 al año se usará en el proyecto. ¿Cómo se trata?",
+  "opciones": [
+   "No se incluye porque ya es de la empresa",
+   "Se incluye su costo de oportunidad: 20,000 al año",
+   "Se incluye su precio de compra original"
+  ],
+  "respuesta": "Se incluye su costo de oportunidad: 20,000 al año",
+  "explicacion": "al usarlo, la empresa deja de ganar esa renta.",
+  "por_que_no": {
+   "No se incluye porque ya es de la empresa": "tiene un uso alternativo con valor.",
+   "Se incluye su precio de compra original": "el precio histórico es un costo hundido."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.4-104"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 149,
+  "pregunta": "¿Qué determina el estudio técnico?",
+  "opciones": [
+   "El tamaño óptimo, la localización, la ingeniería y el proceso productivo",
+   "La demanda potencial",
+   "El precio de las acciones"
+  ],
+  "respuesta": "El tamaño óptimo, la localización, la ingeniería y el proceso productivo",
+  "explicacion": "define cómo y dónde se producirá.",
+  "por_que_no": {
+   "La demanda potencial": "eso es del estudio de mercado.",
+   "El precio de las acciones": "no es parte del estudio técnico."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.4-105"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 150,
+  "pregunta": "¿Qué se incluye en el estudio de mercado de un proyecto?",
+  "opciones": [
+   "Análisis de la demanda, la oferta, los precios y la comercialización",
+   "La depreciación de los activos",
+   "La estructura de la deuda"
+  ],
+  "respuesta": "Análisis de la demanda, la oferta, los precios y la comercialización",
+  "explicacion": "determina si hay demanda insatisfecha y a qué precio.",
+  "por_que_no": {
+   "La depreciación de los activos": "eso es financiero.",
+   "La estructura de la deuda": "eso es financiero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.4-106"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 151,
+  "pregunta": "¿Qué es el valor de rescate (valor de desecho) de un proyecto?",
+  "opciones": [
+   "La depreciación del primer año",
+   "El costo de la inversión inicial",
+   "El valor de los activos al final del horizonte de evaluación, que se suma al último flujo"
+  ],
+  "respuesta": "El valor de los activos al final del horizonte de evaluación, que se suma al último flujo",
+  "explicacion": "representa lo que valen los activos (y el capital de trabajo) al terminar el horizonte.",
+  "por_que_no": {
+   "La depreciación del primer año": "no es la depreciación.",
+   "El costo de la inversión inicial": "es lo contrario."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ciclo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "PRO-3.4-107"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 152,
+  "pregunta": "Un proyecto invierte 1,000 y genera 300, 400 y 500 en los años 1 a 3. Con TREMA de 10 %, ¿cuál es el VPN?",
+  "opciones": [
+   "−21.04",
+   "200.00",
+   "21.04"
+  ],
+  "respuesta": "−21.04",
+  "explicacion": "272.73 + 330.58 + 375.66 − 1,000 = −21.04. Se rechaza.",
+  "por_que_no": {
+   "200.00": "suma los flujos sin descontar.",
+   "21.04": "el signo es negativo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-10",
+  "origen": "PRO-3.4-108"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 153,
+  "pregunta": "Con los flujos anteriores (−1,000; 300; 400; 500), ¿cuál es el periodo de recuperación simple?",
+  "opciones": [
+   "3 años",
+   "2.6 años",
+   "2.4 años"
+  ],
+  "respuesta": "2.6 años",
+  "explicacion": "al año 2 se acumulan 700; faltan 300 de los 500 del año 3: 2 + 0.6 = 2.6.",
+  "por_que_no": {
+   "3 años": "redondea al año completo.",
+   "2.4 años": "no corresponde."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-11",
+  "origen": "PRO-3.4-109"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 154,
+  "pregunta": "Dos proyectos mutuamente excluyentes: A tiene mayor TIR y B mayor VPN a la TREMA. ¿Cuál se elige?",
+  "opciones": [
+   "B, el de mayor VPN",
+   "A, el de mayor TIR",
+   "Ninguno"
+  ],
+  "respuesta": "B, el de mayor VPN",
+  "explicacion": "el VPN mide la riqueza que se crea; la TIR puede engañar por escala o por el patrón de flujos.",
+  "por_que_no": {
+   "A, el de mayor TIR": "la TIR no considera el tamaño de la inversión.",
+   "Ninguno": "ambos pueden ser rentables."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-PRO-10",
+  "origen": "PRO-3.4-110"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 155,
+  "pregunta": "¿Qué indica un índice de rentabilidad (VP de flujos / inversión) de 1.25?",
+  "opciones": [
+   "Que el proyecto pierde 25 %",
+   "Que por cada peso invertido se recuperan 1.25 en valor presente; el VPN es positivo",
+   "Que la TIR es 25 %"
+  ],
+  "respuesta": "Que por cada peso invertido se recuperan 1.25 en valor presente; el VPN es positivo",
+  "explicacion": "IR > 1 equivale a VPN > 0.",
+  "por_que_no": {
+   "Que el proyecto pierde 25 %": "es una ganancia, no una pérdida.",
+   "Que la TIR es 25 %": "el IR no es la TIR."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "vpn-tir",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-11",
+  "origen": "PRO-3.4-111"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 156,
+  "pregunta": "Costos fijos 60,000; precio 25; costo variable unitario 10. ¿Cuál es el punto de equilibrio en unidades?",
+  "opciones": [
+   "6,000",
+   "2,400",
+   "4,000"
+  ],
+  "respuesta": "4,000",
+  "explicacion": "60,000/(25 − 10) = 4,000.",
+  "por_que_no": {
+   "6,000": "divide entre el costo variable.",
+   "2,400": "divide entre el precio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-13",
+  "origen": "PRO-3.4-123"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 157,
+  "pregunta": "Con los mismos datos, ¿cuál es el punto de equilibrio en pesos?",
+  "opciones": [
+   "100,000",
+   "60,000",
+   "40,000"
+  ],
+  "respuesta": "100,000",
+  "explicacion": "4,000 × 25 = 100,000 (o 60,000/(1 − 10/25)).",
+  "por_que_no": {
+   "60,000": "son los costos fijos.",
+   "40,000": "es el costo variable total en el equilibrio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-13",
+  "origen": "PRO-3.4-124"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 158,
+  "pregunta": "Con CF = 60,000, P = 25 y CVu = 10, ¿cuántas unidades se deben vender para ganar 30,000?",
+  "opciones": [
+   "2,000",
+   "4,000",
+   "6,000"
+  ],
+  "respuesta": "6,000",
+  "explicacion": "(60,000 + 30,000)/15 = 6,000.",
+  "por_que_no": {
+   "2,000": "solo cubre la utilidad deseada, sin los fijos.",
+   "4,000": "es el punto de equilibrio sin utilidad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-13",
+  "origen": "PRO-3.4-125"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 159,
+  "pregunta": "Con P = 25 y CVu = 10, ¿cuál es el margen de contribución en porcentaje?",
+  "opciones": [
+   "15 %",
+   "40 %",
+   "60 %"
+  ],
+  "respuesta": "60 %",
+  "explicacion": "(25 − 10)/25 = 60 %.",
+  "por_que_no": {
+   "15 %": "es el margen en pesos, no en porcentaje.",
+   "40 %": "es la razón de costo variable."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-PRO-13",
+  "origen": "PRO-3.4-126"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 160,
+  "pregunta": "Las ventas previstas son 5,000 unidades y el punto de equilibrio 4,000. ¿Cuál es el margen de seguridad?",
+  "opciones": [
+   "80 %",
+   "25 %",
+   "20 %"
+  ],
+  "respuesta": "20 %",
+  "explicacion": "(5,000 − 4,000)/5,000 = 20 %: las ventas pueden caer 20 % sin pérdidas.",
+  "por_que_no": {
+   "80 %": "es el equilibrio entre las ventas.",
+   "25 %": "divide entre el punto de equilibrio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-13",
+  "origen": "PRO-3.4-127"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 161,
+  "pregunta": "¿Qué muestra el análisis de sensibilidad de un proyecto?",
+  "opciones": [
+   "Cómo cambia el VPN cuando varía una variable, manteniendo las demás constantes",
+   "El VPN de todos los escenarios a la vez",
+   "La probabilidad de quiebra exacta"
+  ],
+  "respuesta": "Cómo cambia el VPN cuando varía una variable, manteniendo las demás constantes",
+  "explicacion": "identifica las variables críticas.",
+  "por_que_no": {
+   "El VPN de todos los escenarios a la vez": "eso es análisis de escenarios.",
+   "La probabilidad de quiebra exacta": "no calcula probabilidades por sí mismo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.4-128"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 162,
+  "pregunta": "¿Qué diferencia hay entre análisis de sensibilidad y de escenarios?",
+  "opciones": [
+   "El de escenarios cambia varias variables a la vez (optimista, base, pesimista)",
+   "Son idénticos",
+   "El de sensibilidad usa simulación Monte Carlo siempre"
+  ],
+  "respuesta": "El de escenarios cambia varias variables a la vez (optimista, base, pesimista)",
+  "explicacion": "la sensibilidad cambia una variable a la vez.",
+  "por_que_no": {
+   "Son idénticos": "tienen diferencias.",
+   "El de sensibilidad usa simulación Monte Carlo siempre": "Monte Carlo es otra técnica."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.4-129"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 163,
+  "pregunta": "Un proyecto tiene VPN de 500 (optimista, 25 %), 120 (base, 50 %) y −200 (pesimista, 25 %). ¿Cuál es el VPN esperado?",
+  "opciones": [
+   "135",
+   "140",
+   "120"
+  ],
+  "respuesta": "135",
+  "explicacion": "0.25 × 500 + 0.5 × 120 + 0.25 × (−200) = 125 + 60 − 50 = 135.",
+  "por_que_no": {
+   "140": "promedio simple de los tres.",
+   "120": "es solo el escenario base."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.4-130"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 164,
+  "pregunta": "¿Qué es el apalancamiento operativo?",
+  "opciones": [
+   "El uso de deuda para financiar el proyecto",
+   "El efecto de los costos fijos: un cambio en ventas produce un cambio mayor en la utilidad de operación",
+   "La rotación de inventarios"
+  ],
+  "respuesta": "El efecto de los costos fijos: un cambio en ventas produce un cambio mayor en la utilidad de operación",
+  "explicacion": "cuanto más altos los costos fijos, mayor el riesgo operativo.",
+  "por_que_no": {
+   "El uso de deuda para financiar el proyecto": "eso es apalancamiento financiero.",
+   "La rotación de inventarios": "es una razón de actividad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "PRO-3.4-131"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 165,
+  "pregunta": "Si aumentan los costos fijos y todo lo demás se mantiene, ¿qué pasa con el punto de equilibrio?",
+  "opciones": [
+   "Aumenta",
+   "Disminuye",
+   "No cambia"
+  ],
+  "respuesta": "Aumenta",
+  "explicacion": "se necesitan más unidades para cubrirlos.",
+  "por_que_no": {
+   "Disminuye": "es lo contrario.",
+   "No cambia": "depende de los costos fijos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-PRO-13",
+  "origen": "PRO-3.4-132"
+ },
+ {
+  "area": "Proyectos de inversión",
+  "num": 166,
+  "pregunta": "¿Qué indica un VPN que se vuelve negativo con una baja de 3 % en el precio?",
+  "opciones": [
+   "Que el proyecto no tiene riesgo",
+   "Que el precio es una variable crítica y el proyecto es muy sensible a ella",
+   "Que el precio no importa"
+  ],
+  "respuesta": "Que el precio es una variable crítica y el proyecto es muy sensible a ella",
+  "explicacion": "conviene asegurar el precio o reconsiderar el proyecto.",
+  "por_que_no": {
+   "Que el proyecto no tiene riesgo": "revela un riesgo alto.",
+   "Que el precio no importa": "el precio es determinante."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "riesgo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "PRO-3.4-133"
+ }
+]

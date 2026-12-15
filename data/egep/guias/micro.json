@@ -1,0 +1,569 @@
+{
+ "area": "Microeconomía",
+ "lecciones": [
+  {
+   "tema": "preferencias",
+   "titulo": "Preferencias, utilidad y curvas de indiferencia",
+   "objetivo": "Identificar cómo se representan los gustos del consumidor con funciones de utilidad y curvas de indiferencia, y calcular la utilidad marginal y la tasa marginal de sustitución.",
+   "secciones": [
+    {
+     "titulo": "Supuestos sobre las preferencias",
+     "texto": "La teoría del consumidor parte de tres supuestos:\n• **Completitud:** el consumidor puede comparar cualquier par de canastas.\n• **Transitividad:** si prefiere A a B y B a C, entonces prefiere A a C.\n• **No saciedad (monotonicidad):** más de un bien deseable es mejor que menos.\nCon ellos, las preferencias se pueden representar con una **función de utilidad** U(x1, x2), que asigna un número más alto a las canastas preferidas."
+    },
+    {
+     "titulo": "Utilidad ordinal y utilidad marginal",
+     "texto": "La utilidad es **ordinal**: solo importa el orden, no el número. Por eso cualquier transformación creciente (por ejemplo 2U + 10 o ln U) representa las mismas preferencias.\nLa **utilidad marginal** es lo que agrega una unidad más de un bien: UMg = ΔUT/ΔQ, o la derivada parcial ∂U/∂x. Suele ser **decreciente**: la primera rebanada de pizza da más satisfacción que la cuarta."
+    },
+    {
+     "titulo": "Curvas de indiferencia y TMS",
+     "texto": "Una **curva de indiferencia** reúne las canastas que dan la misma utilidad. Con bienes deseables tiene pendiente negativa, las más alejadas del origen son mejores y dos curvas nunca se cortan.\nSu pendiente es la **tasa marginal de sustitución**: TMS = UMg1/UMg2, cuánto del bien 2 está dispuesto a dar el consumidor por una unidad más del bien 1.\nCasos típicos:\n• **Sustitutos perfectos** (U = a·x1 + b·x2): rectas, TMS constante.\n• **Complementos perfectos** (U = mín{x1, x2}): forma de L.\n• **Cobb-Douglas** (U = x1^a·x2^b): curvas convexas; la TMS disminuye al avanzar sobre la curva."
+    }
+   ],
+   "clave": [
+    "Completitud, transitividad y no saciedad permiten usar funciones de utilidad.",
+    "La utilidad es ordinal.",
+    "TMS = UMg1/UMg2 es la pendiente (en valor absoluto) de la curva de indiferencia."
+   ],
+   "ejemplo": {
+    "enunciado": "Con U = x1 · x2, calcula la TMS en la canasta (2, 8).",
+    "solucion": "UMg1 = x2 = 8 y UMg2 = x1 = 2. TMS = 8/2 = 4: el consumidor daría 4 unidades del bien 2 por una más del bien 1.",
+    "pasos": [
+     "Utilidades marginales: UMg1 = ∂U/∂x1 = x2 = 8 y UMg2 = ∂U/∂x2 = x1 = 2.",
+     "TMS = UMg1/UMg2 = 8/2 = 4.",
+     "Interpretación: en esa canasta el consumidor está dispuesto a dar 4 unidades del bien 2 por una unidad más del bien 1."
+    ]
+   },
+   "errores": [
+    "Confundir utilidad total con utilidad marginal.",
+    "Invertir la TMS (calcular UMg2/UMg1).",
+    "Creer que la utilidad de 20 \"vale el doble\" que la de 10: es solo un orden."
+   ],
+   "comprueba": [
+    {
+     "a": "Si las preferencias son monótonas, las curvas de indiferencia tienen pendiente negativa.",
+     "v": true,
+     "por": "Para mantener la utilidad, si recibes más de un bien debes tener menos del otro."
+    },
+    {
+     "a": "Dos curvas de indiferencia de un mismo consumidor pueden cruzarse si los bienes son sustitutos perfectos.",
+     "v": false,
+     "por": "Nunca se cruzan: violaría la transitividad y la monotonía."
+    },
+    {
+     "a": "Con complementarios perfectos, U = mín(x1, x2), las curvas tienen forma de L.",
+     "v": true,
+     "por": "El vértice está donde x1 = x2; agregar solo un bien no aumenta la utilidad."
+    },
+    {
+     "a": "Una transformación monótona creciente de la utilidad cambia la TMS.",
+     "v": false,
+     "por": "La TMS no cambia, porque el orden de las canastas es el mismo."
+    }
+   ]
+  },
+  {
+   "tema": "presupuesto",
+   "titulo": "Restricción presupuestaria e impuestos",
+   "objetivo": "Calcular y graficar el conjunto presupuestario e interpretar cómo lo modifican los cambios en ingreso, precios, impuestos y subsidios.",
+   "secciones": [
+    {
+     "titulo": "La recta presupuestaria",
+     "texto": "Con ingreso m y precios p1 y p2, el consumidor puede comprar las canastas que cumplen **p1·x1 + p2·x2 ≤ m**. La recta presupuestaria es p1·x1 + p2·x2 = m.\n• Cortes con los ejes: x1 máx = m/p1 y x2 máx = m/p2.\n• Pendiente: −p1/p2, el **precio relativo** o costo de oportunidad del bien 1 en unidades del bien 2."
+    },
+    {
+     "titulo": "Cambios en ingreso y precios",
+     "texto": "• Si sube el ingreso, la recta se desplaza **en paralelo** hacia afuera.\n• Si sube un precio, la recta **gira** sobre el corte del otro bien y se vuelve más empinada o más plana.\n• Si el ingreso y todos los precios se multiplican por el mismo número, el conjunto **no cambia**."
+    },
+    {
+     "titulo": "Impuestos y subsidios",
+     "texto": "• **Impuesto a la cantidad** (t por unidad del bien 1): el precio pasa a p1 + t.\n• **Impuesto ad valorem** (tasa τ): el precio pasa a p1(1 + τ).\n• **Impuesto de suma fija** T: el ingreso pasa a m − T; la recta se mueve en paralelo y **no cambia el precio relativo**.\n• Un **subsidio** funciona al revés: reduce el precio o aumenta el ingreso."
+    }
+   ],
+   "clave": [
+    "x máx = m/p.",
+    "La pendiente es −p1/p2.",
+    "Los impuestos a un bien giran la recta; el de suma fija la desplaza en paralelo."
+   ],
+   "ejemplo": {
+    "enunciado": "m = 600, p1 = 10 y p2 = 20. Se aplica un impuesto ad valorem de 20 % al bien 1. ¿Cuál es la nueva cantidad máxima del bien 1?",
+    "solucion": "Nuevo p1 = 10 × 1.2 = 12. x1 máx = 600/12 = 50 (antes eran 60). El corte del bien 2 sigue en 600/20 = 30.",
+    "pasos": [
+     "Con el impuesto ad valorem el precio que paga el consumidor sube: p1 = 10 × (1 + 0.20) = 12.",
+     "Corte del bien 1: x1 máx = m/p1 = 600/12 = 50 (antes 600/10 = 60).",
+     "El bien 2 no cambia: su corte sigue en 600/20 = 30. La recta gira hacia adentro sobre el eje del bien 1."
+    ]
+   },
+   "errores": [
+    "Restar el impuesto del ingreso cuando grava un solo bien.",
+    "Creer que un impuesto de suma fija cambia el precio relativo.",
+    "Olvidar que la pendiente usa p1/p2, no p2/p1."
+   ],
+   "comprueba": [
+    {
+     "a": "Si el ingreso y todos los precios se duplican, la recta presupuestaria no cambia.",
+     "v": true,
+     "por": "La pendiente −p1/p2 y los cortes m/p no se alteran."
+    },
+    {
+     "a": "Un aumento de p1 desplaza la recta en paralelo hacia adentro.",
+     "v": false,
+     "por": "La recta gira sobre el corte del bien 2: cambia la pendiente."
+    },
+    {
+     "a": "La pendiente de la recta presupuestaria es −p1/p2.",
+     "v": true,
+     "por": "Indica cuántas unidades del bien 2 cuesta una unidad del bien 1."
+    },
+    {
+     "a": "Un subsidio de cantidad al bien 1 reduce el conjunto presupuestario.",
+     "v": false,
+     "por": "Lo amplía: abarata el bien 1."
+    }
+   ]
+  },
+  {
+   "tema": "eleccion",
+   "titulo": "Elección óptima y demanda individual",
+   "objetivo": "Determinar la canasta óptima del consumidor y analizar cómo responde su demanda a cambios en precios e ingreso.",
+   "secciones": [
+    {
+     "titulo": "La canasta óptima",
+     "texto": "El consumidor elige la canasta que le da la mayor utilidad dentro de su presupuesto. Con preferencias convexas y una solución interior, el óptimo está donde la curva de indiferencia es **tangente** a la recta presupuestaria:\n**TMS = p1/p2**, o lo que es lo mismo, **UMg1/p1 = UMg2/p2** (la última unidad de dinero rinde lo mismo en ambos bienes).\nCasos especiales:\n• **Cobb-Douglas** U = x1^a·x2^(1−a): se gasta una fracción fija del ingreso en cada bien: x1* = a·m/p1.\n• **Complementos perfectos:** se compran en la proporción fija; con U = mín{x1, x2}, x1 = x2 = m/(p1 + p2).\n• **Sustitutos perfectos:** solución de esquina; se compra solo el bien que da más utilidad por peso."
+    },
+    {
+     "titulo": "Ingreso y tipos de bienes",
+     "texto": "Al cambiar el ingreso se traza la **curva ingreso-consumo** y, con ella, la **curva de Engel** (cantidad frente a ingreso).\n• **Bien normal:** la demanda sube con el ingreso.\n• **Bien inferior:** la demanda baja con el ingreso."
+    },
+    {
+     "titulo": "Efecto sustitución y efecto ingreso",
+     "texto": "Cuando cambia un precio, el cambio total en la cantidad se divide en dos:\n• **Efecto sustitución:** el bien se vuelve relativamente más caro o barato. Siempre va en contra del precio.\n• **Efecto ingreso:** cambia el poder de compra. Su signo depende de si el bien es normal o inferior.\nUn **bien Giffen** es inferior y su efecto ingreso es tan fuerte que la demanda sube cuando sube el precio.\nAl variar el precio se traza la curva precio-consumo, de la que sale la **curva de demanda individual**."
+    }
+   ],
+   "clave": [
+    "Óptimo interior: TMS = p1/p2.",
+    "Cobb-Douglas: x1* = a·m/p1.",
+    "Efecto total = efecto sustitución + efecto ingreso."
+   ],
+   "ejemplo": {
+    "enunciado": "U = x1^0.5·x2^0.5, m = 200, p1 = 5 y p2 = 10. Encuentra la canasta óptima.",
+    "solucion": "Con Cobb-Douglas se gasta la mitad del ingreso en cada bien: x1* = 0.5 × 200/5 = 20 y x2* = 0.5 × 200/10 = 10. Comprobación: TMS = x2/x1 = 0.5 = p1/p2.",
+    "pasos": [
+     "Con Cobb-Douglas U = x1^a·x2^b, la fracción del ingreso gastada en cada bien es a/(a+b) y b/(a+b): aquí 0.5 y 0.5.",
+     "x1* = 0.5 × 200/5 = 20 y x2* = 0.5 × 200/10 = 10.",
+     "Comprobación: TMS = x2/x1 = 10/20 = 0.5 = p1/p2 = 5/10, y el gasto 5·20 + 10·10 = 200 agota el ingreso."
+    ]
+   },
+   "errores": [
+    "Igualar las utilidades marginales en lugar de las utilidades marginales por peso.",
+    "Pensar que todo bien inferior es Giffen.",
+    "Usar la tangencia con sustitutos o complementos perfectos."
+   ],
+   "comprueba": [
+    {
+     "a": "En un óptimo interior la TMS es igual al cociente de precios.",
+     "v": true,
+     "por": "Es la condición de tangencia entre la curva de indiferencia y la recta presupuestaria."
+    },
+    {
+     "a": "Si un bien es inferior, su demanda aumenta cuando aumenta el ingreso.",
+     "v": false,
+     "por": "Un bien inferior se demanda menos cuando el ingreso sube."
+    },
+    {
+     "a": "Con Cobb-Douglas, la demanda de un bien no depende del precio del otro bien.",
+     "v": true,
+     "por": "x1* = a·m/p1 solo depende de m y de p1."
+    },
+    {
+     "a": "El efecto sustitución de un aumento de precio puede ser positivo.",
+     "v": false,
+     "por": "El efecto sustitución siempre va en sentido contrario al cambio del precio; el efecto ingreso es el que puede ir en cualquier sentido."
+    }
+   ]
+  },
+  {
+   "tema": "mercados",
+   "titulo": "Competencia perfecta en el corto y largo plazo",
+   "objetivo": "Determinar cuánto produce una empresa competitiva, cuándo le conviene cerrar y cómo la entrada y salida de empresas llevan al equilibrio de largo plazo.",
+   "secciones": [
+    {
+     "titulo": "Supuestos",
+     "texto": "• Muchos compradores y vendedores.\n• Producto **homogéneo**.\n• Información perfecta.\n• **Libre entrada y salida**.\nPor eso cada empresa es **precio-aceptante**: su demanda es horizontal y **IMg = P**."
+    },
+    {
+     "titulo": "Corto plazo",
+     "texto": "Regla: producir donde **P = CMg** (en el tramo creciente).\n• Beneficio = (P − CTMe) × q.\n• **Punto de cierre**: si P < mín CVMe, cierra (pierde solo el costo fijo).\n• Si CVMe < P < CTMe tiene pérdidas, pero le conviene seguir produciendo.\n• La **oferta de corto plazo** de la empresa es el CMg por encima del mínimo del CVMe; la del mercado es la suma horizontal de las ofertas de todas las empresas."
+    },
+    {
+     "titulo": "Largo plazo",
+     "texto": "Con beneficios extraordinarios **entran** empresas, la oferta del mercado aumenta y el precio baja; con pérdidas **salen**. El proceso termina cuando **P = mín CTMe** y el beneficio económico es **cero**.\nEn una industria de **costos constantes**, la oferta de largo plazo es horizontal."
+    },
+    {
+     "titulo": "Eficiencia",
+     "texto": "El equilibrio de largo plazo es eficiente:\n• **Asignativa**: P = CMg.\n• **Productiva**: se produce en el mínimo del costo medio.\nEs la \"mano invisible\": cada quien busca su interés y el resultado maximiza el excedente total."
+    }
+   ],
+   "clave": [
+    "IMg = P; produce donde P = CMg.",
+    "Cierra si P < mín CVMe.",
+    "Largo plazo: P = mín CTMe y beneficio cero."
+   ],
+   "ejemplo": {
+    "enunciado": "Una empresa competitiva tiene CT = 100 + 10q + q². El precio es 50. ¿Cuánto produce, cuánto gana y qué pasará en el largo plazo?",
+    "pasos": [
+     "CMg = 10 + 2q. Con P = CMg: 50 = 10 + 2q → q = 20.",
+     "IT = 50 × 20 = 1,000; CT = 100 + 200 + 400 = 700; beneficio = 300.",
+     "Hay beneficios extraordinarios, así que entrarán empresas y el precio bajará.",
+     "Largo plazo: CTMe = 100/q + 10 + q es mínimo en q = 10, con CTMe = 30. El precio bajará hasta 30."
+    ],
+    "solucion": "CMg = 10 + 2q. Con P = CMg: 50 = 10 + 2q → q = 20. IT = 50 × 20 = 1,000; CT = 100 + 200 + 400 = 700; beneficio = 300. Hay beneficios extraordinarios, así que entrarán empresas y el precio bajará. Largo plazo: CTMe = 100/q + 10 + q es mínimo en q = 10, con CTMe = 30. El precio bajará hasta 30."
+   },
+   "errores": [
+    "Producir donde el CTMe es mínimo en el corto plazo, en lugar de P = CMg.",
+    "Usar el costo total medio para decidir el cierre de corto plazo.",
+    "Pensar que beneficio económico cero significa que la empresa no gana nada (sí cubre su costo de oportunidad)."
+   ],
+   "comprueba": [
+    {
+     "a": "Una empresa competitiva enfrenta una demanda horizontal.",
+     "v": true,
+     "por": "Puede vender todo lo que quiera al precio de mercado."
+    },
+    {
+     "a": "Si P está entre el CVMe y el CTMe, la empresa debe cerrar.",
+     "v": false,
+     "por": "Le conviene producir: cubre sus costos variables y parte de los fijos."
+    },
+    {
+     "a": "En el largo plazo el beneficio económico es cero.",
+     "v": true,
+     "por": "La libre entrada y salida elimina los beneficios extraordinarios."
+    },
+    {
+     "a": "El equilibrio competitivo de largo plazo es ineficiente.",
+     "v": false,
+     "por": "Es eficiente: P = CMg = mín CTMe."
+    }
+   ]
+  },
+  {
+   "tema": "fallas",
+   "titulo": "Externalidades, bienes públicos e información asimétrica",
+   "objetivo": "Reconocer las fallas de mercado, calcular el óptimo social con externalidades y elegir la política o el mecanismo que las corrige.",
+   "secciones": [
+    {
+     "titulo": "Externalidades",
+     "texto": "Una externalidad es un efecto sobre terceros que no pasa por el precio.\n• **Negativa** (contaminación): CMg social = CMg privado + daño marginal. El mercado produce **demasiado**.\n• **Positiva** (vacunas, educación): el beneficio social supera al privado. El mercado produce **muy poco**."
+    },
+    {
+     "titulo": "Cómo se corrigen",
+     "texto": "• **Impuesto pigouviano** igual al daño marginal (o subsidio igual al beneficio externo).\n• **Regulación** y estándares.\n• **Permisos negociables** de contaminación.\n• **Teorema de Coase**: si los derechos de propiedad están bien definidos y negociar cuesta poco, las partes llegan solas al resultado eficiente."
+    },
+    {
+     "titulo": "Tipos de bienes",
+     "texto": "Según **rivalidad** y **exclusión**:\n• Privados: rivales y excluibles.\n• **Públicos**: no rivales y no excluibles (alumbrado, defensa). Problema del **free rider** (polizón): nadie quiere pagar, así que el mercado los ofrece poco.\n• **Recursos comunes**: rivales y no excluibles (pesca). **Tragedia de los comunes**.\n• **Bienes club**: excluibles y no rivales (streaming, TV de paga)."
+    },
+    {
+     "titulo": "Información asimétrica",
+     "texto": "• **Selección adversa** (antes del contrato): el mercado de \"limones\" de autos usados; en seguros se aseguran más los de alto riesgo. Soluciones: **señalización**, **filtrado** (exámenes médicos), garantías.\n• **Riesgo moral** (después del contrato): el asegurado se cuida menos. Soluciones: **deducibles**, coaseguros, monitoreo, incentivos.\n• **Problema principal-agente**: el agente no actúa en interés del principal."
+    }
+   ],
+   "clave": [
+    "Externalidad negativa: se produce de más; positiva: de menos.",
+    "Impuesto pigouviano = daño marginal.",
+    "Bien público: no rival y no excluible → free rider.",
+    "Selección adversa: antes; riesgo moral: después."
+   ],
+   "ejemplo": {
+    "enunciado": "Demanda P = 100 − Q, CMg privado = 20 + Q y cada unidad contamina con un daño de 10. Calcula la cantidad de mercado, la óptima y el impuesto que la corrige.",
+    "pasos": [
+     "Mercado: 100 − Q = 20 + Q → Q = 40 (P = 60).",
+     "CMg social = 30 + Q. Óptimo: 100 − Q = 30 + Q → Q = 35 (P = 65).",
+     "Un impuesto pigouviano de 10 por unidad hace que la empresa enfrente el CMg social.",
+     "El mercado producía 5 unidades de más."
+    ],
+    "solucion": "Mercado: 100 − Q = 20 + Q → Q = 40 (P = 60). CMg social = 30 + Q. Óptimo: 100 − Q = 30 + Q → Q = 35 (P = 65). Un impuesto pigouviano de 10 por unidad hace que la empresa enfrente el CMg social. El mercado producía 5 unidades de más."
+   },
+   "errores": [
+    "Confundir selección adversa con riesgo moral.",
+    "Llamar bien público a cualquier bien que provee el gobierno.",
+    "Pensar que con externalidades negativas el mercado produce poco."
+   ],
+   "comprueba": [
+    {
+     "a": "Con una externalidad negativa el mercado produce más que el óptimo social.",
+     "v": true,
+     "por": "Las empresas ignoran el daño que causan."
+    },
+    {
+     "a": "Un bien público es rival y excluible.",
+     "v": false,
+     "por": "Es no rival y no excluible."
+    },
+    {
+     "a": "Los deducibles ayudan a reducir el riesgo moral.",
+     "v": true,
+     "por": "El asegurado sigue soportando parte del costo y se cuida más."
+    },
+    {
+     "a": "El teorema de Coase requiere que el gobierno cobre impuestos.",
+     "v": false,
+     "por": "Plantea una solución privada mediante negociación."
+    }
+   ]
+  },
+  {
+   "tema": "juegos",
+   "titulo": "Oligopolio, competencia monopolística y teoría de juegos",
+   "objetivo": "Usar la teoría de juegos para predecir la interacción estratégica entre empresas y calcular los equilibrios de Cournot, Stackelberg y Bertrand.",
+   "secciones": [
+    {
+     "titulo": "Teoría de juegos",
+     "texto": "• **Estrategia dominante**: la mejor sin importar lo que hagan los demás.\n• **Equilibrio de Nash**: nadie gana cambiando su estrategia, dadas las de los otros.\n• **Dilema del prisionero**: cada jugador tiene una estrategia dominante que lleva a un resultado peor para ambos. Explica por qué los **cárteles** son inestables.\n• En juegos **repetidos indefinidamente**, la amenaza de castigo (\"ojo por ojo\") puede sostener la cooperación."
+    },
+    {
+     "titulo": "Cournot y Stackelberg (cantidades)",
+     "texto": "• **Cournot**: las empresas eligen cantidades al mismo tiempo. Con dos empresas, P = a − Q y costo c: cada una produce **(a − c)/3**.\n• **Stackelberg**: una empresa líder mueve primero. La líder produce **(a − c)/2** y la seguidora **(a − c)/4**. La producción total es mayor y el precio menor que en Cournot; la líder gana más (ventaja del primer movimiento)."
+    },
+    {
+     "titulo": "Bertrand (precios)",
+     "texto": "Si las empresas venden un producto idéntico, tienen el mismo costo y compiten en **precios**, cada una baja un poco el precio para quedarse con todo el mercado: el resultado es **P = CMg**, como en competencia perfecta, aun con solo dos empresas (paradoja de Bertrand)."
+    },
+    {
+     "titulo": "Competencia monopolística y concentración",
+     "texto": "• Muchas empresas con **productos diferenciados** y libre entrada.\n• Corto plazo: actúan como un pequeño monopolio. Largo plazo: **beneficio cero** con **P > CMg** y **exceso de capacidad**.\n• La concentración se mide con el **índice Herfindahl-Hirschman**: IHH = Σ (participación en %)². Mayor de 2,500 se considera muy concentrado."
+    }
+   ],
+   "clave": [
+    "Nash: nadie gana cambiando solo su estrategia.",
+    "Cournot (a − c)/3 cada una; Stackelberg (a − c)/2 y (a − c)/4.",
+    "Bertrand con producto idéntico: P = CMg.",
+    "IHH = suma de participaciones al cuadrado."
+   ],
+   "ejemplo": {
+    "enunciado": "Demanda P = 90 − Q y costo marginal de 0 para dos empresas. Compara Cournot y Stackelberg.",
+    "pasos": [
+     "Cournot: cada una produce (90 − 0)/3 = 30; Q = 60 y P = 30. Beneficio de cada una: 30 × 30 = 900.",
+     "Stackelberg: la líder produce 90/2 = 45 y la seguidora responde con (90 − 45)/2 = 22.5.",
+     "Q = 67.5 y P = 22.5. Líder: 45 × 22.5 = 1,012.5; seguidora: 22.5 × 22.5 = 506.25.",
+     "La líder gana más que en Cournot, la seguidora menos, y los consumidores pagan un precio menor."
+    ],
+    "solucion": "Cournot: cada una produce (90 − 0)/3 = 30; Q = 60 y P = 30. Beneficio de cada una: 30 × 30 = 900. Stackelberg: la líder produce 90/2 = 45 y la seguidora responde con (90 − 45)/2 = 22.5. Q = 67.5 y P = 22.5. Líder: 45 × 22.5 = 1,012.5; seguidora: 22.5 × 22.5 = 506.25. La líder gana más que en Cournot, la seguidora menos, y los consumidores pagan un precio menor."
+   },
+   "errores": [
+    "Pensar que el equilibrio de Nash siempre es el mejor resultado conjunto.",
+    "Confundir Cournot (cantidades) con Bertrand (precios).",
+    "Creer que en competencia monopolística el precio es igual al costo marginal."
+   ],
+   "comprueba": [
+    {
+     "a": "En el dilema del prisionero, el equilibrio de Nash es el mejor resultado para ambos jugadores.",
+     "v": false,
+     "por": "Ambos estarían mejor cooperando, pero cada uno tiene incentivo a traicionar."
+    },
+    {
+     "a": "En Stackelberg, la empresa líder produce más que en Cournot.",
+     "v": true,
+     "por": "Aprovecha que la seguidora reacciona a lo que ella produce."
+    },
+    {
+     "a": "Con Bertrand y producto homogéneo, dos empresas bastan para que P = CMg.",
+     "v": true,
+     "por": "Cada una baja el precio hasta el costo marginal."
+    },
+    {
+     "a": "Un IHH de 1,000 indica un mercado muy concentrado.",
+     "v": false,
+     "por": "Es poco concentrado; muy concentrado es más de 2,500."
+    }
+   ]
+  }
+ ],
+ "formulas": [
+  {
+   "id": "F-MIC-02",
+   "nombre": "Recta presupuestal y cantidades máximas",
+   "expresion": "p1x1 + p2x2 = m;  x1 máx = m/p1;  x2 máx = m/p2;  pendiente = −p1/p2",
+   "variables": "m: ingreso; p1, p2: precios; x1, x2: cantidades",
+   "ejemplo": "m = 1,200, p1 = 3, p2 = 6 → x1 máx = 400, x2 máx = 200, pendiente = −0.5.",
+   "tema": "presupuesto"
+  },
+  {
+   "id": "F-MIC-03",
+   "nombre": "Impuestos y conjunto presupuestal",
+   "expresion": "A la cantidad: p1' = p1 + t;  ad valorem: p2' = p2(1 + τ);  directo: m' = m − T",
+   "variables": "t: impuesto por unidad; τ: tasa ad valorem; T: impuesto de suma fija",
+   "ejemplo": "p2 = 10 con τ = 20 % → p2' = 12.",
+   "tema": "presupuesto"
+  },
+  {
+   "id": "F-MIC-01",
+   "nombre": "Utilidad marginal",
+   "expresion": "UMg = ΔUT / ΔQ",
+   "variables": "UT: utilidad total; Q: unidades consumidas",
+   "ejemplo": "Si UT pasa de 18 a 24 al consumir la 3.ª unidad, UMg = 6.",
+   "tema": "preferencias"
+  },
+  {
+   "id": "F-MIC-04",
+   "nombre": "Maximización del beneficio",
+   "expresion": "π = IT − CT;  IMg = CMg;  en competencia perfecta P = CMg",
+   "variables": "IT = P × Q; CT = CF + CV; CMg = ΔCT/ΔQ",
+   "ejemplo": "P = 40 y CMg = 4 + 2q → q = 18.",
+   "tema": "costos"
+  },
+  {
+   "id": "F-MIC-06",
+   "nombre": "Producto medio y marginal",
+   "expresion": "PMe = PT / L;  PMg = ΔPT / ΔL",
+   "variables": "PT: producto total; L: trabajadores (con capital fijo en el corto plazo)",
+   "ejemplo": "PT pasa de 25 a 36 al contratar al 3.er trabajador → PMg = 11; PMe = 36/3 = 12.",
+   "tema": "costos"
+  },
+  {
+   "id": "F-MIC-08",
+   "nombre": "Óptimo del consumidor",
+   "expresion": "TMS = p1/p2  y  p1x1 + p2x2 = m",
+   "variables": "TMS: tasa marginal de sustitución; p1/p2: precio relativo",
+   "ejemplo": "TMS = x2/x1, p1 = 4, p2 = 2, m = 80 → x1 = 10, x2 = 20.",
+   "tema": "preferencias"
+  },
+  {
+   "id": "F-MIC-09",
+   "nombre": "Demanda con preferencias Cobb-Douglas",
+   "expresion": "U = x1^a · x2^(1−a)  →  x1* = a·m/p1;  x2* = (1−a)·m/p2",
+   "variables": "a: participación del gasto en el bien 1; m: ingreso",
+   "ejemplo": "a = 0.3, m = 1,000, p1 = 10 → x1* = 30",
+   "tema": "eleccion"
+  },
+  {
+   "id": "F-MIC-10",
+   "nombre": "Producción y combinación óptima de insumos",
+   "expresion": "TMST = PMgL/PMgK;  óptimo: PMgL/w = PMgK/r;  rendimientos a escala con Q = A·K^α·L^β: α + β",
+   "variables": "w: salario; r: renta del capital",
+   "ejemplo": "α + β = 0.8 → rendimientos decrecientes",
+   "tema": "costos"
+  },
+  {
+   "id": "F-MIC-07",
+   "nombre": "Costos",
+   "expresion": "CT = CF + CV;  CTMe = CT/Q;  CVMe = CV/Q;  CMg = ΔCT/ΔQ",
+   "variables": "CF: costo fijo; CV: costo variable; Q: cantidad",
+   "ejemplo": "Cierre de corto plazo si P < CVMe mínimo.",
+   "tema": "costos"
+  },
+  {
+   "id": "F-MIC-05",
+   "nombre": "Equilibrio de mercado",
+   "expresion": "Qd = Qs",
+   "variables": "Qd: cantidad demandada; Qs: cantidad ofrecida",
+   "ejemplo": "120 − 4P = 20 + 6P → P = 10, Q = 80. Si P > P*: excedente; si P < P*: escasez.",
+   "tema": "mercados"
+  },
+  {
+   "id": "F-MIC-16",
+   "nombre": "Monopolio",
+   "expresion": "IMg = CMg;  con P = a − bQ: IMg = a − 2bQ;  Lerner: (P − CMg)/P = 1/|ε|",
+   "variables": "",
+   "ejemplo": "P = 100 − 2Q, CMg = 20 → Q = 20, P = 60",
+   "tema": "mercados"
+  },
+  {
+   "id": "F-MIC-15",
+   "nombre": "Excedentes y pérdida de eficiencia",
+   "expresion": "EC = ½·Q·(Pmáx − P);  EP = ½·Q·(P − Pmín);  pérdida = ½·t·ΔQ",
+   "variables": "Pmáx: corte de la demanda; Pmín: corte de la oferta",
+   "ejemplo": "Qd = 100 − P, Qs = P − 20 → EC = EP = 800",
+   "tema": "mercados"
+  },
+  {
+   "id": "F-MIC-17",
+   "nombre": "Oligopolio",
+   "expresion": "Cournot (2 empresas, P = a − Q, costo c): qi = (a − c)/3;  Stackelberg: líder (a − c)/2, seguidora (a − c)/4;  Bertrand: P = c;  IHH = Σ sᵢ²",
+   "variables": "sᵢ: participación en %",
+   "ejemplo": "a = 120, c = 0 → Cournot 40 y 40; Stackelberg 60 y 30",
+   "tema": "juegos"
+  },
+  {
+   "id": "F-MIC-18",
+   "nombre": "Externalidades",
+   "expresion": "CMg social = CMg privado + daño marginal;  óptimo: P = CMg social;  impuesto pigouviano = daño marginal",
+   "variables": "",
+   "ejemplo": "P = 70 − Q, CMg = 10 + Q, daño 6 → Q* = 27",
+   "tema": "fallas"
+  }
+ ],
+ "casos": [
+  {
+   "id": "MIC-1.1-C01",
+   "titulo": "El presupuesto de Ana y los impuestos",
+   "texto": "Ana gasta su ingreso mensual de m = 1,500 u.m. en dos bienes, con precios p1 = 5 y p2 = 10. El gobierno anuncia tres medidas que se aplican al mismo tiempo:",
+   "tabla": {
+    "encabezados": [
+     "Medida",
+     "Sobre",
+     "Monto"
+    ],
+    "filas": [
+     [
+      "Impuesto a la cantidad",
+      "Bien 1",
+      "t = 1 u.m. por unidad"
+     ],
+     [
+      "Impuesto ad valorem",
+      "Bien 2",
+      "τ = 25 %"
+     ],
+     [
+      "Impuesto directo",
+      "Ingreso",
+      "T = 300 u.m."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "MIC-1.1-C02",
+   "titulo": "Un taller de costura en el corto plazo",
+   "texto": "Un taller tiene un número fijo de máquinas de coser y va contratando trabajadores. La tabla muestra su producto total (prendas por día).",
+   "tabla": {
+    "encabezados": [
+     "Trabajadores (L)",
+     "Producto total (PT)"
+    ],
+    "filas": [
+     [
+      "0",
+      "0"
+     ],
+     [
+      "1",
+      "8"
+     ],
+     [
+      "2",
+      "20"
+     ],
+     [
+      "3",
+      "30"
+     ],
+     [
+      "4",
+      "36"
+     ],
+     [
+      "5",
+      "38"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "MIC-1.2-C01",
+   "titulo": "El mercado de cubrebocas en una ciudad",
+   "texto": "En una ciudad, la demanda y la oferta semanales de cajas de cubrebocas son:\n**Qd = 200 − 5P**\n**Qs = −40 + 7P**\ndonde P es el precio por caja en pesos y Q son miles de cajas."
+  }
+ ]
+}

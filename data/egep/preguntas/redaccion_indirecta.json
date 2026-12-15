@@ -1,0 +1,1520 @@
+[
+ {
+  "area": "Redacción indirecta",
+  "num": 1,
+  "pregunta": "Ordena los primeros 8 pasos del protocolo (1 Título 2 Justificación 3 Índice 4 Portada 5 Introducción 6 Objetivos 7 Antecedentes 8 Planteamiento).",
+  "opciones": [
+   "4,1,3,5,8,2,6,7",
+   "1,2,3,4,5,6,7,8",
+   "3,5,7,2,4,6,8,1"
+  ],
+  "respuesta": "4,1,3,5,8,2,6,7",
+  "explicacion": "Empieza con portada y termina con antecedentes.",
+  "por_que_no": {
+   "1,2,3,4,5,6,7,8": "Es el orden numérico, no el del protocolo.",
+   "3,5,7,2,4,6,8,1": "Empieza por el índice."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 1)",
+  "tema": "protocolo",
+  "tipo": "ordenamiento",
+  "formato": "ordenamiento",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 2,
+  "pregunta": "Carta de exposición de motivos dirigida a 'Universidad de Mayorca' y 'A quien corresponda'. ¿Cuál es el error?",
+  "opciones": [
+   "El nombre de la universidad",
+   "La redacción de la carta",
+   "A quién va dirigida la carta"
+  ],
+  "respuesta": "A quién va dirigida la carta",
+  "explicacion": "El propio examen enseña que una carta a una persona específica tiene más impacto. 'Mayorca' (Mallorca) también es un error.",
+  "por_que_no": {
+   "El nombre de la universidad": "También es un error, pero no el principal.",
+   "La redacción de la carta": "La redacción no se cuestiona en el enunciado."
+  },
+  "respuesta_dudosa": true,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 2)",
+  "tema": "carta",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 3,
+  "pregunta": "Cualquier documento informativo que pretende informar sobre un suceso de actualidad.",
+  "opciones": [
+   "Nota",
+   "Noticia",
+   "Blog"
+  ],
+  "respuesta": "Noticia",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Nota": "La nota es un texto breve, no necesariamente de actualidad.",
+   "Blog": "El blog es una bitácora personal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 3)",
+  "tema": "noticia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 4,
+  "pregunta": "Carta de beca con un espacio en blanco arriba del destinatario. ¿Qué dato falta?",
+  "opciones": [
+   "La fecha de la carta",
+   "El destinatario",
+   "El nombre de la empresa"
+  ],
+  "respuesta": "La fecha de la carta",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "El destinatario": "El destinatario va después de la fecha.",
+   "El nombre de la empresa": "La empresa va después del cargo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 5)",
+  "tema": "carta",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 5,
+  "pregunta": "¿___ les era tan difícil tomar en cuenta sus opiniones?",
+  "opciones": [
+   "Porque",
+   "Porqué",
+   "Por qué"
+  ],
+  "respuesta": "Por qué",
+  "explicacion": "Pregunta directa.",
+  "por_que_no": {
+   "Porque": "\"Porque\" es causa.",
+   "Porqué": "\"Porqué\" es sustantivo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 6)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 6,
+  "pregunta": "¿Cuál NO es uno de los 3 tipos de objetivos?",
+  "opciones": [
+   "Generales",
+   "Detallados",
+   "Metodológicos"
+  ],
+  "respuesta": "Detallados",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Generales": "Los generales sí son un tipo.",
+   "Metodológicos": "Los metodológicos sí son un tipo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 7)",
+  "tema": "protocolo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 7,
+  "pregunta": "Por fin encontré el ___ de muchos de mis problemas.",
+  "opciones": [
+   "Por qué",
+   "Porque",
+   "Porqué"
+  ],
+  "respuesta": "Porqué",
+  "explicacion": "Sustantivo (el motivo).",
+  "por_que_no": {
+   "Por qué": "\"Por qué\" pregunta.",
+   "Porque": "\"Porque\" es causa."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 8)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 8,
+  "pregunta": "Vine hoy a la oficina ___ era imposible quedarme en casa.",
+  "opciones": [
+   "Por qué",
+   "Porque",
+   "Porqué"
+  ],
+  "respuesta": "Porque",
+  "explicacion": "Causa.",
+  "por_que_no": {
+   "Por qué": "\"Por qué\" pregunta.",
+   "Porqué": "\"Porqué\" es sustantivo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 9)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 9,
+  "pregunta": "¿Cuál opción de preguntas básicas de la noticia es incorrecta?",
+  "opciones": [
+   "¿Qué, quién, cuándo?",
+   "¿Qué, cómo, dónde?",
+   "¿Qué, cómo, por qué?"
+  ],
+  "respuesta": "¿Qué, cómo, por qué?",
+  "explicacion": "Las 5 básicas son qué, quién, cómo, cuándo y dónde.",
+  "por_que_no": {
+   "¿Qué, quién, cuándo?": "Son tres de las cinco básicas.",
+   "¿Qué, cómo, dónde?": "Son tres de las cinco básicas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 10)",
+  "tema": "noticia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 10,
+  "pregunta": "¿Por qué se debe citar en los trabajos de investigación?",
+  "opciones": [
+   "Damos crédito y evitamos el plagio",
+   "Lo instruyen autores mundiales",
+   "Si no, no serviría la información"
+  ],
+  "respuesta": "Damos crédito y evitamos el plagio",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Lo instruyen autores mundiales": "No es por autoridad.",
+   "Si no, no serviría la información": "Sí serviría, pero sería plagio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 14)",
+  "tema": "citas",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 11,
+  "pregunta": "Función principal de una carta de exposición de motivos.",
+  "opciones": [
+   "Postularse a un empleo",
+   "Solicitar o renovar una beca",
+   "Las dos opciones anteriores"
+  ],
+  "respuesta": "Las dos opciones anteriores",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Postularse a un empleo": "Es solo una función.",
+   "Solicitar o renovar una beca": "Es solo una función."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 15)",
+  "tema": "carta",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 12,
+  "pregunta": "¿Cuál NO es un estilo de cita bibliográfica?",
+  "opciones": [
+   "APA",
+   "Harvard",
+   "Business"
+  ],
+  "respuesta": "Business",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "APA": "APA sí es un estilo.",
+   "Harvard": "Harvard sí es un estilo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 18)",
+  "tema": "citas",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 13,
+  "pregunta": "'Durante los juegos olímpicos de Tokio 2020...' ¿Cuál es el error ortográfico?",
+  "opciones": [
+   "Conjunción",
+   "Mayúscula mal utilizada",
+   "Coma"
+  ],
+  "respuesta": "Mayúscula mal utilizada",
+  "explicacion": "'Juegos Olímpicos' va con mayúsculas.",
+  "por_que_no": {
+   "Conjunción": "La conjunción está bien.",
+   "Coma": "La coma está bien."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 19)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 14,
+  "pregunta": "Compromiso escrito donde el alumno presenta el tema y plan de investigación.",
+  "opciones": [
+   "Ensayo literario",
+   "Protocolo de investigación",
+   "Artículo de divulgación"
+  ],
+  "respuesta": "Protocolo de investigación",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Ensayo literario": "El ensayo literario es estético.",
+   "Artículo de divulgación": "El artículo de divulgación informa al público."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 20)",
+  "tema": "protocolo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 15,
+  "pregunta": "Palabra escrita incorrectamente en el párrafo sobre memoria visual.",
+  "opciones": [
+   "Habilidad",
+   "Ortografía",
+   "Escritura"
+  ],
+  "respuesta": "Ortografía",
+  "explicacion": "Aparece 'ortografia' sin acento.",
+  "por_que_no": {
+   "Habilidad": "Está bien escrita.",
+   "Escritura": "Está bien escrita."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 21)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 16,
+  "pregunta": "Relaciona los elementos de una buena carta de exposición de motivos con su descripción. 1 Destinatario específico 2 Conocimiento de la vacante 3 Redacción y formato. a) Texto claro, sin faltas y con estructura formal. b) Va dirigida a una persona con nombre y cargo. c) Demuestra que sabes qué pide el puesto o la beca.",
+  "opciones": [
+   "1-b, 2-c, 3-a",
+   "1-a, 2-b, 3-c",
+   "1-c, 2-a, 3-b"
+  ],
+  "respuesta": "1-b, 2-c, 3-a",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "1-a, 2-b, 3-c": "Pone el destinatario como redacción y formato.",
+   "1-c, 2-a, 3-b": "Pone el destinatario como conocimiento de la vacante."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 22)",
+  "tema": "carta",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 17,
+  "pregunta": "Carta a 'Lic. Miguel Ángel Reyes Durán, Gerente de RH' con un espacio en blanco debajo del cargo. ¿Qué dato falta?",
+  "opciones": [
+   "Fecha",
+   "Destinatario",
+   "Nombre de la empresa"
+  ],
+  "respuesta": "Nombre de la empresa",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Fecha": "La fecha va arriba del destinatario.",
+   "Destinatario": "El destinatario ya está."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 23)",
+  "tema": "carta",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 18,
+  "pregunta": "¿Cuál NO es un elemento de la noticia?",
+  "opciones": [
+   "Firma",
+   "Titular",
+   "Inicio"
+  ],
+  "respuesta": "Inicio",
+  "explicacion": "Elementos: titular, balazo, cuerpo, firma, elementos visuales.",
+  "por_que_no": {
+   "Firma": "La firma sí es elemento.",
+   "Titular": "El titular sí es elemento."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 26)",
+  "tema": "noticia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 19,
+  "pregunta": "¿Qué evento no sería noticia por falta de inmediatez?",
+  "opciones": [
+   "Matanza del 68",
+   "Terremoto del 85",
+   "Todas las anteriores"
+  ],
+  "respuesta": "Todas las anteriores",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Matanza del 68": "También es un hecho antiguo, así que no es la única.",
+   "Terremoto del 85": "También es un hecho antiguo, así que no es la única."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 27)",
+  "tema": "noticia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 20,
+  "pregunta": "Relaciona la estructura del ensayo académico: 1 Introducción 2 Desarrollo 3 Conclusión 4 Bibliografía",
+  "opciones": [
+   "1-a 2-b 3-c 4-d",
+   "1-c 2-a 3-d 4-b",
+   "1-b 2-d 3-a 4-c"
+  ],
+  "respuesta": "1-a 2-b 3-c 4-d",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "1-c 2-a 3-d 4-b": "Une introducción con conclusión.",
+   "1-b 2-d 3-a 4-c": "Une introducción con desarrollo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 28)",
+  "tema": "protocolo",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 21,
+  "pregunta": "Ordena la estructura del artículo de investigación (1 Resultados 2 Introducción 3 Bibliografía 4 Antecedentes 5 Propuesta 6 Resumen 7 Conclusiones).",
+  "opciones": [
+   "3,2,1,4,7,5 y 6",
+   "1,2,3,4,5,6 y 7",
+   "6,2,4,5,1,7 y 3"
+  ],
+  "respuesta": "6,2,4,5,1,7 y 3",
+  "explicacion": "Resumen, introducción, antecedentes, propuesta, resultados, conclusiones, bibliografía.",
+  "por_que_no": {
+   "3,2,1,4,7,5 y 6": "Empieza por bibliografía.",
+   "1,2,3,4,5,6 y 7": "Es el orden numérico."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 30)",
+  "tema": "protocolo",
+  "tipo": "ordenamiento",
+  "formato": "ordenamiento",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 22,
+  "pregunta": "Vas a escribir un correo a la directora de tu facultad para solicitar una constancia de estudios. ¿Qué saludo es el más adecuado?",
+  "opciones": [
+   "Estimada Dra. Hernández:",
+   "Hola, ¿cómo te va?",
+   "¡Qué onda, directora!"
+  ],
+  "respuesta": "Estimada Dra. Hernández:",
+  "explicacion": "usa un registro formal, el título de la destinataria y los dos puntos que corresponden al saludo de una carta o correo.",
+  "por_que_no": {
+   "Hola, ¿cómo te va?": "el tuteo y el tono informal no corresponden a la situación.",
+   "¡Qué onda, directora!": "es un registro coloquial, inapropiado para una solicitud formal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "LYC-RI-001"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 23,
+  "pregunta": "En un informe para el consejo de una empresa, ¿cuál enunciado tiene el registro más adecuado?",
+  "opciones": [
+   "Las ventas disminuyeron 12 % en marzo respecto a febrero.",
+   "Las ventas se fueron a pique en marzo, la neta.",
+   "Pues, este, las ventas bajaron muchísimo."
+  ],
+  "respuesta": "Las ventas disminuyeron 12 % en marzo respecto a febrero.",
+  "explicacion": "es preciso, objetivo y formal, como exige un informe.",
+  "por_que_no": {
+   "Las ventas se fueron a pique en marzo, la neta.": "usa expresiones coloquiales y no da datos precisos.",
+   "Pues, este, las ventas bajaron muchísimo.": "incluye muletillas propias de la oralidad y es impreciso."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-002"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 24,
+  "pregunta": "¿Cuál es la intención comunicativa principal del enunciado \"Inscríbete antes del viernes y obtén 20 % de descuento\"?",
+  "opciones": [
+   "Apelativa (persuadir)",
+   "Referencial (informar)",
+   "Emotiva (expresar emociones)"
+  ],
+  "respuesta": "Apelativa (persuadir)",
+  "explicacion": "el imperativo y la oferta buscan que el lector se inscriba (función apelativa).",
+  "por_que_no": {
+   "Referencial (informar)": "contiene información, pero su fin es que el lector actúe.",
+   "Emotiva (expresar emociones)": "no manifiesta sentimientos del emisor."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-003"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 25,
+  "pregunta": "¿Qué función del lenguaje predomina en \"El Banco de México dejó la tasa de interés en 8.5 %\"?",
+  "opciones": [
+   "Poética",
+   "Referencial",
+   "Fática"
+  ],
+  "respuesta": "Referencial",
+  "explicacion": "transmite un dato objetivo sobre la realidad.",
+  "por_que_no": {
+   "Poética": "no busca un efecto estético con la forma del mensaje.",
+   "Fática": "la función fática sirve para abrir o mantener el contacto (\"¿Me escuchas?\")."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-004"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 26,
+  "pregunta": "¿Qué texto es más adecuado para pedir a tus compañeros de equipo que entreguen su parte del trabajo?",
+  "opciones": [
+   "Se informa que la sección deberá ser entregada conforme a la normatividad vigente aplicable al caso.",
+   "Envíen ya lo suyo o los saco del equipo.",
+   "Les recuerdo que el jueves vence el plazo para enviar su sección; por favor súbanla a la carpeta compartida."
+  ],
+  "respuesta": "Les recuerdo que el jueves vence el plazo para enviar su sección; por favor súbanla a la carpeta compartida.",
+  "explicacion": "es claro, cortés y dice qué, cuándo y dónde.",
+  "por_que_no": {
+   "Se informa que la sección deberá ser entregada conforme a la normatividad vigente aplicable al caso.": "es excesivamente burocrático y no precisa la fecha ni el lugar de entrega.",
+   "Envíen ya lo suyo o los saco del equipo.": "el tono amenazante daña la comunicación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-005"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 27,
+  "pregunta": "¿Cuál oración es ambigua?",
+  "opciones": [
+   "El gerente habló con el analista en la oficina del analista.",
+   "El gerente habló con el analista en su oficina.",
+   "El gerente, desde su oficina, habló con el analista."
+  ],
+  "respuesta": "El gerente habló con el analista en su oficina.",
+  "explicacion": "\"su oficina\" puede ser la del gerente o la del analista.",
+  "por_que_no": {
+   "El gerente habló con el analista en la oficina del analista.": "precisa de quién es la oficina.",
+   "El gerente, desde su oficina, habló con el analista.": "al mover el complemento queda claro que la oficina es del gerente."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "LYC-RI-006"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 28,
+  "pregunta": "¿Qué palabra sustituye mejor a \"cosa\" en \"La inflación es una cosa que afecta el poder adquisitivo\", para un texto académico?",
+  "opciones": [
+   "onda",
+   "situación",
+   "fenómeno"
+  ],
+  "respuesta": "fenómeno",
+  "explicacion": "\"fenómeno\" es el término preciso para un hecho económico observable.",
+  "por_que_no": {
+   "onda": "es un coloquialismo.",
+   "situación": "es más precisa que \"cosa\", pero sigue siendo vaga."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-007"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 29,
+  "pregunta": "¿Cuál es el orden más lógico de estas ideas para un párrafo?\n1. Por ello, el banco central subió la tasa de interés.\n2. En el último trimestre, la inflación superó la meta.\n3. Se espera que la medida reduzca la demanda y modere los precios.",
+  "opciones": [
+   "1, 2, 3",
+   "2, 1, 3",
+   "3, 2, 1"
+  ],
+  "respuesta": "2, 1, 3",
+  "explicacion": "primero la causa (inflación), luego la decisión (\"por ello\") y al final el efecto esperado.",
+  "por_que_no": {
+   "1, 2, 3": "\"por ello\" requiere una causa previa.",
+   "3, 2, 1": "\"la medida\" se menciona antes de saber cuál es."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "LYC-RI-008"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 30,
+  "pregunta": "¿Qué enunciado evita la redundancia?",
+  "opciones": [
+   "Subió arriba al tercer piso.",
+   "Los asistentes coincidieron en que el proyecto es viable.",
+   "Es un hecho real que lo volvió a repetir de nuevo."
+  ],
+  "respuesta": "Los asistentes coincidieron en que el proyecto es viable.",
+  "explicacion": "no contiene palabras innecesarias.",
+  "por_que_no": {
+   "Subió arriba al tercer piso.": "\"subir arriba\" es redundante.",
+   "Es un hecho real que lo volvió a repetir de nuevo.": "\"hecho real\" y \"volvió a repetir de nuevo\" son redundantes."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-009"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 31,
+  "pregunta": "En un ensayo académico, ¿cuál es la manera adecuada de introducir una idea de otro autor?",
+  "opciones": [
+   "Como dice todo el mundo, la desigualdad frena el crecimiento.",
+   "De acuerdo con Pérez (2021), la desigualdad puede frenar el crecimiento.",
+   "Yo leí en algún lado que la desigualdad frena el crecimiento."
+  ],
+  "respuesta": "De acuerdo con Pérez (2021), la desigualdad puede frenar el crecimiento.",
+  "explicacion": "atribuye la idea a su autor y año, como exige el registro académico.",
+  "por_que_no": {
+   "Como dice todo el mundo, la desigualdad frena el crecimiento.": "es una generalización sin fuente.",
+   "Yo leí en algún lado que la desigualdad frena el crecimiento.": "es vago y no identifica la fuente."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "LYC-RI-010"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 32,
+  "pregunta": "¿Cuál oración presenta concordancia correcta entre sujeto y verbo?",
+  "opciones": [
+   "Los resultados del estudio fue positivo.",
+   "Los resultados del estudio fueron positivos.",
+   "Los resultados del estudio fueron positivo."
+  ],
+  "respuesta": "Los resultados del estudio fueron positivos.",
+  "explicacion": "sujeto, verbo y adjetivo concuerdan en plural.",
+  "por_que_no": {
+   "Los resultados del estudio fue positivo.": "el núcleo del sujeto es \"resultados\" (plural) y el verbo está en singular.",
+   "Los resultados del estudio fueron positivo.": "el adjetivo debe concordar en número con \"resultados\"."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "LYC-RI-011"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 33,
+  "pregunta": "¿Cuál oración es correcta?",
+  "opciones": [
+   "Hubieron muchos problemas en la junta.",
+   "Hubo muchos problemas en la junta.",
+   "Habían muchos problemas en la junta."
+  ],
+  "respuesta": "Hubo muchos problemas en la junta.",
+  "explicacion": "con el sentido de \"existir\", \"haber\" se usa solo en singular.",
+  "por_que_no": {
+   "Hubieron muchos problemas en la junta.": "\"haber\" impersonal no se pluraliza.",
+   "Habían muchos problemas en la junta.": "debe ser \"había\", en singular."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-012"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 34,
+  "pregunta": "¿Cuál oración usa correctamente el gerundio?",
+  "opciones": [
+   "Estudió economía, obteniendo después una beca en 2020.",
+   "Se publicó un decreto estableciendo nuevas tarifas.",
+   "Revisando los datos, el analista encontró un error."
+  ],
+  "respuesta": "Revisando los datos, el analista encontró un error.",
+  "explicacion": "el gerundio expresa una acción simultánea a la del verbo principal.",
+  "por_que_no": {
+   "Estudió economía, obteniendo después una beca en 2020.": "el gerundio de posterioridad es incorrecto (\"y después obtuvo\").",
+   "Se publicó un decreto estableciendo nuevas tarifas.": "el gerundio no debe funcionar como adjetivo (\"un decreto que establece\")."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-013"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 35,
+  "pregunta": "¿Cuál oración usa correctamente la preposición «de» antes de «que»?",
+  "opciones": [
+   "Pienso de que la propuesta es buena.",
+   "Me di cuenta de que faltaba un dato.",
+   "Me dijeron de que llegarían tarde."
+  ],
+  "respuesta": "Me di cuenta de que faltaba un dato.",
+  "explicacion": "\"darse cuenta de algo\" exige la preposición \"de\".",
+  "por_que_no": {
+   "Pienso de que la propuesta es buena.": "\"pensar\" no lleva \"de\" ante \"que\" (dequeísmo).",
+   "Me dijeron de que llegarían tarde.": "\"decir algo\" no lleva \"de\" (dequeísmo)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-014"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 36,
+  "pregunta": "¿Cuál es el conector más adecuado? \"La empresa aumentó sus ventas; ______, sus utilidades disminuyeron por el alza de costos.\"",
+  "opciones": [
+   "es decir",
+   "por lo tanto",
+   "sin embargo"
+  ],
+  "respuesta": "sin embargo",
+  "explicacion": "introduce un contraste entre más ventas y menos utilidades.",
+  "por_que_no": {
+   "es decir": "indica explicación o reformulación.",
+   "por lo tanto": "indica consecuencia, pero la idea es opuesta."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-015"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 37,
+  "pregunta": "¿Cuál es el conector más adecuado? \"El peso se depreció frente al dólar; ______, los productos importados se encarecieron.\"",
+  "opciones": [
+   "no obstante",
+   "en consecuencia",
+   "en cambio"
+  ],
+  "respuesta": "en consecuencia",
+  "explicacion": "el encarecimiento de las importaciones es consecuencia de la depreciación.",
+  "por_que_no": {
+   "no obstante": "marca oposición.",
+   "en cambio": "marca contraste."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-016"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 38,
+  "pregunta": "¿En qué oración el pronombre está bien empleado?",
+  "opciones": [
+   "A los clientes le enviamos el estado de cuenta.",
+   "A los clientes les enviamos el estado de cuenta.",
+   "El estado de cuenta, se los enviamos a el cliente."
+  ],
+  "respuesta": "A los clientes les enviamos el estado de cuenta.",
+  "explicacion": "\"les\" concuerda en plural con \"a los clientes\".",
+  "por_que_no": {
+   "A los clientes le enviamos el estado de cuenta.": "\"le\" debe concordar en plural con \"los clientes\".",
+   "El estado de cuenta, se los enviamos a el cliente.": "el complemento es singular (\"se lo\") y \"a el\" debe contraerse en \"al\"."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "LYC-RI-017"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 39,
+  "pregunta": "¿Cuál oración tiene concordancia correcta de género y número?",
+  "opciones": [
+   "La mayoría de los datos son confiable.",
+   "Las agua del río están contaminadas.",
+   "El agua estaba fría."
+  ],
+  "respuesta": "El agua estaba fría.",
+  "explicacion": "\"agua\" es femenino; usa \"el\" solo por empezar con a tónica, y el adjetivo va en femenino.",
+  "por_que_no": {
+   "La mayoría de los datos son confiable.": "el adjetivo \"confiable\" debe ir en plural.",
+   "Las agua del río están contaminadas.": "el plural es \"las aguas\"."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-018"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 40,
+  "pregunta": "¿Qué palabra evita mejor la repetición? \"El banco aprobó el crédito. El banco cobrará una tasa de 14 %.\"",
+  "opciones": [
+   "\"La institución cobrará una tasa de 14 %.\"",
+   "\"Ellos cobrarán una tasa de 14 %.\"",
+   "\"El crédito cobrará una tasa de 14 %.\""
+  ],
+  "respuesta": "\"La institución cobrará una tasa de 14 %.\"",
+  "explicacion": "\"la institución\" es un sinónimo contextual que mantiene la cohesión.",
+  "por_que_no": {
+   "\"Ellos cobrarán una tasa de 14 %.\"": "\"ellos\" no concuerda con \"el banco\" (singular).",
+   "\"El crédito cobrará una tasa de 14 %.\"": "cambia el sentido: el crédito no cobra, el banco sí."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "LYC-RI-019"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 41,
+  "pregunta": "¿Qué oración tiene una construcción correcta?",
+  "opciones": [
+   "Con base en los resultados, decidimos invertir.",
+   "A base de los resultados, decidimos invertir.",
+   "En base a los resultados, decidimos invertir."
+  ],
+  "respuesta": "Con base en los resultados, decidimos invertir.",
+  "explicacion": "\"con base en\" es la forma recomendada.",
+  "por_que_no": {
+   "A base de los resultados, decidimos invertir.": "\"a base de\" significa \"usando como ingrediente o medio principal\".",
+   "En base a los resultados, decidimos invertir.": "la norma recomienda evitar \"en base a\"."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-020"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 42,
+  "pregunta": "¿Qué palabra está escrita correctamente?",
+  "opciones": [
+   "Exhorbitante",
+   "Exsorbitante",
+   "Exorbitante"
+  ],
+  "respuesta": "Exorbitante",
+  "explicacion": "se escribe sin h (de \"órbita\").",
+  "por_que_no": {
+   "Exhorbitante": "no lleva h.",
+   "Exsorbitante": "no lleva s después de la x."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "LYC-RI-021"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 43,
+  "pregunta": "¿En qué oración están bien escritas todas las palabras?",
+  "opciones": [
+   "Hay que valorar si la inversión es viable.",
+   "Ay que balorar si la inversión es viable.",
+   "Hay que valorar si la inbersión es viable."
+  ],
+  "respuesta": "Hay que valorar si la inversión es viable.",
+  "explicacion": "\"hay\" (verbo haber), \"valorar\" e \"inversión\" están bien escritas.",
+  "por_que_no": {
+   "Ay que balorar si la inversión es viable.": "\"ay\" es una interjección y \"valorar\" se escribe con v.",
+   "Hay que valorar si la inbersión es viable.": "\"inversión\" se escribe con v."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-022"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 44,
+  "pregunta": "¿Cuál oración usa correctamente \"porque\", \"por qué\", \"porqué\" o \"por que\"?",
+  "opciones": [
+   "No sé porque subieron los precios.",
+   "No sé por qué subieron los precios.",
+   "No sé porqué subieron los precios."
+  ],
+  "respuesta": "No sé por qué subieron los precios.",
+  "explicacion": "es una interrogativa indirecta.",
+  "por_que_no": {
+   "No sé porque subieron los precios.": "en una pregunta indirecta se escribe \"por qué\", separado y con tilde.",
+   "No sé porqué subieron los precios.": "\"porqué\" es un sustantivo (\"el porqué\")."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-023"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 45,
+  "pregunta": "¿En qué oración la tilde diacrítica está bien usada?",
+  "opciones": [
+   "Él dijo que té enviaría el informe.",
+   "El dijo que té enviaría el informe.",
+   "Él dijo que te enviaría el informe."
+  ],
+  "respuesta": "Él dijo que te enviaría el informe.",
+  "explicacion": "\"él\" (pronombre) lleva tilde y \"te\" (pronombre) no.",
+  "por_que_no": {
+   "Él dijo que té enviaría el informe.": "\"té\" es la bebida; aquí debe ser \"te\".",
+   "El dijo que té enviaría el informe.": "el pronombre \"él\" lleva tilde y \"té\" (bebida) no corresponde."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-024"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 46,
+  "pregunta": "¿Cuál grupo de palabras está acentuado correctamente?",
+  "opciones": [
+   "análisis, económico, crédito",
+   "analisis, económico, credito",
+   "análisis, ecónomico, crédito"
+  ],
+  "respuesta": "análisis, económico, crédito",
+  "explicacion": "las tres son esdrújulas y llevan tilde en la sílaba tónica.",
+  "por_que_no": {
+   "analisis, económico, credito": "\"análisis\" y \"crédito\" son esdrújulas y deben llevar tilde.",
+   "análisis, ecónomico, crédito": "la sílaba tónica de \"económico\" es \"nó\"."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-025"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 47,
+  "pregunta": "¿Cuál grupo de palabras está acentuado correctamente?",
+  "opciones": [
+   "examen, exámenes, inversión",
+   "exámen, exámenes, inversión",
+   "examen, examenes, inversion"
+  ],
+  "respuesta": "examen, exámenes, inversión",
+  "explicacion": "\"examen\" es llana terminada en n (sin tilde); \"exámenes\" es esdrújula; \"inversión\" es aguda terminada en n.",
+  "por_que_no": {
+   "exámen, exámenes, inversión": "\"examen\" es llana terminada en n y no lleva tilde.",
+   "examen, examenes, inversion": "\"exámenes\" e \"inversión\" sí llevan tilde."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "LYC-RI-026"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 48,
+  "pregunta": "¿Qué oración está bien puntuada?",
+  "opciones": [
+   "Los socios aprobaron el presupuesto.",
+   "Los socios, aprobaron el presupuesto.",
+   "Los socios aprobaron, el presupuesto."
+  ],
+  "respuesta": "Los socios aprobaron el presupuesto.",
+  "explicacion": "no se separa con coma el sujeto del verbo ni el verbo de su complemento.",
+  "por_que_no": {
+   "Los socios, aprobaron el presupuesto.": "no se escribe coma entre sujeto y verbo.",
+   "Los socios aprobaron, el presupuesto.": "no se separa con coma el verbo de su complemento directo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-027"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 49,
+  "pregunta": "¿Qué oración usa correctamente los dos puntos?",
+  "opciones": [
+   "El plan tiene: tres etapas, diagnóstico, diseño y evaluación.",
+   "El plan tiene tres etapas: diagnóstico, diseño y evaluación.",
+   "Las etapas del plan son: diagnóstico diseño y evaluación."
+  ],
+  "respuesta": "El plan tiene tres etapas: diagnóstico, diseño y evaluación.",
+  "explicacion": "los dos puntos anuncian una enumeración después de una palabra que la anticipa.",
+  "por_que_no": {
+   "El plan tiene: tres etapas, diagnóstico, diseño y evaluación.": "no se escriben dos puntos entre el verbo y su complemento.",
+   "Las etapas del plan son: diagnóstico diseño y evaluación.": "no deben ir dos puntos tras \"son\" y faltan comas en la enumeración."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-028"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 50,
+  "pregunta": "¿Qué oración usa correctamente las comas en un inciso explicativo?",
+  "opciones": [
+   "La TIR que es una medida de rentabilidad, se compara con la TREMA.",
+   "La TIR, que es una medida de rentabilidad, se compara con la TREMA.",
+   "La TIR, que es una medida de rentabilidad se compara con la TREMA."
+  ],
+  "respuesta": "La TIR, que es una medida de rentabilidad, se compara con la TREMA.",
+  "explicacion": "el inciso explicativo va entre dos comas.",
+  "por_que_no": {
+   "La TIR que es una medida de rentabilidad, se compara con la TREMA.": "falta la coma que abre el inciso.",
+   "La TIR, que es una medida de rentabilidad se compara con la TREMA.": "falta la coma que cierra el inciso."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "LYC-RI-029"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 51,
+  "pregunta": "¿Qué palabra se escribe con mayúscula inicial en un texto corrido?",
+  "opciones": [
+   "Los nombres de los meses del año, como \"Enero\"",
+   "Los nombres de instituciones, como \"Secretaría de Hacienda\"",
+   "Los días de la semana, como \"Lunes\" o \"Martes\""
+  ],
+  "respuesta": "Los nombres de instituciones, como \"Secretaría de Hacienda\"",
+  "explicacion": "los nombres propios de instituciones llevan mayúscula en sus palabras significativas.",
+  "por_que_no": {
+   "Los nombres de los meses del año, como \"Enero\"": "en español los meses se escriben con minúscula.",
+   "Los días de la semana, como \"Lunes\" o \"Martes\"": "los días de la semana se escriben con minúscula."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-030"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 52,
+  "pregunta": "¿Qué cierre es el más adecuado para un correo formal dirigido a una institución?",
+  "opciones": [
+   "Atentamente,",
+   "Bye, cuídense",
+   "Ahí nos vemos"
+  ],
+  "respuesta": "Atentamente,",
+  "explicacion": "es una despedida formal y se escribe con coma antes de la firma.",
+  "por_que_no": {
+   "Bye, cuídense": "es coloquial y usa un anglicismo.",
+   "Ahí nos vemos": "es coloquial."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "LYC-RI-101"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 53,
+  "pregunta": "¿Cuál es la idea principal del siguiente párrafo? \"La inflación reduce el poder adquisitivo. Los hogares con ingresos fijos son los más afectados, pues sus salarios no se ajustan con rapidez. Por eso, la estabilidad de precios es una condición para el bienestar.\"",
+  "opciones": [
+   "Los hogares tienen ingresos fijos",
+   "Los salarios no se ajustan con rapidez",
+   "La estabilidad de precios es una condición para el bienestar"
+  ],
+  "respuesta": "La estabilidad de precios es una condición para el bienestar",
+  "explicacion": "las demás oraciones sirven para llegar a esa conclusión.",
+  "por_que_no": {
+   "Los hogares tienen ingresos fijos": "es un detalle.",
+   "Los salarios no se ajustan con rapidez": "es una idea secundaria que apoya el argumento."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-102"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 54,
+  "pregunta": "¿Qué enunciado es más claro y preciso para un informe?",
+  "opciones": [
+   "Hubo como un aumento grande en las ventas",
+   "Las ventas subieron bastante a principios de año",
+   "Las ventas aumentaron 12 % en el primer trimestre de 2026"
+  ],
+  "respuesta": "Las ventas aumentaron 12 % en el primer trimestre de 2026",
+  "explicacion": "da la magnitud y el periodo exactos.",
+  "por_que_no": {
+   "Hubo como un aumento grande en las ventas": "es vago y coloquial.",
+   "Las ventas subieron bastante a principios de año": "\"bastante\" y \"a principios de año\" son imprecisos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-103"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 55,
+  "pregunta": "En un texto argumentativo, ¿qué función cumple la expresión \"en conclusión\"?",
+  "opciones": [
+   "Dar un ejemplo",
+   "Presentar un contraargumento",
+   "Introducir el cierre que sintetiza el argumento"
+  ],
+  "respuesta": "Introducir el cierre que sintetiza el argumento",
+  "explicacion": "es un marcador de cierre.",
+  "por_que_no": {
+   "Dar un ejemplo": "para eso se usa \"por ejemplo\".",
+   "Presentar un contraargumento": "para eso se usan \"sin embargo\" o \"no obstante\"."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-104"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 56,
+  "pregunta": "¿Cuál oración elimina la ambigüedad de \"Vi al gerente con los binoculares\"?",
+  "opciones": [
+   "Al gerente lo vi con los binoculares en la mano",
+   "Vi al gerente con binoculares",
+   "Con los binoculares, vi al gerente"
+  ],
+  "respuesta": "Con los binoculares, vi al gerente",
+  "explicacion": "al anteponer el complemento queda claro que quien usaba los binoculares era el hablante.",
+  "por_que_no": {
+   "Al gerente lo vi con los binoculares en la mano": "sigue sin precisar en la mano de quién estaban los binoculares.",
+   "Vi al gerente con binoculares": "sigue siendo ambigua."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "LYC-RI-105"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 57,
+  "pregunta": "¿Cuál oración está bien construida?",
+  "opciones": [
+   "Hubieron muchas propuestas en la reunión",
+   "Hubo muchas propuestas en la reunión",
+   "Habían muchas propuestas en la reunión"
+  ],
+  "respuesta": "Hubo muchas propuestas en la reunión",
+  "explicacion": "el verbo haber impersonal se usa en singular.",
+  "por_que_no": {
+   "Hubieron muchas propuestas en la reunión": "\"hubieron\" es incorrecto con el sentido de existencia.",
+   "Habían muchas propuestas en la reunión": "debe ser \"había\"."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-106"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 58,
+  "pregunta": "¿En qué oración el queísmo o el dequeísmo está corregido?",
+  "opciones": [
+   "Me di cuenta de que el informe tenía errores",
+   "Me di cuenta que el informe tenía errores",
+   "Pienso de que el informe tiene errores"
+  ],
+  "respuesta": "Me di cuenta de que el informe tenía errores",
+  "explicacion": "\"darse cuenta\" exige la preposición \"de\".",
+  "por_que_no": {
+   "Me di cuenta que el informe tenía errores": "es queísmo: falta \"de\".",
+   "Pienso de que el informe tiene errores": "es dequeísmo: \"pensar\" no lleva \"de\"."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-107"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 59,
+  "pregunta": "¿Cuál es el conector adecuado? \"La tasa de interés subió; ______, el crédito se encareció.\"",
+  "opciones": [
+   "en cambio",
+   "sin embargo",
+   "por consiguiente"
+  ],
+  "respuesta": "por consiguiente",
+  "explicacion": "expresa una consecuencia.",
+  "por_que_no": {
+   "en cambio": "expresa contraste.",
+   "sin embargo": "expresa contraste."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-108"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 60,
+  "pregunta": "¿Cuál oración usa correctamente el pronombre?",
+  "opciones": [
+   "A los inversionistas los preocupa la inflación",
+   "A los inversionistas le preocupa la inflación",
+   "A los inversionistas les preocupa la inflación"
+  ],
+  "respuesta": "A los inversionistas les preocupa la inflación",
+  "explicacion": "el pronombre de objeto indirecto concuerda en plural con \"los inversionistas\".",
+  "por_que_no": {
+   "A los inversionistas los preocupa la inflación": "con \"preocupar\" en este uso corresponde objeto indirecto (\"les\").",
+   "A los inversionistas le preocupa la inflación": "falta concordancia de número."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "LYC-RI-109"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 61,
+  "pregunta": "¿Cuál oración tiene concordancia correcta?",
+  "opciones": [
+   "La mayoría de los asistentes votó a favor",
+   "El agua estaba fría y limpio",
+   "Los datos que presentó la empresa es confiable"
+  ],
+  "respuesta": "La mayoría de los asistentes votó a favor",
+  "explicacion": "con \"la mayoría de\" se admite el verbo en singular (también en plural).",
+  "por_que_no": {
+   "El agua estaba fría y limpio": "\"agua\" es femenino: debe ser \"limpia\".",
+   "Los datos que presentó la empresa es confiable": "el sujeto \"los datos\" exige \"son confiables\"."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "gramatica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-110"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 62,
+  "pregunta": "¿Qué oración está escrita correctamente?",
+  "opciones": [
+   "Hay que hacer el análisis antes de invertir",
+   "Ay que hacer el análisis antes de invertir",
+   "Ahí que hacer el análisis antes de invertir"
+  ],
+  "respuesta": "Hay que hacer el análisis antes de invertir",
+  "explicacion": "\"hay\" es del verbo haber.",
+  "por_que_no": {
+   "Ay que hacer el análisis antes de invertir": "\"ay\" es una interjección.",
+   "Ahí que hacer el análisis antes de invertir": "\"ahí\" es un adverbio de lugar."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "LYC-RI-111"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 63,
+  "pregunta": "¿Qué grupo de palabras está escrito correctamente?",
+  "opciones": [
+   "exhaustivo, estranjero, exhibir",
+   "exaustivo, estranjero, exibir",
+   "exhaustivo, extranjero, exhibir"
+  ],
+  "respuesta": "exhaustivo, extranjero, exhibir",
+  "explicacion": "las tres llevan la ortografía normativa.",
+  "por_que_no": {
+   "exhaustivo, estranjero, exhibir": "\"extranjero\" se escribe con x.",
+   "exaustivo, estranjero, exibir": "las tres tienen errores."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-112"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 64,
+  "pregunta": "¿En qué oración se usa correctamente \"sino\" o \"si no\"?",
+  "opciones": [
+   "Sino estudias, no aprobarás",
+   "No subió la inflación, si no el desempleo",
+   "No subió la inflación, sino el desempleo"
+  ],
+  "respuesta": "No subió la inflación, sino el desempleo",
+  "explicacion": "\"sino\" es conjunción adversativa que contrapone ideas.",
+  "por_que_no": {
+   "Sino estudias, no aprobarás": "es condicional: \"Si no estudias\".",
+   "No subió la inflación, si no el desempleo": "aquí se requiere la conjunción \"sino\"."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-113"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 65,
+  "pregunta": "¿Qué palabra lleva tilde por ser esdrújula?",
+  "opciones": [
+   "económico",
+   "examen",
+   "interés"
+  ],
+  "respuesta": "económico",
+  "explicacion": "e-co-nó-mi-co: todas las esdrújulas llevan tilde.",
+  "por_que_no": {
+   "examen": "\"examen\" es grave terminada en n: no lleva tilde.",
+   "interés": "\"interés\" es aguda terminada en s."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "LYC-RI-114"
+ },
+ {
+  "area": "Redacción indirecta",
+  "num": 66,
+  "pregunta": "¿Qué oración usa correctamente el punto y coma?",
+  "opciones": [
+   "La empresa invirtió en tecnología; sin embargo, sus costos no bajaron",
+   "La empresa; invirtió en tecnología, sin embargo sus costos no bajaron",
+   "La empresa invirtió; en tecnología sin embargo, sus costos no bajaron"
+  ],
+  "respuesta": "La empresa invirtió en tecnología; sin embargo, sus costos no bajaron",
+  "explicacion": "el punto y coma separa oraciones relacionadas antes de un conector como \"sin embargo\", que va seguido de coma.",
+  "por_que_no": {
+   "La empresa; invirtió en tecnología, sin embargo sus costos no bajaron": "separa el sujeto del verbo.",
+   "La empresa invirtió; en tecnología sin embargo, sus costos no bajaron": "separa el verbo de su complemento."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "ortografia",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "LYC-RI-115"
+ }
+]

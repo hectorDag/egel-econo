@@ -1,0 +1,395 @@
+{
+ "area": "Economía financiera",
+ "lecciones": [
+  {
+   "tema": "estados",
+   "titulo": "Estados financieros: balance y resultados",
+   "objetivo": "Calcular las cuentas del balance general y del estado de resultados, e interpretar la información contable para tomar decisiones.",
+   "secciones": [
+    {
+     "titulo": "Para qué sirven",
+     "texto": "Los estados financieros resumen la situación y el desempeño de una organización. En México se elaboran con las **Normas de Información Financiera (NIF)** que emite el **CINIF**.\nLos básicos: balance general (estado de situación financiera), estado de resultados, estado de flujo de efectivo y estado de cambios en el capital contable."
+    },
+    {
+     "titulo": "Balance general",
+     "texto": "Muestra la posición **en una fecha**. Ecuación contable: **Activo = Pasivo + Capital contable**.\n• **Activo**: recursos (circulante: efectivo, clientes, inventarios; no circulante: maquinaria, edificios).\n• **Pasivo**: obligaciones (corto plazo: menos de un año; largo plazo).\n• **Capital contable**: aportaciones de los dueños + **utilidades retenidas**.\n**Capital de trabajo** = activo circulante − pasivo circulante."
+    },
+    {
+     "titulo": "Estado de resultados",
+     "texto": "Muestra el desempeño **de un periodo**:\nVentas − costo de ventas = **utilidad bruta**\n− gastos de operación (incluye depreciación) = **utilidad de operación (UAII)**\n− intereses = utilidad antes de impuestos\n− impuestos = **utilidad neta**."
+    },
+    {
+     "titulo": "Cómo se conectan",
+     "texto": "La utilidad neta que no se reparte como dividendos aumenta las **utilidades retenidas** del balance. Pagar dividendos reduce el efectivo y las utilidades retenidas."
+    }
+   ],
+   "clave": [
+    "Activo = Pasivo + Capital.",
+    "Balance: una fecha; resultados: un periodo.",
+    "Ventas − costo − gastos = UAII; − intereses − impuestos = utilidad neta."
+   ],
+   "ejemplo": {
+    "enunciado": "Una empresa vende 2,000; su costo de ventas es 1,100; sus gastos de operación 400 (incluye depreciación de 100); paga intereses de 100 y su ISR es 30 %. Calcula la utilidad bruta, la UAII y la utilidad neta.",
+    "pasos": [
+     "Utilidad bruta = 2,000 − 1,100 = 900.",
+     "UAII = 900 − 400 = 500.",
+     "Utilidad antes de impuestos = 500 − 100 = 400.",
+     "Impuestos = 120; utilidad neta = 280."
+    ],
+    "solucion": "Utilidad bruta = 2,000 − 1,100 = 900. UAII = 900 − 400 = 500. Utilidad antes de impuestos = 500 − 100 = 400. Impuestos = 120; utilidad neta = 280."
+   },
+   "errores": [
+    "Restar los intereses antes de calcular la utilidad de operación.",
+    "Clasificar un préstamo a 18 meses como pasivo de corto plazo.",
+    "Confundir utilidades retenidas con efectivo disponible."
+   ],
+   "comprueba": [
+    {
+     "a": "El balance general muestra la situación en una fecha determinada.",
+     "v": true,
+     "por": "Es una fotografía de activos, pasivos y capital."
+    },
+    {
+     "a": "Las cuentas por pagar a proveedores son un activo.",
+     "v": false,
+     "por": "Son un pasivo de corto plazo."
+    },
+    {
+     "a": "La utilidad de operación se calcula antes de intereses e impuestos.",
+     "v": true,
+     "por": "Por eso se llama UAII."
+    },
+    {
+     "a": "El pago de dividendos aumenta el capital contable.",
+     "v": false,
+     "por": "Lo reduce: disminuyen las utilidades retenidas."
+    }
+   ]
+  },
+  {
+   "tema": "razones",
+   "titulo": "Razones financieras e interpretación",
+   "objetivo": "Calcular e interpretar razones de liquidez, actividad, endeudamiento y rentabilidad para diagnosticar la situación financiera de una empresa.",
+   "secciones": [
+    {
+     "titulo": "Liquidez",
+     "texto": "• **Razón circulante** = activo circulante / pasivo circulante.\n• **Prueba ácida** = (activo circulante − inventarios) / pasivo circulante.\nMiden la capacidad de pagar las deudas de corto plazo."
+    },
+    {
+     "titulo": "Actividad y endeudamiento",
+     "texto": "• **Rotación de inventarios** = costo de ventas / inventario promedio; días = 360/rotación.\n• **Periodo de cobro** = cuentas por cobrar / ventas diarias a crédito.\n• **Razón de endeudamiento** = pasivo total / activo total. Más deuda = más riesgo financiero."
+    },
+    {
+     "titulo": "Rentabilidad y DuPont",
+     "texto": "• **Margen bruto** = utilidad bruta / ventas; **margen neto** = utilidad neta / ventas.\n• **ROA** = utilidad neta / activos; **ROE** = utilidad neta / capital.\n• **DuPont**: ROE = margen neto × rotación de activos × multiplicador de capital (activos/capital)."
+    },
+    {
+     "titulo": "Análisis vertical y horizontal",
+     "texto": "• **Vertical**: cada cuenta como % de un total del mismo año (ventas o activos).\n• **Horizontal**: cambio de cada cuenta entre años.\nUna razón aislada dice poco: se compara con años anteriores o con la industria."
+    }
+   ],
+   "clave": [
+    "Circulante = AC/PC; ácida sin inventarios.",
+    "Endeudamiento = pasivo/activo.",
+    "ROE = margen × rotación × multiplicador."
+   ],
+   "ejemplo": {
+    "enunciado": "Activo circulante 600 (inventarios 200), pasivo circulante 300, activo total 1,500, pasivo total 900, ventas 2,000 y utilidad neta 120. Calcula liquidez, endeudamiento y ROE con DuPont.",
+    "pasos": [
+     "Razón circulante = 600/300 = 2.0; prueba ácida = 400/300 = 1.33.",
+     "Endeudamiento = 900/1,500 = 60 %. Capital = 600.",
+     "DuPont: margen = 120/2,000 = 6 %; rotación = 2,000/1,500 = 1.33; multiplicador = 1,500/600 = 2.5.",
+     "ROE = 0.06 × 1.33 × 2.5 = 20 % (= 120/600)."
+    ],
+    "solucion": "Razón circulante = 600/300 = 2.0; prueba ácida = 400/300 = 1.33. Endeudamiento = 900/1,500 = 60 %. Capital = 600. DuPont: margen = 120/2,000 = 6 %; rotación = 2,000/1,500 = 1.33; multiplicador = 1,500/600 = 2.5. ROE = 0.06 × 1.33 × 2.5 = 20 % (= 120/600)."
+   },
+   "errores": [
+    "Incluir los inventarios en la prueba ácida.",
+    "Pensar que una razón circulante muy alta siempre es buena (puede indicar recursos ociosos).",
+    "Confundir ROA con ROE."
+   ],
+   "comprueba": [
+    {
+     "a": "La prueba ácida excluye los inventarios.",
+     "v": true,
+     "por": "Son el activo circulante menos líquido."
+    },
+    {
+     "a": "Una razón de endeudamiento de 70 % indica que el 70 % de los activos se financia con capital propio.",
+     "v": false,
+     "por": "Se financia con deuda."
+    },
+    {
+     "a": "Según DuPont, un mayor apalancamiento puede aumentar el ROE.",
+     "v": true,
+     "por": "Por el multiplicador de capital."
+    },
+    {
+     "a": "El análisis horizontal compara cuentas del mismo año entre sí.",
+     "v": false,
+     "por": "Eso es el análisis vertical."
+    }
+   ]
+  }
+ ],
+ "formulas": [
+  {
+   "id": "F-PRO-03",
+   "nombre": "Razones financieras",
+   "expresion": "Circulante = AC/PC;  Prueba ácida = (AC − Inv)/PC;  Endeudamiento = PT/AT;  ROA = UN/AT;  ROE = UN/Capital = Margen neto × Rotación de activos × Multiplicador",
+   "variables": "Inv: inventarios; PT: pasivo total; AT: activo total",
+   "ejemplo": "ROE = 0.098 × 1.02 × 2 ≈ 20 %.",
+   "tema": "razones"
+  },
+  {
+   "id": "F-PRO-01",
+   "nombre": "Ecuación contable y capital de trabajo",
+   "expresion": "Activo = Pasivo + Capital;  Capital de trabajo = AC − PC",
+   "variables": "AC: activo circulante; PC: pasivo circulante",
+   "ejemplo": "AC = 800, PC = 400 → capital de trabajo = 400.",
+   "tema": "razones"
+  },
+  {
+   "id": "F-PRO-02",
+   "nombre": "Estado de resultados y flujo de operación",
+   "expresion": "Ventas − Costo de ventas = UB;  UB − Gastos de operación = UAII;  UAII − Intereses = UAI;  UAI − ISR = UN;  Flujo operativo ≈ UN + Depreciación",
+   "variables": "UB: utilidad bruta; UAII: utilidad de operación; UN: utilidad neta",
+   "ejemplo": "5,000 − 3,000 − 1,200 − 100 = 700; × 0.7 = 490.",
+   "tema": "razones"
+  },
+  {
+   "id": "F-PRO-04",
+   "nombre": "Depreciación en línea recta",
+   "expresion": "D = (Costo − Valor de rescate) / Vida útil;  Valor en libros = Costo − D × años",
+   "variables": "D: depreciación anual",
+   "ejemplo": "(250,000 − 50,000)/5 = 40,000.",
+   "tema": "estados"
+  },
+  {
+   "id": "F-EFE-1.1-01",
+   "nombre": "Razones de liquidez",
+   "expresion": "Circulante = AC / PC;  Prueba ácida = (AC − Inventarios) / PC",
+   "variables": "AC: activo circulante; PC: pasivo circulante",
+   "ejemplo": "AC 1,000, Inv 500, PC 500 → circulante 2.0; ácida 1.0",
+   "tema": "razones"
+  },
+  {
+   "id": "F-EFE-1.1-02",
+   "nombre": "Razones de apalancamiento",
+   "expresion": "Endeudamiento = Pasivo total / Activo total;  Cobertura de intereses = UAII / Intereses",
+   "variables": "UAII: utilidad antes de intereses e impuestos",
+   "ejemplo": "Pasivo 1,500, Activo 3,000 → 50 %",
+   "tema": "razones"
+  },
+  {
+   "id": "F-EFE-1.1-03",
+   "nombre": "Método DuPont",
+   "expresion": "ROE = (UN / Ventas) × (Ventas / AT) × (AT / Capital)",
+   "variables": "UN: utilidad neta; AT: activo total",
+   "ejemplo": "11.67 % × 1.5 × 2 = 35 %",
+   "tema": "razones"
+  },
+  {
+   "id": "F-EFE-1.1-04",
+   "nombre": "Razones de actividad",
+   "expresion": "Rotación de inventarios = Costo de ventas / Inventario;  Periodo de cobro = Clientes / (Ventas / 365)",
+   "variables": "",
+   "ejemplo": "CV 2,700, Inv 500 → 5.4 veces",
+   "tema": "razones"
+  },
+  {
+   "id": "F-IYF-2.1-01",
+   "nombre": "Rendimiento esperado y riesgo",
+   "expresion": "E(R) = Σ pᵢRᵢ;  σ² = Σ pᵢ(Rᵢ − E(R))²;  CV = σ / E(R)",
+   "variables": "pᵢ: probabilidad del escenario i",
+   "ejemplo": "E(R) = 10 %, σ = 8.66 %",
+   "tema": "portafolio"
+  },
+  {
+   "id": "F-IYF-2.1-02",
+   "nombre": "Riesgo de un portafolio de dos activos",
+   "expresion": "σp² = wA²σA² + wB²σB² + 2wAwBρσAσB;  Cov = ρσAσB",
+   "variables": "w: pesos; ρ: correlación",
+   "ejemplo": "Con ρ = 0, 50/50, σA 20 %, σB 10 % → σp ≈ 11.18 %",
+   "tema": "portafolio"
+  },
+  {
+   "id": "F-IYF-2.4-01",
+   "nombre": "Interés simple en instrumentos bancarios",
+   "expresion": "I = C × i × t/360",
+   "variables": "C: capital; i: tasa anual; t: días",
+   "ejemplo": "50,000 × 0.09 × 91/360 = 1,137.50",
+   "tema": "sistema"
+  }
+ ],
+ "casos": [
+  {
+   "id": "PRO-3.1-C01",
+   "titulo": "Balance general de Comercializadora del Bajío",
+   "texto": "Cifras al 31 de diciembre, en miles de pesos.",
+   "tabla": {
+    "encabezados": [
+     "Cuenta",
+     "Monto"
+    ],
+    "filas": [
+     [
+      "Efectivo",
+      "120"
+     ],
+     [
+      "Clientes (cuentas por cobrar)",
+      "280"
+     ],
+     [
+      "Inventarios",
+      "400"
+     ],
+     [
+      "Activo fijo neto",
+      "1,200"
+     ],
+     [
+      "Proveedores",
+      "300"
+     ],
+     [
+      "Préstamo bancario a corto plazo",
+      "100"
+     ],
+     [
+      "Deuda a largo plazo",
+      "600"
+     ],
+     [
+      "Capital contable",
+      "1,000"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "PRO-3.1-C02",
+   "titulo": "Estado de resultados de Muebles Sierra",
+   "texto": "Cifras anuales, en miles de pesos. Los gastos de operación incluyen 200 de depreciación. El activo total es de 4,900 y el capital contable de 2,450.",
+   "tabla": {
+    "encabezados": [
+     "Concepto",
+     "Monto"
+    ],
+    "filas": [
+     [
+      "Ventas netas",
+      "5,000"
+     ],
+     [
+      "Costo de ventas",
+      "3,000"
+     ],
+     [
+      "Gastos de operación",
+      "1,200"
+     ],
+     [
+      "Gastos financieros (intereses)",
+      "100"
+     ],
+     [
+      "Tasa de ISR",
+      "30 %"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "EFE-1.1-C01",
+   "titulo": "Estados financieros de Grupo Textil Norte (empresa ficticia)",
+   "texto": "Cifras del ejercicio 2026, en miles de pesos. La tasa de ISR es 30 %.",
+   "tabla": {
+    "encabezados": [
+     "Concepto",
+     "Monto"
+    ],
+    "filas": [
+     [
+      "Efectivo",
+      "150"
+     ],
+     [
+      "Clientes",
+      "350"
+     ],
+     [
+      "Inventarios",
+      "500"
+     ],
+     [
+      "Activo fijo neto",
+      "2,000"
+     ],
+     [
+      "Proveedores",
+      "300"
+     ],
+     [
+      "Préstamo bancario a corto plazo",
+      "200"
+     ],
+     [
+      "Deuda a largo plazo",
+      "1,000"
+     ],
+     [
+      "Capital contable",
+      "1,500"
+     ],
+     [
+      "Ventas netas",
+      "4,500"
+     ],
+     [
+      "Costo de ventas",
+      "2,700"
+     ],
+     [
+      "Gastos de operación",
+      "900"
+     ],
+     [
+      "Gastos por intereses",
+      "150"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "IYF-2.1-C01",
+   "titulo": "Escenarios para la acción de Grupo Andino (empresa ficticia)",
+   "texto": "Un analista estima los siguientes rendimientos para el próximo año.",
+   "tabla": {
+    "encabezados": [
+     "Escenario",
+     "Probabilidad",
+     "Rendimiento"
+    ],
+    "filas": [
+     [
+      "Auge",
+      "30 %",
+      "20 %"
+     ],
+     [
+      "Normal",
+      "50 %",
+      "10 %"
+     ],
+     [
+      "Recesión",
+      "20 %",
+      "−5 %"
+     ]
+    ]
+   }
+  }
+ ]
+}

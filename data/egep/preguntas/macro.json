@@ -1,0 +1,4843 @@
+[
+ {
+  "area": "Macroeconomía",
+  "num": 1,
+  "pregunta": "Indicador que mide la producción total de bienes y servicios finales de un país.",
+  "opciones": [
+   "PIB",
+   "PNB",
+   "PNN"
+  ],
+  "respuesta": "PIB",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "PNB": "El PNB cuenta lo producido por los nacionales, estén donde estén.",
+   "PNN": "El PNN es el PNB menos la depreciación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 1)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 2,
+  "pregunta": "Considera el capital como la suma monetaria de un stock de bienes de orden superior utilizados productivamente.",
+  "opciones": [
+   "Teoría de Böhm-Bawerk",
+   "Modelo IS-LM",
+   "Teoría keynesiana del consumo"
+  ],
+  "respuesta": "Teoría de Böhm-Bawerk",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Modelo IS-LM": "El IS-LM explica el equilibrio de bienes y dinero, no el capital.",
+   "Teoría keynesiana del consumo": "La teoría keynesiana del consumo explica el gasto de las familias."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 2)",
+  "tema": "crecimiento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 3,
+  "pregunta": "La clave para comprender las brechas entre la oferta y la demanda globales radica en:",
+  "opciones": [
+   "El equilibrio a corto plazo",
+   "El equilibrio a largo plazo",
+   "El comportamiento del consumo y la inversión"
+  ],
+  "respuesta": "El equilibrio a corto plazo",
+  "explicacion": "Las brechas aparecen cuando el equilibrio de corto plazo difiere del pleno empleo.",
+  "por_que_no": {
+   "El equilibrio a largo plazo": "El largo plazo es justamente cuando no hay brecha.",
+   "El comportamiento del consumo y la inversión": "El consumo y la inversión forman la demanda, pero no explican la brecha por sí solos."
+  },
+  "respuesta_dudosa": true,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 3)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 4,
+  "pregunta": "Modelo donde la función de producción agregada Y = f(K,L) tiene gran importancia.",
+  "opciones": [
+   "Modelo IS-LM",
+   "Teoría de Böhm-Bawerk",
+   "Modelo clásico"
+  ],
+  "respuesta": "Modelo clásico",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Modelo IS-LM": "El IS-LM trabaja con tasa de interés e ingreso, no con Y = f(K, L).",
+   "Teoría de Böhm-Bawerk": "Böhm-Bawerk es una teoría del capital, no un modelo de producción agregada."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 4)",
+  "tema": "crecimiento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 5,
+  "pregunta": "Gastos que componen la demanda agregada.",
+  "opciones": [
+   "Gastos referentes a ventas",
+   "Gasto en bienes de consumo y gasto en bienes de inversión",
+   "Gastos de administración"
+  ],
+  "respuesta": "Gasto en bienes de consumo y gasto en bienes de inversión",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Gastos referentes a ventas": "Las ventas son ingresos de las empresas, no un componente del gasto agregado.",
+   "Gastos de administración": "Los gastos de administración son costos internos de una empresa."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 5)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 6,
+  "pregunta": "Paul (Douglas) y Charles (Cobb) desarrollaron en 1928 una función para analizar salarios y productividad.",
+  "opciones": [
+   "Teoría de Böhm-Bawerk",
+   "La función de producción Cobb-Douglas y la productividad",
+   "Teoría keynesiana del consumo"
+  ],
+  "respuesta": "La función de producción Cobb-Douglas y la productividad",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Teoría de Böhm-Bawerk": "Böhm-Bawerk trabajó la teoría del capital en el siglo XIX.",
+   "Teoría keynesiana del consumo": "La teoría keynesiana del consumo es de Keynes (1936)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 6)",
+  "tema": "crecimiento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 7,
+  "pregunta": "Indicador que proporciona información sobre la situación económica del país (sector externo) de manera general.",
+  "opciones": [
+   "Balanza comercial",
+   "Balanza por cuenta corriente",
+   "Balanza de pagos"
+  ],
+  "respuesta": "Balanza de pagos",
+  "explicacion": "Es el registro más general.",
+  "por_que_no": {
+   "Balanza comercial": "La balanza comercial solo registra mercancías.",
+   "Balanza por cuenta corriente": "La cuenta corriente es parte de la balanza de pagos, no el todo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 7)",
+  "tema": "balanza",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 8,
+  "pregunta": "Gráfica: DA, OA de corto plazo y OA de largo plazo se cruzan en el mismo punto (pleno empleo).",
+  "opciones": [
+   "A corto plazo ha alcanzado su equilibrio a largo plazo",
+   "Existe una brecha recesiva",
+   "Existe una brecha inflacionaria"
+  ],
+  "respuesta": "A corto plazo ha alcanzado su equilibrio a largo plazo",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Existe una brecha recesiva": "Una brecha recesiva tendría el equilibrio a la izquierda de la OA de largo plazo.",
+   "Existe una brecha inflacionaria": "Una brecha inflacionaria tendría el equilibrio a la derecha de la OA de largo plazo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 8)",
+  "tema": "oa-da",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 9,
+  "pregunta": "Si Y < YE o P < PE se dice que:",
+  "opciones": [
+   "La economía se encuentra ante un exceso de demanda agregada",
+   "Existirá un exceso de oferta agregada",
+   "Las empresas pueden vender todo lo que desean"
+  ],
+  "respuesta": "La economía se encuentra ante un exceso de demanda agregada",
+  "explicacion": "Con precio bajo el equilibrio, se quiere comprar más de lo que se produce.",
+  "por_que_no": {
+   "Existirá un exceso de oferta agregada": "Con precio bajo el de equilibrio se compra más de lo que se produce: falta oferta, no sobra.",
+   "Las empresas pueden vender todo lo que desean": "Eso solo ocurre en el equilibrio, no cuando hay exceso de demanda."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 9)",
+  "tema": "oa-da",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 10,
+  "pregunta": "Modigliani: etapa de ahorro en la vida activa y desahorro en la jubilación.",
+  "opciones": [
+   "Teoría keynesiana del consumo",
+   "Hipótesis de la renta permanente",
+   "Hipótesis del ciclo vital"
+  ],
+  "respuesta": "Hipótesis del ciclo vital",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Teoría keynesiana del consumo": "La teoría keynesiana liga el consumo al ingreso actual.",
+   "Hipótesis de la renta permanente": "La renta permanente es de Friedman: ingreso normal esperado."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 10)",
+  "tema": "consumo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 11,
+  "pregunta": "Registro de importaciones y exportaciones de mercancías.",
+  "opciones": [
+   "Balanza de pagos",
+   "Balanza comercial",
+   "Balanza por cuenta corriente"
+  ],
+  "respuesta": "Balanza comercial",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Balanza de pagos": "La balanza de pagos incluye también servicios, rentas y capitales.",
+   "Balanza por cuenta corriente": "La cuenta corriente incluye además servicios y transferencias."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 11)",
+  "tema": "balanza",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 12,
+  "pregunta": "Si Y > YE o P > PE significa que:",
+  "opciones": [
+   "Exceso de demanda agregada",
+   "Las empresas pueden vender todo lo que desean",
+   "Existirá un exceso de oferta agregada"
+  ],
+  "respuesta": "Existirá un exceso de oferta agregada",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Exceso de demanda agregada": "Con precio arriba del de equilibrio sobra producción; no falta.",
+   "Las empresas pueden vender todo lo que desean": "Las empresas no venden todo: les sobra."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 12)",
+  "tema": "oa-da",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 13,
+  "pregunta": "Gráfica: el equilibrio E está a la derecha de la OA de largo plazo (por encima del pleno empleo).",
+  "opciones": [
+   "Equilibrio a largo plazo",
+   "Existe una brecha inflacionaria o inflacionista",
+   "Existe una brecha recesiva"
+  ],
+  "respuesta": "Existe una brecha inflacionaria o inflacionista",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Equilibrio a largo plazo": "El largo plazo exige que el equilibrio esté sobre la OA de largo plazo.",
+   "Existe una brecha recesiva": "Recesiva es cuando el equilibrio queda a la izquierda."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 13)",
+  "tema": "oa-da",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 14,
+  "pregunta": "Efecto de propagación de la inversión en el ingreso en Y = C + I.",
+  "opciones": [
+   "El multiplicador keynesiano",
+   "Modelo IS-LM",
+   "Teoría de Böhm-Bawerk"
+  ],
+  "respuesta": "El multiplicador keynesiano",
+  "explicacion": "Multiplicador = 1/(1 − PMC).",
+  "por_que_no": {
+   "Modelo IS-LM": "El IS-LM es un modelo de equilibrio, no el efecto de propagación.",
+   "Teoría de Böhm-Bawerk": "Böhm-Bawerk es una teoría del capital."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 14)",
+  "tema": "consumo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 15,
+  "pregunta": "Sistema de cuentas que registra todas las actividades económicas de forma agregada.",
+  "opciones": [
+   "Renta nacional",
+   "Contabilidad nacional",
+   "Agente económico"
+  ],
+  "respuesta": "Contabilidad nacional",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Renta nacional": "La renta nacional es un dato, no el sistema de cuentas.",
+   "Agente económico": "Un agente económico es quien decide (familia, empresa, gobierno)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 15)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 16,
+  "pregunta": "El PIB real es igual al PIB de pleno empleo durante un periodo considerable.",
+  "opciones": [
+   "Equilibrio intertemporal",
+   "Teoría keynesiana del consumo",
+   "Equilibrio macroeconómico a largo plazo"
+  ],
+  "respuesta": "Equilibrio macroeconómico a largo plazo",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Equilibrio intertemporal": "El equilibrio intertemporal es una decisión de consumo de una persona.",
+   "Teoría keynesiana del consumo": "La teoría keynesiana del consumo no habla del pleno empleo sostenido."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 16)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 17,
+  "pregunta": "Los planes agregados de producción coinciden con los planes de compra de los agentes.",
+  "opciones": [
+   "Equilibrio intertemporal",
+   "El equilibrio a corto plazo",
+   "El equilibrio a largo plazo"
+  ],
+  "respuesta": "El equilibrio a corto plazo",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Equilibrio intertemporal": "El equilibrio intertemporal es de una persona a lo largo del tiempo.",
+   "El equilibrio a largo plazo": "El largo plazo exige además pleno empleo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 17)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 18,
+  "pregunta": "Formulación de J. R. Hicks que relaciona el planteamiento keynesiano y el clásico.",
+  "opciones": [
+   "Modelo IS-LM",
+   "Equilibrio intertemporal",
+   "Multiplicador keynesiano"
+  ],
+  "respuesta": "Modelo IS-LM",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Equilibrio intertemporal": "El equilibrio intertemporal es una decisión de consumo de una persona.",
+   "Multiplicador keynesiano": "El multiplicador es una idea de Keynes, no la síntesis de Hicks."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 19)",
+  "tema": "is-lm",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 19,
+  "pregunta": "Suma de todos los ingresos que reciben los factores de producción en un periodo.",
+  "opciones": [
+   "Renta nacional",
+   "PIB",
+   "Contabilidad nacional"
+  ],
+  "respuesta": "Renta nacional",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "PIB": "El PIB mide producción final, no la suma de ingresos de los factores.",
+   "Contabilidad nacional": "La contabilidad nacional es el sistema de cuentas completo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 20)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 20,
+  "pregunta": "Relaciona: A) PIB = C + I + G + X − M B) PIB = VAB + impuestos − subvenciones C) PIB = RA + EBE + impuestos − subvenciones. 1) Ingreso 2) Gasto 3) Valor agregado",
+  "opciones": [
+   "A-1, B-3, C-2",
+   "A-1, B-2, C-3",
+   "A-2, B-3, C-1"
+  ],
+  "respuesta": "A-2, B-3, C-1",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "A-1, B-3, C-2": "Pone C + I + G + X − M como ingreso; esa suma es de gasto.",
+   "A-1, B-2, C-3": "Pone C + I + G + X − M como ingreso."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 21)",
+  "tema": "pib",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 21,
+  "pregunta": "Cuando Y = YE o P = PE significa que:",
+  "opciones": [
+   "Exceso de oferta agregada",
+   "Las empresas pueden vender todo lo que desean",
+   "Exceso de demanda agregada"
+  ],
+  "respuesta": "Las empresas pueden vender todo lo que desean",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Exceso de oferta agregada": "En el equilibrio no sobra ni falta producción.",
+   "Exceso de demanda agregada": "En el equilibrio no falta producción."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 22)",
+  "tema": "oa-da",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 22,
+  "pregunta": "Una persona gasta toda su renta en cada momento, sin deudas ni ahorros, sobre su recta de balance.",
+  "opciones": [
+   "Equilibrio a corto plazo",
+   "Equilibrio intertemporal",
+   "Equilibrio a largo plazo"
+  ],
+  "respuesta": "Equilibrio intertemporal",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Equilibrio a corto plazo": "El corto plazo se refiere a la economía entera, no a una persona.",
+   "Equilibrio a largo plazo": "El largo plazo se refiere a la economía entera."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 23)",
+  "tema": "consumo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 23,
+  "pregunta": "Gráfica: el equilibrio E está a la izquierda de la OA de largo plazo (por debajo del pleno empleo).",
+  "opciones": [
+   "Equilibrio a largo plazo",
+   "Brecha inflacionaria",
+   "Existe una brecha recesiva"
+  ],
+  "respuesta": "Existe una brecha recesiva",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Equilibrio a largo plazo": "No hay equilibrio de largo plazo si E no está sobre la OA de largo plazo.",
+   "Brecha inflacionaria": "Inflacionaria sería a la derecha."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 24)",
+  "tema": "oa-da",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 24,
+  "pregunta": "Friedman: el consumo depende de la renta que se espera obtener normalmente.",
+  "opciones": [
+   "Teoría keynesiana del consumo",
+   "La hipótesis de la renta permanente",
+   "Teoría de Böhm-Bawerk"
+  ],
+  "respuesta": "La hipótesis de la renta permanente",
+  "explicacion": "Es la definición que da el curso.",
+  "por_que_no": {
+   "Teoría keynesiana del consumo": "Keynes liga el consumo al ingreso actual.",
+   "Teoría de Böhm-Bawerk": "Böhm-Bawerk es una teoría del capital."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 25)",
+  "tema": "consumo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 25,
+  "pregunta": "Relaciona: a) PIB real b) PIB c) PIB nominal. (1) Crecimiento de la cantidad; elimina la distorsión de precios (2) Bienes y servicios producidos en el territorio a precios de mercado (3) Hay distorsión por el incremento de precios",
+  "opciones": [
+   "a-2 b-3 c-1",
+   "a-3 b-1 c-2",
+   "a-3 b-2 c-1"
+  ],
+  "respuesta": "a-3 b-2 c-1",
+  "explicacion": "Lo correcto sería a-1 b-2 c-3, que no aparece. Se elige la única opción que acierta b-2.",
+  "por_que_no": {
+   "a-2 b-3 c-1": "Pone PIB real con precios de mercado.",
+   "a-3 b-1 c-2": "Pone PIB real con distorsión de precios, que es lo contrario."
+  },
+  "respuesta_dudosa": true,
+  "fuente": "Examen de práctica EPE (UVM, dic 2026) (núm. 2, sección Proyectos de inversión)",
+  "tema": "pib-real",
+  "tipo": "correspondencia",
+  "formato": "correspondencia",
+  "dificultad": 2,
+  "real": true
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 26,
+  "pregunta": "¿Cuál es el PIB real de 2024, a precios de 2023?",
+  "opciones": [
+   "2,760",
+   "2,400",
+   "2,000"
+  ],
+  "respuesta": "2,400",
+  "explicacion": "PIB real 2024 = cantidades de 2024 × precios del año base = 20 × 60 + 100 × 12 = 1,200 + 1,200 = 2,400.",
+  "por_que_no": {
+   "2,760": "2,760 es el PIB nominal de 2024 (24 × 60 + 110 × 12), valuado a precios de 2024.",
+   "2,000": "2,000 es el PIB de 2023 (20 × 50 + 100 × 10); en el año base el nominal y el real coinciden."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "MAC-2.1-C01",
+  "formula": "F-MAC-02",
+  "origen": "MAC-2.1-001"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 27,
+  "pregunta": "¿Cuál es el deflactor del PIB en 2024?",
+  "opciones": [
+   "87",
+   "115",
+   "138"
+  ],
+  "respuesta": "115",
+  "explicacion": "deflactor = (PIB nominal / PIB real) × 100 = (2,760 / 2,400) × 100 = 115. Los precios subieron, en promedio, 15 % respecto a 2023.",
+  "por_que_no": {
+   "87": "87 ≈ (2,400 / 2,760) × 100 invierte el cociente (real entre nominal).",
+   "138": "138 = (2,760 / 2,000) × 100 compara el nominal de 2024 con el PIB de 2023; mezcla cambio de precios y de cantidades."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "MAC-2.1-C01",
+  "formula": "F-MAC-02",
+  "origen": "MAC-2.1-002"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 28,
+  "pregunta": "¿Cuál fue la tasa de crecimiento del PIB real entre 2023 y 2024?",
+  "opciones": [
+   "38 %",
+   "15 %",
+   "20 %"
+  ],
+  "respuesta": "20 %",
+  "explicacion": "g = (2,400 − 2,000)/2,000 × 100 = 20 %. Para medir crecimiento económico se usa el PIB real.",
+  "por_que_no": {
+   "38 %": "38 % = (2,760 − 2,000)/2,000 es el crecimiento del PIB nominal, que incluye el aumento de precios.",
+   "15 %": "15 % es el aumento del nivel de precios que mide el deflactor, no el crecimiento de la producción."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "MAC-2.1-C01",
+  "formula": "F-MAC-03",
+  "origen": "MAC-2.1-003"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 29,
+  "pregunta": "¿Qué estudia la macroeconomía?",
+  "opciones": [
+   "La economía en su conjunto: producción total, nivel general de precios, empleo y relaciones con el exterior",
+   "Las decisiones de un consumidor o de una empresa en un mercado específico",
+   "Solo la política monetaria del banco central"
+  ],
+  "respuesta": "La economía en su conjunto: producción total, nivel general de precios, empleo y relaciones con el exterior",
+  "explicacion": "la macroeconomía analiza los grandes agregados y cómo los afectan las políticas del gobierno y del banco central.",
+  "por_que_no": {
+   "Las decisiones de un consumidor o de una empresa en un mercado específico": "ese es el objeto de la microeconomía.",
+   "Solo la política monetaria del banco central": "la política monetaria es solo uno de los temas macroeconómicos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.1-004"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 30,
+  "pregunta": "En macroeconomía se habla de un \"agente representativo\". ¿A qué se refiere?",
+  "opciones": [
+   "Al diputado que aprueba el presupuesto",
+   "Al representante legal de las empresas ante el gobierno",
+   "A un hogar o una empresa \"típicos\" que resumen el comportamiento de todos los de su tipo"
+  ],
+  "respuesta": "A un hogar o una empresa \"típicos\" que resumen el comportamiento de todos los de su tipo",
+  "explicacion": "se modela un agente típico y sus decisiones se suman para obtener los grandes agregados.",
+  "por_que_no": {
+   "Al diputado que aprueba el presupuesto": "no se refiere a representantes políticos.",
+   "Al representante legal de las empresas ante el gobierno": "no es una figura legal, sino una simplificación del modelo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.1-005"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 31,
+  "pregunta": "¿Qué agente macroeconómico fija la tasa de interés y controla la cantidad de dinero?",
+  "opciones": [
+   "El gobierno, mediante la política fiscal",
+   "El sector externo, mediante el tipo de cambio",
+   "El banco central, mediante la política monetaria"
+  ],
+  "respuesta": "El banco central, mediante la política monetaria",
+  "explicacion": "en México, el Banco de México fija la tasa de interés objetivo.",
+  "por_que_no": {
+   "El gobierno, mediante la política fiscal": "el gobierno gasta, cobra impuestos y se endeuda (política fiscal).",
+   "El sector externo, mediante el tipo de cambio": "el sector externo compra y vende al país y mueve capitales."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-006"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 32,
+  "pregunta": "Selecciona las DOS acciones que corresponden a la política fiscal.",
+  "opciones": [
+   "Cambiar el gasto público",
+   "Modificar la tasa de interés objetivo",
+   "Cambiar los impuestos"
+  ],
+  "respuesta": [
+   "Cambiar el gasto público",
+   "Cambiar los impuestos"
+  ],
+  "explicacion": "el gasto (G) es un instrumento de la política fiscal. los impuestos (T) son el otro instrumento de la política fiscal.",
+  "por_que_no": {
+   "Modificar la tasa de interés objetivo": "la tasa de interés es instrumento de la política monetaria del banco central."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-007"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 33,
+  "pregunta": "¿Cuál es la definición correcta del PIB?",
+  "opciones": [
+   "El total de bienes intermedios y finales vendidos en un año",
+   "El valor de mercado de todos los bienes y servicios finales producidos dentro de un país durante un periodo determinado",
+   "El valor de todos los bienes y servicios producidos por los nacionales de un país, dentro o fuera de él"
+  ],
+  "respuesta": "El valor de mercado de todos los bienes y servicios finales producidos dentro de un país durante un periodo determinado",
+  "explicacion": "valor de mercado, bienes finales, producidos dentro del país y en un periodo.",
+  "por_que_no": {
+   "El total de bienes intermedios y finales vendidos en un año": "incluir bienes intermedios contaría dos veces su valor.",
+   "El valor de todos los bienes y servicios producidos por los nacionales de un país, dentro o fuera de él": "el PIB cuenta lo producido dentro del territorio sin importar la nacionalidad del productor."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.1-008"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 34,
+  "pregunta": "¿Por qué no se suma el valor de la harina y además el del pan al calcular el PIB?",
+  "opciones": [
+   "Porque la harina es un bien importado",
+   "Porque el valor de la harina ya está incluido en el precio del pan; sumarla sería contarla dos veces",
+   "Porque la harina no tiene precio de mercado"
+  ],
+  "respuesta": "Porque el valor de la harina ya está incluido en el precio del pan; sumarla sería contarla dos veces",
+  "explicacion": "solo se cuentan los bienes finales para evitar la doble contabilidad.",
+  "por_que_no": {
+   "Porque la harina es un bien importado": "aunque la harina se produjera en el país, se excluiría por ser un bien intermedio.",
+   "Porque la harina no tiene precio de mercado": "la harina sí tiene precio de mercado; se excluye por ser intermedia."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.1-009"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 35,
+  "pregunta": "¿Cuál de las siguientes operaciones SÍ se incluye en el PIB de México de este año?",
+  "opciones": [
+   "Un auto ensamblado en Puebla este año por una empresa alemana",
+   "La venta de una casa construida hace 10 años",
+   "La compra de acciones de una empresa en la bolsa"
+  ],
+  "respuesta": "Un auto ensamblado en Puebla este año por una empresa alemana",
+  "explicacion": "se produjo dentro del país en el periodo; la nacionalidad de la empresa no importa.",
+  "por_que_no": {
+   "La venta de una casa construida hace 10 años": "los bienes usados no cuentan; su valor ya se incluyó en el PIB del año en que se produjeron.",
+   "La compra de acciones de una empresa en la bolsa": "es una transacción financiera, no la producción de un bien o servicio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-010"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 36,
+  "pregunta": "Un agricultor vende maíz a un molino en $8; el molino vende la masa a una tortillería en $20; la tortillería vende las tortillas al consumidor en $35. ¿Cuánto aporta esta cadena al PIB?",
+  "opciones": [
+   "$35",
+   "$27",
+   "$63"
+  ],
+  "respuesta": "$35",
+  "explicacion": "por valor agregado, 8 + (20 − 8) + (35 − 20) = 8 + 12 + 15 = $35, igual al valor del bien final.",
+  "por_que_no": {
+   "$27": "$27 = 12 + 15 omite el valor agregado del agricultor ($8).",
+   "$63": "$63 = 8 + 20 + 35 suma también los bienes intermedios (doble contabilidad)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-011"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 37,
+  "pregunta": "¿Qué suma el enfoque del ingreso para medir el PIB?",
+  "opciones": [
+   "Salarios, rentas, intereses y ganancias (más impuestos indirectos netos y depreciación)",
+   "El valor de la producción menos los insumos intermedios",
+   "Consumo, inversión, gasto público y exportaciones netas"
+  ],
+  "respuesta": "Salarios, rentas, intereses y ganancias (más impuestos indirectos netos y depreciación)",
+  "explicacion": "suma lo que reciben los dueños de los factores de la producción.",
+  "por_que_no": {
+   "El valor de la producción menos los insumos intermedios": "ese es el enfoque de la producción (valor agregado).",
+   "Consumo, inversión, gasto público y exportaciones netas": "ese es el enfoque del gasto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-012"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 38,
+  "pregunta": "¿Por qué los tres enfoques de medición del PIB (gasto, ingreso y producción) deben dar el mismo resultado?",
+  "opciones": [
+   "Porque, por el flujo circular, lo que se gasta es igual a lo que se produce y a lo que se gana",
+   "Porque el INEGI ajusta los datos hasta que coincidan",
+   "Porque los tres usan los mismos precios de un año base"
+  ],
+  "respuesta": "Porque, por el flujo circular, lo que se gasta es igual a lo que se produce y a lo que se gana",
+  "explicacion": "cada peso gastado en bienes finales es ingreso de alguien y corresponde al valor de lo producido.",
+  "por_que_no": {
+   "Porque el INEGI ajusta los datos hasta que coincidan": "la igualdad es conceptual; las diferencias en la práctica son discrepancias estadísticas.",
+   "Porque los tres usan los mismos precios de un año base": "la igualdad se cumple tanto a precios corrientes como constantes."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-013"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 39,
+  "pregunta": "Dentro del componente de gasto de gobierno (G) del PIB, ¿qué NO se incluye?",
+  "opciones": [
+   "Las pensiones y los apoyos sociales (transferencias)",
+   "La construcción de una carretera",
+   "Los sueldos de los maestros de escuelas públicas"
+  ],
+  "respuesta": "Las pensiones y los apoyos sociales (transferencias)",
+  "explicacion": "las transferencias redistribuyen ingreso, pero no pagan por producción; se excluyen de G.",
+  "por_que_no": {
+   "La construcción de una carretera": "la carretera es una compra de bienes; sí entra en G.",
+   "Los sueldos de los maestros de escuelas públicas": "pagar a los maestros es comprar un servicio; sí entra en G."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-014"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 40,
+  "pregunta": "¿En qué componente del PIB por el lado del gasto se registra la compra de una vivienda nueva por parte de una familia?",
+  "opciones": [
+   "Consumo (C)",
+   "Gasto de gobierno (G)",
+   "Inversión (I)"
+  ],
+  "respuesta": "Inversión (I)",
+  "explicacion": "la inversión incluye bienes de capital, vivienda nueva y variación de inventarios.",
+  "por_que_no": {
+   "Consumo (C)": "aunque la compra una familia, la vivienda nueva se clasifica como inversión.",
+   "Gasto de gobierno (G)": "G son compras del gobierno."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-015"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 41,
+  "pregunta": "¿Cuál es el PIB de Valle Verde por el lado del gasto?",
+  "opciones": [
+   "950",
+   "1,360",
+   "900"
+  ],
+  "respuesta": "900",
+  "explicacion": "Y = C + I + G + (X − M) = 600 + 150 + 200 + (180 − 230) = 900.",
+  "por_que_no": {
+   "950": "950 suma las transferencias, que no son compra de bienes ni servicios.",
+   "1,360": "1,360 suma las importaciones en lugar de restarlas (y además incluye las transferencias)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "MAC-2.1-C02",
+  "formula": "F-MAC-01",
+  "origen": "MAC-2.1-016"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 42,
+  "pregunta": "¿Cuál es el saldo de las exportaciones netas de Valle Verde y qué indica?",
+  "opciones": [
+   "+50: superávit comercial",
+   "−50: el país compra al exterior más de lo que le vende",
+   "410: el volumen total de comercio"
+  ],
+  "respuesta": "−50: el país compra al exterior más de lo que le vende",
+  "explicacion": "XN = 180 − 230 = −50, un déficit comercial que resta al PIB.",
+  "por_que_no": {
+   "+50: superávit comercial": "el signo está invertido; X − M = 180 − 230 es negativo.",
+   "410: el volumen total de comercio": "410 = X + M mide la apertura comercial, no las exportaciones netas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "MAC-2.1-C02",
+  "formula": "F-MAC-01",
+  "origen": "MAC-2.1-017"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 43,
+  "pregunta": "¿Cuál es el PIB per cápita de Valle Verde?",
+  "opciones": [
+   "300 pesos por persona",
+   "2,700 pesos por persona",
+   "300 millones de pesos"
+  ],
+  "respuesta": "300 pesos por persona",
+  "explicacion": "PIB per cápita = PIB / población = 900 millones / 3 millones de personas = 300 pesos por persona.",
+  "por_que_no": {
+   "2,700 pesos por persona": "2,700 = 900 × 3 multiplica por la población en lugar de dividir.",
+   "300 millones de pesos": "divide 900 entre 3 pero conserva \"millones\"; al dividir millones entre millones de personas, el resultado es en pesos por persona."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "MAC-2.1-C02",
+  "formula": "F-MAC-03",
+  "origen": "MAC-2.1-018"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 44,
+  "pregunta": "¿Por qué, para medir el crecimiento económico, se usa el PIB real y no el nominal?",
+  "opciones": [
+   "Porque el PIB nominal puede subir solo porque aumentaron los precios, sin que se produzca más",
+   "Porque el PIB real se mide en dólares",
+   "Porque el PIB real incluye los bienes intermedios"
+  ],
+  "respuesta": "Porque el PIB nominal puede subir solo porque aumentaron los precios, sin que se produzca más",
+  "explicacion": "el PIB real valora las cantidades a precios de un año base, así que solo cambia si cambia la producción.",
+  "por_que_no": {
+   "Porque el PIB real se mide en dólares": "el PIB real se mide en moneda nacional a precios constantes.",
+   "Porque el PIB real incluye los bienes intermedios": "ni el PIB real ni el nominal incluyen bienes intermedios."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-02",
+  "origen": "MAC-2.1-019"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 45,
+  "pregunta": "Si el PIB nominal creció 8 % y los precios (deflactor) subieron 5 %, ¿aproximadamente cuánto creció el PIB real?",
+  "opciones": [
+   "1.6 %",
+   "13 %",
+   "3 %"
+  ],
+  "respuesta": "3 %",
+  "explicacion": "crecimiento real ≈ crecimiento nominal − inflación = 8 % − 5 % = 3 % (el cálculo exacto da 1.08/1.05 − 1 ≈ 2.9 %).",
+  "por_que_no": {
+   "1.6 %": "1.6 = 8/5 divide las tasas, lo cual no tiene interpretación económica.",
+   "13 %": "13 % suma las dos tasas; el aumento de precios hay que restarlo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-02",
+  "origen": "MAC-2.1-020"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 46,
+  "pregunta": "En 2025 el PIB nominal de un país fue de 4,500 y su PIB real (a precios de 2018) fue de 3,600. ¿Cuál es el deflactor del PIB en 2025?",
+  "opciones": [
+   "125",
+   "80",
+   "900"
+  ],
+  "respuesta": "125",
+  "explicacion": "deflactor = (4,500/3,600) × 100 = 125; los precios son 25 % más altos que en 2018.",
+  "por_que_no": {
+   "80": "80 = 3,600/4,500 × 100 invierte el cociente.",
+   "900": "900 = 4,500 − 3,600 es una diferencia, no un índice de precios."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-02",
+  "origen": "MAC-2.1-021"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 47,
+  "pregunta": "El PIB nominal de un año es de 2,400 y el deflactor del PIB es 120. ¿Cuál es el PIB real?",
+  "opciones": [
+   "2,880",
+   "2,000",
+   "2,280"
+  ],
+  "respuesta": "2,000",
+  "explicacion": "PIB real = PIB nominal / deflactor × 100 = 2,400/120 × 100 = 2,000.",
+  "por_que_no": {
+   "2,880": "2,880 = 2,400 × 1.2 multiplica por el deflactor en lugar de dividir.",
+   "2,280": "2,280 = 2,400 − 120 resta el índice como si fuera un monto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-02",
+  "origen": "MAC-2.1-022"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 48,
+  "pregunta": "¿Cuánto vale el deflactor del PIB en el año base?",
+  "opciones": [
+   "100",
+   "1,000",
+   "0"
+  ],
+  "respuesta": "100",
+  "explicacion": "en el año base el PIB nominal y el real coinciden, así que (nominal/real) × 100 = 100.",
+  "por_que_no": {
+   "1,000": "no hay ninguna convención que lo fije en 1,000.",
+   "0": "el deflactor es un índice que compara precios; no puede ser cero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-02",
+  "origen": "MAC-2.1-023"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 49,
+  "pregunta": "El PIB real de un país pasó de 2.50 billones en 2024 a 2.45 billones en 2025. ¿Cuál fue su tasa de crecimiento?",
+  "opciones": [
+   "2 %",
+   "−2 %",
+   "−0.05 %"
+  ],
+  "respuesta": "−2 %",
+  "explicacion": "g = (2.45 − 2.50)/2.50 × 100 = −2 %; la economía se contrajo.",
+  "por_que_no": {
+   "2 %": "el PIB bajó, así que la tasa debe ser negativa.",
+   "−0.05 %": "−0.05 es la diferencia en billones, no la tasa porcentual."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-03",
+  "origen": "MAC-2.1-024"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 50,
+  "pregunta": "Un año, el PIB real de un país creció 3 % y su población creció 1 %. ¿Aproximadamente cuánto creció el PIB per cápita?",
+  "opciones": [
+   "2 %",
+   "3 %",
+   "4 %"
+  ],
+  "respuesta": "2 %",
+  "explicacion": "g per cápita ≈ g del PIB − g de la población = 3 % − 1 % = 2 %.",
+  "por_que_no": {
+   "3 %": "ignora que el ingreso se reparte entre más personas.",
+   "4 %": "el crecimiento de la población se resta, no se suma."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-03",
+  "origen": "MAC-2.1-025"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 51,
+  "pregunta": "Las tasas de crecimiento del PIB real de un país en cuatro años fueron 2 %, −1 %, 3 % y 4 %. ¿Cuál fue su crecimiento promedio en el periodo?",
+  "opciones": [
+   "2 %",
+   "2.67 %",
+   "8 %"
+  ],
+  "respuesta": "2 %",
+  "explicacion": "promedio = (2 − 1 + 3 + 4)/4 = 8/4 = 2 %.",
+  "por_que_no": {
+   "2.67 %": "2.67 = 8/3 divide entre 3, como si se omitiera el año negativo.",
+   "8 %": "8 % es la suma de las tasas, no el promedio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-03",
+  "origen": "MAC-2.1-026"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 52,
+  "pregunta": "¿Qué aproxima el PIB per cápita?",
+  "opciones": [
+   "El salario mínimo del país",
+   "La distribución del ingreso entre los hogares",
+   "El nivel de vida promedio de los habitantes"
+  ],
+  "respuesta": "El nivel de vida promedio de los habitantes",
+  "explicacion": "divide la producción entre la población, así que aproxima el ingreso promedio por persona.",
+  "por_que_no": {
+   "El salario mínimo del país": "el salario mínimo lo fija una comisión; no se calcula con el PIB.",
+   "La distribución del ingreso entre los hogares": "un promedio no dice cómo se reparte el ingreso; para eso se usan indicadores de desigualdad."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-03",
+  "origen": "MAC-2.1-027"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 53,
+  "pregunta": "¿Cuál fue la tasa de inflación del año 2?",
+  "opciones": [
+   "5 %",
+   "4 %",
+   "3.85 %"
+  ],
+  "respuesta": "4 %",
+  "explicacion": "π = (130 − 125)/125 × 100 = 4 %.",
+  "por_que_no": {
+   "5 %": "5 es la diferencia en puntos del índice, no la variación porcentual.",
+   "3.85 %": "3.85 % = 5/130 divide entre el índice del año 2; la base es el año anterior."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "MAC-2.1-C03",
+  "formula": "F-MAC-04",
+  "origen": "MAC-2.1-028"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 54,
+  "pregunta": "¿Cuál fue la tasa de desempleo del año 2?",
+  "opciones": [
+   "4 %",
+   "2.4 %",
+   "42.4 %"
+  ],
+  "respuesta": "4 %",
+  "explicacion": "desocupados = 60 − 57.6 = 2.4 millones; u = 2.4/60 × 100 = 4 %.",
+  "por_que_no": {
+   "2.4 %": "2.4 son los millones de desocupados (2.4 = 60 − 57.6), no la tasa.",
+   "42.4 %": "42.4 % = (100 − 57.6)/100 incluye a quienes no buscan trabajo (fuera de la PEA)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "MAC-2.1-C03",
+  "formula": "F-MAC-04",
+  "origen": "MAC-2.1-029"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 55,
+  "pregunta": "Entre el año 1 y el año 2, ¿qué pasó con la tasa de desempleo?",
+  "opciones": [
+   "Subió, porque aumentó la PEA.",
+   "Bajó ligeramente, de cerca de 4.07 % a 4 %.",
+   "No cambió, porque los desocupados siguieron siendo 2.4 millones."
+  ],
+  "respuesta": "Bajó ligeramente, de cerca de 4.07 % a 4 %.",
+  "explicacion": "año 1: (59 − 56.6)/59 ≈ 4.07 %; año 2: 2.4/60 = 4 %. Los desocupados son los mismos, pero la PEA creció.",
+  "por_que_no": {
+   "Subió, porque aumentó la PEA.": "el número de desocupados no cambió y la PEA creció, así que la tasa bajó.",
+   "No cambió, porque los desocupados siguieron siendo 2.4 millones.": "el número de desocupados no cambió, pero la tasa es un cociente y su denominador (la PEA) aumentó."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "MAC-2.1-C03",
+  "formula": "F-MAC-04",
+  "origen": "MAC-2.1-030"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 56,
+  "pregunta": "¿Qué fuentes oficiales se usan en México para medir la inflación y el desempleo?",
+  "opciones": [
+   "El INPC y la ENOE, ambos del INEGI",
+   "El Banco de México para los dos indicadores",
+   "La Secretaría de Hacienda y el IMSS"
+  ],
+  "respuesta": "El INPC y la ENOE, ambos del INEGI",
+  "explicacion": "la inflación se calcula con el Índice Nacional de Precios al Consumidor y el desempleo con la Encuesta Nacional de Ocupación y Empleo; los dos los publica el INEGI.",
+  "por_que_no": {
+   "El Banco de México para los dos indicadores": "Banxico usa el INPC para su meta de inflación, pero no lo elabora ni mide el desempleo.",
+   "La Secretaría de Hacienda y el IMSS": "el IMSS registra empleo formal asegurado, no la tasa de desempleo oficial."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-04",
+  "origen": "MAC-2.1-031"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 57,
+  "pregunta": "¿Qué es la inflación?",
+  "opciones": [
+   "El aumento generalizado y sostenido del nivel de precios",
+   "El aumento del precio de un solo bien importante, como la gasolina",
+   "La caída del valor de la moneda frente al dólar"
+  ],
+  "respuesta": "El aumento generalizado y sostenido del nivel de precios",
+  "explicacion": "la inflación implica que suben los precios en general y de forma persistente.",
+  "por_que_no": {
+   "El aumento del precio de un solo bien importante, como la gasolina": "el alza de un solo precio es un cambio de precio relativo, no inflación.",
+   "La caída del valor de la moneda frente al dólar": "eso es una depreciación del tipo de cambio, que puede causar inflación, pero no es lo mismo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.1-032"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 58,
+  "pregunta": "Según la ley de Okun, si la tasa de desempleo de un país aumenta, se espera que:",
+  "opciones": [
+   "El PIB real crezca más rápido",
+   "Baje la inflación de inmediato",
+   "El PIB real crezca menos o incluso caiga"
+  ],
+  "respuesta": "El PIB real crezca menos o incluso caiga",
+  "explicacion": "hay una relación negativa entre los cambios en el desempleo y el crecimiento del PIB real.",
+  "por_que_no": {
+   "El PIB real crezca más rápido": "la relación es inversa: más desempleo va con menor crecimiento.",
+   "Baje la inflación de inmediato": "la ley de Okun relaciona desempleo y producción, no inflación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-033"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 59,
+  "pregunta": "Una persona dejó de buscar empleo porque cree que no encontrará. Según la ENOE, ¿cómo se clasifica?",
+  "opciones": [
+   "Como desocupada, dentro de la PEA",
+   "Fuera de la población económicamente activa, por lo que no cuenta en la tasa de desempleo",
+   "Como ocupada informal"
+  ],
+  "respuesta": "Fuera de la población económicamente activa, por lo que no cuenta en la tasa de desempleo",
+  "explicacion": "al no buscar trabajo sale de la PEA; por eso la tasa de desempleo puede subestimar la falta de empleo.",
+  "por_que_no": {
+   "Como desocupada, dentro de la PEA": "para contar como desocupada, la persona debe estar buscando trabajo.",
+   "Como ocupada informal": "no trabaja, así que no está ocupada."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-04",
+  "origen": "MAC-2.1-034"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 60,
+  "pregunta": "Una economía tiene C = 600, I = 200, G = 150, X = 120 y M = 170. ¿Cuál es su PIB por el lado del gasto?",
+  "opciones": [
+   "1,240",
+   "900",
+   "1,070"
+  ],
+  "respuesta": "900",
+  "explicacion": "PIB = C + I + G + (X − M) = 600 + 200 + 150 + (120 − 170) = 900.",
+  "por_que_no": {
+   "1,240": "suma las importaciones en lugar de restarlas.",
+   "1,070": "suma las exportaciones pero olvida restar las importaciones."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-01",
+  "origen": "MAC-2.1-101"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 61,
+  "pregunta": "¿Qué diferencia hay entre el PIB y el PNB (o INB)?",
+  "opciones": [
+   "El PNB excluye al gobierno",
+   "El PNB suma el ingreso neto de factores que reciben los residentes desde el exterior",
+   "Son idénticos en todos los países"
+  ],
+  "respuesta": "El PNB suma el ingreso neto de factores que reciben los residentes desde el exterior",
+  "explicacion": "el PIB mide lo producido dentro del país; el PNB, lo producido por factores nacionales, estén donde estén.",
+  "por_que_no": {
+   "El PNB excluye al gobierno": "ambos incluyen al gobierno.",
+   "Son idénticos en todos los países": "difieren por los pagos netos de factores al exterior."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-102"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 62,
+  "pregunta": "El PIB nominal crece 6 % y el deflactor del PIB sube 2 %. ¿Cuál es el crecimiento exacto del PIB real?",
+  "opciones": [
+   "4.0 %",
+   "3.9 %",
+   "8.1 %"
+  ],
+  "respuesta": "3.9 %",
+  "explicacion": "1.06/1.02 − 1 = 3.92 %.",
+  "por_que_no": {
+   "4.0 %": "6 − 2 = 4 % es solo la aproximación.",
+   "8.1 %": "multiplica 1.06 × 1.02 en lugar de dividir."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-02",
+  "origen": "MAC-2.1-103"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 63,
+  "pregunta": "El PIB real pasó de 1,000 a 1,100 en dos años. ¿Cuál fue la tasa de crecimiento promedio anual (compuesta)?",
+  "opciones": [
+   "10.00 %",
+   "5.00 %",
+   "4.88 %"
+  ],
+  "respuesta": "4.88 %",
+  "explicacion": "(1,100/1,000)^(1/2) − 1 = 4.88 %.",
+  "por_que_no": {
+   "10.00 %": "10 % es el crecimiento acumulado de los dos años.",
+   "5.00 %": "5 % es el promedio simple; no considera la composición."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-MAC-03",
+  "origen": "MAC-2.1-104"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 64,
+  "pregunta": "¿Qué diferencia hay entre el deflactor del PIB y el INPC?",
+  "opciones": [
+   "El INPC incluye bienes de inversión y el deflactor no",
+   "Son exactamente lo mismo",
+   "El deflactor incluye todos los bienes producidos en el país; el INPC, una canasta fija que consumen los hogares"
+  ],
+  "respuesta": "El deflactor incluye todos los bienes producidos en el país; el INPC, una canasta fija que consumen los hogares",
+  "explicacion": "por eso los bienes importados afectan al INPC y no al deflactor, y la inversión afecta al deflactor y no al INPC.",
+  "por_que_no": {
+   "El INPC incluye bienes de inversión y el deflactor no": "es al revés: el deflactor incluye la inversión.",
+   "Son exactamente lo mismo": "miden precios de conjuntos de bienes distintos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "pib-real",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-105"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 65,
+  "pregunta": "El INPC pasó de 120 a 126 en un año. ¿Cuál fue la inflación?",
+  "opciones": [
+   "5 %",
+   "6 %",
+   "4.8 %"
+  ],
+  "respuesta": "5 %",
+  "explicacion": "(126 − 120)/120 = 5 %.",
+  "por_que_no": {
+   "6 %": "6 es la diferencia en puntos del índice, no en porcentaje.",
+   "4.8 %": "divide entre el valor final (126) en lugar del inicial."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-04",
+  "origen": "MAC-2.1-106"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 66,
+  "pregunta": "La población económicamente activa es de 60 millones y hay 52 millones de ocupados. ¿Cuál es la tasa de desempleo?",
+  "opciones": [
+   "15.4 %",
+   "13.3 %",
+   "8.0 %"
+  ],
+  "respuesta": "13.3 %",
+  "explicacion": "desocupados = 60 − 52 = 8 millones; 8/60 = 13.3 %.",
+  "por_que_no": {
+   "15.4 %": "divide entre los ocupados (8/52).",
+   "8.0 %": "8 son los millones de desocupados, no la tasa."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-04",
+  "origen": "MAC-2.1-107"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 67,
+  "pregunta": "Un trabajador recibió un aumento de 10 % en su salario nominal y la inflación fue de 4 %. ¿Cuánto cambió su salario real?",
+  "opciones": [
+   "Aumentó 2.5 %",
+   "Aumentó 14 %",
+   "Aumentó cerca de 5.8 %"
+  ],
+  "respuesta": "Aumentó cerca de 5.8 %",
+  "explicacion": "1.10/1.04 − 1 = 5.77 %; la aproximación es 10 − 4 = 6 %.",
+  "por_que_no": {
+   "Aumentó 2.5 %": "divide 10 entre 4.",
+   "Aumentó 14 %": "suma la inflación en lugar de restarla."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-04",
+  "origen": "MAC-2.1-108"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 68,
+  "pregunta": "Una persona deja su empleo para buscar uno mejor pagado y tarda dos meses en encontrarlo. ¿Qué tipo de desempleo es?",
+  "opciones": [
+   "Cíclico",
+   "Estructural",
+   "Friccional"
+  ],
+  "respuesta": "Friccional",
+  "explicacion": "es el desempleo temporal de quien busca el empleo adecuado.",
+  "por_que_no": {
+   "Cíclico": "el cíclico se debe a una recesión.",
+   "Estructural": "el estructural surge de un desajuste entre habilidades y vacantes."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-109"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 69,
+  "pregunta": "¿Qué es la tasa natural de desempleo?",
+  "opciones": [
+   "La suma del desempleo friccional y estructural",
+   "Una tasa de desempleo igual a cero",
+   "El desempleo que surge en las recesiones"
+  ],
+  "respuesta": "La suma del desempleo friccional y estructural",
+  "explicacion": "es el desempleo que existe aun cuando la producción está en su nivel potencial.",
+  "por_que_no": {
+   "Una tasa de desempleo igual a cero": "siempre hay algo de desempleo friccional.",
+   "El desempleo que surge en las recesiones": "ese es el desempleo cíclico."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-110"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 70,
+  "pregunta": "Según la ley de Okun, el crecimiento del PIB = 3 % − 2 × (cambio en el desempleo). Si el desempleo sube de 4 % a 5 %, ¿cuánto crece el PIB?",
+  "opciones": [
+   "1 %",
+   "5 %",
+   "−2 %"
+  ],
+  "respuesta": "1 %",
+  "explicacion": "3 − 2 × (5 − 4) = 1 %.",
+  "por_que_no": {
+   "5 %": "suma el efecto en lugar de restarlo.",
+   "−2 %": "olvida el crecimiento normal de 3 %."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-MAC-04",
+  "origen": "MAC-2.1-111"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 71,
+  "pregunta": "¿Por qué el INPC puede sobrestimar el aumento real del costo de vida?",
+  "opciones": [
+   "Porque incluye los bienes de inversión",
+   "Porque no capta del todo la sustitución entre bienes ni las mejoras de calidad",
+   "Porque se calcula cada diez años"
+  ],
+  "respuesta": "Porque no capta del todo la sustitución entre bienes ni las mejoras de calidad",
+  "explicacion": "con una canasta fija, el índice ignora que los hogares cambian a bienes más baratos y que los productos mejoran.",
+  "por_que_no": {
+   "Porque incluye los bienes de inversión": "el INPC solo considera bienes de consumo.",
+   "Porque se calcula cada diez años": "el INEGI lo publica cada quincena y cada mes."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-112"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 72,
+  "pregunta": "¿Qué mide la tasa de participación laboral?",
+  "opciones": [
+   "El porcentaje de la población en edad de trabajar que está ocupada o busca empleo",
+   "El porcentaje de ocupados entre la población total",
+   "El porcentaje de desempleados entre los ocupados"
+  ],
+  "respuesta": "El porcentaje de la población en edad de trabajar que está ocupada o busca empleo",
+  "explicacion": "es la PEA dividida entre la población en edad de trabajar.",
+  "por_que_no": {
+   "El porcentaje de ocupados entre la población total": "no divide entre la población total.",
+   "El porcentaje de desempleados entre los ocupados": "esa no es una tasa oficial."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "indicadores",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-113"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 73,
+  "pregunta": "¿Qué registra la cuenta corriente de la balanza de pagos?",
+  "opciones": [
+   "El comercio de bienes y servicios, el ingreso primario y las transferencias como las remesas",
+   "Las compras de acciones y bonos",
+   "Solo las reservas internacionales"
+  ],
+  "respuesta": "El comercio de bienes y servicios, el ingreso primario y las transferencias como las remesas",
+  "explicacion": "incluye la balanza comercial, servicios, ingreso primario (intereses, utilidades) e ingreso secundario (remesas).",
+  "por_que_no": {
+   "Las compras de acciones y bonos": "eso va en la cuenta financiera.",
+   "Solo las reservas internacionales": "las reservas son solo una parte de la cuenta financiera."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.1-114"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 74,
+  "pregunta": "Una empresa estadounidense construye una planta en Nuevo León. ¿Dónde se registra?",
+  "opciones": [
+   "En la cuenta financiera, como inversión extranjera directa",
+   "En la cuenta corriente, como exportación",
+   "En la cuenta de capital, como transferencia"
+  ],
+  "respuesta": "En la cuenta financiera, como inversión extranjera directa",
+  "explicacion": "es una entrada de inversión extranjera directa.",
+  "por_que_no": {
+   "En la cuenta corriente, como exportación": "no es venta de bienes o servicios.",
+   "En la cuenta de capital, como transferencia": "la cuenta de capital registra transferencias de capital y activos no producidos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-115"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 75,
+  "pregunta": "Un país exporta bienes por 400 e importa por 430. ¿Cuál es su balanza comercial?",
+  "opciones": [
+   "Déficit de 30",
+   "Superávit de 30",
+   "Déficit de 830"
+  ],
+  "respuesta": "Déficit de 30",
+  "explicacion": "400 − 430 = −30.",
+  "por_que_no": {
+   "Superávit de 30": "invierte el signo.",
+   "Déficit de 830": "suma exportaciones e importaciones."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-116"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 76,
+  "pregunta": "Si un país tiene déficit en cuenta corriente, ¿cómo se compensa en la balanza de pagos?",
+  "opciones": [
+   "Con más exportaciones en el mismo registro",
+   "Con una entrada neta en la cuenta financiera (endeudamiento, inversión extranjera o uso de reservas)",
+   "No se compensa: la balanza queda en déficit"
+  ],
+  "respuesta": "Con una entrada neta en la cuenta financiera (endeudamiento, inversión extranjera o uso de reservas)",
+  "explicacion": "la balanza de pagos siempre cuadra; el déficit se financia con flujos de capital.",
+  "por_que_no": {
+   "Con más exportaciones en el mismo registro": "las exportaciones ya están en la cuenta corriente.",
+   "No se compensa: la balanza queda en déficit": "por partida doble, la suma de las cuentas es cero (salvo errores y omisiones)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.1-117"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 77,
+  "pregunta": "¿Qué relación hay entre el ahorro, la inversión y la cuenta corriente?",
+  "opciones": [
+   "Cuenta corriente = ahorro nacional − inversión",
+   "Cuenta corriente = inversión − ahorro",
+   "No hay relación"
+  ],
+  "respuesta": "Cuenta corriente = ahorro nacional − inversión",
+  "explicacion": "si un país invierte más de lo que ahorra, tiene déficit en cuenta corriente y se financia del exterior.",
+  "por_que_no": {
+   "Cuenta corriente = inversión − ahorro": "invierte el signo.",
+   "No hay relación": "es una identidad contable."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-08",
+  "origen": "MAC-2.1-118"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 78,
+  "pregunta": "El ahorro nacional es 500 y la inversión es 560. ¿Cuál es el saldo de la cuenta corriente?",
+  "opciones": [
+   "Superávit de 1,060",
+   "Superávit de 60",
+   "Déficit de 60"
+  ],
+  "respuesta": "Déficit de 60",
+  "explicacion": "CC = S − I = 500 − 560 = −60; el país pide prestado al exterior.",
+  "por_que_no": {
+   "Superávit de 1,060": "suma ahorro e inversión.",
+   "Superávit de 60": "invierte el signo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-MAC-08",
+  "origen": "MAC-2.1-119"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 79,
+  "pregunta": "El tipo de cambio pasa de 17 a 19 pesos por dólar. ¿Qué le ocurrió al peso?",
+  "opciones": [
+   "No cambió su valor",
+   "Se apreció",
+   "Se depreció"
+  ],
+  "respuesta": "Se depreció",
+  "explicacion": "se necesitan más pesos para comprar un dólar.",
+  "por_que_no": {
+   "No cambió su valor": "su valor frente al dólar cayó.",
+   "Se apreció": "se apreciaría si se necesitaran menos pesos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.1-120"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 80,
+  "pregunta": "El tipo de cambio nominal es 18 pesos por dólar. Un año después la inflación en México fue 5 %, en EE. UU. 2 % y el tipo de cambio nominal no cambió. ¿Qué pasó con el tipo de cambio real (e = E·P*/P)?",
+  "opciones": [
+   "No cambió",
+   "Subió: el peso se depreció en términos reales",
+   "Bajó: el peso se apreció en términos reales cerca de 2.9 %"
+  ],
+  "respuesta": "Bajó: el peso se apreció en términos reales cerca de 2.9 %",
+  "explicacion": "e = E·P*/P cae porque P sube más que P*: 1.02/1.05 − 1 ≈ −2.9 %. Los bienes mexicanos se encarecen frente a los de EE. UU.",
+  "por_que_no": {
+   "No cambió": "las inflaciones distintas cambian el tipo de cambio real.",
+   "Subió: el peso se depreció en términos reales": "con inflación mayor en México y E fijo, el peso se aprecia en términos reales."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-MAC-09",
+  "origen": "MAC-2.1-121"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 81,
+  "pregunta": "¿Qué indica la paridad del poder de compra (PPC)?",
+  "opciones": [
+   "Que las tasas de interés de los países son iguales",
+   "Que el tipo de cambio nunca cambia",
+   "Que en el largo plazo el tipo de cambio ajusta para que una misma canasta cueste igual en ambos países"
+  ],
+  "respuesta": "Que en el largo plazo el tipo de cambio ajusta para que una misma canasta cueste igual en ambos países",
+  "explicacion": "E = P/P*; la depreciación tiende a igualar la diferencia de inflaciones.",
+  "por_que_no": {
+   "Que las tasas de interés de los países son iguales": "eso se relaciona con la paridad de tasas de interés.",
+   "Que el tipo de cambio nunca cambia": "la PPC predice cambios del tipo de cambio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-09",
+  "origen": "MAC-2.1-122"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 82,
+  "pregunta": "Según la PPC relativa, si la inflación en México es de 6 % y la de EE. UU. de 2 %, ¿qué se espera del peso?",
+  "opciones": [
+   "Que se deprecie 8 %",
+   "Que se aprecie 4 %",
+   "Que se deprecie cerca de 4 % al año"
+  ],
+  "respuesta": "Que se deprecie cerca de 4 % al año",
+  "explicacion": "la depreciación esperada ≈ diferencia de inflaciones = 6 − 2 = 4 %.",
+  "por_que_no": {
+   "Que se deprecie 8 %": "suma las inflaciones.",
+   "Que se aprecie 4 %": "el país con más inflación ve depreciarse su moneda."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-09",
+  "origen": "MAC-2.1-123"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 83,
+  "pregunta": "Una depreciación real del peso, en general, tiende a:",
+  "opciones": [
+   "Reducir las exportaciones netas",
+   "Encarecer las exportaciones mexicanas",
+   "Abaratar las exportaciones mexicanas y encarecer las importaciones"
+  ],
+  "respuesta": "Abaratar las exportaciones mexicanas y encarecer las importaciones",
+  "explicacion": "los bienes mexicanos se vuelven más competitivos y las exportaciones netas tienden a aumentar.",
+  "por_que_no": {
+   "Reducir las exportaciones netas": "tiende a aumentarlas (si se cumple la condición de Marshall-Lerner).",
+   "Encarecer las exportaciones mexicanas": "ocurre lo contrario."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-124"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 84,
+  "pregunta": "¿Qué es la curva J?",
+  "opciones": [
+   "La relación entre inflación y desempleo",
+   "El empeoramiento inicial de la balanza comercial tras una depreciación, antes de mejorar",
+   "La trayectoria de la deuda pública"
+  ],
+  "respuesta": "El empeoramiento inicial de la balanza comercial tras una depreciación, antes de mejorar",
+  "explicacion": "en el corto plazo las cantidades tardan en ajustarse y las importaciones cuestan más; después las exportaciones netas suben.",
+  "por_que_no": {
+   "La relación entre inflación y desempleo": "esa es la curva de Phillips.",
+   "La trayectoria de la deuda pública": "no se refiere a la deuda."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.1-125"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 85,
+  "pregunta": "¿Qué organismo publica en México la balanza de pagos y cuál la balanza comercial de mercancías?",
+  "opciones": [
+   "La SHCP ambas",
+   "Banxico la balanza de pagos; INEGI (con otras instituciones) la balanza comercial",
+   "El INEGI la balanza de pagos y Banxico ninguna"
+  ],
+  "respuesta": "Banxico la balanza de pagos; INEGI (con otras instituciones) la balanza comercial",
+  "explicacion": "Banxico elabora la balanza de pagos; la información de comercio exterior de mercancías la publica el INEGI.",
+  "por_que_no": {
+   "La SHCP ambas": "la SHCP publica las finanzas públicas.",
+   "El INEGI la balanza de pagos y Banxico ninguna": "Banxico es quien publica la balanza de pagos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.1-126"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 86,
+  "pregunta": "En una economía la propensión marginal a consumir es 0.6. Si el gobierno aumenta su gasto en 200 millones y todo lo demás permanece constante, ¿cuánto aumenta la producción de equilibrio según la cruz keynesiana?",
+  "opciones": [
+   "120 millones",
+   "500 millones",
+   "333.3 millones"
+  ],
+  "respuesta": "500 millones",
+  "explicacion": "multiplicador = 1/(1 − PMC) = 1/0.4 = 2.5; ΔY = 2.5 × 200 = 500 millones.",
+  "por_que_no": {
+   "120 millones": "120 = 200 × 0.6 multiplica por la PMC en lugar de usar el multiplicador.",
+   "333.3 millones": "333.3 = 200 / 0.6 divide entre la PMC; el multiplicador usa 1 − PMC en el denominador."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-05",
+  "origen": "MAC-2.2-001"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 87,
+  "pregunta": "En el modelo IS-LM, el banco central aumenta la oferta de dinero. ¿Qué ocurre en el corto plazo?",
+  "opciones": [
+   "La IS se desplaza a la derecha; suben la producción y la tasa de interés.",
+   "La LM se desplaza a la derecha; sube la producción y baja la tasa de interés.",
+   "La LM se desplaza a la izquierda; baja la producción y sube la tasa de interés."
+  ],
+  "respuesta": "La LM se desplaza a la derecha; sube la producción y baja la tasa de interés.",
+  "explicacion": "más dinero desplaza la LM a la derecha; la tasa de interés baja, se estimula la inversión y aumenta la producción.",
+  "por_que_no": {
+   "La IS se desplaza a la derecha; suben la producción y la tasa de interés.": "ese es el efecto de una política fiscal expansiva (más G o menos T), que mueve la IS.",
+   "La LM se desplaza a la izquierda; baja la producción y sube la tasa de interés.": "describe una política monetaria contractiva (menos oferta de dinero o un alza del nivel de precios)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-002"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 88,
+  "pregunta": "¿Qué ocurre típicamente durante una recesión?",
+  "opciones": [
+   "Cae el PIB real, sube el desempleo y caen la inversión y el consumo de bienes duraderos.",
+   "Sube el PIB real y baja el desempleo.",
+   "Sube la inversión porque las tasas de interés son altas."
+  ],
+  "respuesta": "Cae el PIB real, sube el desempleo y caen la inversión y el consumo de bienes duraderos.",
+  "explicacion": "son los rasgos característicos de una recesión.",
+  "por_que_no": {
+   "Sube el PIB real y baja el desempleo.": "eso describe una expansión.",
+   "Sube la inversión porque las tasas de interés son altas.": "en las recesiones la inversión suele caer, y tasas altas la desalientan aún más."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.2-003"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 89,
+  "pregunta": "Un alza fuerte del precio internacional del petróleo eleva los costos de producción en muchos países. ¿Qué tipo de choque es?",
+  "opciones": [
+   "Un choque de demanda",
+   "Un choque de oferta",
+   "Un choque monetario"
+  ],
+  "respuesta": "Un choque de oferta",
+  "explicacion": "afecta los costos y la capacidad de producir; es un choque de oferta.",
+  "por_que_no": {
+   "Un choque de demanda": "un choque de demanda cambia el gasto (consumo, inversión, exportaciones).",
+   "Un choque monetario": "no se origina en la cantidad de dinero ni en la tasa de interés."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.2-004"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 90,
+  "pregunta": "Selecciona las DOS situaciones que son choques de demanda.",
+  "opciones": [
+   "Una crisis financiera que reduce el crédito y el gasto de los hogares",
+   "Un huracán que destruye plantas industriales",
+   "Una caída de la demanda externa de las exportaciones del país"
+  ],
+  "respuesta": [
+   "Una crisis financiera que reduce el crédito y el gasto de los hogares",
+   "Una caída de la demanda externa de las exportaciones del país"
+  ],
+  "explicacion": "reduce el consumo y la inversión, es decir, el gasto. menos exportaciones es menos gasto en bienes del país.",
+  "por_que_no": {
+   "Un huracán que destruye plantas industriales": "destruye capacidad productiva; es un choque de oferta."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-005"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 91,
+  "pregunta": "¿En qué años registró México las dos caídas recientes más fuertes del PIB, y cuál fue su causa principal?",
+  "opciones": [
+   "2009 por la crisis financiera mundial y 2020 por la pandemia",
+   "1995 y 2001, por la apertura comercial",
+   "2008 por el alza del petróleo y 2019 por la inflación"
+  ],
+  "respuesta": "2009 por la crisis financiera mundial y 2020 por la pandemia",
+  "explicacion": "el PIB cayó 5.3 % en 2009 y 8.2 % en 2020, según los datos vistos en clase.",
+  "por_que_no": {
+   "1995 y 2001, por la apertura comercial": "no corresponden a las dos caídas recientes que analizamos en clase.",
+   "2008 por el alza del petróleo y 2019 por la inflación": "ni las fechas ni las causas coinciden."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-006"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 92,
+  "pregunta": "Ante una recesión, ¿qué agentes aplican la política fiscal y la política monetaria, respectivamente?",
+  "opciones": [
+   "El banco central y el gobierno",
+   "El Congreso y el INEGI",
+   "El gobierno y el banco central"
+  ],
+  "respuesta": "El gobierno y el banco central",
+  "explicacion": "el gobierno maneja gasto e impuestos; el banco central, la tasa de interés y el dinero.",
+  "por_que_no": {
+   "El banco central y el gobierno": "el orden está invertido.",
+   "El Congreso y el INEGI": "el INEGI mide la economía; no aplica políticas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-007"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 93,
+  "pregunta": "¿Qué es un déficit fiscal?",
+  "opciones": [
+   "Cuando los precios suben de forma generalizada",
+   "Cuando el gobierno gasta más de lo que recauda",
+   "Cuando el país importa más de lo que exporta"
+  ],
+  "respuesta": "Cuando el gobierno gasta más de lo que recauda",
+  "explicacion": "el déficit fiscal mide la diferencia entre gasto e ingresos públicos.",
+  "por_que_no": {
+   "Cuando los precios suben de forma generalizada": "eso es la inflación.",
+   "Cuando el país importa más de lo que exporta": "eso se relaciona con el déficit externo (cuenta corriente)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.2-008"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 94,
+  "pregunta": "¿Cuál de las siguientes es una causa de inflación?",
+  "opciones": [
+   "La emisión de dinero para financiar el déficit del gobierno",
+   "Una caída fuerte de la demanda agregada",
+   "Una revaluación de la moneda"
+  ],
+  "respuesta": "La emisión de dinero para financiar el déficit del gobierno",
+  "explicacion": "financiar el déficit con dinero nuevo aumenta la demanda sin más producción y eleva los precios.",
+  "por_que_no": {
+   "Una caída fuerte de la demanda agregada": "menos demanda tiende a bajar la presión sobre los precios.",
+   "Una revaluación de la moneda": "una moneda más fuerte abarata las importaciones; tiende a reducir la inflación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-009"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 95,
+  "pregunta": "Un país tiene un déficit externo en cuenta corriente durante muchos años. ¿Qué riesgo enfrenta?",
+  "opciones": [
+   "Que su inflación sea siempre negativa",
+   "Que su moneda se aprecie de manera permanente",
+   "Que termine en una devaluación y una crisis"
+  ],
+  "respuesta": "Que termine en una devaluación y una crisis",
+  "explicacion": "un déficit externo prolongado exige financiamiento; si se corta, puede forzar una devaluación y crisis.",
+  "por_que_no": {
+   "Que su inflación sea siempre negativa": "no hay relación directa entre el déficit externo y una deflación persistente.",
+   "Que su moneda se aprecie de manera permanente": "lo usual es lo contrario, la presión hacia la depreciación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-010"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 96,
+  "pregunta": "Selecciona las DOS fuerzas que pueden generar desempleo.",
+  "opciones": [
+   "Una caída de la demanda (recesión)",
+   "Un aumento de las exportaciones",
+   "Salarios rígidos o cambios tecnológicos que vuelven obsoletos algunos empleos"
+  ],
+  "respuesta": [
+   "Una caída de la demanda (recesión)",
+   "Salarios rígidos o cambios tecnológicos que vuelven obsoletos algunos empleos"
+  ],
+  "explicacion": "con menos demanda, las empresas producen menos y contratan menos. ambas impiden que el mercado laboral absorba a todos los que buscan trabajo.",
+  "por_que_no": {
+   "Un aumento de las exportaciones": "más exportaciones elevan la producción y el empleo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-011"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 97,
+  "pregunta": "¿Cómo están conectados el déficit fiscal y la inflación?",
+  "opciones": [
+   "Un déficit fiscal financiado con emisión de dinero genera inflación.",
+   "No hay ninguna relación entre ellos.",
+   "Un déficit fiscal siempre reduce la inflación porque aumenta la producción."
+  ],
+  "respuesta": "Un déficit fiscal financiado con emisión de dinero genera inflación.",
+  "explicacion": "si el banco central imprime dinero para pagar el déficit, aumenta la cantidad de dinero y suben los precios.",
+  "por_que_no": {
+   "No hay ninguna relación entre ellos.": "los desequilibrios macroeconómicos están conectados entre sí.",
+   "Un déficit fiscal siempre reduce la inflación porque aumenta la producción.": "un déficit puede estimular la demanda, pero no reduce la inflación; más bien la presiona al alza."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.2-012"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 98,
+  "pregunta": "¿Cuál es la característica clave del corto plazo en macroeconomía?",
+  "opciones": [
+   "Los precios son flexibles y se ajustan por completo.",
+   "La producción depende solo de la tecnología.",
+   "Los precios son rígidos, por lo que los cambios en la demanda afectan la producción."
+  ],
+  "respuesta": "Los precios son rígidos, por lo que los cambios en la demanda afectan la producción.",
+  "explicacion": "como los precios tardan en ajustarse, la demanda agregada determina cuánto se produce.",
+  "por_que_no": {
+   "Los precios son flexibles y se ajustan por completo.": "eso caracteriza el largo plazo.",
+   "La producción depende solo de la tecnología.": "en el largo plazo la producción depende de capital, trabajo y tecnología."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.2-013"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 99,
+  "pregunta": "Según la neutralidad del dinero, en el largo plazo un aumento de la cantidad de dinero:",
+  "opciones": [
+   "Eleva la producción y el empleo de forma permanente",
+   "Solo eleva los precios",
+   "Reduce la producción"
+  ],
+  "respuesta": "Solo eleva los precios",
+  "explicacion": "con precios flexibles, el dinero no afecta las variables reales; solo el nivel de precios.",
+  "por_que_no": {
+   "Eleva la producción y el empleo de forma permanente": "eso puede pasar en el corto plazo, cuando los precios son rígidos, pero no de forma permanente.",
+   "Reduce la producción": "el dinero es neutral en el largo plazo; no reduce la producción."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-014"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 100,
+  "pregunta": "¿Qué modelo se usa para responder \"¿por qué unos países crecen más que otros?\"",
+  "opciones": [
+   "El modelo de Solow",
+   "La cruz keynesiana",
+   "El modelo IS-LM"
+  ],
+  "respuesta": "El modelo de Solow",
+  "explicacion": "Solow es el modelo de largo plazo, centrado en capital, población y tecnología.",
+  "por_que_no": {
+   "La cruz keynesiana": "la cruz keynesiana también es de corto plazo.",
+   "El modelo IS-LM": "IS-LM es un modelo de corto plazo para explicar fluctuaciones."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.2-015"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 101,
+  "pregunta": "¿Qué forma tiene la curva de oferta agregada en el mediano plazo?",
+  "opciones": [
+   "Con pendiente positiva: más producción va con precios más altos",
+   "Vertical",
+   "Horizontal"
+  ],
+  "respuesta": "Con pendiente positiva: más producción va con precios más altos",
+  "explicacion": "en el mediano plazo los precios se ajustan poco a poco.",
+  "por_que_no": {
+   "Vertical": "es vertical en el largo plazo, en el nivel natural de producción.",
+   "Horizontal": "es horizontal en el corto plazo, con precios fijos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-016"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 102,
+  "pregunta": "Ante un choque de oferta negativo (alza del petróleo), suben a la vez la inflación y el desempleo. Si el banco central estimula la demanda, ¿qué ocurre?",
+  "opciones": [
+   "Baja el desempleo, pero sube aún más la inflación.",
+   "Bajan el desempleo y la inflación al mismo tiempo.",
+   "Sube el desempleo y baja la inflación."
+  ],
+  "respuesta": "Baja el desempleo, pero sube aún más la inflación.",
+  "explicacion": "es el dilema de estabilización: al estimular la demanda se gana empleo a costa de más inflación.",
+  "por_que_no": {
+   "Bajan el desempleo y la inflación al mismo tiempo.": "con un choque de oferta no se pueden resolver ambos problemas solo con la demanda.",
+   "Sube el desempleo y baja la inflación.": "eso sería el efecto de una política restrictiva, no de un estímulo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.2-017"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 103,
+  "pregunta": "¿Qué pendiente tiene la curva de demanda agregada?",
+  "opciones": [
+   "Positiva",
+   "Es vertical",
+   "Negativa"
+  ],
+  "respuesta": "Negativa",
+  "explicacion": "a mayor nivel de precios, menor producción demandada.",
+  "por_que_no": {
+   "Positiva": "la pendiente positiva corresponde a la oferta agregada de mediano plazo.",
+   "Es vertical": "la curva vertical es la oferta agregada de largo plazo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.2-018"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 104,
+  "pregunta": "La oferta agregada de largo plazo (OALP) es vertical. ¿Qué significa?",
+  "opciones": [
+   "Que la demanda agregada no existe en el largo plazo",
+   "Que los precios nunca cambian",
+   "Que la producción de largo plazo está en su nivel natural y no depende del nivel de precios"
+  ],
+  "respuesta": "Que la producción de largo plazo está en su nivel natural y no depende del nivel de precios",
+  "explicacion": "en el largo plazo la producción depende de capital, trabajo y tecnología, no de los precios.",
+  "por_que_no": {
+   "Que la demanda agregada no existe en el largo plazo": "la demanda existe, pero solo determina el nivel de precios.",
+   "Que los precios nunca cambian": "en el largo plazo los precios son flexibles; lo que no cambia con ellos es la producción."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.2-019"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 105,
+  "pregunta": "En el modelo OA-DA, cae la demanda agregada. ¿Qué ocurre en el corto plazo y en el largo plazo?",
+  "opciones": [
+   "Bajan los precios de inmediato y la producción no cambia en ningún plazo.",
+   "Baja la producción de forma permanente.",
+   "Baja la producción en el corto plazo; con el tiempo bajan los precios y la economía regresa a su nivel natural."
+  ],
+  "respuesta": "Baja la producción en el corto plazo; con el tiempo bajan los precios y la economía regresa a su nivel natural.",
+  "explicacion": "con precios rígidos el ajuste es por cantidad; a largo plazo se ajustan los precios y la producción vuelve a su nivel natural.",
+  "por_que_no": {
+   "Bajan los precios de inmediato y la producción no cambia en ningún plazo.": "en el corto plazo los precios son rígidos, así que la producción sí cae.",
+   "Baja la producción de forma permanente.": "en el largo plazo la producción regresa a su nivel natural."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-020"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 106,
+  "pregunta": "¿De dónde se deriva la curva de demanda agregada en el modelo IS-LM?",
+  "opciones": [
+   "Si sube el nivel de precios, aumenta el gasto público.",
+   "Si sube el nivel de precios, baja la oferta real de dinero (M/P), la LM se desplaza a la izquierda y cae la producción.",
+   "Si sube el nivel de precios, la IS se desplaza a la derecha y sube la producción."
+  ],
+  "respuesta": "Si sube el nivel de precios, baja la oferta real de dinero (M/P), la LM se desplaza a la izquierda y cae la producción.",
+  "explicacion": "así se obtiene la relación negativa entre el nivel de precios y la producción.",
+  "por_que_no": {
+   "Si sube el nivel de precios, aumenta el gasto público.": "el gasto público es una decisión de política, no depende del nivel de precios en el modelo.",
+   "Si sube el nivel de precios, la IS se desplaza a la derecha y sube la producción.": "el nivel de precios afecta el mercado de dinero (LM), no directamente la IS."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.2-021"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 107,
+  "pregunta": "¿Cuál es la producción de equilibrio?",
+  "opciones": [
+   "2,250",
+   "450",
+   "1,850"
+  ],
+  "respuesta": "1,850",
+  "explicacion": "Y = 100 + 0.8(Y − 100) + 200 + 150 → Y = 370 + 0.8Y → 0.2Y = 370 → Y = 1,850.",
+  "por_que_no": {
+   "2,250": "2,250 = (100 + 200 + 150)/0.2 olvida restar el efecto de los impuestos sobre el consumo (0.8 × 100 = 80).",
+   "450": "450 = 100 + 200 + 150 es el gasto autónomo sin aplicar el multiplicador."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "MAC-2.2-C01",
+  "formula": "F-MAC-05",
+  "origen": "MAC-2.2-022"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 108,
+  "pregunta": "¿Cuál es el valor del multiplicador del gasto en esta economía?",
+  "opciones": [
+   "1.25",
+   "0.8",
+   "5"
+  ],
+  "respuesta": "5",
+  "explicacion": "multiplicador = 1/(1 − PMC) = 1/(1 − 0.8) = 1/0.2 = 5.",
+  "por_que_no": {
+   "1.25": "1.25 = 1/0.8 usa la PMC en el denominador en lugar de 1 − PMC.",
+   "0.8": "0.8 es la propensión marginal a consumir."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "caso": "MAC-2.2-C01",
+  "formula": "F-MAC-05",
+  "origen": "MAC-2.2-023"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 109,
+  "pregunta": "Si el gasto público aumenta de 150 a 200, ¿cuál es la nueva producción de equilibrio?",
+  "opciones": [
+   "2,100",
+   "1,900",
+   "2,350"
+  ],
+  "respuesta": "2,100",
+  "explicacion": "ΔY = 5 × 50 = 250; Y = 1,850 + 250 = 2,100.",
+  "por_que_no": {
+   "1,900": "1,900 = 1,850 + 50 suma el aumento del gasto sin el efecto multiplicador.",
+   "2,350": "2,350 = 1,850 + 500 aplica un multiplicador de 10."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "MAC-2.2-C01",
+  "formula": "F-MAC-05",
+  "origen": "MAC-2.2-024"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 110,
+  "pregunta": "Partiendo del equilibrio original, ¿qué ocurre con la producción si los impuestos suben de 100 a 150?",
+  "opciones": [
+   "Baja 250",
+   "Baja 50",
+   "Baja 200"
+  ],
+  "respuesta": "Baja 200",
+  "explicacion": "el consumo autónomo baja 0.8 × 50 = 40, y ΔY = 5 × (−40) = −200; la producción pasa a 1,650.",
+  "por_que_no": {
+   "Baja 250": "aplica el multiplicador del gasto (5) al impuesto; pero un peso de impuestos reduce el consumo solo en 0.8.",
+   "Baja 50": "solo considera el aumento del impuesto, sin el efecto multiplicador."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "MAC-2.2-C01",
+  "formula": "F-MAC-05",
+  "origen": "MAC-2.2-025"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 111,
+  "pregunta": "Con una propensión marginal a consumir de 0.75, ¿cuánto vale el multiplicador del gasto?",
+  "opciones": [
+   "0.25",
+   "1.33",
+   "4"
+  ],
+  "respuesta": "4",
+  "explicacion": "1/(1 − 0.75) = 1/0.25 = 4.",
+  "por_que_no": {
+   "0.25": "0.25 es 1 − PMC (la propensión marginal a ahorrar), no el multiplicador.",
+   "1.33": "1.33 = 1/0.75 usa la PMC en el denominador."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-05",
+  "origen": "MAC-2.2-026"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 112,
+  "pregunta": "Si los hogares deciden consumir una proporción mayor de cada peso adicional de ingreso (sube la PMC), el multiplicador del gasto:",
+  "opciones": [
+   "Disminuye",
+   "No cambia",
+   "Aumenta"
+  ],
+  "respuesta": "Aumenta",
+  "explicacion": "cada peso gastado genera más rondas de consumo; por ejemplo, con PMC = 0.6 vale 2.5 y con 0.8 vale 5.",
+  "por_que_no": {
+   "Disminuye": "al aumentar la PMC, el denominador 1 − PMC se hace más pequeño, así que el multiplicador crece.",
+   "No cambia": "el multiplicador depende directamente de la PMC."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-05",
+  "origen": "MAC-2.2-027"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 113,
+  "pregunta": "¿Cuál es el equilibrio del modelo?",
+  "opciones": [
+   "r = 8 % y Y = 600",
+   "r = 4 % y Y = 800",
+   "r = 4 % y Y = 1,000"
+  ],
+  "respuesta": "r = 4 % y Y = 800",
+  "explicacion": "1,000 − 50r = 600 + 50r → 400 = 100r → r = 4; Y = 1,000 − 200 = 800.",
+  "por_que_no": {
+   "r = 8 % y Y = 600": "con r = 8 la IS da Y = 600, pero la LM daría Y = 1,000; no es un equilibrio.",
+   "r = 4 % y Y = 1,000": "Y = 1,000 corresponde a la IS con r = 0."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "MAC-2.2-C02",
+  "origen": "MAC-2.2-028"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 114,
+  "pregunta": "Un aumento del gasto público desplaza la IS a Y = 1,100 − 50r. ¿Cuál es el nuevo equilibrio y por qué la producción aumenta menos de 100?",
+  "opciones": [
+   "r = 4 % y Y = 900: la tasa no cambia porque solo se movió la IS.",
+   "r = 5 % y Y = 850: el alza de la tasa de interés reduce parte de la inversión (efecto expulsión).",
+   "r = 3 % y Y = 750: la política fiscal expansiva baja la tasa de interés."
+  ],
+  "respuesta": "r = 5 % y Y = 850: el alza de la tasa de interés reduce parte de la inversión (efecto expulsión).",
+  "explicacion": "1,100 − 50r = 600 + 50r → r = 5; Y = 850. A tasa constante la producción subiría 100, pero el alza de r desplaza inversión privada.",
+  "por_que_no": {
+   "r = 4 % y Y = 900: la tasa no cambia porque solo se movió la IS.": "al moverse la IS sobre una LM con pendiente positiva, la tasa de interés sube.",
+   "r = 3 % y Y = 750: la política fiscal expansiva baja la tasa de interés.": "la política fiscal expansiva eleva la tasa de interés, no la baja."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "MAC-2.2-C02",
+  "origen": "MAC-2.2-029"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 115,
+  "pregunta": "Partiendo del equilibrio original, el banco central aumenta la oferta de dinero y la LM pasa a Y = 700 + 50r. ¿Cuál es el nuevo equilibrio?",
+  "opciones": [
+   "r = 3 % y Y = 850",
+   "r = 5 % y Y = 850",
+   "r = 4 % y Y = 900"
+  ],
+  "respuesta": "r = 3 % y Y = 850",
+  "explicacion": "1,000 − 50r = 700 + 50r → 300 = 100r → r = 3; Y = 1,000 − 150 = 850.",
+  "por_que_no": {
+   "r = 5 % y Y = 850": "con política monetaria expansiva la tasa de interés baja, no sube.",
+   "r = 4 % y Y = 900": "la tasa de interés no se queda igual; la nueva LM corta la IS en r = 3."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "MAC-2.2-C02",
+  "origen": "MAC-2.2-030"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 116,
+  "pregunta": "¿Por qué la curva IS tiene pendiente negativa?",
+  "opciones": [
+   "Porque una tasa de interés mayor aumenta el ahorro y la producción.",
+   "Porque una producción mayor eleva la demanda de dinero y la tasa de interés.",
+   "Porque una tasa de interés mayor reduce la inversión, el gasto planeado y la producción de equilibrio."
+  ],
+  "respuesta": "Porque una tasa de interés mayor reduce la inversión, el gasto planeado y la producción de equilibrio.",
+  "explicacion": "↑r → ↓I → ↓E → ↓Y en el mercado de bienes.",
+  "por_que_no": {
+   "Porque una tasa de interés mayor aumenta el ahorro y la producción.": "una tasa mayor reduce la producción de equilibrio en el mercado de bienes.",
+   "Porque una producción mayor eleva la demanda de dinero y la tasa de interés.": "ese razonamiento explica la pendiente positiva de la LM."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.2-031"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 117,
+  "pregunta": "¿Por qué la curva LM tiene pendiente positiva?",
+  "opciones": [
+   "Porque, con oferta de dinero fija, más producción eleva la demanda de dinero y la tasa de interés.",
+   "Porque más producción reduce la demanda de dinero.",
+   "Porque el banco central sube la tasa cada vez que crece la economía."
+  ],
+  "respuesta": "Porque, con oferta de dinero fija, más producción eleva la demanda de dinero y la tasa de interés.",
+  "explicacion": "↑Y → ↑demanda de dinero → con M/P fija, ↑r para equilibrar el mercado de dinero.",
+  "por_que_no": {
+   "Porque más producción reduce la demanda de dinero.": "más producción (más transacciones) aumenta la demanda de dinero.",
+   "Porque el banco central sube la tasa cada vez que crece la economía.": "en el modelo, el movimiento a lo largo de la LM no es una decisión del banco central, sino el equilibrio del mercado de dinero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.2-032"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 118,
+  "pregunta": "Si Banxico baja la tasa de interés (aumenta la oferta de dinero), ¿qué curva se mueve y qué pasa con la producción?",
+  "opciones": [
+   "La LM a la derecha; sube la producción.",
+   "La LM a la izquierda; baja la producción.",
+   "La IS a la izquierda; baja la producción."
+  ],
+  "respuesta": "La LM a la derecha; sube la producción.",
+  "explicacion": "la expansión monetaria desplaza la LM a la derecha; la tasa más baja estimula la inversión y la producción.",
+  "por_que_no": {
+   "La LM a la izquierda; baja la producción.": "eso describe una política monetaria restrictiva.",
+   "La IS a la izquierda; baja la producción.": "la IS se mueve con la política fiscal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-033"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 119,
+  "pregunta": "En el modelo IS-LM, el gobierno reduce los impuestos. ¿Qué efecto tiene en el corto plazo?",
+  "opciones": [
+   "La IS se desplaza a la izquierda; bajan la producción y la tasa de interés.",
+   "La LM se desplaza a la derecha; sube la producción y baja la tasa de interés.",
+   "La IS se desplaza a la derecha; suben la producción y la tasa de interés."
+  ],
+  "respuesta": "La IS se desplaza a la derecha; suben la producción y la tasa de interés.",
+  "explicacion": "menos impuestos aumentan el ingreso disponible y el consumo; es una política fiscal expansiva.",
+  "por_que_no": {
+   "La IS se desplaza a la izquierda; bajan la producción y la tasa de interés.": "eso describe una política fiscal contractiva (más impuestos o menos gasto).",
+   "La LM se desplaza a la derecha; sube la producción y baja la tasa de interés.": "eso describe una política monetaria expansiva."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "grafica",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-034"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 120,
+  "pregunta": "Según el enfoque neoclásico (clásico), ¿qué efecto tiene en el largo plazo un aumento de la demanda agregada?",
+  "opciones": [
+   "Aumenta la producción de forma permanente",
+   "Solo sube el nivel de precios; la producción vuelve a su nivel potencial",
+   "Baja el nivel de precios"
+  ],
+  "respuesta": "Solo sube el nivel de precios; la producción vuelve a su nivel potencial",
+  "explicacion": "con precios y salarios flexibles la oferta agregada es vertical en el producto potencial.",
+  "por_que_no": {
+   "Aumenta la producción de forma permanente": "eso supondría una oferta agregada horizontal permanente, como en el enfoque keynesiano extremo.",
+   "Baja el nivel de precios": "más demanda presiona los precios hacia arriba."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "oa-da",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-101"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 121,
+  "pregunta": "La propensión marginal a consumir es 0.8. ¿Cuánto vale el multiplicador del gasto en una economía cerrada sin impuestos proporcionales?",
+  "opciones": [
+   "5",
+   "1.25",
+   "0.2"
+  ],
+  "respuesta": "5",
+  "explicacion": "1/(1 − 0.8) = 5.",
+  "por_que_no": {
+   "1.25": "1.25 es 1/0.8.",
+   "0.2": "0.2 es la propensión marginal a ahorrar."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-05",
+  "origen": "MAC-2.2-102"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 122,
+  "pregunta": "Con PMgC = 0.8, ¿cuánto vale el multiplicador de los impuestos (de suma fija)?",
+  "opciones": [
+   "−4",
+   "−5",
+   "4"
+  ],
+  "respuesta": "−4",
+  "explicacion": "−c/(1 − c) = −0.8/0.2 = −4.",
+  "por_que_no": {
+   "−5": "−5 sería si todo el impuesto se dejara de gastar; parte se habría ahorrado.",
+   "4": "el signo es negativo: más impuestos reducen la producción."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-05",
+  "origen": "MAC-2.2-103"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 123,
+  "pregunta": "El gobierno aumenta su gasto en 100 y lo financia con un aumento de impuestos de 100. Según el multiplicador del presupuesto equilibrado, ¿cuánto cambia la producción?",
+  "opciones": [
+   "No cambia",
+   "Aumenta 100",
+   "Aumenta 500"
+  ],
+  "respuesta": "Aumenta 100",
+  "explicacion": "multiplicador del gasto + multiplicador de impuestos = 1/(1 − c) − c/(1 − c) = 1.",
+  "por_que_no": {
+   "No cambia": "el gasto se gasta completo, pero parte del impuesto se habría ahorrado.",
+   "Aumenta 500": "ignora el efecto contractivo del impuesto."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-MAC-05",
+  "origen": "MAC-2.2-104"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 124,
+  "pregunta": "Con PMgC = 0.8 y un impuesto proporcional al ingreso de 25 %, ¿cuánto vale el multiplicador del gasto?",
+  "opciones": [
+   "5",
+   "2.5",
+   "4"
+  ],
+  "respuesta": "2.5",
+  "explicacion": "1/[1 − c(1 − t)] = 1/(1 − 0.6) = 2.5.",
+  "por_que_no": {
+   "5": "5 ignora el impuesto proporcional, que reduce el multiplicador.",
+   "4": "4 no corresponde a la fórmula."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-MAC-05",
+  "origen": "MAC-2.2-105"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 125,
+  "pregunta": "En una economía abierta, PMgC = 0.8 y la propensión marginal a importar es 0.2. ¿Cuánto vale el multiplicador del gasto (sin impuestos proporcionales)?",
+  "opciones": [
+   "5",
+   "2.5",
+   "1.67"
+  ],
+  "respuesta": "2.5",
+  "explicacion": "1/(1 − c + m) = 1/(0.2 + 0.2) = 2.5. Parte del gasto se va en importaciones.",
+  "por_que_no": {
+   "5": "5 es el multiplicador de la economía cerrada.",
+   "1.67": "no corresponde a la fórmula."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-MAC-05",
+  "origen": "MAC-2.2-106"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 126,
+  "pregunta": "¿Qué es la paradoja del ahorro?",
+  "opciones": [
+   "Ahorrar más siempre aumenta la producción en el corto plazo",
+   "Si todos intentan ahorrar más, la producción baja y el ahorro total puede no aumentar",
+   "El ahorro no depende del ingreso"
+  ],
+  "respuesta": "Si todos intentan ahorrar más, la producción baja y el ahorro total puede no aumentar",
+  "explicacion": "al consumir menos cae la demanda agregada, baja el ingreso y con él el ahorro.",
+  "por_que_no": {
+   "Ahorrar más siempre aumenta la producción en el corto plazo": "en el modelo keynesiano de corto plazo ocurre lo contrario.",
+   "El ahorro no depende del ingreso": "en la función keynesiana el ahorro depende del ingreso."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-107"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 127,
+  "pregunta": "¿Qué diferencia central hay entre los enfoques keynesiano y neoclásico?",
+  "opciones": [
+   "El neoclásico considera que la política fiscal siempre es eficaz",
+   "El keynesiano supone precios rígidos y la demanda determina la producción en el corto plazo; el neoclásico, precios flexibles y pleno empleo",
+   "El keynesiano niega que exista el desempleo"
+  ],
+  "respuesta": "El keynesiano supone precios rígidos y la demanda determina la producción en el corto plazo; el neoclásico, precios flexibles y pleno empleo",
+  "explicacion": "por eso el keynesiano justifica la política de estabilización.",
+  "por_que_no": {
+   "El neoclásico considera que la política fiscal siempre es eficaz": "el neoclásico subraya el efecto desplazamiento y la neutralidad.",
+   "El keynesiano niega que exista el desempleo": "el keynesiano explica el desempleo involuntario."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-108"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 128,
+  "pregunta": "C = 50 + 0.75(Y − T), I = 100, G = 150 y T = 100. ¿Cuál es la producción de equilibrio?",
+  "opciones": [
+   "1,200",
+   "900",
+   "1,000"
+  ],
+  "respuesta": "900",
+  "explicacion": "Y = 50 + 0.75Y − 75 + 100 + 150 → 0.25Y = 225 → Y = 900.",
+  "por_que_no": {
+   "1,200": "1,200 olvida restar los impuestos (300/0.25).",
+   "1,000": "no resulta de la ecuación de equilibrio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "consumo",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-05",
+  "origen": "MAC-2.2-109"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 129,
+  "pregunta": "¿Qué es el efecto desplazamiento (crowding out)?",
+  "opciones": [
+   "La reducción de la inversión privada por el aumento de la tasa de interés que provoca el gasto público",
+   "El aumento del consumo por una baja de impuestos",
+   "La salida de capitales por una devaluación"
+  ],
+  "respuesta": "La reducción de la inversión privada por el aumento de la tasa de interés que provoca el gasto público",
+  "explicacion": "al subir G, aumenta la demanda de dinero y la tasa de interés, lo que reduce I.",
+  "por_que_no": {
+   "El aumento del consumo por una baja de impuestos": "eso es un efecto del multiplicador de impuestos.",
+   "La salida de capitales por una devaluación": "no se relaciona con el tipo de cambio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-110"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 130,
+  "pregunta": "¿En qué caso la política monetaria pierde eficacia en el modelo IS-LM?",
+  "opciones": [
+   "Cuando la LM es vertical",
+   "En la trampa de la liquidez, cuando la LM es horizontal",
+   "Cuando la IS es horizontal"
+  ],
+  "respuesta": "En la trampa de la liquidez, cuando la LM es horizontal",
+  "explicacion": "con la tasa en su mínimo, más dinero no reduce la tasa ni estimula la inversión.",
+  "por_que_no": {
+   "Cuando la LM es vertical": "con LM vertical la política monetaria es muy eficaz y la fiscal no.",
+   "Cuando la IS es horizontal": "con IS horizontal la política monetaria es muy eficaz."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.2-111"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 131,
+  "pregunta": "Si la inversión es muy sensible a la tasa de interés (IS casi horizontal), ¿qué política es más eficaz?",
+  "opciones": [
+   "La monetaria",
+   "La fiscal",
+   "Ninguna"
+  ],
+  "respuesta": "La monetaria",
+  "explicacion": "un pequeño cambio en la tasa genera un gran cambio en la inversión y la producción.",
+  "por_que_no": {
+   "La fiscal": "la fiscal provoca mucho efecto desplazamiento en ese caso.",
+   "Ninguna": "la monetaria sí funciona."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.2-112"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 132,
+  "pregunta": "La IS es Y = 1,200 − 100r y la LM es Y = 600 + 200r. ¿Cuál es el equilibrio?",
+  "opciones": [
+   "r = 3 y Y = 900",
+   "r = 2 y Y = 1,000",
+   "r = 6 y Y = 600"
+  ],
+  "respuesta": "r = 2 y Y = 1,000",
+  "explicacion": "1,200 − 100r = 600 + 200r → 300r = 600 → r = 2; Y = 1,000.",
+  "por_que_no": {
+   "r = 3 y Y = 900": "con r = 3 la IS da 900 pero la LM da 1,200.",
+   "r = 6 y Y = 600": "divide 600 entre 100 en lugar de 300."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-12",
+  "origen": "MAC-2.2-113"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 133,
+  "pregunta": "Un aumento del gasto desplaza la IS a Y = 1,500 − 100r; la LM sigue en Y = 600 + 200r. ¿Cuál es el nuevo equilibrio?",
+  "opciones": [
+   "r = 4 y Y = 1,100",
+   "r = 2 y Y = 1,300",
+   "r = 3 y Y = 1,200"
+  ],
+  "respuesta": "r = 3 y Y = 1,200",
+  "explicacion": "1,500 − 100r = 600 + 200r → r = 3; Y = 1,200. La IS se movió 300, pero Y solo sube 200 por el efecto desplazamiento.",
+  "por_que_no": {
+   "r = 4 y Y = 1,100": "con r = 4 la IS da 1,100 y la LM 1,400.",
+   "r = 2 y Y = 1,300": "mantiene la tasa constante; ignora que sube."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-MAC-12",
+  "origen": "MAC-2.2-114"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 134,
+  "pregunta": "Combinación de políticas: el gobierno sube el gasto y el banco central aumenta la oferta de dinero al mismo tiempo. ¿Qué ocurre?",
+  "opciones": [
+   "La producción baja",
+   "La producción sube con seguridad; la tasa de interés puede subir, bajar o no cambiar",
+   "La tasa de interés sube con seguridad"
+  ],
+  "respuesta": "La producción sube con seguridad; la tasa de interés puede subir, bajar o no cambiar",
+  "explicacion": "ambas curvas se desplazan a la derecha; el efecto sobre r depende de cuál se mueva más.",
+  "por_que_no": {
+   "La producción baja": "ambas políticas son expansivas.",
+   "La tasa de interés sube con seguridad": "la política monetaria presiona r hacia abajo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-115"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 135,
+  "pregunta": "¿Qué representa cada punto de la curva LM?",
+  "opciones": [
+   "Combinaciones de ingreso y tasa de interés con las que el mercado de dinero está en equilibrio",
+   "Combinaciones donde el mercado de bienes está en equilibrio",
+   "El nivel de precios de cada año"
+  ],
+  "respuesta": "Combinaciones de ingreso y tasa de interés con las que el mercado de dinero está en equilibrio",
+  "explicacion": "oferta real de dinero igual a demanda de dinero.",
+  "por_que_no": {
+   "Combinaciones donde el mercado de bienes está en equilibrio": "esa es la curva IS.",
+   "El nivel de precios de cada año": "en el modelo IS-LM básico el nivel de precios es fijo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-116"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 136,
+  "pregunta": "Si la demanda de dinero no depende de la tasa de interés (LM vertical), ¿qué efecto tiene una política fiscal expansiva?",
+  "opciones": [
+   "Baja la tasa de interés",
+   "La producción sube por el multiplicador completo",
+   "Solo sube la tasa de interés; el desplazamiento es total y la producción no cambia"
+  ],
+  "respuesta": "Solo sube la tasa de interés; el desplazamiento es total y la producción no cambia",
+  "explicacion": "es el caso clásico: el gasto público desplaza por completo a la inversión.",
+  "por_que_no": {
+   "Baja la tasa de interés": "más gasto aumenta la demanda de dinero y la tasa.",
+   "La producción sube por el multiplicador completo": "eso pasaría con LM horizontal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "is-lm",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.2-117"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 137,
+  "pregunta": "El coeficiente de reservas de los bancos es 10 % y el público no guarda efectivo. ¿Cuál es el multiplicador monetario simple?",
+  "opciones": [
+   "0.1",
+   "10",
+   "9"
+  ],
+  "respuesta": "10",
+  "explicacion": "1/r = 1/0.10 = 10.",
+  "por_que_no": {
+   "0.1": "0.1 es el coeficiente de reservas.",
+   "9": "9 es el multiplicador menos uno."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-13",
+  "origen": "MAC-2.2-118"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 138,
+  "pregunta": "La razón efectivo/depósitos es 0.2 y la de reservas/depósitos es 0.1. Si la base monetaria es 500, ¿cuál es la oferta monetaria?",
+  "opciones": [
+   "5,000",
+   "2,000",
+   "1,500"
+  ],
+  "respuesta": "2,000",
+  "explicacion": "m = (1 + e)/(e + r) = 1.2/0.3 = 4; M = 4 × 500 = 2,000.",
+  "por_que_no": {
+   "5,000": "usa el multiplicador simple 1/r = 10.",
+   "1,500": "no corresponde a la fórmula."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-MAC-13",
+  "origen": "MAC-2.2-119"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 139,
+  "pregunta": "¿Qué funciones cumple el dinero?",
+  "opciones": [
+   "Generar intereses y dividendos",
+   "Solo medio de cambio",
+   "Medio de cambio, unidad de cuenta y depósito de valor"
+  ],
+  "respuesta": "Medio de cambio, unidad de cuenta y depósito de valor",
+  "explicacion": "son las tres funciones clásicas.",
+  "por_que_no": {
+   "Generar intereses y dividendos": "esas son características de otros activos.",
+   "Solo medio de cambio": "le faltan dos funciones."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-120"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 140,
+  "pregunta": "Según la teoría cuantitativa (M·V = P·Y), si la cantidad de dinero crece 5 %, la velocidad 0 % y la producción real 3 %, ¿cuál es la inflación aproximada?",
+  "opciones": [
+   "5 %",
+   "8 %",
+   "2 %"
+  ],
+  "respuesta": "2 %",
+  "explicacion": "%ΔM + %ΔV = %ΔP + %ΔY → 5 + 0 = π + 3 → π = 2 %.",
+  "por_que_no": {
+   "5 %": "ignora el crecimiento de la producción.",
+   "8 %": "suma el crecimiento real en lugar de restarlo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-13",
+  "origen": "MAC-2.2-121"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 141,
+  "pregunta": "La tasa de interés nominal es 11 % y la inflación esperada es 4 %. Según la ecuación de Fisher, ¿cuál es la tasa real aproximada?",
+  "opciones": [
+   "2.75 %",
+   "15 %",
+   "7 %"
+  ],
+  "respuesta": "7 %",
+  "explicacion": "r ≈ i − πᵉ = 11 − 4 = 7 %.",
+  "por_que_no": {
+   "2.75 %": "divide las tasas.",
+   "15 %": "suma la inflación en lugar de restarla."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-13",
+  "origen": "MAC-2.2-122"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 142,
+  "pregunta": "¿Qué hace el banco central cuando realiza una operación de mercado abierto de compra de bonos?",
+  "opciones": [
+   "Reduce la base monetaria",
+   "Aumenta la base monetaria",
+   "Sube el encaje legal"
+  ],
+  "respuesta": "Aumenta la base monetaria",
+  "explicacion": "paga los bonos con dinero nuevo, que entra al sistema.",
+  "por_que_no": {
+   "Reduce la base monetaria": "eso ocurre al vender bonos.",
+   "Sube el encaje legal": "el encaje es otro instrumento."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-123"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 143,
+  "pregunta": "Con un régimen de objetivos de inflación, si la inflación esperada supera la meta, ¿qué suele hacer el banco central?",
+  "opciones": [
+   "Subir la tasa de interés de referencia",
+   "Bajar la tasa de referencia",
+   "Fijar el tipo de cambio"
+  ],
+  "respuesta": "Subir la tasa de interés de referencia",
+  "explicacion": "encarece el crédito, enfría la demanda y ancla las expectativas.",
+  "por_que_no": {
+   "Bajar la tasa de referencia": "eso estimularía la demanda y la inflación.",
+   "Fijar el tipo de cambio": "el régimen de Banxico es de tipo de cambio flexible."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.2-124"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 144,
+  "pregunta": "¿Qué es el señoreaje?",
+  "opciones": [
+   "El ingreso que obtiene el gobierno al emitir dinero",
+   "El impuesto a las importaciones",
+   "El interés de la deuda externa"
+  ],
+  "respuesta": "El ingreso que obtiene el gobierno al emitir dinero",
+  "explicacion": "financiar el déficit con emisión puede generar inflación (impuesto inflacionario).",
+  "por_que_no": {
+   "El impuesto a las importaciones": "eso es un arancel.",
+   "El interés de la deuda externa": "no es un pago de intereses."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-125"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 145,
+  "pregunta": "En el modelo Mundell-Fleming con tipo de cambio flexible y libre movilidad de capitales, ¿qué política es eficaz para cambiar la producción?",
+  "opciones": [
+   "La fiscal",
+   "La monetaria",
+   "Ninguna"
+  ],
+  "respuesta": "La monetaria",
+  "explicacion": "más dinero baja la tasa, sale capital, se deprecia la moneda y suben las exportaciones netas.",
+  "por_que_no": {
+   "La fiscal": "la expansión fiscal aprecia la moneda y reduce las exportaciones netas por el mismo monto.",
+   "Ninguna": "la monetaria sí funciona."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-126"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 146,
+  "pregunta": "En Mundell-Fleming con tipo de cambio fijo, ¿qué política es eficaz?",
+  "opciones": [
+   "La monetaria",
+   "La fiscal",
+   "Ninguna"
+  ],
+  "respuesta": "La fiscal",
+  "explicacion": "el banco central debe acomodar la expansión fiscal para sostener la paridad, lo que amplifica su efecto.",
+  "por_que_no": {
+   "La monetaria": "el banco central pierde el control de la oferta monetaria al defender el tipo de cambio.",
+   "Ninguna": "la fiscal sí funciona."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-127"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 147,
+  "pregunta": "¿Qué es la \"trinidad imposible\" (trilema) de la economía abierta?",
+  "opciones": [
+   "No se puede tener a la vez tipo de cambio fijo, libre movilidad de capitales y política monetaria independiente",
+   "No se puede tener a la vez inflación baja, desempleo bajo y crecimiento",
+   "No se puede exportar e importar al mismo tiempo"
+  ],
+  "respuesta": "No se puede tener a la vez tipo de cambio fijo, libre movilidad de capitales y política monetaria independiente",
+  "explicacion": "solo se pueden elegir dos de las tres.",
+  "por_que_no": {
+   "No se puede tener a la vez inflación baja, desempleo bajo y crecimiento": "eso se relaciona con la curva de Phillips.",
+   "No se puede exportar e importar al mismo tiempo": "el comercio en ambos sentidos es normal."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.2-128"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 148,
+  "pregunta": "La tasa en México es de 10 % y en EE. UU. de 4 %. Según la paridad descubierta de tasas de interés, ¿qué depreciación anual del peso esperan los inversionistas?",
+  "opciones": [
+   "2.5 %",
+   "14 %",
+   "6 %"
+  ],
+  "respuesta": "6 %",
+  "explicacion": "i = i* + depreciación esperada → 10 = 4 + 6.",
+  "por_que_no": {
+   "2.5 %": "divide las tasas.",
+   "14 %": "suma las tasas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-09",
+  "origen": "MAC-2.2-129"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 149,
+  "pregunta": "¿Qué es una devaluación?",
+  "opciones": [
+   "Un aumento del tipo de cambio decidido por la autoridad en un régimen fijo",
+   "Una baja del tipo de cambio en un régimen flexible",
+   "Un aumento de las tasas de interés"
+  ],
+  "respuesta": "Un aumento del tipo de cambio decidido por la autoridad en un régimen fijo",
+  "explicacion": "en un régimen flexible el término es depreciación.",
+  "por_que_no": {
+   "Una baja del tipo de cambio en un régimen flexible": "eso sería una apreciación.",
+   "Un aumento de las tasas de interés": "no se refiere a tasas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-130"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 150,
+  "pregunta": "Para defender un tipo de cambio fijo ante una salida de capitales, el banco central:",
+  "opciones": [
+   "Vende reservas internacionales y compra moneda nacional",
+   "Compra dólares",
+   "Baja la tasa de interés"
+  ],
+  "respuesta": "Vende reservas internacionales y compra moneda nacional",
+  "explicacion": "así sostiene la demanda de su moneda; si se le acaban las reservas, debe devaluar.",
+  "por_que_no": {
+   "Compra dólares": "comprar dólares depreciaría la moneda.",
+   "Baja la tasa de interés": "bajar la tasa aceleraría la salida de capitales."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-131"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 151,
+  "pregunta": "¿Cuál es un instrumento de política comercial?",
+  "opciones": [
+   "La tasa de interés de referencia",
+   "Los aranceles y las cuotas de importación",
+   "El encaje legal"
+  ],
+  "respuesta": "Los aranceles y las cuotas de importación",
+  "explicacion": "afectan directamente el comercio exterior.",
+  "por_que_no": {
+   "La tasa de interés de referencia": "es un instrumento de política monetaria.",
+   "El encaje legal": "es un instrumento monetario."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-132"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 152,
+  "pregunta": "Con tipo de cambio flexible, un país impone un arancel. Según Mundell-Fleming, ¿qué ocurre con la producción?",
+  "opciones": [
+   "Disminuye fuertemente",
+   "Aumenta por la baja de importaciones",
+   "No cambia: la moneda se aprecia y compensa la baja de importaciones"
+  ],
+  "respuesta": "No cambia: la moneda se aprecia y compensa la baja de importaciones",
+  "explicacion": "las exportaciones netas no cambian en conjunto; cambian su composición.",
+  "por_que_no": {
+   "Disminuye fuertemente": "el efecto neto sobre Y es nulo en el modelo.",
+   "Aumenta por la baja de importaciones": "ignora la apreciación del tipo de cambio."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.2-133"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 153,
+  "pregunta": "¿Qué condición de Marshall-Lerner debe cumplirse para que una depreciación mejore la balanza comercial?",
+  "opciones": [
+   "Que la inflación sea cero",
+   "Que las importaciones sean mayores que las exportaciones",
+   "Que la suma de las elasticidades de exportaciones e importaciones sea mayor que 1"
+  ],
+  "respuesta": "Que la suma de las elasticidades de exportaciones e importaciones sea mayor que 1",
+  "explicacion": "si las cantidades reaccionan lo suficiente, el efecto volumen supera al efecto precio.",
+  "por_que_no": {
+   "Que la inflación sea cero": "no se refiere a la inflación.",
+   "Que las importaciones sean mayores que las exportaciones": "no es una condición sobre el saldo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-134"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 154,
+  "pregunta": "Banxico sube su tasa de interés y la Reserva Federal no cambia la suya. ¿Qué tiende a pasar con el peso?",
+  "opciones": [
+   "No cambia",
+   "Se deprecia",
+   "Se aprecia por la entrada de capitales"
+  ],
+  "respuesta": "Se aprecia por la entrada de capitales",
+  "explicacion": "los activos en pesos rinden más y aumenta la demanda de pesos.",
+  "por_que_no": {
+   "No cambia": "con tipo de cambio flexible sí cambia.",
+   "Se deprecia": "ocurre lo contrario."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-135"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 155,
+  "pregunta": "Los ingresos del gobierno son 22 % del PIB, el gasto total 25.5 % y el pago de intereses 2.5 %. ¿Cuál es el balance primario?",
+  "opciones": [
+   "Déficit de 1 % del PIB",
+   "Déficit de 3.5 % del PIB",
+   "Superávit de 1 %"
+  ],
+  "respuesta": "Déficit de 1 % del PIB",
+  "explicacion": "el balance primario excluye intereses: gasto primario = 23 %; 22 − 23 = −1 %.",
+  "por_que_no": {
+   "Déficit de 3.5 % del PIB": "−3.5 % es el balance total.",
+   "Superávit de 1 %": "el signo es negativo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-14",
+  "origen": "MAC-2.2-136"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 156,
+  "pregunta": "La deuda es 50 % del PIB, la tasa de interés real es 5 % y el crecimiento real 3 %. ¿Qué superávit primario estabiliza la razón deuda/PIB?",
+  "opciones": [
+   "1 % del PIB",
+   "2.5 % del PIB",
+   "4 % del PIB"
+  ],
+  "respuesta": "1 % del PIB",
+  "explicacion": "superávit = (r − g) × deuda = (0.05 − 0.03) × 50 = 1 %.",
+  "por_que_no": {
+   "2.5 % del PIB": "2.5 % es solo r × deuda.",
+   "4 % del PIB": "suma r y g."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-MAC-14",
+  "origen": "MAC-2.2-137"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 157,
+  "pregunta": "¿Qué son los estabilizadores automáticos?",
+  "opciones": [
+   "Impuestos y gastos que se ajustan solos con el ciclo, como el ISR o el seguro de desempleo",
+   "Decisiones del Congreso para enfrentar una crisis",
+   "Las reservas internacionales"
+  ],
+  "respuesta": "Impuestos y gastos que se ajustan solos con el ciclo, como el ISR o el seguro de desempleo",
+  "explicacion": "en recesión la recaudación baja y las transferencias suben sin que nadie lo decida.",
+  "por_que_no": {
+   "Decisiones del Congreso para enfrentar una crisis": "esa es política discrecional.",
+   "Las reservas internacionales": "las reservas son un instrumento cambiario."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-138"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 158,
+  "pregunta": "¿Qué es una política fiscal contracíclica?",
+  "opciones": [
+   "Mantener siempre el mismo gasto",
+   "Gastar más cuando la economía crece rápido",
+   "Aumentar el gasto o bajar impuestos en recesión y hacer lo contrario en auge"
+  ],
+  "respuesta": "Aumentar el gasto o bajar impuestos en recesión y hacer lo contrario en auge",
+  "explicacion": "busca suavizar el ciclo económico.",
+  "por_que_no": {
+   "Mantener siempre el mismo gasto": "eso es una política neutral.",
+   "Gastar más cuando la economía crece rápido": "eso sería procíclico."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-139"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 159,
+  "pregunta": "¿Qué afirma la equivalencia ricardiana?",
+  "opciones": [
+   "Que una baja de impuestos financiada con deuda no cambia el consumo, porque los hogares esperan impuestos futuros",
+   "Que el gasto público siempre multiplica la producción",
+   "Que la deuda nunca se paga"
+  ],
+  "respuesta": "Que una baja de impuestos financiada con deuda no cambia el consumo, porque los hogares esperan impuestos futuros",
+  "explicacion": "los hogares ahorran el recorte de impuestos para pagar los impuestos futuros.",
+  "por_que_no": {
+   "Que el gasto público siempre multiplica la producción": "es una crítica a la eficacia de la política fiscal.",
+   "Que la deuda nunca se paga": "supone que la deuda sí se paga con impuestos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.2-140"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 160,
+  "pregunta": "¿Qué indica la curva de Phillips de corto plazo?",
+  "opciones": [
+   "La relación entre deuda e intereses",
+   "Una relación directa entre PIB y desempleo",
+   "Una relación inversa entre inflación y desempleo"
+  ],
+  "respuesta": "Una relación inversa entre inflación y desempleo",
+  "explicacion": "bajar el desempleo por debajo de su tasa natural suele presionar la inflación.",
+  "por_que_no": {
+   "La relación entre deuda e intereses": "no se refiere a la deuda.",
+   "Una relación directa entre PIB y desempleo": "el PIB y el desempleo se mueven en sentido opuesto (Okun)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-141"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 161,
+  "pregunta": "Según Friedman y Phelps, ¿cómo es la curva de Phillips de largo plazo?",
+  "opciones": [
+   "Con pendiente negativa constante",
+   "Vertical en la tasa natural de desempleo",
+   "Horizontal"
+  ],
+  "respuesta": "Vertical en la tasa natural de desempleo",
+  "explicacion": "cuando las expectativas se ajustan, no hay intercambio permanente entre inflación y desempleo.",
+  "por_que_no": {
+   "Con pendiente negativa constante": "eso es solo en el corto plazo.",
+   "Horizontal": "no existe una inflación única compatible con cualquier desempleo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.2-142"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 162,
+  "pregunta": "¿Qué rezagos dificultan la política fiscal discrecional?",
+  "opciones": [
+   "De reconocimiento, de decisión (aprobación legislativa) y de efecto",
+   "Solo el rezago del tipo de cambio",
+   "Ninguno: actúa de inmediato"
+  ],
+  "respuesta": "De reconocimiento, de decisión (aprobación legislativa) y de efecto",
+  "explicacion": "cuando el estímulo llega, la economía puede estar ya en otra fase del ciclo.",
+  "por_que_no": {
+   "Solo el rezago del tipo de cambio": "no es el único rezago relevante.",
+   "Ninguno: actúa de inmediato": "la política fiscal tiene rezagos importantes."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.2-143"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 163,
+  "pregunta": "Si el PIB per cápita de un país crece a una tasa constante de 3.5 % anual, ¿aproximadamente en cuántos años se duplicará?",
+  "opciones": [
+   "20 años",
+   "35 años",
+   "245 años"
+  ],
+  "respuesta": "20 años",
+  "explicacion": "regla del 70 → años para duplicarse ≈ 70 / 3.5 = 20.",
+  "por_que_no": {
+   "35 años": "35 = 70/2 correspondería a una tasa de 2 % anual.",
+   "245 años": "245 = 70 × 3.5 multiplica en lugar de dividir."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-06",
+  "origen": "MAC-2.3-001"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 164,
+  "pregunta": "En el modelo de Solow sin crecimiento de la población ni de la tecnología, la producción por trabajador es y = √k, la tasa de ahorro es s = 0.3 y la depreciación es δ = 0.1. ¿Cuál es el capital por trabajador de estado estacionario (k*)?",
+  "opciones": [
+   "k* = 3",
+   "k* = 81",
+   "k* = 9"
+  ],
+  "respuesta": "k* = 9",
+  "explicacion": "en estado estacionario Δk = 0 → s·√k = δk → √k = s/δ = 3 → k* = 9 (y* = 3).",
+  "por_que_no": {
+   "k* = 3": "3 es √k* = s/δ, es decir, la producción por trabajador de estado estacionario (y*), no el capital.",
+   "k* = 81": "81 eleva al cuadrado dos veces (9²); k* ya es el cuadrado de s/δ."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-MAC-07",
+  "origen": "MAC-2.3-002"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 165,
+  "pregunta": "Si el PIB de un país crece 2 % anual, ¿aproximadamente en cuántos años se duplica?",
+  "opciones": [
+   "35 años",
+   "14 años",
+   "140 años"
+  ],
+  "respuesta": "35 años",
+  "explicacion": "regla del 70 → 70 / 2 = 35 años.",
+  "por_que_no": {
+   "14 años": "14 años corresponde a un crecimiento de 5 % anual.",
+   "140 años": "140 = 70 × 2 multiplica en lugar de dividir."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-06",
+  "origen": "MAC-2.3-004"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 166,
+  "pregunta": "La economía A crece 1 % anual y la economía B, 7 % anual. Según la regla del 70, ¿cuántas veces se duplica la economía B mientras la A se duplica una sola vez?",
+  "opciones": [
+   "70 veces",
+   "7 veces",
+   "6 veces"
+  ],
+  "respuesta": "7 veces",
+  "explicacion": "A tarda 70/1 = 70 años en duplicarse; B tarda 70/7 = 10 años, así que en 70 años B se duplica 70/10 = 7 veces.",
+  "por_que_no": {
+   "70 veces": "70 son los años que tarda A, no el número de duplicaciones de B.",
+   "6 veces": "6 = 7 − 1 resta las tasas, lo cual no mide duplicaciones."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-06",
+  "origen": "MAC-2.3-006"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 167,
+  "pregunta": "¿Por qué importan las diferencias pequeñas en la tasa de crecimiento económico?",
+  "opciones": [
+   "Porque se acumulan con el tiempo y generan diferencias enormes en el nivel de ingreso.",
+   "Porque cambian la inflación del año siguiente.",
+   "No importan: lo relevante es el nivel actual del PIB."
+  ],
+  "respuesta": "Porque se acumulan con el tiempo y generan diferencias enormes en el nivel de ingreso.",
+  "explicacion": "el crecimiento es compuesto; por ejemplo, crecer 2 % en vez de 1 % reduce a la mitad el tiempo para duplicar el ingreso.",
+  "por_que_no": {
+   "Porque cambian la inflación del año siguiente.": "la tasa de crecimiento de largo plazo no se relaciona directamente con la inflación del año siguiente.",
+   "No importan: lo relevante es el nivel actual del PIB.": "el nivel futuro depende de la tasa a la que se crezca."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-06",
+  "origen": "MAC-2.3-007"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 168,
+  "pregunta": "En la función de producción por trabajador y = f(k), ¿qué representa k?",
+  "opciones": [
+   "El número total de máquinas",
+   "La tasa de crecimiento de la población",
+   "El capital por trabajador (K/L)"
+  ],
+  "respuesta": "El capital por trabajador (K/L)",
+  "explicacion": "k = K/L y y = Y/L; la función relaciona el capital por trabajador con la producción por trabajador.",
+  "por_que_no": {
+   "El número total de máquinas": "el capital total es K; k es la razón entre capital y trabajadores.",
+   "La tasa de crecimiento de la población": "la tasa de crecimiento de la población se representa con n."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-07",
+  "origen": "MAC-2.3-008"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 169,
+  "pregunta": "¿Por qué, según la teoría del crecimiento, acumular capital no basta para crecer indefinidamente?",
+  "opciones": [
+   "Porque el capital se deprecia por completo cada año",
+   "Por los rendimientos decrecientes del capital: cada máquina adicional aumenta la producción cada vez menos",
+   "Porque el gobierno limita la inversión privada"
+  ],
+  "respuesta": "Por los rendimientos decrecientes del capital: cada máquina adicional aumenta la producción cada vez menos",
+  "explicacion": "el producto marginal del capital disminuye; llega un punto en que la inversión solo repone la depreciación.",
+  "por_que_no": {
+   "Porque el capital se deprecia por completo cada año": "la depreciación es parcial (una tasa δ), no total.",
+   "Porque el gobierno limita la inversión privada": "el argumento es tecnológico, no de regulación."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-009"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 170,
+  "pregunta": "Si la producción por trabajador es y = √k, ¿cuánto aumenta y cuando k pasa de 4 a 9, y cuánto cuando pasa de 9 a 16?",
+  "opciones": [
+   "Aumenta 1 y luego 2.",
+   "Aumenta 5 y luego 7, igual que k.",
+   "Aumenta 1 en ambos casos, aunque k aumentó 5 y luego 7: rendimientos decrecientes."
+  ],
+  "respuesta": "Aumenta 1 en ambos casos, aunque k aumentó 5 y luego 7: rendimientos decrecientes.",
+  "explicacion": "√4 = 2, √9 = 3, √16 = 4; con aumentos de capital cada vez mayores, la producción sube lo mismo.",
+  "por_que_no": {
+   "Aumenta 1 y luego 2.": "de 9 a 16, y pasa de 3 a 4; el aumento es 1, no 2.",
+   "Aumenta 5 y luego 7, igual que k.": "confunde el aumento de k con el de y."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-07",
+  "origen": "MAC-2.3-010"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 171,
+  "pregunta": "En la función de producción agregada Y = F(K, L), ¿qué factor se considera dado al analizar la relación entre capital, trabajo y producción?",
+  "opciones": [
+   "El trabajo",
+   "La tecnología",
+   "El capital"
+  ],
+  "respuesta": "La tecnología",
+  "explicacion": "para una tecnología dada, la producción depende de cuánto capital y trabajo se usan; el progreso tecnológico desplaza la función.",
+  "por_que_no": {
+   "El trabajo": "el trabajo (L) es la otra variable de la función.",
+   "El capital": "el capital (K) es una de las variables de la función."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.3-011"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 172,
+  "pregunta": "¿Cuál es el capital por trabajador de estado estacionario (k*)?",
+  "opciones": [
+   "k* = 4",
+   "k* = 2",
+   "k* = 16"
+  ],
+  "respuesta": "k* = 4",
+  "explicacion": "s√k = (δ + n)k → √k = 0.2/0.1 = 2 → k* = 4.",
+  "por_que_no": {
+   "k* = 2": "2 = s/(δ + n) es √k*, es decir, la producción por trabajador y*.",
+   "k* = 16": "16 = (0.2/0.05)² usa solo la depreciación y olvida el crecimiento de la población."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "MAC-2.3-C01",
+  "formula": "F-MAC-07",
+  "origen": "MAC-2.3-012"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 173,
+  "pregunta": "En el estado estacionario, ¿cuál es el consumo por trabajador?",
+  "opciones": [
+   "1.6",
+   "2",
+   "0.4"
+  ],
+  "respuesta": "1.6",
+  "explicacion": "y* = √4 = 2 y c* = (1 − s)·y* = 0.8 × 2 = 1.6.",
+  "por_que_no": {
+   "2": "2 es la producción por trabajador; una parte (s) se ahorra.",
+   "0.4": "0.4 = s·y* es la inversión (ahorro) por trabajador."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "MAC-2.3-C01",
+  "formula": "F-MAC-07",
+  "origen": "MAC-2.3-013"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 174,
+  "pregunta": "Si hoy Tierra Alta tiene k = 1, ¿qué pasará con su capital por trabajador?",
+  "opciones": [
+   "Disminuirá, porque la depreciación supera a la inversión.",
+   "Aumentará, porque la inversión (0.2) supera a la depreciación más la dilución (0.1).",
+   "Se mantendrá, porque ya está en el estado estacionario."
+  ],
+  "respuesta": "Aumentará, porque la inversión (0.2) supera a la depreciación más la dilución (0.1).",
+  "explicacion": "Δk = 0.2 − 0.1 = 0.1 > 0; k crece hasta llegar a k* = 4.",
+  "por_que_no": {
+   "Disminuirá, porque la depreciación supera a la inversión.": "con k = 1, la inversión es 0.2 × 1 = 0.2 y la reposición es 0.1 × 1 = 0.1; la inversión es mayor.",
+   "Se mantendrá, porque ya está en el estado estacionario.": "el estado estacionario es k* = 4, no 1."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "caso": "MAC-2.3-C01",
+  "formula": "F-MAC-07",
+  "origen": "MAC-2.3-014"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 175,
+  "pregunta": "Si el crecimiento de la población subiera a n = 0.15, ¿qué pasaría con el estado estacionario?",
+  "opciones": [
+   "k* no cambiaría, porque n no aparece en la función de producción.",
+   "k* subiría a 16, porque hay más trabajadores.",
+   "k* bajaría a 1: el capital se reparte entre más trabajadores."
+  ],
+  "respuesta": "k* bajaría a 1: el capital se reparte entre más trabajadores.",
+  "explicacion": "√k = 0.2/(0.05 + 0.15) = 1 → k* = 1 y y* = 1; menos capital y producción por trabajador.",
+  "por_que_no": {
+   "k* no cambiaría, porque n no aparece en la función de producción.": "n aparece en la ecuación de acumulación, Δk = s·f(k) − (δ + n)k.",
+   "k* subiría a 16, porque hay más trabajadores.": "más trabajadores diluyen el capital; k* baja."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "MAC-2.3-C01",
+  "formula": "F-MAC-07",
+  "origen": "MAC-2.3-015"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 176,
+  "pregunta": "La tasa de ahorro que corresponde a la regla de oro en Tierra Alta es 0.5. Con s = 0.2, ¿qué se puede concluir?",
+  "opciones": [
+   "Tierra Alta ahorra demasiado y debería consumir más.",
+   "Tierra Alta ahorra menos que en la regla de oro; un mayor ahorro elevaría el consumo por trabajador en el estado estacionario.",
+   "Tierra Alta ya maximiza su consumo por trabajador en el estado estacionario."
+  ],
+  "respuesta": "Tierra Alta ahorra menos que en la regla de oro; un mayor ahorro elevaría el consumo por trabajador en el estado estacionario.",
+  "explicacion": "la regla de oro es la tasa de ahorro que maximiza el consumo por trabajador en el estado estacionario; con s = 0.2 hay \"ahorro de menos\".",
+  "por_que_no": {
+   "Tierra Alta ahorra demasiado y debería consumir más.": "ahorra menos (0.2) que la tasa de regla de oro (0.5), no más.",
+   "Tierra Alta ya maximiza su consumo por trabajador en el estado estacionario.": "solo maximizaría el consumo de estado estacionario si s fuera igual a 0.5."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "caso": "MAC-2.3-C01",
+  "formula": "F-MAC-07",
+  "origen": "MAC-2.3-016"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 177,
+  "pregunta": "Según el modelo de Solow, ¿qué es lo único que permite que el ingreso por persona crezca de forma sostenida?",
+  "opciones": [
+   "El aumento de la tasa de ahorro",
+   "El progreso tecnológico",
+   "El crecimiento de la población"
+  ],
+  "respuesta": "El progreso tecnológico",
+  "explicacion": "la tecnología permite que cada trabajador produzca más con el mismo capital; es la única fuente de crecimiento sostenido del ingreso por persona.",
+  "por_que_no": {
+   "El aumento de la tasa de ahorro": "más ahorro solo genera crecimiento temporal hasta un nuevo estado estacionario.",
+   "El crecimiento de la población": "más población reduce el capital y la producción por trabajador de estado estacionario."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.3-017"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 178,
+  "pregunta": "En el modelo de Solow, un país aumenta permanentemente su tasa de ahorro. ¿Qué ocurre?",
+  "opciones": [
+   "La producción por trabajador crece a mayor tasa para siempre.",
+   "Aumentan el capital y la producción por trabajador de estado estacionario; el crecimiento más rápido es temporal.",
+   "No cambia nada, porque el ahorro no afecta la inversión."
+  ],
+  "respuesta": "Aumentan el capital y la producción por trabajador de estado estacionario; el crecimiento más rápido es temporal.",
+  "explicacion": "hay un nivel más alto de k* y y*, pero el crecimiento sostenido solo viene de la tecnología.",
+  "por_que_no": {
+   "La producción por trabajador crece a mayor tasa para siempre.": "por los rendimientos decrecientes, el crecimiento adicional se agota al llegar al nuevo estado estacionario.",
+   "No cambia nada, porque el ahorro no afecta la inversión.": "en el modelo, el ahorro es igual a la inversión, s·f(k)."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-018"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 179,
+  "pregunta": "¿Qué caracteriza al estado estacionario en el modelo de Solow?",
+  "opciones": [
+   "La inversión es igual a la depreciación (más la dilución por población), y k deja de cambiar.",
+   "La inversión es cero.",
+   "La producción total del país deja de crecer aunque crezca la población."
+  ],
+  "respuesta": "La inversión es igual a la depreciación (más la dilución por población), y k deja de cambiar.",
+  "explicacion": "s·f(k*) = (δ + n)k*; el capital y la producción por trabajador se mantienen constantes.",
+  "por_que_no": {
+   "La inversión es cero.": "la inversión es positiva; solo alcanza para reponer el capital desgastado y equipar a los nuevos trabajadores.",
+   "La producción total del país deja de crecer aunque crezca la población.": "si la población crece, la producción total crece a la tasa n aunque la producción por trabajador sea constante."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-07",
+  "origen": "MAC-2.3-019"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 180,
+  "pregunta": "Un gobierno amplía la cobertura de educación media superior y los programas de capacitación. ¿Sobre qué factor del crecimiento actúa principalmente?",
+  "opciones": [
+   "Tipo de cambio",
+   "Capital humano",
+   "Estabilidad macroeconómica"
+  ],
+  "respuesta": "Capital humano",
+  "explicacion": "la educación, la salud y la capacitación elevan la productividad de los trabajadores.",
+  "por_que_no": {
+   "Tipo de cambio": "el tipo de cambio no es una política de crecimiento de largo plazo en este contexto.",
+   "Estabilidad macroeconómica": "la estabilidad macro se refiere a inflación baja y finanzas públicas sanas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.3-020"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 181,
+  "pregunta": "Selecciona las DOS políticas que, según el modelo de Solow, pueden elevar el ingreso por persona.",
+  "opciones": [
+   "Incentivar la investigación y el desarrollo (innovación)",
+   "Fomentar un crecimiento más rápido de la población",
+   "Incentivar el ahorro interno y la inversión productiva"
+  ],
+  "respuesta": [
+   "Incentivar la investigación y el desarrollo (innovación)",
+   "Incentivar el ahorro interno y la inversión productiva"
+  ],
+  "explicacion": "la innovación mejora la tecnología, la fuente del crecimiento sostenido. más ahorro e inversión elevan el capital y el ingreso por trabajador de estado estacionario.",
+  "por_que_no": {
+   "Fomentar un crecimiento más rápido de la población": "en Solow, más crecimiento poblacional reduce el capital por trabajador."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "concepto",
+  "formato": "respuesta_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-021"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 182,
+  "pregunta": "Un aumento del gasto público acompañado de un alza de tasas de interés de Banxico, ¿cómo interactúa?",
+  "opciones": [
+   "Las dos políticas se refuerzan y la producción sube con certeza.",
+   "Las políticas se contrarrestan: el efecto sobre la producción es incierto y las tasas de interés quedan altas (efecto expulsión).",
+   "Las dos políticas son contractivas."
+  ],
+  "respuesta": "Las políticas se contrarrestan: el efecto sobre la producción es incierto y las tasas de interés quedan altas (efecto expulsión).",
+  "explicacion": "es un policy mix de fiscal expansiva con monetaria restrictiva.",
+  "por_que_no": {
+   "Las dos políticas se refuerzan y la producción sube con certeza.": "la política fiscal es expansiva y la monetaria restrictiva; van en direcciones opuestas.",
+   "Las dos políticas son contractivas.": "el aumento del gasto público es una política fiscal expansiva."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-022"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 183,
+  "pregunta": "¿Qué combinación de políticas da un fuerte impulso a la producción, pero con riesgo de inflación?",
+  "opciones": [
+   "Fiscal contractiva y monetaria restrictiva",
+   "Fiscal contractiva y monetaria expansiva",
+   "Fiscal expansiva y monetaria expansiva"
+  ],
+  "respuesta": "Fiscal expansiva y monetaria expansiva",
+  "explicacion": "ambas empujan la demanda en la misma dirección.",
+  "por_que_no": {
+   "Fiscal contractiva y monetaria restrictiva": "esa combinación frena fuertemente la economía y la inflación.",
+   "Fiscal contractiva y monetaria expansiva": "el efecto sobre la producción es incierto, con tasas de interés bajas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-023"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 184,
+  "pregunta": "¿Qué institución conduce la política fiscal en México?",
+  "opciones": [
+   "La Secretaría de Hacienda y Crédito Público (SHCP)",
+   "El Banco de México",
+   "El INEGI"
+  ],
+  "respuesta": "La Secretaría de Hacienda y Crédito Público (SHCP)",
+  "explicacion": "la SHCP maneja el gasto público, los impuestos y la deuda.",
+  "por_que_no": {
+   "El Banco de México": "Banxico conduce la política monetaria.",
+   "El INEGI": "el INEGI produce estadísticas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.3-024"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 185,
+  "pregunta": "¿Cuál es el principal riesgo de una política fiscal expansiva sostenida?",
+  "opciones": [
+   "Un déficit y una deuda pública crecientes",
+   "Una caída inmediata de la producción",
+   "Una apreciación permanente del salario real"
+  ],
+  "respuesta": "Un déficit y una deuda pública crecientes",
+  "explicacion": "gastar más o cobrar menos impuestos de forma persistente aumenta el déficit y la deuda.",
+  "por_que_no": {
+   "Una caída inmediata de la producción": "en el corto plazo la política fiscal expansiva tiende a elevar la producción.",
+   "Una apreciación permanente del salario real": "no es un riesgo asociado directamente a la política fiscal expansiva."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-025"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 186,
+  "pregunta": "Si el peso se deprecia frente al dólar, ¿qué ocurre con el comercio exterior de México?",
+  "opciones": [
+   "No cambia nada, porque el tipo de cambio no afecta los precios.",
+   "Las exportaciones se encarecen y las importaciones se abaratan.",
+   "Las exportaciones mexicanas se vuelven más baratas y las importaciones más caras."
+  ],
+  "respuesta": "Las exportaciones mexicanas se vuelven más baratas y las importaciones más caras.",
+  "explicacion": "con un peso más débil, los productos mexicanos cuestan menos dólares y los extranjeros cuestan más pesos.",
+  "por_que_no": {
+   "No cambia nada, porque el tipo de cambio no afecta los precios.": "el tipo de cambio convierte los precios entre países.",
+   "Las exportaciones se encarecen y las importaciones se abaratan.": "eso ocurre con una apreciación del peso."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.3-026"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 187,
+  "pregunta": "¿En qué cuenta de la balanza de pagos se registran las remesas que envían los migrantes desde EE. UU.?",
+  "opciones": [
+   "Cuenta financiera",
+   "Cuenta corriente",
+   "Reservas internacionales"
+  ],
+  "respuesta": "Cuenta corriente",
+  "explicacion": "la cuenta corriente incluye el comercio de bienes y servicios, los ingresos por inversiones y las remesas.",
+  "por_que_no": {
+   "Cuenta financiera": "la cuenta financiera registra inversión extranjera directa, de cartera y deuda.",
+   "Reservas internacionales": "las reservas son los activos del banco central, no el registro de las remesas."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "balanza",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-027"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 188,
+  "pregunta": "Si Banxico sube su tasa de interés, ¿qué tiende a pasar con los flujos de capital y el peso?",
+  "opciones": [
+   "No hay efecto, porque el tipo de cambio es fijo.",
+   "Entran capitales en busca de mayor rendimiento y el peso tiende a apreciarse.",
+   "Salen capitales y el peso se deprecia."
+  ],
+  "respuesta": "Entran capitales en busca de mayor rendimiento y el peso tiende a apreciarse.",
+  "explicacion": "los capitales buscan mejor rendimiento; al entrar, aumenta la demanda de pesos.",
+  "por_que_no": {
+   "No hay efecto, porque el tipo de cambio es fijo.": "México tiene tipo de cambio flexible desde 1994.",
+   "Salen capitales y el peso se deprecia.": "tasas más altas atraen capitales, no los expulsan."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-028"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 189,
+  "pregunta": "Según el modelo Mundell-Fleming (economía pequeña, abierta y con libre movilidad de capitales), con tipo de cambio flexible:",
+  "opciones": [
+   "La política monetaria es muy eficaz y la fiscal poco eficaz.",
+   "Ninguna de las dos políticas afecta la producción.",
+   "La política fiscal es muy eficaz y la monetaria no."
+  ],
+  "respuesta": "La política monetaria es muy eficaz y la fiscal poco eficaz.",
+  "explicacion": "una baja de r saca capitales, deprecia la moneda y eleva las exportaciones netas; en cambio, la expansión fiscal sube r, aprecia la moneda y reduce las exportaciones netas.",
+  "por_que_no": {
+   "Ninguna de las dos políticas afecta la producción.": "con tipo flexible, la política monetaria sí es eficaz.",
+   "La política fiscal es muy eficaz y la monetaria no.": "eso ocurre con tipo de cambio fijo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.3-029"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 190,
+  "pregunta": "Según Mundell-Fleming, ¿por qué la política monetaria no es eficaz con tipo de cambio fijo?",
+  "opciones": [
+   "Porque con tipo fijo la tasa de interés no existe.",
+   "Porque con tipo fijo no hay movilidad de capitales.",
+   "Porque el banco central debe usarla para defender el tipo de cambio."
+  ],
+  "respuesta": "Porque el banco central debe usarla para defender el tipo de cambio.",
+  "explicacion": "si intenta bajar r, salen capitales y presiona la moneda; para sostener la paridad tiene que revertir la expansión.",
+  "por_que_no": {
+   "Porque con tipo fijo la tasa de interés no existe.": "la tasa de interés existe, pero queda atada a la tasa internacional.",
+   "Porque con tipo fijo no hay movilidad de capitales.": "el modelo supone libre movilidad de capitales en ambos regímenes."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "origen": "MAC-2.3-030"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 191,
+  "pregunta": "Entre 1954 y 1976 México tuvo un tipo de cambio fijo de $12.50 por dólar. Según Mundell-Fleming, ¿cuál era la herramienta de política más eficaz?",
+  "opciones": [
+   "La política fiscal",
+   "La política monetaria",
+   "Ninguna"
+  ],
+  "respuesta": "La política fiscal",
+  "explicacion": "con tipo de cambio fijo la política fiscal es muy eficaz; por eso fue la herramienta principal (aunque la movilidad de capitales era menor que hoy).",
+  "por_que_no": {
+   "La política monetaria": "con tipo fijo, la política monetaria se dedica a defender la paridad.",
+   "Ninguna": "el modelo indica que la política fiscal sí es eficaz con tipo fijo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-031"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 192,
+  "pregunta": "¿Cuál es el objetivo prioritario del Banco de México según su mandato constitucional?",
+  "opciones": [
+   "Maximizar el empleo",
+   "Procurar la estabilidad del poder adquisitivo de la moneda (inflación baja y estable)",
+   "Fijar el tipo de cambio"
+  ],
+  "respuesta": "Procurar la estabilidad del poder adquisitivo de la moneda (inflación baja y estable)",
+  "explicacion": "es su objetivo prioritario; también promueve el sano desarrollo del sistema financiero y de los sistemas de pagos.",
+  "por_que_no": {
+   "Maximizar el empleo": "Banxico no tiene un mandato dual de empleo como el de otros bancos centrales.",
+   "Fijar el tipo de cambio": "desde 1994 el tipo de cambio es flexible."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.3-032"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 193,
+  "pregunta": "¿Cuál es la meta de inflación del Banco de México?",
+  "opciones": [
+   "5 % anual exacto",
+   "3 % anual, con un intervalo de ±1 punto",
+   "0 %, para eliminar la inflación"
+  ],
+  "respuesta": "3 % anual, con un intervalo de ±1 punto",
+  "explicacion": "la meta es 3 % con un intervalo de variabilidad de ±1 punto porcentual.",
+  "por_que_no": {
+   "5 % anual exacto": "5 % no es la meta.",
+   "0 %, para eliminar la inflación": "la meta no es cero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "origen": "MAC-2.3-033"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 194,
+  "pregunta": "¿Qué cambió con la autonomía del Banco de México en 1994?",
+  "opciones": [
+   "Comenzó a dirigir el crédito mediante el encaje legal.",
+   "Empezó a fijar el tipo de cambio en $12.50.",
+   "Ninguna autoridad puede ordenarle conceder financiamiento."
+  ],
+  "respuesta": "Ninguna autoridad puede ordenarle conceder financiamiento.",
+  "explicacion": "antes de 1994 dependía del gobierno y podía financiar el gasto público; la autonomía lo impide.",
+  "por_que_no": {
+   "Comenzó a dirigir el crédito mediante el encaje legal.": "el crédito dirigido mediante encaje legal era característico de antes de la autonomía.",
+   "Empezó a fijar el tipo de cambio en $12.50.": "el tipo de cambio fijo de $12.50 fue de 1954 a 1976."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-034"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 195,
+  "pregunta": "¿Cuál es el principal instrumento operativo de la política monetaria de Banxico desde 2008?",
+  "opciones": [
+   "El encaje legal",
+   "El tipo de cambio fijo",
+   "La tasa de interés objetivo"
+  ],
+  "respuesta": "La tasa de interés objetivo",
+  "explicacion": "Banxico anuncia una tasa objetivo y opera para que la tasa interbancaria se mantenga en ese nivel.",
+  "por_que_no": {
+   "El encaje legal": "el encaje legal se usaba antes para dirigir el crédito.",
+   "El tipo de cambio fijo": "el tipo de cambio es flexible."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "politica",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-035"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 196,
+  "pregunta": "El PIB crece 4 %, el capital 5 % y el trabajo 2 %. La participación del capital es 0.3. ¿Cuánto crece la productividad total de los factores (residuo de Solow)?",
+  "opciones": [
+   "1.1 %",
+   "2.5 %",
+   "−3 %"
+  ],
+  "respuesta": "1.1 %",
+  "explicacion": "gA = gY − α·gK − (1 − α)·gL = 4 − 1.5 − 1.4 = 1.1 %.",
+  "por_que_no": {
+   "2.5 %": "2.5 % olvida restar la aportación del trabajo con su peso; resta 1.5 y nada más.",
+   "−3 %": "resta los crecimientos sin ponderarlos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-MAC-15",
+  "origen": "MAC-2.3-101"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 197,
+  "pregunta": "¿Qué mide la productividad total de los factores (PTF)?",
+  "opciones": [
+   "El crecimiento del capital",
+   "La producción por trabajador",
+   "La parte del crecimiento que no explican el capital ni el trabajo, asociada a la tecnología y la eficiencia"
+  ],
+  "respuesta": "La parte del crecimiento que no explican el capital ni el trabajo, asociada a la tecnología y la eficiencia",
+  "explicacion": "es el residuo de Solow en la contabilidad del crecimiento.",
+  "por_que_no": {
+   "El crecimiento del capital": "el capital es un factor que se mide aparte.",
+   "La producción por trabajador": "esa es la productividad laboral."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-15",
+  "origen": "MAC-2.3-102"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 198,
+  "pregunta": "Con Y = K^0.5·L^0.5, la producción por trabajador es y = k^0.5. Si k = 16, ¿cuánto vale y?",
+  "opciones": [
+   "8",
+   "4",
+   "16"
+  ],
+  "respuesta": "4",
+  "explicacion": "√16 = 4.",
+  "por_que_no": {
+   "8": "8 es 16/2.",
+   "16": "16 es el capital por trabajador."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-07",
+  "origen": "MAC-2.3-103"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 199,
+  "pregunta": "¿Qué significa que la función de producción tenga rendimientos marginales decrecientes del capital?",
+  "opciones": [
+   "El capital no influye en la producción",
+   "Más capital reduce la producción",
+   "Cada unidad adicional de capital por trabajador aumenta cada vez menos la producción"
+  ],
+  "respuesta": "Cada unidad adicional de capital por trabajador aumenta cada vez menos la producción",
+  "explicacion": "por eso la acumulación de capital por sí sola no sostiene el crecimiento.",
+  "por_que_no": {
+   "El capital no influye en la producción": "sí influye.",
+   "Más capital reduce la producción": "el producto marginal es positivo, solo que decreciente."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-104"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 200,
+  "pregunta": "Según la regla del 70, si el PIB per cápita crece 2.5 % al año, ¿en cuántos años se duplica?",
+  "opciones": [
+   "25 años",
+   "17.5 años",
+   "28 años"
+  ],
+  "respuesta": "28 años",
+  "explicacion": "70/2.5 = 28.",
+  "por_que_no": {
+   "25 años": "no sale de la regla.",
+   "17.5 años": "17.5 es 70/4."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 1,
+  "formula": "F-MAC-06",
+  "origen": "MAC-2.3-105"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 201,
+  "pregunta": "Un país crece 3 % anual durante 10 años. ¿Cuánto aumentó su PIB en total?",
+  "opciones": [
+   "30 %",
+   "34.4 %",
+   "13 %"
+  ],
+  "respuesta": "34.4 %",
+  "explicacion": "1.03¹⁰ − 1 = 34.4 %; el interés compuesto hace que sea más que 30 %.",
+  "por_que_no": {
+   "30 %": "suma 3 % diez veces sin componer.",
+   "13 %": "no corresponde."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-03",
+  "origen": "MAC-2.3-106"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 202,
+  "pregunta": "¿Qué diferencia hay entre crecimiento y desarrollo económico?",
+  "opciones": [
+   "El desarrollo solo mide la industrialización",
+   "Son sinónimos",
+   "El crecimiento es el aumento del producto; el desarrollo incluye mejoras en bienestar, salud, educación y distribución"
+  ],
+  "respuesta": "El crecimiento es el aumento del producto; el desarrollo incluye mejoras en bienestar, salud, educación y distribución",
+  "explicacion": "un país puede crecer sin que mejoren otros aspectos del bienestar.",
+  "por_que_no": {
+   "El desarrollo solo mide la industrialización": "el desarrollo es más amplio.",
+   "Son sinónimos": "son conceptos distintos."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "crecimiento",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-107"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 203,
+  "pregunta": "En Solow, y = k^0.5, s = 0.2, n = 0.05 y δ = 0.05. ¿Cuál es el capital por trabajador de estado estacionario?",
+  "opciones": [
+   "2",
+   "4",
+   "16"
+  ],
+  "respuesta": "4",
+  "explicacion": "s·√k = (n + δ)k → √k = s/(n + δ) = 2 → k* = 4.",
+  "por_que_no": {
+   "2": "2 es √k*, es decir, y*.",
+   "16": "16 sale de elevar 4 al cuadrado de nuevo."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "calculo",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "formula": "F-MAC-07",
+  "origen": "MAC-2.3-108"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 204,
+  "pregunta": "En el estado estacionario del modelo de Solow con progreso tecnológico a tasa g, ¿a qué tasa crece el producto por trabajador?",
+  "opciones": [
+   "Cero",
+   "n + g",
+   "g"
+  ],
+  "respuesta": "g",
+  "explicacion": "el producto por trabajador efectivo es constante, así que el producto por trabajador crece a la tasa de la tecnología.",
+  "por_que_no": {
+   "Cero": "sería cero solo sin progreso tecnológico.",
+   "n + g": "n + g es el crecimiento del producto total."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-109"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 205,
+  "pregunta": "¿Qué establece la regla de oro en el modelo de Solow?",
+  "opciones": [
+   "Que el capital debe ser igual a la producción",
+   "Que hay que ahorrar todo el ingreso",
+   "El nivel de capital que maximiza el consumo por trabajador en estado estacionario: PMgK = n + δ"
+  ],
+  "respuesta": "El nivel de capital que maximiza el consumo por trabajador en estado estacionario: PMgK = n + δ",
+  "explicacion": "más allá de ese punto, ahorrar más reduce el consumo.",
+  "por_que_no": {
+   "Que el capital debe ser igual a la producción": "no es la condición.",
+   "Que hay que ahorrar todo el ingreso": "con ahorro de 100 % el consumo sería cero."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 3,
+  "formula": "F-MAC-07",
+  "origen": "MAC-2.3-110"
+ },
+ {
+  "area": "Macroeconomía",
+  "num": 206,
+  "pregunta": "Un aumento de la tasa de crecimiento de la población en el modelo de Solow provoca:",
+  "opciones": [
+   "Un crecimiento permanente más rápido del ingreso per cápita",
+   "Un mayor capital por trabajador",
+   "Un menor capital y producto por trabajador de estado estacionario"
+  ],
+  "respuesta": "Un menor capital y producto por trabajador de estado estacionario",
+  "explicacion": "el capital se reparte entre más trabajadores; la recta (n + δ)k se vuelve más inclinada.",
+  "por_que_no": {
+   "Un crecimiento permanente más rápido del ingreso per cápita": "en el largo plazo solo la tecnología eleva el crecimiento per cápita.",
+   "Un mayor capital por trabajador": "ocurre lo contrario."
+  },
+  "respuesta_dudosa": false,
+  "fuente": "Banco complementario de la app (estilo Ceneval)",
+  "tema": "solow",
+  "tipo": "concepto",
+  "formato": "opcion_multiple",
+  "dificultad": 2,
+  "origen": "MAC-2.3-111"
+ }
+]
