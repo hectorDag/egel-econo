@@ -464,7 +464,8 @@
    "expresion": "Circulante = AC/PC;  Prueba ácida = (AC − Inv)/PC;  Endeudamiento = PT/AT;  ROA = UN/AT;  ROE = UN/Capital = Margen neto × Rotación de activos × Multiplicador",
    "variables": "Inv: inventarios; PT: pasivo total; AT: activo total",
    "ejemplo": "ROE = 0.098 × 1.02 × 2 ≈ 20 %.",
-   "tema": "razones"
+   "tema": "razones",
+   "pares": []
   },
   {
    "id": "F-PRO-01",
@@ -472,7 +473,17 @@
    "expresion": "Activo = Pasivo + Capital;  Capital de trabajo = AC − PC",
    "variables": "AC: activo circulante; PC: pasivo circulante",
    "ejemplo": "AC = 800, PC = 400 → capital de trabajo = 400.",
-   "tema": "razones"
+   "tema": "razones",
+   "pares": [
+    [
+     "Activo = Pasivo + Capital",
+     "Todo lo que tiene la empresa se pagó con deuda o con dinero de los dueños"
+    ],
+    [
+     "Capital de trabajo = AC − PC",
+     "Lo que sobra de los activos de corto plazo después de pagar las deudas de corto plazo"
+    ]
+   ]
   },
   {
    "id": "F-PRO-02",
@@ -480,7 +491,17 @@
    "expresion": "Ventas − Costo de ventas = UB;  UB − Gastos de operación = UAII;  UAII − Intereses = UAI;  UAI − ISR = UN;  Flujo operativo ≈ UN + Depreciación",
    "variables": "UB: utilidad bruta; UAII: utilidad de operación; UN: utilidad neta",
    "ejemplo": "5,000 − 3,000 − 1,200 − 100 = 700; × 0.7 = 490.",
-   "tema": "razones"
+   "tema": "razones",
+   "pares": [
+    [
+     "UAII − Intereses = UAI",
+     "Utilidad antes de impuestos: lo que queda tras pagar la deuda"
+    ],
+    [
+     "Ventas − Costo de ventas = UB",
+     "Utilidad bruta: lo que deja vender, antes de gastos de operación"
+    ]
+   ]
   },
   {
    "id": "F-PRO-04",
@@ -488,7 +509,13 @@
    "expresion": "D = (Costo − Valor de rescate) / Vida útil;  Valor en libros = Costo − D × años",
    "variables": "D: depreciación anual",
    "ejemplo": "(250,000 − 50,000)/5 = 40,000.",
-   "tema": "estados"
+   "tema": "estados",
+   "pares": [
+    [
+     "D = (Costo − Rescate) / Vida útil",
+     "Depreciación: cuánto pierde de valor un activo cada año, en partes iguales"
+    ]
+   ]
   },
   {
    "id": "F-EFE-1.1-01",
@@ -496,7 +523,13 @@
    "expresion": "Circulante = AC / PC;  Prueba ácida = (AC − Inventarios) / PC",
    "variables": "AC: activo circulante; PC: pasivo circulante",
    "ejemplo": "AC 1,000, Inv 500, PC 500 → circulante 2.0; ácida 1.0",
-   "tema": "razones"
+   "tema": "razones",
+   "pares": [
+    [
+     "(AC − Inventarios) / PC",
+     "Prueba ácida: pagar las deudas de corto plazo sin vender inventario"
+    ]
+   ]
   },
   {
    "id": "F-EFE-1.1-02",
@@ -504,7 +537,13 @@
    "expresion": "Endeudamiento = Pasivo total / Activo total;  Cobertura de intereses = UAII / Intereses",
    "variables": "UAII: utilidad antes de intereses e impuestos",
    "ejemplo": "Pasivo 1,500, Activo 3,000 → 50 %",
-   "tema": "razones"
+   "tema": "razones",
+   "pares": [
+    [
+     "UAII / Intereses",
+     "Cobertura de intereses: cuántas veces alcanza la utilidad operativa para pagar intereses"
+    ]
+   ]
   },
   {
    "id": "F-EFE-1.1-03",
@@ -512,7 +551,13 @@
    "expresion": "ROE = (UN / Ventas) × (Ventas / AT) × (AT / Capital)",
    "variables": "UN: utilidad neta; AT: activo total",
    "ejemplo": "11.67 % × 1.5 × 2 = 35 %",
-   "tema": "razones"
+   "tema": "razones",
+   "pares": [
+    [
+     "ROE = Margen × Rotación × Apalancamiento",
+     "DuPont: separa la rentabilidad del dueño en margen, uso de activos y deuda"
+    ]
+   ]
   },
   {
    "id": "F-EFE-1.1-04",
@@ -520,7 +565,17 @@
    "expresion": "Rotación de inventarios = Costo de ventas / Inventario;  Periodo de cobro = Clientes / (Ventas / 365)",
    "variables": "",
    "ejemplo": "CV 2,700, Inv 500 → 5.4 veces",
-   "tema": "razones"
+   "tema": "razones",
+   "pares": [
+    [
+     "Costo de ventas / Inventario",
+     "Rotación de inventarios: cuántas veces al año se vende y repone el inventario"
+    ],
+    [
+     "Clientes / (Ventas / 365)",
+     "Periodo de cobro: cuántos días tardan los clientes en pagar"
+    ]
+   ]
   },
   {
    "id": "F-IYF-2.1-01",
@@ -528,7 +583,17 @@
    "expresion": "E(R) = Σ pᵢRᵢ;  σ² = Σ pᵢ(Rᵢ − E(R))²;  CV = σ / E(R)",
    "variables": "pᵢ: probabilidad del escenario i",
    "ejemplo": "E(R) = 10 %, σ = 8.66 %",
-   "tema": "portafolio"
+   "tema": "portafolio",
+   "pares": [
+    [
+     "E(R) = Σ pᵢRᵢ",
+     "Rendimiento esperado: promedio de los escenarios según su probabilidad"
+    ],
+    [
+     "CV = σ / E(R)",
+     "Coeficiente de variación: riesgo por cada unidad de rendimiento"
+    ]
+   ]
   },
   {
    "id": "F-IYF-2.1-02",
@@ -536,7 +601,13 @@
    "expresion": "σp² = wA²σA² + wB²σB² + 2wAwBρσAσB;  Cov = ρσAσB",
    "variables": "w: pesos; ρ: correlación",
    "ejemplo": "Con ρ = 0, 50/50, σA 20 %, σB 10 % → σp ≈ 11.18 %",
-   "tema": "portafolio"
+   "tema": "portafolio",
+   "pares": [
+    [
+     "Cov = ρσAσB",
+     "Qué tanto se mueven juntos dos activos"
+    ]
+   ]
   },
   {
    "id": "F-IYF-2.4-01",
@@ -544,14 +615,26 @@
    "expresion": "I = C × i × t/360",
    "variables": "C: capital; i: tasa anual; t: días",
    "ejemplo": "50,000 × 0.09 × 91/360 = 1,137.50",
-   "tema": "sistema"
+   "tema": "sistema",
+   "pares": [
+    [
+     "I = C × i × t / 360",
+     "Intereses de un pagaré o CETE: capital por tasa por días entre 360"
+    ]
+   ]
   },
   {
    "id": "F-EG-EFI-ERP",
    "tema": "portafolio",
    "nombre": "Rendimiento esperado del portafolio",
    "expresion": "E(Rp) = wA·E(RA) + wB·E(RB)",
-   "palabras": "Promedio de los rendimientos, ponderado por cuánto pusiste en cada activo."
+   "palabras": "Promedio de los rendimientos, ponderado por cuánto pusiste en cada activo.",
+   "pares": [
+    [
+     "E(Rp) = wA·E(RA) + wB·E(RB)",
+     "Rendimiento del portafolio: promedio ponderado por cuánto pusiste en cada activo"
+    ]
+   ]
   },
   {
    "id": "F-EG-EFI-SP",
@@ -559,28 +642,56 @@
    "nombre": "Riesgo del portafolio de dos activos",
    "expresion": "σp² = wA²σA² + wB²σB² + 2·wA·wB·ρ·σA·σB",
    "palabras": "El riesgo depende de cada activo y de qué tanto se mueven juntos (ρ). Con ρ bajo, el riesgo total baja: eso es diversificar.",
-   "truco": "Es como (a + b)² pero el término del medio lleva ρ."
+   "truco": "Es como (a + b)² pero el término del medio lleva ρ.",
+   "pares": [
+    [
+     "σp² = wA²σA² + wB²σB² + 2wAwBρσAσB",
+     "Riesgo del portafolio: baja si los activos no se mueven juntos (ρ bajo)"
+    ]
+   ]
   },
   {
    "id": "F-EG-EFI-VC",
    "tema": "capital-riesgo",
    "nombre": "Método del capital de riesgo",
    "expresion": "Post-money = valor de salida / múltiplo ; participación = inversión / post-money ; pre-money = post − inversión",
-   "palabras": "Lo que valdrá al venderse, \"descontado\" por el múltiplo que exige el fondo, es lo que vale hoy después de recibir el dinero."
+   "palabras": "Lo que valdrá al venderse, \"descontado\" por el múltiplo que exige el fondo, es lo que vale hoy después de recibir el dinero.",
+   "pares": [
+    [
+     "Post-money = valor de salida / múltiplo",
+     "Lo que vale hoy la startup después de recibir la inversión, según lo que espera el fondo"
+    ],
+    [
+     "Participación = inversión / post-money",
+     "Qué porcentaje de la startup se queda el fondo"
+    ]
+   ]
   },
   {
    "id": "F-EG-EFI-RUN",
    "tema": "startups",
    "nombre": "Runway",
    "expresion": "Runway = efectivo / burn rate",
-   "palabras": "Cuántos meses aguanta la startup con el dinero que tiene, al ritmo que gasta."
+   "palabras": "Cuántos meses aguanta la startup con el dinero que tiene, al ritmo que gasta.",
+   "pares": [
+    [
+     "Runway = efectivo / burn rate",
+     "Cuántos meses aguanta la startup con el dinero que tiene"
+    ]
+   ]
   },
   {
    "id": "F-EG-EFI-LIQ",
    "tema": "razones",
    "nombre": "Liquidez: circulante y prueba del ácido",
    "expresion": "Circulante = AC / PC ; ácido = (AC − inventario) / PC",
-   "palabras": "Cuántos pesos de activos de corto plazo hay por cada peso de deudas de corto plazo. El ácido quita el inventario porque es lo más difícil de convertir en efectivo."
+   "palabras": "Cuántos pesos de activos de corto plazo hay por cada peso de deudas de corto plazo. El ácido quita el inventario porque es lo más difícil de convertir en efectivo.",
+   "pares": [
+    [
+     "Circulante = AC / PC",
+     "Cuántos pesos de corto plazo hay por cada peso de deuda de corto plazo"
+    ]
+   ]
   },
   {
    "id": "F-EG-EFI-RENT",
@@ -588,14 +699,34 @@
    "nombre": "Rentabilidad: margen, ROA y ROE",
    "expresion": "Margen = UN / ventas ; ROA = UN / activo total ; ROE = UN / capital",
    "palabras": "Cuánto se gana por cada peso vendido, por cada peso de activos y por cada peso que pusieron los dueños.",
-   "truco": "ROA: A de activos. ROE: E de equity (capital)."
+   "truco": "ROA: A de activos. ROE: E de equity (capital).",
+   "pares": [
+    [
+     "ROE = UN / capital",
+     "Cuánto gana el dueño por cada peso que puso"
+    ],
+    [
+     "ROA = UN / activo total",
+     "Cuánto se gana por cada peso de activos"
+    ],
+    [
+     "Margen = UN / ventas",
+     "Cuánto queda de utilidad por cada peso vendido"
+    ]
+   ]
   },
   {
    "id": "F-EG-EFI-DEU",
    "tema": "razones",
    "nombre": "Deuda total",
    "expresion": "Deuda total = pasivo total / activo total",
-   "palabras": "Qué parte de lo que tiene la empresa se pagó con dinero prestado."
+   "palabras": "Qué parte de lo que tiene la empresa se pagó con dinero prestado.",
+   "pares": [
+    [
+     "Pasivo total / activo total",
+     "Endeudamiento: qué parte de la empresa se pagó con dinero prestado"
+    ]
+   ]
   }
  ],
  "casos": [

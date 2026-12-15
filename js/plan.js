@@ -1,6 +1,6 @@
 /* Plan de estudio: una fila de temas que avanza solo cuando estudias.
    - Cada entrada es una sesión de un tema (lección + preguntas). Se completa al contestar
-     XP.META_PREGUNTAS preguntas de práctica de ese tema (o todas, si el tema tiene menos).
+     META_PREGUNTAS preguntas de práctica de ese tema (o todas, si el tema tiene menos).
    - Si un día no estudias, el tema se queda pendiente: al día siguiente sigue el mismo.
    - Si terminas el tema del día, puedes adelantar el siguiente.
    - Las últimas RESERVA jornadas antes de la fecha meta son de simulacros.
@@ -103,7 +103,7 @@ const Plan = {
 
   metaItem(item) {
     const n = Datos.preguntas.filter(q => q.clave === item.clave && q.tema === item.tema && !q.dudosa).length;
-    return Math.max(1, Math.min(XP.META_PREGUNTAS, n));
+    return Math.max(1, Math.min(META_PREGUNTAS, n));
   },
   practicadas(item) { return Progreso.dia().porTema[item.clave + '|' + item.tema] || 0; },
   hechoHoy() {

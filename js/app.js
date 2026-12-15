@@ -50,11 +50,11 @@ const App = {
 
   // Contadores del menú lateral
   barra() {
-    const r = Repaso.resumen(), n = Progreso.nivel();
+    const r = Repaso.resumen();
     U.el('#badge-repaso').textContent = r.hoy || '';
     const err = Progreso.erroresPendientes(U.hoy()).length;
     U.el('#badge-errores').textContent = err || '';
-    U.el('#pie-nav').innerHTML = `<div>🔥 Racha: <b>${Progreso.racha()}</b> ${Progreso.racha() === 1 ? 'día' : 'días'}</div><div>⭐ Nivel ${n.nivel} · ${n.total} XP</div>
+    U.el('#pie-nav').innerHTML = `<div>🔥 Racha: <b>${Progreso.racha()}</b> ${Progreso.racha() === 1 ? 'día' : 'días'}</div>
       <div>${Progreso.dia().mision ? '✔ Misión de hoy cumplida' : '○ Misión de hoy pendiente'}</div>
       <div class="pie-examen">${U.esc(Datos.examen.nombre)}</div>`;
   }

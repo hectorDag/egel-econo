@@ -28,7 +28,7 @@ Vistas.avance = {
     }
     const sims = e.simulacros.map((s, i) => ({ s, i })).filter(x => (x.s.examen || 'econo') === Datos.examen.id);
     const ses = e.sesiones.map((s, i) => ({ s, i })).filter(x => x.s.items.length).reverse().slice(0, 40);
-    const nombreTipo = { practica: 'Práctica', repaso: 'Repaso de tarjetas', errores: 'Corregir errores' };
+    const nombreTipo = { practica: 'Práctica', repaso: 'Repaso de tarjetas', errores: 'Corregir errores', formulas: 'Relaciona fórmulas' };
     const ult = Object.keys(e.dias).sort().slice(-30);
     c.innerHTML = `<header class="cab"><h1>Mi avance</h1><p class="sub">Un tema es débil cuando tiene menos de 60 % de aciertos (con al menos 3 respuestas).</p></header>
       <div class="kpis">
@@ -55,8 +55,8 @@ Vistas.avance = {
       </section>
       ${html}
       <section class="tarjeta"><h2>Últimos días</h2>
-        ${ult.length ? `<div class="tabla-scroll"><table class="tabla"><thead><tr><th>Día</th><th>Preguntas</th><th>Aciertos</th><th>Tarjetas</th><th>XP</th><th>Misión</th></tr></thead><tbody>
-          ${ult.reverse().map(f => { const d = e.dias[f]; return `<tr><td>${U.fechaCorta(f)}</td><td>${d.preguntas}</td><td>${d.preguntas ? U.pct(d.aciertos, d.preguntas) + ' %' : '—'}</td><td>${d.tarjetas}</td><td>${d.xp}</td><td>${d.mision ? '✔' : ''}</td></tr>`; }).join('')}
+        ${ult.length ? `<div class="tabla-scroll"><table class="tabla"><thead><tr><th>Día</th><th>Preguntas</th><th>Aciertos</th><th>Tarjetas</th><th>Misión</th></tr></thead><tbody>
+          ${ult.reverse().map(f => { const d = e.dias[f]; return `<tr><td>${U.fechaCorta(f)}</td><td>${d.preguntas}</td><td>${d.preguntas ? U.pct(d.aciertos, d.preguntas) + ' %' : '—'}</td><td>${d.tarjetas}</td><td>${d.mision ? '✔' : ''}</td></tr>`; }).join('')}
         </tbody></table></div>` : '<p class="gris">Sin actividad todavía.</p>'}
       </section>`;
   }
@@ -66,6 +66,14 @@ Vistas.historial = {
   render(c, q) {
     const s = Progreso.e.sesiones[Number(q.i)];
     if (!s) { c.innerHTML = '<div class="tarjeta"><p>No se encontró esa actividad.</p><a class="btn" href="#avance">Volver</a></div>'; return; }
+    if (s.tipo === 'formulas') {
+      const ok = s.items.filter(x => x.ok).length;
+      c.innerHTML = `<header class="cab"><h1>${U.esc(s.titulo || 'Relaciona fórmulas')}</h1><p class="sub">${U.fechaLarga(s.fecha)} · ${s.items.length} intentos · ${ok} a la primera · ${U.reloj(s.segundos || 0)}</p></header>
+        <div class="botones"><a class="btn" href="#avance">← Volver a mi avance</a></div>
+        <section class="tarjeta"><div class="tabla-scroll"><table class="tabla"><thead><tr><th>Fórmula</th><th>Lo que elegiste</th><th></th></tr></thead><tbody>
+        ${s.items.map(x => `<tr><td><code>${U.esc(x.id)}</code></td><td>${U.esc(x.sel || '')}</td><td>${x.ok ? '<span class="chip ok">bien</span>' : '<span class="chip mal">no</span>'}</td></tr>`).join('')}</tbody></table></div></section>`;
+      return;
+    }
     const items = s.items.filter(x => !x.id.startsWith('F:') && Datos.porId[x.id]);
     const ok = items.filter(x => x.ok).length;
     c.innerHTML = `<header class="cab"><h1>${U.esc(s.titulo || 'Actividad')}</h1><p class="sub">${U.fechaLarga(s.fecha)} · ${items.length} preguntas · ${ok} correctas · ${U.reloj(s.segundos || 0)}</p></header>

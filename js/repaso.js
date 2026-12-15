@@ -3,15 +3,7 @@
    "Acerté, pero dudé" -> la mitad del intervalo y baja la facilidad.
    Ningún repaso se programa después de la fecha meta. */
 const Repaso = {
-  // Una tarjeta puede ser una pregunta (id) o una fórmula ('F:' + id de la fórmula).
-  existe(id) { return id.startsWith('F:') ? !!Datos.formulaPorId[id.slice(2)] : !!Datos.porId[id]; },
-  agregarFormula(fid) {
-    const id = 'F:' + fid;
-    if (Progreso.e.tarjetas[id]) return false;
-    Progreso.e.tarjetas[id] = { ef: 2.5, rep: 0, int: 1, creada: U.hoy(), fallos: 0, aciertos: 0, proxima: U.hoy() };
-    Progreso.guardar();
-    return true;
-  },
+  existe(id) { return !!Datos.porId[id]; },
   tope(fecha) {
     const meta = Progreso.e.config.fechaMeta;
     return (meta && U.hoy() < meta && fecha > meta) ? meta : fecha;
@@ -44,7 +36,6 @@ const Repaso = {
     const t = Progreso.e.tarjetas[id]; if (!t) return;
     Progreso.e.tarjetas[id] = this.calcular(t, calidad);
     Progreso.dia().tarjetas++;
-    Progreso.sumarXP(XP.TARJETA);
   },
   pendientes(fecha = U.hoy()) {
     return Object.entries(Progreso.e.tarjetas)

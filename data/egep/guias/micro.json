@@ -631,7 +631,21 @@
    "ejemplo": "m = 1,200, p1 = 3, p2 = 6 → x1 máx = 400, x2 máx = 200, pendiente = −0.5.",
    "tema": "presupuesto",
    "palabras": "Lo que gastas en los dos bienes no puede pasar de tu ingreso. Si gastas todo en un bien, compras m entre su precio.",
-   "truco": "Para el máximo de un bien: \"todo mi dinero entre su precio\"."
+   "truco": "Para el máximo de un bien: \"todo mi dinero entre su precio\".",
+   "pares": [
+    [
+     "p₁x₁ + p₂x₂ = m",
+     "Lo que gastas en los dos bienes es igual a tu ingreso"
+    ],
+    [
+     "x₁ máx = m / p₁",
+     "Lo máximo que compras de un bien si gastas todo en él"
+    ],
+    [
+     "pendiente = −p₁ / p₂",
+     "Cuántas unidades de un bien sacrificas por una más del otro (precio relativo)"
+    ]
+   ]
   },
   {
    "id": "F-MIC-03",
@@ -641,7 +655,21 @@
    "ejemplo": "p2 = 10 con τ = 20 % → p2' = 12.",
    "tema": "presupuesto",
    "palabras": "Un impuesto a la cantidad suma pesos al precio; uno ad valorem suma un porcentaje; uno al ingreso te quita dinero antes de comprar.",
-   "truco": "Cantidad: +t. Valor: ×(1 + τ). Ingreso: m − T."
+   "truco": "Cantidad: +t. Valor: ×(1 + τ). Ingreso: m − T.",
+   "pares": [
+    [
+     "p₁' = p₁ + t",
+     "Impuesto a la cantidad: se suman pesos fijos al precio de cada unidad"
+    ],
+    [
+     "p₂' = p₂(1 + τ)",
+     "Impuesto ad valorem: se suma un porcentaje al precio"
+    ],
+    [
+     "m' = m − T",
+     "Impuesto directo al ingreso: la recta se mueve en paralelo hacia adentro"
+    ]
+   ]
   },
   {
    "id": "F-MIC-01",
@@ -649,7 +677,13 @@
    "expresion": "UMg = ΔUT / ΔQ",
    "variables": "UT: utilidad total; Q: unidades consumidas",
    "ejemplo": "Si UT pasa de 18 a 24 al consumir la 3.ª unidad, UMg = 6.",
-   "tema": "preferencias"
+   "tema": "preferencias",
+   "pares": [
+    [
+     "UMg = ΔUT / ΔQ",
+     "Cuánta satisfacción extra te da una unidad más"
+    ]
+   ]
   },
   {
    "id": "F-MIC-04",
@@ -659,7 +693,13 @@
    "ejemplo": "P = 40 y CMg = 4 + 2q → q = 18.",
    "tema": "costos",
    "palabras": "La ganancia es máxima donde el ingreso de una unidad extra iguala su costo extra.",
-   "truco": "IMg = CMg; en competencia perfecta IMg = P."
+   "truco": "IMg = CMg; en competencia perfecta IMg = P.",
+   "pares": [
+    [
+     "π = IT − CT",
+     "Ganancia: lo que entra menos lo que cuesta todo"
+    ]
+   ]
   },
   {
    "id": "F-MIC-06",
@@ -667,7 +707,17 @@
    "expresion": "PMe = PT / L;  PMg = ΔPT / ΔL",
    "variables": "PT: producto total; L: trabajadores (con capital fijo en el corto plazo)",
    "ejemplo": "PT pasa de 25 a 36 al contratar al 3.er trabajador → PMg = 11; PMe = 36/3 = 12.",
-   "tema": "costos"
+   "tema": "costos",
+   "pares": [
+    [
+     "PMe = PT / L",
+     "Lo que produce, en promedio, cada trabajador"
+    ],
+    [
+     "PMg = ΔPT / ΔL",
+     "Lo que agrega a la producción un trabajador más"
+    ]
+   ]
   },
   {
    "id": "F-MIC-08",
@@ -675,7 +725,8 @@
    "expresion": "TMS = p1/p2  y  p1x1 + p2x2 = m",
    "variables": "TMS: tasa marginal de sustitución; p1/p2: precio relativo",
    "ejemplo": "TMS = x2/x1, p1 = 4, p2 = 2, m = 80 → x1 = 10, x2 = 20.",
-   "tema": "preferencias"
+   "tema": "preferencias",
+   "pares": []
   },
   {
    "id": "F-MIC-09",
@@ -683,7 +734,13 @@
    "expresion": "U = x1^a · x2^(1−a)  →  x1* = a·m/p1;  x2* = (1−a)·m/p2",
    "variables": "a: participación del gasto en el bien 1; m: ingreso",
    "ejemplo": "a = 0.3, m = 1,000, p1 = 10 → x1* = 30",
-   "tema": "eleccion"
+   "tema": "eleccion",
+   "pares": [
+    [
+     "x₁* = a·m / p₁",
+     "Con Cobb-Douglas gastas siempre la misma fracción (a) de tu ingreso en el bien"
+    ]
+   ]
   },
   {
    "id": "F-MIC-10",
@@ -691,7 +748,17 @@
    "expresion": "TMST = PMgL/PMgK;  óptimo: PMgL/w = PMgK/r;  rendimientos a escala con Q = A·K^α·L^β: α + β",
    "variables": "w: salario; r: renta del capital",
    "ejemplo": "α + β = 0.8 → rendimientos decrecientes",
-   "tema": "costos"
+   "tema": "costos",
+   "pares": [
+    [
+     "PMgL / w = PMgK / r",
+     "Mezcla óptima de insumos: cada peso rinde lo mismo en trabajo que en capital"
+    ],
+    [
+     "α + β > 1",
+     "Rendimientos crecientes a escala: al duplicar insumos produces más del doble"
+    ]
+   ]
   },
   {
    "id": "F-MIC-07",
@@ -700,7 +767,17 @@
    "variables": "CF: costo fijo; CV: costo variable; Q: cantidad",
    "ejemplo": "Cierre de corto plazo si P < CVMe mínimo.",
    "tema": "costos",
-   "palabras": "Costo total = lo que pagas aunque no produzcas (fijo) + lo que crece con cada unidad (variable)."
+   "palabras": "Costo total = lo que pagas aunque no produzcas (fijo) + lo que crece con cada unidad (variable).",
+   "pares": [
+    [
+     "CT = CF + CV",
+     "Costo total: lo que pagas aunque no produzcas más lo que crece con cada unidad"
+    ],
+    [
+     "CVMe = CV / Q",
+     "Costo variable por unidad (insumos por pieza, en promedio)"
+    ]
+   ]
   },
   {
    "id": "F-MIC-05",
@@ -708,7 +785,13 @@
    "expresion": "Qd = Qs",
    "variables": "Qd: cantidad demandada; Qs: cantidad ofrecida",
    "ejemplo": "120 − 4P = 20 + 6P → P = 10, Q = 80. Si P > P*: excedente; si P < P*: escasez.",
-   "tema": "mercados"
+   "tema": "mercados",
+   "pares": [
+    [
+     "Qd = Qs",
+     "Equilibrio: lo que quieren comprar es igual a lo que quieren vender"
+    ]
+   ]
   },
   {
    "id": "F-MIC-16",
@@ -716,7 +799,17 @@
    "expresion": "IMg = CMg;  con P = a − bQ: IMg = a − 2bQ;  Lerner: (P − CMg)/P = 1/|ε|",
    "variables": "",
    "ejemplo": "P = 100 − 2Q, CMg = 20 → Q = 20, P = 60",
-   "tema": "mercados"
+   "tema": "mercados",
+   "pares": [
+    [
+     "IMg = a − 2bQ",
+     "Monopolio: el ingreso extra baja el doble de rápido que el precio"
+    ],
+    [
+     "(P − CMg) / P = 1 / |ε|",
+     "Índice de Lerner: cuánto poder tiene la empresa para cobrar por encima del costo"
+    ]
+   ]
   },
   {
    "id": "F-MIC-15",
@@ -724,7 +817,17 @@
    "expresion": "EC = ½·Q·(Pmáx − P);  EP = ½·Q·(P − Pmín);  pérdida = ½·t·ΔQ",
    "variables": "Pmáx: corte de la demanda; Pmín: corte de la oferta",
    "ejemplo": "Qd = 100 − P, Qs = P − 20 → EC = EP = 800",
-   "tema": "mercados"
+   "tema": "mercados",
+   "pares": [
+    [
+     "EC = ½·Q·(Pmáx − P)",
+     "Excedente del consumidor: lo que te ahorras frente a lo máximo que pagarías"
+    ],
+    [
+     "Pérdida = ½·t·ΔQ",
+     "Peso muerto: lo que se pierde porque el impuesto evita ventas"
+    ]
+   ]
   },
   {
    "id": "F-MIC-17",
@@ -732,7 +835,13 @@
    "expresion": "Cournot (2 empresas, P = a − Q, costo c): qi = (a − c)/3;  Stackelberg: líder (a − c)/2, seguidora (a − c)/4;  Bertrand: P = c;  IHH = Σ sᵢ²",
    "variables": "sᵢ: participación en %",
    "ejemplo": "a = 120, c = 0 → Cournot 40 y 40; Stackelberg 60 y 30",
-   "tema": "juegos"
+   "tema": "juegos",
+   "pares": [
+    [
+     "qᵢ = (a − c) / 3",
+     "Cournot: cada una de dos empresas produce un tercio del mercado posible"
+    ]
+   ]
   },
   {
    "id": "F-MIC-18",
@@ -740,7 +849,17 @@
    "expresion": "CMg social = CMg privado + daño marginal;  óptimo: P = CMg social;  impuesto pigouviano = daño marginal",
    "variables": "",
    "ejemplo": "P = 70 − Q, CMg = 10 + Q, daño 6 → Q* = 27",
-   "tema": "fallas"
+   "tema": "fallas",
+   "pares": [
+    [
+     "CMg social = CMg privado + daño marginal",
+     "Costo para toda la sociedad, sumando la contaminación o el daño a terceros"
+    ],
+    [
+     "Impuesto pigouviano = daño marginal",
+     "Impuesto que hace que quien contamina pague el daño que causa"
+    ]
+   ]
   },
   {
    "id": "F-EG-MIC-CME",
@@ -750,7 +869,13 @@
    "palabras": "Lo que te cuesta, en promedio, cada taco: todo lo que gastaste dividido entre los tacos que hiciste.",
    "truco": "\"Medio\" = promedio. Si ves \"medio\", divide entre q.",
    "variables": "CT: costo total; CF: costo fijo; CV: costo variable; q: cantidad",
-   "ejemplo": "CF = 1,500, CV = 1,200, q = 100 → CMe = 27"
+   "ejemplo": "CF = 1,500, CV = 1,200, q = 100 → CMe = 27",
+   "pares": [
+    [
+     "CMe = CT / q",
+     "Costo promedio de cada unidad: todo lo gastado entre lo producido"
+    ]
+   ]
   },
   {
    "id": "F-EG-MIC-CMG",
@@ -759,7 +884,13 @@
    "expresion": "CMg = ΔCT / Δq",
    "palabras": "Cuánto te cuesta hacer UNA unidad más. No es el promedio: es el costo del siguiente taco.",
    "truco": "\"Marginal\" = \"en el margen\", la orillita: la última unidad.",
-   "ejemplo": "CT pasa de 5,300 a 5,318 al hacer un taco más → CMg = 18"
+   "ejemplo": "CT pasa de 5,300 a 5,318 al hacer un taco más → CMg = 18",
+   "pares": [
+    [
+     "CMg = ΔCT / Δq",
+     "Lo que cuesta hacer UNA unidad más (el siguiente taco)"
+    ]
+   ]
   },
   {
    "id": "F-EG-MIC-PCMG",
@@ -768,7 +899,13 @@
    "expresion": "P = CMg  (en general, IMg = CMg)",
    "palabras": "Sigue produciendo mientras te paguen por una unidad extra más de lo que te cuesta; detente cuando se igualan.",
    "truco": "Pregúntate: \"¿el siguiente taco me deja dinero?\". Si P > CMg, sí; si P < CMg, ya no.",
-   "ejemplo": "P = 25, CMg = 10 + 0.04q → q = 375"
+   "ejemplo": "P = 25, CMg = 10 + 0.04q → q = 375",
+   "pares": [
+    [
+     "P = CMg",
+     "Produce hasta que lo que te pagan por uno más iguale lo que te cuesta"
+    ]
+   ]
   },
   {
    "id": "F-EG-MIC-PE",
@@ -777,7 +914,13 @@
    "expresion": "q = CF / (P − CVu)",
    "palabras": "Cuántas unidades necesitas vender para cubrir tus costos fijos con lo que te deja cada venta.",
    "truco": "P − CVu es lo que \"sobra\" de cada venta para pagar la renta.",
-   "ejemplo": "CF = 8,000, P = 50, CVu = 30 → 400 unidades"
+   "ejemplo": "CF = 8,000, P = 50, CVu = 30 → 400 unidades",
+   "pares": [
+    [
+     "q = CF / (P − CVu)",
+     "Cuántas unidades vender para cubrir el costo fijo (no ganas ni pierdes)"
+    ]
+   ]
   },
   {
    "id": "F-EG-MIC-TMS",
@@ -785,7 +928,13 @@
    "nombre": "Óptimo del consumidor",
    "expresion": "TMS = UMg₁ / UMg₂ = p₁ / p₂",
    "palabras": "Compras la mejor canasta cuando lo que tú valoras un bien respecto al otro es igual a lo que el mercado cobra por él.",
-   "truco": "Tu \"tipo de cambio\" personal (TMS) = el \"tipo de cambio\" del mercado (precios)."
+   "truco": "Tu \"tipo de cambio\" personal (TMS) = el \"tipo de cambio\" del mercado (precios).",
+   "pares": [
+    [
+     "TMS = p₁ / p₂",
+     "Mejor canasta: lo que tú valoras un bien frente al otro iguala lo que cuesta en el mercado"
+    ]
+   ]
   }
  ],
  "casos": [

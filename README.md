@@ -1,17 +1,18 @@
-# Estudio EGEP Economía y Finanzas (y EGEL ECONO / FINANZAS)
+# Estudio EGEP Economía y Finanzas
 
-App web para preparar el examen de egreso de la Licenciatura en Economía y Finanzas. Arranca con la estructura del **EGEP UVM** (exámenes de práctica EPE del Taller de fortalecimiento al egreso I) y se puede cambiar en **Ajustes** al EGEL Plus ECONO o al EGEL Plus FINANZAS de Ceneval. Cada examen guarda su propio plan.
+App web para preparar el examen de egreso de la Licenciatura en Economía y Finanzas con la estructura del **EGEP UVM** (exámenes de práctica EPE del Taller de fortalecimiento al egreso I).
 
 - Sin servidor ni registro. El progreso vive en el navegador (localStorage) y se respalda en **Ajustes → Exportar progreso** (JSON).
 - Las preguntas están en JSON, separadas del código.
 
 ## Qué trae
 
-- **Hoy / Sesión de hoy**: tema del día y misión de 3 pasos (repaso de tarjetas, práctica del tema, corregir los errores de hoy). Si un día no estudias, el tema se queda pendiente; si te sobra tiempo puedes **Adelantar**.
+- **Hoy / Sesión de hoy**: tema del día y misión (repaso de tarjetas, práctica del tema, relacionar sus fórmulas, corregir los errores de hoy). Cumplir la misión suma un día a la racha. Si un día no estudias, el tema se queda pendiente; si te sobra tiempo puedes **Adelantar**.
 - **Guías de estudio**: una lección por tema, paso a paso: objetivo, “en palabras simples”, esquema, ejemplo de la vida real, gráficas que se mueven con deslizadores, fórmulas explicadas con palabras y un truco, ejemplo resuelto y preguntas de comprobación.
 - **Practicar** por área y tema, con retroalimentación inmediata: por qué la correcta es correcta y por qué cada otra opción no.
 - **Corregir errores**: las preguntas falladas vuelven sin la respuesta a la vista; si la fallas otra vez, regresa al final de la ronda.
-- **Repaso de hoy** (SM-2) con tarjetas de preguntas y de fórmulas.
+- **Repaso de hoy** (SM-2) con las preguntas que fallaste.
+- **Relaciona fórmulas**: une cada fórmula con lo que significa. Cada día con las del tema; cada semana y al terminar un bloque (subárea), con todas las que ya viste.
 - **Simulacros**: completo (159 reactivos) y mini (20), con cronómetro, calificación por área y lista de errores explicada.
 - **Mi avance**: % por área y tema, temas débiles (menos de 60 %), historial de simulacros, prácticas, repasos y correcciones.
 - **Plan**: cola de temas hasta la fecha meta; las últimas dos semanas son de simulacros.
@@ -39,7 +40,6 @@ js/vistas/                   una vista por pantalla
 data/examenes.json           catálogo: examen → áreas → subáreas (reactivos) → temas
 data/egep/preguntas/*.json   preguntas del EGEP, formato EPE (una lista por área)
 data/egep/guias/*.json       lecciones, fórmulas y casos de cada área
-data/areas/*.json            bancos de ECONO y FINANZAS (formato anterior)
 herramientas/validar.py      revisa los bancos antes de publicar
 ```
 
@@ -75,7 +75,7 @@ Reglas:
 - `respuesta` se escribe igual que una de las `opciones`. `por_que_no` explica cada opción incorrecta, con el texto de la opción como clave.
 - Opcionales: `caso` (id de un caso de la guía, con texto y tabla), `grafica` (por ejemplo `{"tipo": "oa-da", "caso": "recesiva"}`), `formula` (id de una fórmula de la guía), `real: true` para marcar un reactivo real del EPE, `respuesta_dudosa: true` para que no cuente en tu calificación.
 
-Para una fórmula nueva, agrégala en `formulas` de la guía del área con `id`, `nombre`, `expresion`, `variables`, `ejemplo`, `tema`, `palabras` (qué dice en español llano) y `truco`.
+Para una fórmula nueva, agrégala en `formulas` de la guía del área con `id`, `nombre`, `expresion`, `variables`, `ejemplo`, `tema`, `palabras` (qué dice en español llano), `truco` y `pares`: la lista de parejas que aparecen en **Relaciona fórmulas**, por ejemplo `[["CMg = ΔCT / Δq", "Lo que cuesta hacer UNA unidad más"]]`. Cada fórmula corta y cada significado deben ser únicos.
 
 Después corre `python herramientas/validar.py`. Si dice “Sin errores.”, recarga la app: la pregunta aparece sola en práctica, simulacros, repaso y avance.
 
@@ -87,7 +87,6 @@ Todo está en `data/examenes.json`:
 - **Tiempo**: `minutosTotales`.
 - **Temas**: agrega `{ "id": "nuevo-tema", "nombre": "…" }` a los `temas` de una subárea y usa ese `id` en las preguntas. Para que tenga lección, agrega una entrada en `lecciones` de la guía del área (copia la forma de una existente).
 - **Área nueva**: agrega un área con `id`, `nombre`, `formato: "epe"`, `archivo`, `guia`, `activa: true` y sus `subareas`, y crea sus dos archivos JSON (la lista de preguntas y la guía `{ "area": "…", "lecciones": [], "formulas": [], "casos": [] }`).
-- **Cambiar a EGEL ECONO o FINANZAS**: en la app, **Ajustes → Estructura del examen**. Tus respuestas no se pierden; cada examen guarda su propio plan.
 
 ## Probar en tu computadora
 
