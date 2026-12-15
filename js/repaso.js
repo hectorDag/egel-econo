@@ -3,6 +3,15 @@
    "Acerté, pero dudé" -> la mitad del intervalo y baja la facilidad.
    Ningún repaso se programa después de la fecha meta. */
 const Repaso = {
+  // Una tarjeta puede ser una pregunta (id) o una fórmula ('F:' + id de la fórmula).
+  existe(id) { return id.startsWith('F:') ? !!Datos.formulaPorId[id.slice(2)] : !!Datos.porId[id]; },
+  agregarFormula(fid) {
+    const id = 'F:' + fid;
+    if (Progreso.e.tarjetas[id]) return false;
+    Progreso.e.tarjetas[id] = { ef: 2.5, rep: 0, int: 1, creada: U.hoy(), fallos: 0, aciertos: 0, proxima: U.hoy() };
+    Progreso.guardar();
+    return true;
+  },
   tope(fecha) {
     const meta = Progreso.e.config.fechaMeta;
     return (meta && U.hoy() < meta && fecha > meta) ? meta : fecha;
@@ -39,12 +48,12 @@ const Repaso = {
   },
   pendientes(fecha = U.hoy()) {
     return Object.entries(Progreso.e.tarjetas)
-      .filter(([id, t]) => Datos.porId[id] && t.proxima <= fecha)
+      .filter(([id, t]) => this.existe(id) && t.proxima <= fecha)
       .sort((a, b) => a[1].proxima.localeCompare(b[1].proxima))
       .map(([id]) => id);
   },
   resumen() {
-    const ts = Object.entries(Progreso.e.tarjetas).filter(([id]) => Datos.porId[id]);
+    const ts = Object.entries(Progreso.e.tarjetas).filter(([id]) => this.existe(id));
     return {
       total: ts.length,
       hoy: this.pendientes().length,

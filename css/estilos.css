@@ -246,3 +246,34 @@ h3 { font-size: 1rem; margin: 0 0 8px; }
 .vf-por.ok { background: var(--verde-suave); } .vf-por.mal { background: var(--rojo-suave); }
 @keyframes aparecer { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 [hidden] { display: none !important; }
+
+/* ---- Lecciones: palabras simples, vida real, interactivos ---- */
+.lec-etq { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; font-weight: 700; color: var(--gris); margin-bottom: 8px; }
+.lec-simple { border-left: 4px solid #7d3c98; background: #faf5fd; }
+.lec-simple .lec-etq { color: #7d3c98; }
+.lec-vida { border-left: 4px solid #b9770e; background: #fffaf2; }
+.lec-vida .lec-etq { color: #b9770e; }
+.lec-interactivo { border-left: 4px solid var(--acento); }
+.int-cuerpo { display: grid; grid-template-columns: minmax(0, 3fr) minmax(220px, 2fr); gap: 18px; align-items: start; }
+.int-ctrl label { display: block; font-size: .9rem; margin-bottom: 12px; }
+.int-ctrl input[type=range] { width: 100%; margin-top: 4px; accent-color: var(--acento); }
+.int-texto { margin-top: 10px; }
+.int-texto p { margin: 6px 0; }
+.svg-graf { width: 100%; height: auto; background: #fff; border: 1px solid var(--borde); border-radius: 8px; }
+.svg-graf .rejilla { stroke: #eef1f5; }
+.svg-graf .eje { stroke: #6b7280; stroke-width: 1.2; }
+.svg-graf .marca { font-size: 11px; fill: #6b7280; }
+.svg-graf .eje-etq { font-size: 12px; fill: #374151; font-weight: 600; }
+.svg-graf .serie-etq { font-size: 12px; font-weight: 700; }
+.svg-graf .guia { stroke: #9ca3af; stroke-dasharray: 4 4; }
+.svg-graf .diag-txt { font-size: 12.5px; fill: #1f2937; }
+.diagrama { margin: 12px 0; max-width: 620px; }
+.graf-preg { max-width: 560px; margin: 0 0 14px; }
+.truco { background: #fffbea; border-radius: 6px; padding: 6px 10px; margin-top: 6px; }
+.etq-real { background: #e8f1ff; color: var(--acento); font-weight: 600; }
+.veredicto.neutro { background: #f0f2f5; color: #374151; }
+.mision .ok { color: var(--verde); }
+.tabla tr.resaltar td { background: var(--verde-suave); font-weight: 600; }
+.tabla caption { text-align: left; font-weight: 600; padding: 4px 0 8px; }
+.pequeño { font-size: .78rem; }
+@media (max-width: 800px) { .int-cuerpo { grid-template-columns: 1fr; } }

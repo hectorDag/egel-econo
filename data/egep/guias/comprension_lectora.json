@@ -1,0 +1,340 @@
+{
+ "area": "Comprensión lectora",
+ "lecciones": [
+  {
+   "tema": "cuento",
+   "titulo": "El cuento y sus elementos",
+   "objetivo": "Reconocer los elementos del cuento y distinguirlo de la leyenda y la fábula.",
+   "simple": [
+    "Un cuento es una historia corta e inventada con pocos personajes y un conflicto central. Alguien la cuenta (el narrador) y alguien la vive (los personajes)."
+   ],
+   "vida_real": {
+    "titulo": "\"El dinosaurio\"",
+    "texto": "El cuento de Augusto Monterroso tiene una sola línea y aun así es cuento: hay un personaje, una situación y una sorpresa. La brevedad es una de sus características."
+   },
+   "secciones": [
+    {
+     "titulo": "Elementos",
+     "texto": "**Personajes** (protagonista, antagonista, secundarios), **narrador** (cuenta la historia; puede estar dentro o fuera), **brevedad**, **conflicto central** y estructura de **planteamiento, nudo y desenlace**."
+    },
+    {
+     "titulo": "Cuento, leyenda y fábula",
+     "texto": "**Cuento:** ficción de autor. **Leyenda:** tradición oral ligada a un lugar o hecho, con elementos fantásticos. **Fábula:** animales que actúan como personas y una **moraleja**."
+    }
+   ],
+   "comprueba": [
+    {
+     "a": "El narrador siempre es un personaje de la historia.",
+     "v": false,
+     "por": "Puede contarla desde fuera."
+    }
+   ],
+   "clave": [
+    "Personajes, narrador, brevedad, conflicto.",
+    "Fábula = moraleja; leyenda = tradición."
+   ],
+   "errores": [
+    "Confundir narrador con protagonista."
+   ]
+  },
+  {
+   "tema": "nota",
+   "titulo": "La nota informativa",
+   "objetivo": "Identificar las características de la nota informativa.",
+   "simple": [
+    "Una nota informativa cuenta un hecho reciente, de interés público, comprobado y sin opinar, en lenguaje claro."
+   ],
+   "vida_real": {
+    "titulo": "Mismo hecho, dos textos",
+    "texto": "\"Sismo de 6.2 en Guerrero a las 7:15 h, sin daños reportados\" es nota. \"Qué miedo el sismo de hoy, siempre nos agarra desprevenidos\" es opinión: no es nota."
+   },
+   "secciones": [
+    {
+     "titulo": "Características",
+     "texto": "**Actualidad** (hechos recientes), **veracidad** (de primera mano y comprobada), **objetividad** (sin opinión), **lenguaje y estilo** (oraciones cortas, tercera persona), **contenido** (qué, quién, cómo, cuándo, dónde) y **temas de interés** público."
+    }
+   ],
+   "comprueba": [
+    {
+     "a": "Una nota informativa puede incluir la opinión del periodista.",
+     "v": false,
+     "por": "Rompe la objetividad."
+    }
+   ],
+   "clave": [
+    "Actualidad, veracidad, objetividad, lenguaje, contenido, interés."
+   ],
+   "errores": [
+    "Confundir veracidad (es cierto) con objetividad (sin opinión)."
+   ],
+   "tabla": {
+    "encabezados": [
+     "Característica",
+     "Pregunta para recordarla"
+    ],
+    "filas": [
+     [
+      "Actualidad",
+      "¿Es reciente?"
+     ],
+     [
+      "Veracidad",
+      "¿Es cierto y comprobado?"
+     ],
+     [
+      "Objetividad",
+      "¿Está libre de opiniones?"
+     ],
+     [
+      "Lenguaje y estilo",
+      "¿Es claro y breve?"
+     ],
+     [
+      "Contenido",
+      "¿Responde qué, quién, cómo, cuándo y dónde?"
+     ],
+     [
+      "Temas de interés",
+      "¿Le importa a la sociedad?"
+     ]
+    ]
+   }
+  },
+  {
+   "tema": "resena",
+   "titulo": "La reseña académica",
+   "objetivo": "Conocer la estructura y las características de la reseña académica.",
+   "simple": [
+    "Una reseña resume una obra y dice si vale la pena, con razones. Va en tres partes: de qué obra hablamos, qué dice y qué tan buena es, y si la recomiendo."
+   ],
+   "vida_real": {
+    "titulo": "Reseña de una película",
+    "texto": "\"Roma (2018), de Alfonso Cuarón, retrata a una trabajadora del hogar en los años setenta (contexto). Su fotografía en blanco y negro… aunque su ritmo es lento (descripción y evaluación). Recomendable para quien busque cine de autor (conclusión).\""
+   },
+   "secciones": [
+    {
+     "titulo": "Estructura",
+     "texto": "**Contextualización** (autor, tema, fecha) → **descripción y evaluación** (perspectiva, puntos fuertes y débiles) → **conclusión** (visión general, ¿es recomendable?)."
+    },
+    {
+     "titulo": "Características",
+     "texto": "Brevedad, síntesis, valoración sustentada y exposición con argumentación. Se reseñan libros, películas, exposiciones de arte."
+    }
+   ],
+   "comprueba": [
+    {
+     "a": "\"¿Dónde se publicó la obra?\" pertenece a la conclusión.",
+     "v": false,
+     "por": "Pertenece a la contextualización."
+    }
+   ],
+   "clave": [
+    "Contexto → descripción y evaluación → conclusión."
+   ],
+   "errores": [
+    "Poner \"¿es recomendable?\" en la contextualización."
+   ]
+  },
+  {
+   "tema": "ensayo",
+   "titulo": "El ensayo",
+   "objetivo": "Distinguir los tipos de ensayo y su estructura.",
+   "simple": [
+    "Un ensayo defiende una idea propia con argumentos. El literario busca belleza y es para todos; el académico y el técnico son para especialistas."
+   ],
+   "vida_real": {
+    "titulo": "Tu ensayo de la Actividad 6",
+    "texto": "Cuando argumentaste sobre la eficacia de las políticas fiscal y monetaria en México con datos y citas, escribiste algo cercano a un ensayo académico: tesis, argumentos con evidencia y conclusión."
+   },
+   "secciones": [
+    {
+     "titulo": "Estructura",
+     "texto": "**Introducción:** tema y postura. **Desarrollo:** argumentos a favor y en contra. **Cierre:** reflexión final que demuestra la tesis."
+    },
+    {
+     "titulo": "Tipos",
+     "texto": "**Literario** (estético, público general), **académico** (rigor, citas), **técnico** (especializado, tecnicismos)."
+    }
+   ],
+   "comprueba": [
+    {
+     "a": "El ensayo literario se dirige a lectores especializados.",
+     "v": false,
+     "por": "Se dirige al público general."
+    }
+   ],
+   "clave": [
+    "Introducción (postura), desarrollo (argumentos), cierre (reflexión)."
+   ],
+   "errores": [
+    "Confundir el desarrollo con el cierre."
+   ]
+  },
+  {
+   "tema": "articulo",
+   "titulo": "El artículo de investigación y la citación",
+   "objetivo": "Conocer las partes del artículo de investigación y el uso de APA.",
+   "simple": [
+    "Un artículo de investigación comparte los resultados de un estudio. Siempre sigue el mismo orden, como una receta: resumen, introducción, antecedentes, propuesta, resultados, conclusiones y bibliografía."
+   ],
+   "vida_real": {
+    "titulo": "Una tesis en miniatura",
+    "texto": "Si investigaras \"efecto de las remesas en el consumo de Zacatecas\", el resumen diría todo en un párrafo; los antecedentes, qué estudios previos hay; los resultados, qué encontraste; y la bibliografía, a quién citaste en formato APA (autor, año)."
+   },
+   "secciones": [
+    {
+     "titulo": "Partes en orden",
+     "texto": "Resumen → introducción → antecedentes → propuesta → resultados → conclusiones → bibliografía."
+    },
+    {
+     "titulo": "Citar",
+     "texto": "APA (autor-fecha) se usa en psicología, educación, economía y derecho. Citar da crédito y evita el plagio."
+    }
+   ],
+   "comprueba": [
+    {
+     "a": "La bibliografía va al inicio del artículo.",
+     "v": false,
+     "por": "Va al final."
+    }
+   ],
+   "clave": [
+    "Resumen al principio, bibliografía al final.",
+    "APA = (Autor, año)."
+   ],
+   "errores": [
+    "Confundir resumen con introducción."
+   ]
+  },
+  {
+   "tema": "lectura",
+   "titulo": "Identificar información en un texto",
+   "objetivo": "Localizar información explícita y no tan evidente en textos de estudio, literarios y de participación social, como los que aparecen en el examen.",
+   "secciones": [
+    {
+     "titulo": "Qué evalúa el examen",
+     "texto": "La sección de Comprensión Lectora usa seis géneros: **reseña académica** y **artículo de investigación** (estudio), **cuento** y **ensayo** (literario), **convocatoria** y **nota informativa** (participación social). De cada texto hay preguntas de identificar, interpretar y evaluar."
+    },
+    {
+     "titulo": "Cómo localizar datos",
+     "texto": "• Lee primero la pregunta y subraya la palabra clave (quién, cuándo, cuánto, dónde, qué requisito).\n• Busca en el texto esa palabra o un **sinónimo**: el examen suele parafrasear.\n• Cuidado con las opciones que mezclan datos ciertos del texto con algo que no dice.\n• En convocatorias, fíjate en requisitos, fechas y documentos; en notas informativas, en qué, quién, cuándo, dónde y cómo."
+    },
+    {
+     "titulo": "Información no tan evidente",
+     "texto": "A veces el dato está repartido en dos oraciones o en una tabla, o se infiere de una relación sencilla (por ejemplo, si el texto dice \"el doble que el año pasado\" y da la cifra anterior).\nLa respuesta correcta **siempre** se puede respaldar con una frase del texto."
+    }
+   ],
+   "clave": [
+    "La respuesta correcta se respalda con una frase del texto.",
+    "El examen parafrasea: busca sinónimos.",
+    "Desconfía de opciones con datos ciertos mezclados con otros falsos."
+   ],
+   "ejemplo": {
+    "enunciado": "Lee: \"La convocatoria cierra el 15 de marzo. Pueden participar estudiantes inscritos con promedio mínimo de 8.5. Deberán entregar carta de motivos y comprobante de inscripción.\" Pregunta: ¿qué documento NO se pide? a) Carta de motivos, b) Comprobante de inscripción, c) Constancia de promedio.",
+    "pasos": [
+     "Palabra clave de la pregunta: documentos que se piden.",
+     "El texto menciona dos: carta de motivos y comprobante de inscripción.",
+     "El promedio es un requisito, pero no se pide un documento que lo compruebe.",
+     "Respuesta: c) Constancia de promedio."
+    ],
+    "solucion": "Palabra clave de la pregunta: documentos que se piden. El texto menciona dos: carta de motivos y comprobante de inscripción. El promedio es un requisito, pero no se pide un documento que lo compruebe. Respuesta: c) Constancia de promedio."
+   },
+   "errores": [
+    "Responder con conocimientos propios en lugar de lo que dice el texto.",
+    "Elegir una opción porque usa las mismas palabras del texto, aunque cambie el sentido.",
+    "No leer la negación en la pregunta (\"NO\", \"EXCEPTO\")."
+   ],
+   "comprueba": [
+    {
+     "a": "En las preguntas de identificación, la respuesta se puede ubicar en el texto.",
+     "v": true,
+     "por": "Es información explícita o fácil de deducir."
+    },
+    {
+     "a": "Si una opción repite palabras exactas del texto, siempre es la correcta.",
+     "v": false,
+     "por": "Puede alterar el sentido; verifica el significado."
+    },
+    {
+     "a": "El examen incluye convocatorias y notas informativas.",
+     "v": true,
+     "por": "Son los géneros de participación social."
+    },
+    {
+     "a": "Conviene leer la pregunta antes de buscar en el texto.",
+     "v": true,
+     "por": "Así sabes qué dato buscar."
+    }
+   ],
+   "simple": [
+    "Para contestar preguntas de lectura: lee primero las preguntas, luego el texto, y busca la respuesta en el texto, no en lo que tú sabes del tema.",
+    "Si la pregunta es de idea central, busca la frase que organiza todo (suele estar al inicio o al final)."
+   ],
+   "vida_real": {
+    "titulo": "Las trampas comunes",
+    "texto": "Las opciones incorrectas suelen ser: algo que el texto menciona pero no responde la pregunta, algo que suena lógico pero el texto no dice, o algo que el texto dice lo contrario. Subraya la frase exacta que respalda tu respuesta."
+   }
+  }
+ ],
+ "formulas": [],
+ "casos": [
+  {
+   "id": "LYC-CL-T01",
+   "titulo": "El tiempo que se pierde en el camino (artículo de divulgación)",
+   "texto": "En las grandes zonas metropolitanas de México, millones de personas pasan entre dos y cuatro horas al día trasladándose de su casa al trabajo. A primera vista, se trata de un problema de comodidad; sin embargo, los economistas urbanos lo consideran un costo enorme que casi nunca aparece en las estadísticas.\n\nEl razonamiento es sencillo. Cada hora en el transporte es una hora que no se dedica a descansar, estudiar, convivir con la familia o trabajar. Si se multiplica ese tiempo por el número de personas que lo padecen, el resultado equivale a miles de millones de horas al año. Además, los traslados largos se asocian con mayores niveles de estrés y con menor productividad durante la jornada laboral.\n\nLas soluciones no son únicamente de infraestructura. Construir más vialidades suele atraer más automóviles y, al cabo de unos años, el tráfico regresa. Por eso, varios especialistas proponen acercar la vivienda a los centros de empleo, fomentar el trabajo a distancia en los puestos que lo permiten y mejorar el transporte público, que mueve a más personas con menos espacio. El reto, concluyen, es pensar la ciudad no como un conjunto de calles, sino como un sistema de tiempos."
+  },
+  {
+   "id": "LYC-CL-T02",
+   "titulo": "Reseña: «Las cuentas que no se cuentan»",
+   "texto": "En «Las cuentas que no se cuentan», la economista Renata Valdivia (nombre ficticio) se propone demostrar que el trabajo doméstico y de cuidados no remunerado sostiene buena parte de la economía, aunque no se registre en el producto interno bruto. Para ello, combina encuestas de uso del tiempo con entrevistas a familias de tres estados del país.\n\nEl principal acierto del libro es su claridad: la autora explica conceptos técnicos, como el valor de reemplazo, con ejemplos cotidianos que cualquier lector puede seguir. Sus capítulos sobre la distribución desigual de estas tareas entre mujeres y hombres son especialmente sólidos, pues contrastan cifras nacionales con testimonios.\n\nNo obstante, la obra presenta una limitación metodológica: las entrevistas se concentran en zonas urbanas, por lo que sus conclusiones difícilmente pueden extenderse al ámbito rural, donde las formas de cuidado son distintas. También se echa de menos un capítulo de propuestas de política pública más desarrollado.\n\nEn suma, se trata de una lectura recomendable para estudiantes de economía y de ciencias sociales que deseen comprender por qué medir solo lo que pasa por el mercado deja fuera una parte esencial de la actividad humana."
+  },
+  {
+   "id": "LYC-CL-T03",
+   "titulo": "El relojero (cuento)",
+   "texto": "Don Aurelio llevaba cuarenta años reparando relojes en un local tan estrecho que los clientes debían esperar en la banqueta. Cuando Lucía, su sobrina, llegó a trabajar con él, creyó que aprendería a ajustar engranes y a limpiar resortes. Durante el primer mes, sin embargo, el viejo solo le pidió que escuchara.\n\n—Cada reloj tiene su voz —le decía—. Antes de abrirlo, tienes que saber qué le duele.\n\nLucía obedecía con fastidio. Pegaba el oído a los relojes de pared y a los de bolsillo, y no oía más que un tictac idéntico. Una tarde de lluvia, mientras el taller estaba vacío, notó que un reloj de mesa marcaba los segundos con un pequeño tropiezo, como quien cojea. Lo abrió y encontró un diente del engrane gastado.\n\nDon Aurelio la observó desde la puerta, con las manos manchadas de aceite. No dijo nada. Esa noche, por primera vez, le dejó las llaves del local."
+  },
+  {
+   "id": "LYC-CL-T04",
+   "titulo": "Elogio de la atención (ensayo)",
+   "texto": "Vivimos rodeados de pantallas que compiten por nuestra mirada. Cada notificación promete algo urgente y, sin darnos cuenta, terminamos el día con la sensación de haber hecho mucho y no haber terminado nada. Se suele culpar a la tecnología, pero el problema es más antiguo: la atención siempre ha sido un recurso escaso, y quien la controla, controla buena parte de nuestras decisiones.\n\nLa diferencia es que hoy existe una industria entera dedicada a capturarla. Las aplicaciones no ganan por el tiempo que nos ahorran, sino por el tiempo que nos retienen. En esa lógica, el usuario deja de ser cliente para convertirse en producto.\n\nNo propongo abandonar los dispositivos; sería tan ingenuo como renunciar a la imprenta. Propongo algo más modesto y más difícil: recuperar la costumbre de hacer una sola cosa a la vez. Leer un libro sin interrupciones, conversar sin revisar el teléfono, trabajar en bloques sin ventanas abiertas. La atención, como cualquier músculo, se fortalece con el ejercicio."
+  },
+  {
+   "id": "LYC-CL-T05",
+   "titulo": "Convocatoria: Premio Municipal al Emprendimiento Joven",
+   "texto": "El Ayuntamiento de San Rafael (municipio ficticio), a través de la Dirección de Desarrollo Económico, CONVOCA a las personas de 18 a 29 años residentes en el municipio a participar en el Premio Municipal al Emprendimiento Joven, conforme a las siguientes BASES:\n\n1. Podrán participar proyectos individuales o de equipos de hasta tres integrantes.\n2. Los proyectos deberán tener al menos seis meses de operación comprobable.\n3. El registro se realizará en línea del 2 al 27 de febrero. No se aceptarán solicitudes extemporáneas.\n4. Se deberá adjuntar: identificación oficial, comprobante de domicilio y un plan de negocio de máximo diez cuartillas.\n5. Se otorgarán tres premios: 1.er lugar, 60,000 pesos; 2.º lugar, 40,000 pesos; 3.er lugar, 20,000 pesos. Además, los finalistas recibirán un curso de finanzas para emprendedores.\n6. Los resultados se publicarán el 20 de marzo en la página oficial del Ayuntamiento. El fallo del jurado será inapelable."
+  },
+  {
+   "id": "LYC-CL-T06",
+   "titulo": "Inicia programa de bicicletas compartidas (nota informativa)",
+   "texto": "VALLE ALTO (ciudad ficticia). — El gobierno municipal puso en marcha este lunes un sistema de bicicletas compartidas con 40 estaciones y 600 unidades distribuidas en el centro de la ciudad.\n\nDe acuerdo con la directora de Movilidad, el objetivo es reducir los traslados cortos en automóvil, que representan cerca de un tercio de los viajes diarios en la zona centro. La inscripción anual tiene un costo de 350 pesos y permite usar las bicicletas en periodos de hasta 45 minutos sin cargo adicional.\n\nDurante la presentación, algunos comerciantes manifestaron su preocupación por la eliminación de cajones de estacionamiento para instalar las estaciones. La funcionaria respondió que se realizará una evaluación a los seis meses para ajustar la ubicación de las estaciones con menor uso.\n\nEl programa se financió con recursos federales y municipales, y contempla ampliarse a otras colonias en 2028."
+  },
+  {
+   "id": "LYC-CL-T07",
+   "titulo": "Resumen de un artículo de investigación",
+   "texto": "Este estudio analiza el efecto de un programa de microcréditos en los ingresos de 420 negocios encabezados por mujeres en comunidades rurales de una región del sur del país. Se comparó a 210 beneficiarias con 210 mujeres de características similares que no recibieron el crédito, durante dos años. Los resultados muestran que las beneficiarias aumentaron sus ingresos en promedio 18 % más que el grupo de comparación; sin embargo, el efecto fue mayor en los negocios que ya tenían al menos un año de operación. No se encontraron diferencias significativas en la creación de empleos. Se concluye que el microcrédito mejora los ingresos, pero su impacto depende de la experiencia previa del negocio, por lo que se recomienda complementarlo con capacitación para las emprendedoras que inician."
+  },
+  {
+   "id": "LYC-CL-T08",
+   "titulo": "¿Debe prohibirse el efectivo? (artículo de opinión)",
+   "texto": "Cada vez se escucha con más fuerza la propuesta de eliminar los billetes y monedas para que todos los pagos sean electrónicos. Sus defensores sostienen que así se reduciría la evasión fiscal y se dificultarían los delitos, pues toda transacción quedaría registrada.\n\nReconozco que esos beneficios son reales. Sin embargo, considero que la medida sería precipitada en un país donde una parte considerable de la población no tiene cuenta bancaria ni acceso estable a internet. Para esas personas, el efectivo no es una preferencia, sino la única forma de participar en la economía. Prohibirlo de golpe equivaldría a excluirlas.\n\nAntes de pensar en eliminar el efectivo, conviene ampliar la inclusión financiera: llevar servicios bancarios a las zonas que no los tienen, reducir las comisiones y enseñar a la población a usar los medios digitales con seguridad. Cuando los pagos electrónicos sean una opción real para todos, la discusión será otra."
+  },
+  {
+   "id": "LYC-CL-T09",
+   "titulo": "Remesas y escolaridad en hogares rurales (resumen de un artículo de investigación)",
+   "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y Comunicación)",
+   "texto": "Este estudio analiza si las remesas que reciben los hogares rurales influyen en la permanencia escolar de los adolescentes de 12 a 17 años. Se utilizaron datos de una encuesta levantada en 2019 y 2023 en 1,200 hogares de tres estados del centro del país.\n\nLos resultados muestran que, en los hogares que reciben remesas de manera regular, la probabilidad de que un adolescente abandone la escuela es 9 puntos porcentuales menor que en hogares comparables que no las reciben. El efecto es mayor en las mujeres (12 puntos) que en los hombres (6 puntos). Sin embargo, cuando la remesa llega de forma irregular, el efecto desaparece.\n\nLos autores advierten que el diseño no permite descartar por completo que los hogares que reciben remesas difieran en otros aspectos, como la escolaridad de los padres, aunque estas variables se incluyeron como controles. Concluyen que la regularidad del ingreso, más que su monto, parece ser la clave para que las familias inviertan en educación, y recomiendan que los programas de apoyo educativo consideren pagos periódicos y predecibles."
+  },
+  {
+   "id": "LYC-CL-T10",
+   "titulo": "La tienda de la esquina (cuento)",
+   "fuente": "Texto original; formato según la guía Ceneval (sección de Lenguaje y Comunicación)",
+   "texto": "Don Abel abría la tienda a las seis, cuando la calle todavía olía a pan. Durante cuarenta años había anotado en una libreta de pasta verde lo que le fiaban los vecinos: dos litros de leche, un kilo de tortillas, una veladora para la Virgen. Nunca cobraba intereses; decía que la gente pagaba cuando podía y que la confianza también era una forma de dinero.\n\nUna mañana llegó un joven con traje y una tableta. Le explicó que, con una aplicación, podría cobrar con tarjeta, llevar el inventario y, sobre todo, dejar de perder dinero en fiados. Don Abel lo escuchó con atención, le ofreció un refresco y le pidió que volviera el lunes.\n\nEl lunes, el joven encontró la libreta verde sobre el mostrador. Junto a ella, don Abel había colocado la tableta nueva, todavía en su caja. —Primero enséñele a la aplicación a reconocer a doña Lupe —dijo—. Ella me pagó en 1998 un fiado de 1986, con todo y una gallina de regalo."
+  },
+  {
+   "id": "CL-L01",
+   "lectura": true,
+   "titulo": "El ahorro que no se ve",
+   "texto": "Cada bimestre, una parte del salario de los trabajadores formales en México se deposita en una cuenta individual administrada por una Afore. Muchas personas no saben cuánto tienen ahorrado ni que pueden hacer aportaciones voluntarias. Según la CONSAR, ahorrar apenas 50 pesos adicionales a la semana desde los 25 años puede aumentar de forma notable la pensión al retirarse, gracias al interés compuesto.\nSin embargo, el principal problema no es el rendimiento, sino la informalidad: más de la mitad de los trabajadores no cotiza al sistema y, por lo tanto, no acumula ahorro para el retiro. Por eso, los especialistas coinciden en que las reformas deben acompañarse de políticas que faciliten la formalización del empleo."
+  }
+ ]
+}

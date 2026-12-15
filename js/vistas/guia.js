@@ -1,4 +1,4 @@
-/* Guía del examen: mapa de todo ECONO y lecciones paso a paso antes de las preguntas de cada tema. */
+/* Guía del examen: mapa de las áreas y lecciones paso a paso antes de las preguntas de cada tema. */
 const Guia = {
   clave(clave, tema) { return clave + '|' + tema; },
   leccion(clave, tema) { return Datos.lecciones[this.clave(clave, tema)] || null; },
@@ -11,7 +11,7 @@ const Guia = {
   },
   nPreguntas(clave, tema) { return Datos.preguntas.filter(p => p.clave === clave && p.tema === tema).length; },
   hashLeccion(clave, tema, paso) { return `#leccion?clave=${encodeURIComponent(clave)}&tema=${tema}${paso ? '&paso=' + paso : ''}`; },
-  hashPractica(clave, tema, paso) { return `#practica?clave=${encodeURIComponent(clave)}&tema=${tema}&auto=1&n=0${paso ? '&paso=' + paso : ''}`; },
+  hashPractica(clave, tema, paso) { return `#practica?clave=${encodeURIComponent(clave)}&tema=${tema}&auto=1&n=${XP.META_PREGUNTAS}${paso ? '&paso=' + paso : ''}`; },
   // Todos los temas del examen en orden.
   temas() {
     const out = [];
@@ -44,7 +44,7 @@ Vistas.guia = {
     };
 
     c.innerHTML = `<header class="cab"><h1>Guía del examen</h1>
-      <p class="sub">${U.esc(ex.nombre)} · ${total} reactivos en ${Math.round(ex.minutosTotales / 60)} horas. Organizada con las áreas, subáreas y descriptores de la guía oficial del Ceneval.</p></header>
+      <p class="sub">${U.esc(ex.nombre)} · ${total} reactivos. ${U.esc(ex.descripcion || '')}</p></header>
       <div class="kpis">
         <div class="kpi"><div class="kpi-val">${leidas} / ${todos.length}</div><div class="barra"><span style="width:${U.pct(leidas, todos.length)}%"></span></div><div class="kpi-etq">temas estudiados</div></div>
         <div class="kpi"><div class="kpi-val">${Datos.preguntas.length}</div><div class="kpi-etq">preguntas de práctica</div></div>
@@ -54,7 +54,7 @@ Vistas.guia = {
       ${hoyTema ? `<section class="tarjeta lec-objetivo g-hoy"><div><div class="gris">Tema de hoy según tu plan</div><h2>${U.esc(Datos.nombreTema(hoyTema.clave, hoyTema.tema))}</h2>
         <div class="gris">${U.esc(Datos.etiquetaSub(hoyTema.clave))}</div></div><a class="btn btn-primario" href="#sesion">Ir a la sesión de hoy</a></section>` : ''}
       <section class="tarjeta"><h2>Cómo usar la guía</h2>
-        <ol class="g-como"><li><b>Lee la lección</b> del tema paso a paso: qué vas a estudiar, la explicación, las fórmulas y un ejemplo resuelto.</li>
+        <ol class="g-como"><li><b>Lee la lección</b> del tema paso a paso: primero la idea en palabras simples y un ejemplo de la vida real; luego la explicación, la gráfica interactiva, las fórmulas y un ejemplo resuelto.</li>
         <li><b>Compruébalo</b> con unas afirmaciones de verdadero o falso antes de pasar a las preguntas.</li>
         <li><b>Contesta las preguntas del tema.</b> Lo que falles se vuelve tarjeta de repaso.</li></ol>
         <p class="gris">Tu plan te asigna un tema cada día, pero puedes estudiar cualquier tema desde aquí.</p></section>
@@ -68,7 +68,7 @@ Vistas.guia = {
           ${a.descripcion ? `<p class="gris">${U.esc(a.descripcion)}</p>` : ''}
           ${subs.map(s => {
             const x = est.sub[s.clave];
-            return `<div class="g-sub"><h3>${U.esc(s.sub.id + ' ' + s.sub.nombre)} <span class="gris">· ${s.sub.reactivos} reactivos${x && x.n ? ` · ${U.pct(x.ok, x.n)} % aciertos` : ''}</span></h3>
+            return `<div class="g-sub">${subs.length > 1 ? `<h3>${U.esc(s.sub.id + ' ' + s.sub.nombre)} <span class="gris">· ${s.sub.reactivos} reactivos${x && x.n ? ` · ${U.pct(x.ok, x.n)} % aciertos` : ''}</span></h3>` : ''}
               <ul class="g-temas">${s.sub.temas.map(t => filaTema(s, t)).join('')}</ul></div>`;
           }).join('')}</section>`;
       }).join('')}`;
@@ -82,7 +82,7 @@ Vistas.leccion = {
     const l = Guia.leccion(clave, tema), nombre = Datos.nombreTema(clave, tema);
     const nPreg = Guia.nPreguntas(clave, tema);
     const practicar = Guia.hashPractica(clave, tema, q.paso);
-    const boton = `<a class="btn btn-primario btn-grande" href="${practicar}" id="lc-ir">Empezar las ${nPreg} preguntas del tema →</a>`;
+    const boton = `<a class="btn btn-primario btn-grande" href="${practicar}" id="lc-ir">Empezar ${Math.min(nPreg, XP.META_PREGUNTAS)} preguntas del tema →</a>`;
     if (!l) {
       c.innerHTML = `<header class="cab"><div class="gris">${U.esc(Datos.etiquetaSub(clave))}</div><h1>${U.esc(nombre)}</h1></header>
         <div class="tarjeta"><p>La lección de este tema todavía se está preparando. Mientras tanto puedes contestar sus preguntas; cada una explica por qué cada opción es correcta o incorrecta.</p>
@@ -91,17 +91,34 @@ Vistas.leccion = {
     }
 
     // Pasos de la lección
-    const fids = [...new Set(Datos.preguntas.filter(p => p.clave === clave && p.tema === tema).map(p => p.formula).filter(Boolean))];
+    const fids = [...new Set([...(l.formulas || []),
+      ...Datos.formulas.filter(f => f.clave === clave && f.tema === tema).map(f => f.id),
+      ...Datos.preguntas.filter(p => p.clave === clave && p.tema === tema).map(p => p.formula).filter(Boolean)])];
     const formulas = fids.map(id => Datos.formulaPorId[id]).filter(Boolean);
     const pasosEj = l.ejemplo ? (l.ejemplo.pasos && l.ejemplo.pasos.length ? l.ejemplo.pasos : [l.ejemplo.solucion]) : [];
+    const interactivos = [].concat(l.interactivo || []).filter(id => typeof Interactivos !== 'undefined' && Interactivos.existe(id));
+    const tabla = t => `<div class="tabla-scroll"><table class="tabla">${t.titulo ? `<caption>${U.esc(t.titulo)}</caption>` : ''}<thead><tr>${t.encabezados.map(h => `<th>${U.esc(h)}</th>`).join('')}</tr></thead>
+      <tbody>${t.filas.map(f => '<tr>' + f.map(x => `<td>${U.fmt(x)}</td>`).join('') + '</tr>').join('')}</tbody></table></div>`;
     const pasos = [];
     pasos.push({ id: 'obj', corto: 'Objetivo', html: `<section class="tarjeta lec-objetivo"><h2>Qué vas a estudiar</h2><p class="lec-grande">${U.fmt(l.objetivo)}</p>
       <ul class="lec-mapa">${l.secciones.map(x => `<li>${U.esc(x.titulo)}</li>`).join('')}</ul>
-      <p class="gris">${U.esc(s.sub.id + ' ' + s.sub.nombre)} vale ${s.sub.reactivos} reactivos del examen. Al final contestarás ${nPreg} preguntas de este tema.</p></section>` });
-    l.secciones.forEach((x, i) => pasos.push({ id: 's' + i, corto: x.titulo, html: `<section class="tarjeta"><div class="gris">Explicación ${i + 1} de ${l.secciones.length}</div><h2>${U.esc(x.titulo)}</h2><p>${U.fmt(x.texto)}</p></section>` }));
-    if (formulas.length) pasos.push({ id: 'form', corto: 'Fórmulas', html: `<section class="tarjeta"><h2>Fórmulas del tema</h2><p class="gris">Intenta recordar cada fórmula antes de destaparla.</p>
+      <p class="gris">${U.esc(Datos.etiquetaSub(clave))}: ${s.sub.reactivos} reactivos del examen. Al final contestarás preguntas de este tema (${nPreg} en el banco).</p></section>` });
+    if (l.simple) pasos.push({ id: 'simple', corto: 'En palabras simples', html: `<section class="tarjeta lec-simple"><div class="lec-etq">🧠 En palabras simples</div>
+      ${[].concat(l.simple).map(x => `<p class="lec-grande">${U.fmt(x)}</p>`).join('')}</section>` });
+    if (l.diagrama && typeof Interactivos !== 'undefined') pasos.push({ id: 'diag', corto: 'Esquema', html: `<section class="tarjeta"><div class="lec-etq">🗺️ En un esquema</div>${Interactivos.estatica(l.diagrama)}</section>` });
+    if (l.vida_real) pasos.push({ id: 'vida', corto: 'En la vida real', html: `<section class="tarjeta lec-vida"><div class="lec-etq">🌮 En la vida real</div>
+      ${l.vida_real.titulo ? `<h2>${U.esc(l.vida_real.titulo)}</h2>` : ''}<p>${U.fmt(l.vida_real.texto || l.vida_real)}</p>
+      ${l.vida_real.tabla ? tabla(l.vida_real.tabla) : ''}</section>` });
+    l.secciones.forEach((x, i) => pasos.push({ id: 's' + i, corto: x.titulo, html: `<section class="tarjeta"><div class="gris">Explicación ${i + 1} de ${l.secciones.length}</div><h2>${U.esc(x.titulo)}</h2><p>${U.fmt(x.texto)}</p>
+      ${x.tabla ? tabla(x.tabla) : ''}${x.diagrama && typeof Interactivos !== 'undefined' ? Interactivos.estatica(x.diagrama) : ''}</section>` }));
+    if (l.tabla) pasos.push({ id: 'tabla', corto: 'Tabla', html: `<section class="tarjeta"><h2>${U.esc(l.tabla.titulo || 'En una tabla')}</h2>${tabla(l.tabla)}</section>` });
+    interactivos.forEach((id, i) => pasos.push({ id: 'int' + i, corto: 'Gráfica interactiva', html: `<section class="tarjeta lec-interactivo"><div class="lec-etq">🎛️ Muévele y observa</div>
+      <div data-interactivo="${id}"></div></section>` }));
+    if (formulas.length) pasos.push({ id: 'form', corto: 'Fórmulas', html: `<section class="tarjeta"><h2>Fórmulas del tema</h2><p class="gris">No las memorices como letras: lee qué significan. Intenta recordar cada una antes de destaparla.</p>
       ${formulas.map((f, i) => `<div class="lec-formula"><b>${U.esc(f.nombre)}</b> <button class="btn btn-texto" data-ver-f="${i}">Ver fórmula</button>
-        <div class="lec-f-cuerpo" hidden><code class="expr">${U.esc(f.expresion)}</code>${f.variables ? `<div class="gris">${U.esc(f.variables)}</div>` : ''}</div></div>`).join('')}</section>` });
+        <div class="lec-f-cuerpo" hidden><code class="expr">${U.esc(f.expresion)}</code>${f.palabras ? `<div><b>En palabras:</b> ${U.fmt(f.palabras)}</div>` : ''}
+        ${f.variables ? `<div class="gris">${U.fmt(f.variables)}</div>` : ''}${f.truco ? `<div class="truco">💡 ${U.fmt(f.truco)}</div>` : ''}</div></div>`).join('')}
+      <p class="gris">Puedes agregarlas a tu repaso desde <a href="#formulas?area=${s.area.id}">Tarjetas de fórmulas</a>.</p></section>` });
     if (l.ejemplo) pasos.push({ id: 'ej', corto: 'Ejemplo', html: `<section class="tarjeta lec-ejemplo"><h2>Ejemplo resuelto</h2><p class="lec-grande">${U.fmt(l.ejemplo.enunciado)}</p>
       <p class="gris">Intenta resolverlo en papel y después descubre la solución paso a paso.</p>
       <ol class="lec-pasos-ej">${pasosEj.map(x => `<li hidden>${U.fmt(x)}</li>`).join('')}</ol>
@@ -110,9 +127,9 @@ Vistas.leccion = {
       ${l.comprueba.map((x, i) => `<div class="vf" data-vf="${i}"><p>${U.fmt(x.a)}</p><div class="botones"><button class="btn" data-r="1">Verdadero</button><button class="btn" data-r="0">Falso</button></div>
         <p class="vf-por" hidden></p></div>`).join('')}<p class="gris" id="vf-cuenta"></p></section>` });
     pasos.push({ id: 'fin', corto: 'Resumen', html: `<div class="rejilla-2">
-        <section class="tarjeta"><h2>Para recordar</h2><ul>${l.clave.map(x => `<li>${U.fmt(x)}</li>`).join('')}</ul></section>
-        <section class="tarjeta lec-errores"><h2>Errores comunes</h2><ul>${l.errores.map(x => `<li>${U.fmt(x)}</li>`).join('')}</ul></section></div>
-      <section class="tarjeta lec-final"><h2>¡Listo! Ahora a practicar</h2><p>Contesta las ${nPreg} preguntas de <b>${U.esc(nombre)}</b>. Cada respuesta trae la explicación de todas las opciones.</p>
+        <section class="tarjeta"><h2>Para recordar</h2><ul>${(l.clave || []).map(x => `<li>${U.fmt(x)}</li>`).join('')}</ul></section>
+        <section class="tarjeta lec-errores"><h2>Errores comunes</h2><ul>${(l.errores || []).map(x => `<li>${U.fmt(x)}</li>`).join('')}</ul></section></div>
+      <section class="tarjeta lec-final"><h2>¡Listo! Ahora a practicar</h2><p>Contesta preguntas de <b>${U.esc(nombre)}</b>. Cada respuesta trae la explicación de todas las opciones.</p>
         <div class="botones">${boton}</div></section>` });
 
     let k = 0, todo = false;
@@ -146,6 +163,7 @@ Vistas.leccion = {
       return false;
     };
 
+    c.querySelectorAll('[data-interactivo]').forEach(el => Interactivos.montar(el, el.dataset.interactivo));
     c.querySelectorAll('[data-ver-f]').forEach(b => b.onclick = () => { b.nextElementSibling.hidden = false; b.remove(); });
     const bEj = U.el('#lc-ej');
     if (bEj) bEj.onclick = () => {

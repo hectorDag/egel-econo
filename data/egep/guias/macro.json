@@ -1,0 +1,964 @@
+{
+ "area": "Macroeconomía",
+ "lecciones": [
+  {
+   "tema": "pib",
+   "titulo": "El PIB y sus enfoques de medición",
+   "objetivo": "Definir el PIB, distinguir lo que sí y lo que no se cuenta, y calcularlo por los enfoques del gasto, del ingreso y de la producción.",
+   "secciones": [
+    {
+     "titulo": "Qué es el PIB",
+     "texto": "El **producto interno bruto** es el valor de mercado de todos los **bienes y servicios finales** producidos **dentro de un país** en un periodo.\n• **Finales**: no se suman los bienes intermedios (la harina del pan) para no contar dos veces.\n• **Producidos en el periodo**: no cuenta la reventa de una casa usada ni las transferencias (becas, remesas).\n• **Dentro del país**: lo que producen empresas extranjeras en México sí cuenta; lo que producen mexicanos en el extranjero no."
+    },
+    {
+     "titulo": "Enfoque del gasto",
+     "texto": "**PIB = C + I + G + (X − M)**.\n• C: consumo de los hogares.\n• I: inversión: maquinaria, construcción (incluida **vivienda nueva**) y variación de inventarios.\n• G: compras de bienes y servicios del gobierno; **no** incluye transferencias como pensiones o becas.\n• X − M: exportaciones netas."
+    },
+    {
+     "titulo": "Enfoques de la producción y del ingreso",
+     "texto": "• **Producción** (valor agregado): suma, para cada empresa, el valor de su producción menos sus insumos intermedios.\n• **Ingreso**: suma las remuneraciones de los asalariados, el excedente bruto de operación (ganancias, rentas, intereses) y los impuestos netos a la producción.\nLos tres enfoques dan el mismo resultado, porque todo lo que se gasta en bienes finales es ingreso para alguien."
+    },
+    {
+     "titulo": "PIB, PNB e ingreso nacional",
+     "texto": "• **PNB (o INB)** = PIB + ingreso neto de factores del exterior.\n• PIB **neto** = PIB − depreciación.\nEn México, el INEGI publica el PIB trimestral dentro del Sistema de Cuentas Nacionales."
+    }
+   ],
+   "clave": [
+    "Solo bienes y servicios finales, producidos en el periodo y dentro del país.",
+    "PIB = C + I + G + (X − M).",
+    "G no incluye transferencias.",
+    "Los tres enfoques dan el mismo resultado."
+   ],
+   "ejemplo": {
+    "enunciado": "Un agricultor vende trigo a un molino en 30; el molino vende harina a una panadería en 50; la panadería vende pan a los hogares en 90. ¿Cuál es la aportación al PIB?",
+    "pasos": [
+     "Enfoque del gasto: solo cuenta el bien final, el pan: 90.",
+     "Enfoque del valor agregado: agricultor 30 − 0 = 30; molino 50 − 30 = 20; panadería 90 − 50 = 40.",
+     "Suma de valores agregados: 30 + 20 + 40 = 90. Ambos enfoques coinciden.",
+     "Sumar 30 + 50 + 90 = 170 contaría dos veces el trigo y la harina."
+    ],
+    "solucion": "Enfoque del gasto: solo cuenta el bien final, el pan: 90. Enfoque del valor agregado: agricultor 30 − 0 = 30; molino 50 − 30 = 20; panadería 90 − 50 = 40. Suma de valores agregados: 30 + 20 + 40 = 90. Ambos enfoques coinciden. Sumar 30 + 50 + 90 = 170 contaría dos veces el trigo y la harina."
+   },
+   "errores": [
+    "Sumar el valor de los bienes intermedios.",
+    "Incluir las transferencias del gobierno en G.",
+    "Contar la venta de bienes usados o de acciones como producción."
+   ],
+   "comprueba": [
+    {
+     "a": "La compra de una casa nueva por una familia se registra como inversión.",
+     "v": true,
+     "por": "La vivienda nueva forma parte de la inversión, no del consumo."
+    },
+    {
+     "a": "Las pensiones que paga el gobierno se incluyen en G.",
+     "v": false,
+     "por": "Son transferencias: no pagan una producción."
+    },
+    {
+     "a": "La compra de acciones de una empresa aumenta el PIB.",
+     "v": false,
+     "por": "Es un intercambio de activos financieros, no producción."
+    },
+    {
+     "a": "El PIB por el enfoque del ingreso suma salarios, excedente de operación e impuestos netos a la producción.",
+     "v": true,
+     "por": "Es la forma en que se reparte el valor de lo producido."
+    }
+   ],
+   "simple": [
+    "El PIB es el valor de todo lo que se produjo en el país en un periodo, contado una sola vez (solo bienes finales).",
+    "Se puede medir de tres formas y da lo mismo: sumando lo que se gastó, sumando el valor que agregó cada empresa o sumando los ingresos que se pagaron."
+   ],
+   "vida_real": {
+    "titulo": "Del trigo al pan",
+    "texto": "El agricultor vende trigo en $10, el molinero lo vuelve harina y la vende en $25, el panadero vende el pan en $40. El PIB no es 10 + 25 + 40 = 75: es 40, el valor del bien final. Por valor agregado: 10 + 15 + 15 = 40. Mismo resultado."
+   }
+  },
+  {
+   "tema": "pib-real",
+   "titulo": "PIB real, deflactor y crecimiento",
+   "objetivo": "Pasar del PIB nominal al real, calcular el deflactor y medir el crecimiento económico, total y por persona.",
+   "secciones": [
+    {
+     "titulo": "Nominal y real",
+     "texto": "• **PIB nominal**: a precios de cada año. Sube si se produce más **o** si suben los precios.\n• **PIB real**: a precios de un **año base**. Solo cambia si cambian las cantidades.\nPor eso el crecimiento se mide con el PIB real."
+    },
+    {
+     "titulo": "El deflactor del PIB",
+     "texto": "**Deflactor = (PIB nominal / PIB real) × 100**.\n• En el año base vale 100.\n• PIB real = PIB nominal / deflactor × 100.\n• Diferencia con el INPC: el deflactor incluye todo lo que se produce en el país (incluida la inversión); el INPC, una canasta fija de consumo que incluye importados."
+    },
+    {
+     "titulo": "Tasas de crecimiento",
+     "texto": "• Tasa anual: (PIBₜ − PIBₜ₋₁)/PIBₜ₋₁ × 100.\n• **Aproximación**: crecimiento real ≈ crecimiento nominal − inflación. Exacta: (1 + g nominal)/(1 + π) − 1.\n• **Crecimiento per cápita** ≈ crecimiento del PIB − crecimiento de la población.\n• Promedio compuesto de n años: (final/inicial)^(1/n) − 1."
+    }
+   ],
+   "clave": [
+    "PIB real = nominal/deflactor × 100.",
+    "Deflactor del año base = 100.",
+    "g real ≈ g nominal − inflación.",
+    "g per cápita ≈ g PIB − g población."
+   ],
+   "ejemplo": {
+    "enunciado": "Una economía produce 10 tortas a 20 pesos en 2023 (año base) y 12 tortas a 25 pesos en 2024. Calcula el PIB real de 2024, el deflactor y el crecimiento real.",
+    "pasos": [
+     "PIB nominal 2024 = 12 × 25 = 300. PIB nominal 2023 = 10 × 20 = 200 (igual al real, por ser año base).",
+     "PIB real 2024 a precios de 2023 = 12 × 20 = 240.",
+     "Deflactor 2024 = 300/240 × 100 = 125: los precios subieron 25 %.",
+     "Crecimiento real = (240 − 200)/200 = 20 %."
+    ],
+    "solucion": "PIB nominal 2024 = 12 × 25 = 300. PIB nominal 2023 = 10 × 20 = 200 (igual al real, por ser año base). PIB real 2024 a precios de 2023 = 12 × 20 = 240. Deflactor 2024 = 300/240 × 100 = 125: los precios subieron 25 %. Crecimiento real = (240 − 200)/200 = 20 %."
+   },
+   "errores": [
+    "Medir el crecimiento con el PIB nominal.",
+    "Restar la inflación al nivel del PIB en lugar de a su tasa.",
+    "Olvidar que el deflactor vale 100 en el año base."
+   ],
+   "comprueba": [
+    {
+     "a": "Si el PIB nominal sube 8 % y el deflactor 5 %, el PIB real sube cerca de 3 %.",
+     "v": true,
+     "por": "Real ≈ nominal − inflación."
+    },
+    {
+     "a": "En el año base el PIB real y el nominal son iguales.",
+     "v": true,
+     "por": "Por eso el deflactor vale 100."
+    },
+    {
+     "a": "Si el PIB crece 2 % y la población 3 %, el PIB per cápita aumenta.",
+     "v": false,
+     "por": "Disminuye cerca de 1 %."
+    },
+    {
+     "a": "El deflactor del PIB incluye los precios de los bienes importados.",
+     "v": false,
+     "por": "Solo incluye bienes producidos en el país."
+    }
+   ],
+   "simple": [
+    "El PIB nominal puede subir solo porque subieron los precios. El PIB real usa los precios de un año fijo para medir si de verdad se produjo más.",
+    "El deflactor te dice cuánto de la subida fue precio: nominal ÷ real × 100."
+   ],
+   "vida_real": {
+    "titulo": "Tu sueldo y la inflación",
+    "texto": "Si tu sueldo sube 5 % pero los precios suben 5 %, en pesos ganas más (nominal), pero compras lo mismo (real). Con el PIB pasa igual."
+   }
+  },
+  {
+   "tema": "indicadores",
+   "titulo": "Inflación, empleo y desempleo",
+   "objetivo": "Calcular la inflación con el INPC, las tasas del mercado laboral y el salario real, y relacionarlas con la actividad económica mediante la ley de Okun.",
+   "secciones": [
+    {
+     "titulo": "Inflación e INPC",
+     "texto": "La **inflación** es el aumento sostenido y generalizado de los precios. En México se mide con el **INPC**, que publica el **INEGI** con una canasta de consumo de los hogares.\n**π = (INPCₜ − INPCₜ₋₁)/INPCₜ₋₁ × 100**.\nEl INPC puede **sobrestimar** el costo de vida: no capta del todo la sustitución entre bienes ni las mejoras de calidad."
+    },
+    {
+     "titulo": "Mercado laboral",
+     "texto": "Con datos de la **ENOE** (INEGI):\n• **PEA** = ocupados + desocupados (los que buscan trabajo).\n• **Tasa de desempleo** = desocupados / PEA.\n• **Tasa de participación** = PEA / población en edad de trabajar.\n• Quien dejó de buscar porque cree que no encontrará es **no económicamente activo** (disponible), no desempleado."
+    },
+    {
+     "titulo": "Tipos de desempleo",
+     "texto": "• **Friccional**: búsqueda temporal.\n• **Estructural**: desajuste entre habilidades y vacantes.\n• **Cíclico**: por recesión.\nLa **tasa natural** = friccional + estructural."
+    },
+    {
+     "titulo": "Salario real y ley de Okun",
+     "texto": "• **Salario real** = salario nominal / índice de precios. Variación ≈ % salario nominal − inflación.\n• **Ley de Okun**: cuando el desempleo sube, el PIB crece menos que su tendencia. Ejemplo: g = 3 % − 2 × Δu."
+    }
+   ],
+   "clave": [
+    "π = variación % del INPC.",
+    "Desempleo = desocupados/PEA.",
+    "Natural = friccional + estructural.",
+    "Salario real ≈ % nominal − inflación."
+   ],
+   "ejemplo": {
+    "enunciado": "La PEA es de 50 millones, hay 47 millones de ocupados y el INPC pasó de 130 a 135.2. El salario nominal subió 7 %. Calcula la tasa de desempleo, la inflación y el cambio del salario real.",
+    "pasos": [
+     "Desocupados = 50 − 47 = 3 millones; tasa de desempleo = 3/50 = 6 %.",
+     "Inflación = (135.2 − 130)/130 = 4 %.",
+     "Salario real: 1.07/1.04 − 1 = 2.9 % (aproximación: 7 − 4 = 3 %)."
+    ],
+    "solucion": "Desocupados = 50 − 47 = 3 millones; tasa de desempleo = 3/50 = 6 %. Inflación = (135.2 − 130)/130 = 4 %. Salario real: 1.07/1.04 − 1 = 2.9 % (aproximación: 7 − 4 = 3 %)."
+   },
+   "errores": [
+    "Dividir los desocupados entre la población total o entre los ocupados.",
+    "Contar a los desalentados como desempleados.",
+    "Leer la diferencia de puntos del índice como si fuera la inflación."
+   ],
+   "comprueba": [
+    {
+     "a": "La tasa de desempleo se calcula sobre la población económicamente activa.",
+     "v": true,
+     "por": "Desocupados entre PEA."
+    },
+    {
+     "a": "Una tasa de desempleo de cero es la tasa natural.",
+     "v": false,
+     "por": "Siempre hay desempleo friccional y estructural."
+    },
+    {
+     "a": "Si el salario nominal sube menos que la inflación, el salario real baja.",
+     "v": true,
+     "por": "El poder de compra disminuye."
+    },
+    {
+     "a": "El desempleo cíclico aparece cuando la economía está en auge.",
+     "v": false,
+     "por": "Aparece en las recesiones."
+    }
+   ],
+   "simple": [
+    "La inflación es cuánto suben los precios en general (la mide el INPC). El desempleo es el porcentaje de quienes buscan trabajo y no lo encuentran (lo mide la ENOE). La ley de Okun dice que cuando sube el desempleo, baja el PIB."
+   ],
+   "vida_real": {
+    "titulo": "En la tienda de la esquina",
+    "texto": "Si la misma despensa que costaba $1,000 hoy cuesta $1,040, hubo 4 % de inflación en tu despensa. El INPC hace eso con una canasta de cientos de productos."
+   }
+  },
+  {
+   "tema": "balanza",
+   "titulo": "Balanza de pagos y tipo de cambio",
+   "objetivo": "Clasificar las transacciones de la balanza de pagos, relacionar la cuenta corriente con el ahorro y la inversión, y medir el tipo de cambio nominal y real.",
+   "secciones": [
+    {
+     "titulo": "Estructura de la balanza de pagos",
+     "texto": "La publica **Banxico** y registra las transacciones con el exterior:\n• **Cuenta corriente**: bienes (balanza comercial), servicios, **ingreso primario** (utilidades e intereses) e **ingreso secundario** (remesas).\n• **Cuenta de capital**: transferencias de capital.\n• **Cuenta financiera**: inversión extranjera directa, de cartera, otra inversión y **reservas**.\nPor partida doble, todo suma cero (más errores y omisiones): un déficit en cuenta corriente se financia con entradas en la cuenta financiera."
+    },
+    {
+     "titulo": "Ahorro, inversión y cuenta corriente",
+     "texto": "**CC = S − I**. Si un país invierte más de lo que ahorra, pide prestado al exterior y tiene déficit en cuenta corriente.\nTambién: CC = (ahorro privado − inversión) + (T − G)."
+    },
+    {
+     "titulo": "Tipo de cambio nominal y real",
+     "texto": "• **Nominal (E)**: pesos por dólar. Si sube, el peso se **deprecia**.\n• **Real**: e = E × P*/P. Mide cuántos bienes extranjeros se cambian por uno nacional. Si e sube, los bienes mexicanos se abaratan y mejora la competitividad.\n• **PPC**: a largo plazo, %ΔE ≈ π − π*."
+    },
+    {
+     "titulo": "Tipo de cambio y comercio",
+     "texto": "Una depreciación real tiende a aumentar las exportaciones netas si se cumple **Marshall-Lerner** (la suma de elasticidades supera 1). Al principio puede empeorar la balanza (**curva J**)."
+    }
+   ],
+   "clave": [
+    "Remesas: cuenta corriente (ingreso secundario).",
+    "IED: cuenta financiera.",
+    "CC = S − I.",
+    "e = E·P*/P; sube E = depreciación."
+   ],
+   "ejemplo": {
+    "enunciado": "Un país tiene exportaciones de 500, importaciones de 540, recibe remesas por 60 y paga intereses al exterior por 30. ¿Cuál es su cuenta corriente y cómo se financia?",
+    "pasos": [
+     "Balanza comercial = 500 − 540 = −40.",
+     "Ingreso secundario (remesas) = +60; ingreso primario (intereses) = −30.",
+     "Cuenta corriente = −40 + 60 − 30 = −10: déficit de 10.",
+     "Se financia con una entrada neta de 10 en la cuenta financiera (inversión extranjera, préstamos o uso de reservas)."
+    ],
+    "solucion": "Balanza comercial = 500 − 540 = −40. Ingreso secundario (remesas) = +60; ingreso primario (intereses) = −30. Cuenta corriente = −40 + 60 − 30 = −10: déficit de 10. Se financia con una entrada neta de 10 en la cuenta financiera (inversión extranjera, préstamos o uso de reservas)."
+   },
+   "errores": [
+    "Registrar las remesas en la cuenta financiera.",
+    "Decir que el peso se apreció cuando el tipo de cambio sube.",
+    "Pensar que la balanza de pagos puede quedar en déficit en su conjunto."
+   ],
+   "comprueba": [
+    {
+     "a": "Las remesas se registran en la cuenta corriente.",
+     "v": true,
+     "por": "Son ingreso secundario: transferencias sin contrapartida."
+    },
+    {
+     "a": "Si el tipo de cambio pasa de 18 a 20 pesos por dólar, el peso se aprecia.",
+     "v": false,
+     "por": "Se deprecia: se necesitan más pesos por dólar."
+    },
+    {
+     "a": "Un país que invierte más de lo que ahorra tiene déficit en cuenta corriente.",
+     "v": true,
+     "por": "CC = S − I < 0."
+    },
+    {
+     "a": "La inversión extranjera directa se registra en la cuenta corriente.",
+     "v": false,
+     "por": "Va en la cuenta financiera."
+    }
+   ],
+   "simple": [
+    "La balanza de pagos es el estado de cuenta del país con el resto del mundo. Dentro está la cuenta corriente (mercancías, servicios, rentas y remesas) y dentro de ella la balanza comercial (solo mercancías)."
+   ],
+   "vida_real": {
+    "titulo": "Remesas y autos",
+    "texto": "Los autos que México exporta van en la balanza comercial. El dinero que tu tío manda desde Estados Unidos (remesa) va en la cuenta corriente, pero no en la comercial. Una fábrica que construye una empresa extranjera va en la cuenta financiera."
+   },
+   "diagrama": {
+    "tipo": "balanza"
+   }
+  },
+  {
+   "tema": "oa-da",
+   "titulo": "Oferta y demanda agregadas",
+   "objetivo": "Usar el modelo de oferta y demanda agregadas para explicar las fluctuaciones de corto plazo y distinguir los horizontes de corto, mediano y largo plazo.",
+   "secciones": [
+    {
+     "titulo": "Fluctuaciones y horizontes",
+     "texto": "• **Corto plazo**: precios y salarios rígidos; la **demanda** determina la producción.\n• **Mediano plazo**: precios y salarios se ajustan; la producción regresa a su nivel **potencial**.\n• **Largo plazo**: lo determinan la tecnología, el capital y el trabajo (modelos de crecimiento).\nEn una **recesión** cae el PIB real, sube el desempleo y bajan la inversión y el consumo."
+    },
+    {
+     "titulo": "Demanda agregada",
+     "texto": "La **DA** tiene pendiente negativa: un nivel de precios mayor reduce los saldos reales de dinero, sube la tasa de interés y baja el gasto. Se deriva del modelo IS-LM.\nLa desplazan: gasto público, impuestos, oferta monetaria, confianza, exportaciones."
+    },
+    {
+     "titulo": "Oferta agregada",
+     "texto": "• **OACP** (corto plazo): pendiente positiva, por precios rígidos.\n• **OALP** (largo plazo): **vertical** en el producto potencial. El dinero es **neutral** en el largo plazo: más dinero solo sube precios."
+    },
+    {
+     "titulo": "Choques y enfoques",
+     "texto": "• **Choque de demanda** negativo: baja Y y bajan los precios; con el tiempo los precios ajustan y Y regresa al potencial.\n• **Choque de oferta** negativo (petróleo): **estanflación**: sube la inflación y baja la producción.\n• **Keynesiano**: precios rígidos, la política de estabilización ayuda. **Neoclásico**: precios flexibles; la economía se ajusta sola y la política solo afecta precios."
+    }
+   ],
+   "clave": [
+    "DA con pendiente negativa; OALP vertical.",
+    "Choque de oferta negativo → estanflación.",
+    "Largo plazo: el dinero es neutral."
+   ],
+   "ejemplo": {
+    "enunciado": "La economía está en su producto potencial. Cae la confianza de los consumidores. Describe qué pasa en el corto y en el largo plazo.",
+    "pasos": [
+     "La DA se desplaza a la izquierda.",
+     "Corto plazo: sobre la OACP, bajan la producción y el nivel de precios; sube el desempleo.",
+     "Con el tiempo, salarios y precios bajan, la OACP se desplaza a la derecha.",
+     "Largo plazo: la producción regresa al potencial con un nivel de precios menor. La política fiscal o monetaria podría acelerar la recuperación."
+    ],
+    "solucion": "La DA se desplaza a la izquierda. Corto plazo: sobre la OACP, bajan la producción y el nivel de precios; sube el desempleo. Con el tiempo, salarios y precios bajan, la OACP se desplaza a la derecha. Largo plazo: la producción regresa al potencial con un nivel de precios menor. La política fiscal o monetaria podría acelerar la recuperación."
+   },
+   "errores": [
+    "Confundir un choque de oferta con uno de demanda.",
+    "Creer que la OALP tiene pendiente positiva.",
+    "Pensar que más dinero aumenta la producción de forma permanente."
+   ],
+   "comprueba": [
+    {
+     "a": "En el corto plazo, una caída de la demanda agregada reduce la producción.",
+     "v": true,
+     "por": "Con precios rígidos, la demanda determina la producción."
+    },
+    {
+     "a": "La curva de oferta agregada de largo plazo es horizontal.",
+     "v": false,
+     "por": "Es vertical en el producto potencial."
+    },
+    {
+     "a": "Un alza fuerte del precio del petróleo puede causar estanflación.",
+     "v": true,
+     "por": "Desplaza la OACP a la izquierda: sube π y baja Y."
+    },
+    {
+     "a": "Según el enfoque neoclásico, la política monetaria cambia la producción en el largo plazo.",
+     "v": false,
+     "por": "Solo afecta el nivel de precios."
+    }
+   ],
+   "simple": [
+    "La demanda agregada es todo lo que el país quiere comprar; la oferta agregada, todo lo que las empresas quieren producir. Donde se cruzan está el equilibrio de corto plazo.",
+    "La línea vertical es lo que se produce con pleno empleo. Si el equilibrio queda a su izquierda falta producción (brecha recesiva); si queda a la derecha, sobra demanda y suben los precios (brecha inflacionaria)."
+   ],
+   "vida_real": {
+    "titulo": "2009 y 2020",
+    "texto": "En 2009 la crisis financiera hizo que la gente y las empresas dejaran de gastar: la DA se fue a la izquierda. En 2020 la pandemia además cerró fábricas: se movieron la DA y la OA al mismo tiempo."
+   },
+   "interactivo": "oa-da"
+  },
+  {
+   "tema": "consumo",
+   "titulo": "Modelo keynesiano y multiplicador del gasto",
+   "objetivo": "Calcular el equilibrio de la cruz keynesiana y los multiplicadores del gasto, de los impuestos y del presupuesto equilibrado, en economía cerrada y abierta.",
+   "secciones": [
+    {
+     "titulo": "La cruz keynesiana",
+     "texto": "Supone precios fijos. El gasto planeado es **E = C + I + G** (+ X − M) y el equilibrio está donde **Y = E**.\nFunción consumo: **C = a + c(Y − T)**, donde c es la **propensión marginal a consumir (PMgC)** y 1 − c la de ahorrar."
+    },
+    {
+     "titulo": "Multiplicadores",
+     "texto": "• Gasto: **1/(1 − c)**.\n• Impuestos de suma fija: **−c/(1 − c)**.\n• Presupuesto equilibrado (ΔG = ΔT): **1**.\n• Con impuesto proporcional t: 1/[1 − c(1 − t)].\n• Economía abierta con propensión a importar m: 1/(1 − c + m).\nCuanto mayor la PMgC, mayor el multiplicador; impuestos proporcionales e importaciones lo reducen."
+    },
+    {
+     "titulo": "Keynesianos y neoclásicos",
+     "texto": "• **Keynesiano**: la demanda determina la producción en el corto plazo; puede haber desempleo involuntario; la política fiscal es eficaz.\n• **Neoclásico**: precios flexibles, ley de Say, pleno empleo; la política fiscal desplaza al gasto privado.\n• **Paradoja del ahorro**: si todos ahorran más, cae el ingreso y el ahorro total puede no subir."
+    }
+   ],
+   "clave": [
+    "Y = C + I + G (+ X − M).",
+    "Multiplicador del gasto = 1/(1 − c).",
+    "Impuestos: −c/(1 − c). Presupuesto equilibrado: 1."
+   ],
+   "ejemplo": {
+    "enunciado": "C = 100 + 0.8(Y − T), I = 200, G = 300, T = 250. Calcula el equilibrio y el efecto de aumentar G en 50.",
+    "pasos": [
+     "Y = 100 + 0.8(Y − 250) + 200 + 300 = 400 + 0.8Y → 0.2Y = 400 → Y = 2,000.",
+     "Multiplicador del gasto = 1/(1 − 0.8) = 5.",
+     "ΔY = 5 × 50 = 250 → nuevo Y = 2,250.",
+     "Si el aumento de 50 se financiara con impuestos, ΔY = 50 (multiplicador del presupuesto equilibrado)."
+    ],
+    "solucion": "Y = 100 + 0.8(Y − 250) + 200 + 300 = 400 + 0.8Y → 0.2Y = 400 → Y = 2,000. Multiplicador del gasto = 1/(1 − 0.8) = 5. ΔY = 5 × 50 = 250 → nuevo Y = 2,250. Si el aumento de 50 se financiara con impuestos, ΔY = 50 (multiplicador del presupuesto equilibrado)."
+   },
+   "errores": [
+    "Usar 1/c en lugar de 1/(1 − c).",
+    "Olvidar que el multiplicador de impuestos es negativo y menor en valor absoluto.",
+    "Aplicar el multiplicador de economía cerrada en una economía abierta."
+   ],
+   "comprueba": [
+    {
+     "a": "Con PMgC = 0.75, el multiplicador del gasto es 4.",
+     "v": true,
+     "por": "1/(1 − 0.75) = 4."
+    },
+    {
+     "a": "El multiplicador de los impuestos es mayor en valor absoluto que el del gasto.",
+     "v": false,
+     "por": "Es menor: parte del recorte de impuestos se ahorra."
+    },
+    {
+     "a": "Las importaciones reducen el multiplicador del gasto.",
+     "v": true,
+     "por": "Parte del gasto se va al exterior."
+    },
+    {
+     "a": "Según la paradoja del ahorro, ahorrar más siempre aumenta el ahorro total.",
+     "v": false,
+     "por": "Puede no aumentarlo porque baja el ingreso."
+    }
+   ],
+   "simple": [
+    "Keynes dice que consumes según lo que ganas hoy. Friedman, según lo que esperas ganar normalmente. Modigliani, según toda tu vida (ahorras al trabajar, gastas al jubilarte).",
+    "El multiplicador explica por qué un peso de gasto público puede subir el ingreso en más de un peso."
+   ],
+   "vida_real": {
+    "titulo": "El efecto dominó del gasto",
+    "texto": "El gobierno le paga $100 a un albañil. Él gasta $80 en la fonda; la dueña gasta $64 en el mercado; el del mercado gasta $51… Si sumas todas las rondas, el ingreso total subió $500. Eso es un multiplicador de 5 con PMC = 0.8."
+   },
+   "interactivo": "multiplicador"
+  },
+  {
+   "tema": "is-lm",
+   "titulo": "Modelo IS-LM: política fiscal y monetaria",
+   "objetivo": "Calcular el producto y la tasa de interés de equilibrio en el modelo IS-LM y evaluar los efectos de la política fiscal y monetaria.",
+   "secciones": [
+    {
+     "titulo": "Curva IS",
+     "texto": "Equilibrio del **mercado de bienes**: Y = C(Y − T) + I(r) + G. Pendiente **negativa**: una tasa de interés mayor reduce la inversión y la producción.\nSe desplaza a la derecha con más G, menos T o más confianza."
+    },
+    {
+     "titulo": "Curva LM",
+     "texto": "Equilibrio del **mercado de dinero**: M/P = L(Y, r). Pendiente **positiva**: un ingreso mayor aumenta la demanda de dinero y, con oferta fija, sube la tasa.\nSe desplaza a la derecha si aumenta la oferta de dinero."
+    },
+    {
+     "titulo": "Políticas",
+     "texto": "• **Fiscal expansiva**: IS a la derecha; suben Y y r. El alza de r reduce la inversión: **efecto desplazamiento** (crowding out).\n• **Monetaria expansiva**: LM a la derecha; sube Y y baja r.\n• **Casos extremos**: LM horizontal (trampa de la liquidez) → la monetaria no funciona y la fiscal sí; LM vertical → la fiscal no funciona; IS muy plana → la monetaria es muy eficaz."
+    },
+    {
+     "titulo": "Cómo resolverlo",
+     "texto": "1) Escribe la IS como Y en función de r. 2) Escribe la LM igual. 3) Iguala y despeja r. 4) Sustituye para obtener Y.\nPara una política, mueve la curva que corresponda y repite."
+    }
+   ],
+   "clave": [
+    "IS: mercado de bienes, pendiente negativa.",
+    "LM: mercado de dinero, pendiente positiva.",
+    "Fiscal expansiva: ↑Y, ↑r. Monetaria expansiva: ↑Y, ↓r."
+   ],
+   "ejemplo": {
+    "enunciado": "IS: Y = 2,000 − 100r. LM: Y = 1,000 + 150r. Calcula el equilibrio y el efecto de una política monetaria que lleva la LM a Y = 1,250 + 150r.",
+    "pasos": [
+     "Igualamos: 2,000 − 100r = 1,000 + 150r → 1,000 = 250r → r = 4. Y = 2,000 − 400 = 1,600.",
+     "Con la nueva LM: 2,000 − 100r = 1,250 + 150r → 750 = 250r → r = 3.",
+     "Y = 2,000 − 300 = 1,700.",
+     "La política monetaria expansiva bajó la tasa de 4 a 3 y subió la producción de 1,600 a 1,700."
+    ],
+    "solucion": "Igualamos: 2,000 − 100r = 1,000 + 150r → 1,000 = 250r → r = 4. Y = 2,000 − 400 = 1,600. Con la nueva LM: 2,000 − 100r = 1,250 + 150r → 750 = 250r → r = 3. Y = 2,000 − 300 = 1,700. La política monetaria expansiva bajó la tasa de 4 a 3 y subió la producción de 1,600 a 1,700."
+   },
+   "errores": [
+    "Desplazar la IS cuando cambia la oferta monetaria.",
+    "Olvidar el efecto desplazamiento al analizar la política fiscal.",
+    "Decir que la política monetaria funciona en la trampa de la liquidez."
+   ],
+   "comprueba": [
+    {
+     "a": "Una política fiscal expansiva sube la tasa de interés en el modelo IS-LM.",
+     "v": true,
+     "por": "Aumenta la demanda de dinero."
+    },
+    {
+     "a": "Una política monetaria expansiva desplaza la IS.",
+     "v": false,
+     "por": "Desplaza la LM."
+    },
+    {
+     "a": "En la trampa de la liquidez la política fiscal es eficaz.",
+     "v": true,
+     "por": "No hay efecto desplazamiento porque la tasa no sube."
+    },
+    {
+     "a": "Con una LM vertical, la política fiscal aumenta mucho la producción.",
+     "v": false,
+     "por": "El desplazamiento es total."
+    }
+   ],
+   "simple": [
+    "IS-LM junta dos mercados en una gráfica: el de bienes (IS) y el del dinero (LM). Donde se cruzan se determinan juntos el ingreso y la tasa de interés.",
+    "Política fiscal → mueve la IS. Política monetaria → mueve la LM."
+   ],
+   "vida_real": {
+    "titulo": "Dos palancas del gobierno",
+    "texto": "Si Hacienda gasta más en carreteras, la IS va a la derecha: sube el ingreso y también la tasa de interés. Si Banxico baja la tasa (más dinero), la LM va a la derecha: sube el ingreso y baja la tasa."
+   }
+  },
+  {
+   "tema": "politica",
+   "titulo": "Política fiscal, déficit y deuda",
+   "objetivo": "Determinar el efecto de la intervención del Estado mediante la política fiscal, calcular el balance público y la sostenibilidad de la deuda, y entender la curva de Phillips.",
+   "secciones": [
+    {
+     "titulo": "Política fiscal",
+     "texto": "La conduce la **SHCP** con ingresos (impuestos) y gasto.\n• **Contracíclica**: expandir en recesión, contraer en auge.\n• **Estabilizadores automáticos**: impuestos progresivos y transferencias que se ajustan solos con el ciclo.\n• **Rezagos**: de reconocimiento, de decisión y de efecto."
+    },
+    {
+     "titulo": "Déficit y deuda",
+     "texto": "• **Déficit fiscal**: gasto > ingresos.\n• **Balance primario**: excluye el pago de intereses.\n• La razón deuda/PIB se estabiliza si el superávit primario = **(r − g) × deuda/PIB**.\n• Riesgos de un déficit sostenido: más deuda, tasas más altas, desplazamiento de la inversión y, si se financia con emisión, inflación.\n• **Equivalencia ricardiana**: un recorte de impuestos financiado con deuda no cambia el consumo si los hogares anticipan impuestos futuros."
+    },
+    {
+     "titulo": "Curva de Phillips",
+     "texto": "• Corto plazo: relación **inversa** entre inflación y desempleo.\n• **Friedman y Phelps**: en el largo plazo, con expectativas ajustadas, es **vertical** en la tasa natural.\n• Combinar política fiscal y monetaria expansivas da un impulso fuerte, pero con riesgo de inflación."
+    }
+   ],
+   "clave": [
+    "Balance primario = ingresos − gasto sin intereses.",
+    "Deuda estable si superávit primario = (r − g)·d.",
+    "Phillips: inversa en el corto plazo, vertical en el largo."
+   ],
+   "ejemplo": {
+    "enunciado": "Un país tiene deuda de 60 % del PIB, tasa real de 6 % y crecimiento real de 2 %. Su balance primario es de 1 % del PIB. ¿Sube o baja la razón deuda/PIB?",
+    "pasos": [
+     "Superávit primario necesario = (0.06 − 0.02) × 60 = 2.4 % del PIB.",
+     "El país solo tiene 1 % de superávit primario.",
+     "Le faltan 1.4 puntos: la razón deuda/PIB sube cerca de 1.4 puntos por año.",
+     "Para estabilizarla necesita más ingresos, menos gasto o mayor crecimiento."
+    ],
+    "solucion": "Superávit primario necesario = (0.06 − 0.02) × 60 = 2.4 % del PIB. El país solo tiene 1 % de superávit primario. Le faltan 1.4 puntos: la razón deuda/PIB sube cerca de 1.4 puntos por año. Para estabilizarla necesita más ingresos, menos gasto o mayor crecimiento."
+   },
+   "errores": [
+    "Confundir el balance primario con el total.",
+    "Pensar que la curva de Phillips de largo plazo permite bajar el desempleo con más inflación.",
+    "Creer que la política fiscal actúa sin rezagos."
+   ],
+   "comprueba": [
+    {
+     "a": "Los estabilizadores automáticos actúan sin que el Congreso apruebe nuevas medidas.",
+     "v": true,
+     "por": "Se ajustan solos con el ciclo."
+    },
+    {
+     "a": "El balance primario incluye el pago de intereses de la deuda.",
+     "v": false,
+     "por": "Lo excluye."
+    },
+    {
+     "a": "Si r > g y no hay superávit primario, la razón deuda/PIB crece.",
+     "v": true,
+     "por": "Los intereses aumentan la deuda más rápido que el PIB."
+    },
+    {
+     "a": "La curva de Phillips de largo plazo tiene pendiente negativa.",
+     "v": false,
+     "por": "Es vertical en la tasa natural."
+    }
+   ],
+   "simple": [
+    "La política fiscal es lo que hace Hacienda (gasto e impuestos). La monetaria es lo que hace Banxico (tasa de interés y dinero). Cuál funciona mejor depende del tipo de cambio: con tipo fijo, la fiscal; con tipo flexible, la monetaria (Mundell-Fleming)."
+   ],
+   "vida_real": {
+    "titulo": "Banxico y tu crédito",
+    "texto": "Cuando Banxico sube la tasa para controlar la inflación, tu tarjeta y los créditos de auto se encarecen, la gente gasta menos y los precios se calman."
+   }
+  },
+  {
+   "tema": "crecimiento",
+   "titulo": "Medición del crecimiento y función de producción",
+   "objetivo": "Medir el crecimiento de largo plazo, usar la regla del 70 y descomponer el crecimiento en capital, trabajo y productividad total de los factores.",
+   "secciones": [
+    {
+     "titulo": "Por qué importa el crecimiento",
+     "texto": "Pequeñas diferencias en la tasa de crecimiento, sostenidas por décadas, producen enormes diferencias de nivel de vida, por el efecto del **interés compuesto**.\n**Regla del 70**: años para duplicar ≈ 70 / tasa de crecimiento (en %)."
+    },
+    {
+     "titulo": "La función de producción",
+     "texto": "Y = A·F(K, L). Con rendimientos constantes a escala se escribe por trabajador: **y = A·f(k)**, donde k = K/L.\nEjemplo Cobb-Douglas: Y = A·K^α·L^(1−α) → y = A·k^α.\nEl capital tiene **rendimientos marginales decrecientes**: cada unidad extra de k aumenta y cada vez menos. Por eso acumular capital no basta para crecer indefinidamente."
+    },
+    {
+     "titulo": "Contabilidad del crecimiento",
+     "texto": "**gY = gA + α·gK + (1 − α)·gL**.\nEl término **gA** es la **productividad total de los factores** (residuo de Solow): la parte del crecimiento que no explican los factores, asociada a tecnología, organización e instituciones."
+    },
+    {
+     "titulo": "Crecimiento y desarrollo",
+     "texto": "El crecimiento es el aumento del producto; el **desarrollo** incluye salud, educación, distribución y sostenibilidad."
+    }
+   ],
+   "clave": [
+    "Años para duplicar ≈ 70/g.",
+    "y = f(k) con rendimientos decrecientes del capital.",
+    "gA = gY − α·gK − (1 − α)·gL."
+   ],
+   "ejemplo": {
+    "enunciado": "Un país crece 5 %, su capital 6 % y su fuerza laboral 1.5 %. La participación del capital es 1/3. ¿Cuánto aporta cada fuente al crecimiento? ¿En cuántos años se duplicaría su PIB?",
+    "pasos": [
+     "Aporte del capital: (1/3) × 6 = 2 puntos.",
+     "Aporte del trabajo: (2/3) × 1.5 = 1 punto.",
+     "PTF: 5 − 2 − 1 = 2 puntos (40 % del crecimiento).",
+     "Regla del 70: 70/5 = 14 años para duplicar el PIB."
+    ],
+    "solucion": "Aporte del capital: (1/3) × 6 = 2 puntos. Aporte del trabajo: (2/3) × 1.5 = 1 punto. PTF: 5 − 2 − 1 = 2 puntos (40 % del crecimiento). Regla del 70: 70/5 = 14 años para duplicar el PIB."
+   },
+   "errores": [
+    "No ponderar el crecimiento de los factores por su participación.",
+    "Creer que acumular capital sostiene el crecimiento para siempre.",
+    "Usar 70/g con g en decimales (0.05) en lugar de porcentaje (5)."
+   ],
+   "comprueba": [
+    {
+     "a": "Con crecimiento de 7 % anual, el PIB se duplica en unos 10 años.",
+     "v": true,
+     "por": "70/7 = 10."
+    },
+    {
+     "a": "El residuo de Solow mide el crecimiento del capital.",
+     "v": false,
+     "por": "Mide la productividad total de los factores."
+    },
+    {
+     "a": "Los rendimientos marginales del capital son decrecientes en la función de producción neoclásica.",
+     "v": true,
+     "por": "Cada unidad adicional rinde menos."
+    },
+    {
+     "a": "Crecimiento y desarrollo económico significan lo mismo.",
+     "v": false,
+     "por": "El desarrollo es más amplio."
+    }
+   ],
+   "simple": [
+    "Crecer es producir más cada año. La regla del 70 te dice en cuántos años se duplica algo: 70 entre la tasa de crecimiento."
+   ],
+   "vida_real": {
+    "titulo": "Dos Méxicos",
+    "texto": "Creciendo 6.05 % al año, como en 1934–1982, el PIB se duplicaba en unos 12 años. Creciendo 1.94 %, como en 1983–2020, tarda unos 36 años. Una generación de diferencia."
+   },
+   "interactivo": "regla70"
+  },
+  {
+   "tema": "solow",
+   "titulo": "Modelo de Solow",
+   "objetivo": "Calcular el estado estacionario del modelo de Solow, la regla de oro y analizar los efectos del ahorro, la población y la tecnología.",
+   "secciones": [
+    {
+     "titulo": "Dinámica del capital",
+     "texto": "Ecuación central: **Δk = s·f(k) − (n + δ)k**.\n• s·f(k): inversión por trabajador.\n• (n + δ)k: inversión necesaria para reponer la depreciación y equipar a los nuevos trabajadores.\nSi la inversión supera a la reposición, k crece; si no, baja."
+    },
+    {
+     "titulo": "Estado estacionario",
+     "texto": "Donde **s·f(k*) = (n + δ)k***. Ahí k, y y c por trabajador son constantes.\nCon y = k^α: k* = [s/(n + δ)]^(1/(1−α)). Con y = √k: √k* = s/(n + δ).\nConsumo por trabajador: c* = (1 − s)·y*."
+    },
+    {
+     "titulo": "Efectos de los parámetros",
+     "texto": "• Más **ahorro**: mayor k* e y* (efecto en **nivel**, no en la tasa de largo plazo).\n• Más **población**: menor k* e y*.\n• Solo el **progreso tecnológico** (g) permite que el ingreso por persona crezca de forma sostenida; en estado estacionario, y crece a la tasa g y Y a n + g."
+    },
+    {
+     "titulo": "Regla de oro",
+     "texto": "Nivel de capital que **maximiza el consumo** en estado estacionario: **PMgK = n + δ**. Si el ahorro es mayor que el de la regla de oro hay exceso de capital (ineficiencia dinámica)."
+    }
+   ],
+   "clave": [
+    "Estado estacionario: s·f(k) = (n + δ)k.",
+    "Más ahorro: más nivel, no más crecimiento de largo plazo.",
+    "Regla de oro: f′(k) = n + δ."
+   ],
+   "ejemplo": {
+    "enunciado": "Con y = √k, s = 0.3, n = 0.02 y δ = 0.08, calcula k*, y* y c*. ¿Qué pasa si s sube a 0.4?",
+    "pasos": [
+     "√k* = s/(n + δ) = 0.3/0.1 = 3 → k* = 9.",
+     "y* = √9 = 3 y c* = (1 − 0.3) × 3 = 2.1.",
+     "Con s = 0.4: √k* = 4 → k* = 16, y* = 4 y c* = 0.6 × 4 = 2.4.",
+     "El ahorro mayor eleva el nivel de ingreso, pero en el nuevo estado estacionario el ingreso por persona vuelve a crecer solo a la tasa de la tecnología."
+    ],
+    "solucion": "√k* = s/(n + δ) = 0.3/0.1 = 3 → k* = 9. y* = √9 = 3 y c* = (1 − 0.3) × 3 = 2.1. Con s = 0.4: √k* = 4 → k* = 16, y* = 4 y c* = 0.6 × 4 = 2.4. El ahorro mayor eleva el nivel de ingreso, pero en el nuevo estado estacionario el ingreso por persona vuelve a crecer solo a la tasa de la tecnología."
+   },
+   "errores": [
+    "Pensar que más ahorro eleva para siempre la tasa de crecimiento.",
+    "Olvidar sumar n a la depreciación.",
+    "Confundir k* con y*."
+   ],
+   "comprueba": [
+    {
+     "a": "En el estado estacionario de Solow sin tecnología, el ingreso por trabajador es constante.",
+     "v": true,
+     "por": "k, y y c no cambian."
+    },
+    {
+     "a": "Una tasa de ahorro mayor eleva permanentemente la tasa de crecimiento.",
+     "v": false,
+     "por": "Eleva el nivel; el crecimiento de largo plazo depende de g."
+    },
+    {
+     "a": "Un aumento del crecimiento de la población reduce k*.",
+     "v": true,
+     "por": "El capital se reparte entre más trabajadores."
+    },
+    {
+     "a": "La regla de oro maximiza la producción por trabajador.",
+     "v": false,
+     "por": "Maximiza el consumo por trabajador."
+    }
+   ],
+   "simple": [
+    "Ahorrar e invertir aumenta las máquinas por trabajador, pero cada máquina extra rinde menos y además se desgastan. Llega un punto en que lo que inviertes solo alcanza para reponer lo desgastado: el estado estacionario.",
+    "Para seguir creciendo después de ese punto se necesita tecnología."
+   ],
+   "vida_real": {
+    "titulo": "La taquería que solo compra planchas",
+    "texto": "La primera plancha extra duplica la producción; la décima casi no ayuda porque no hay quién las atienda. Lo que de verdad multiplica la producción es una mejor forma de hacer tacos (tecnología)."
+   },
+   "interactivo": "solow"
+  }
+ ],
+ "formulas": [
+  {
+   "id": "F-MAC-02",
+   "nombre": "PIB real y deflactor",
+   "expresion": "PIB real = Σ Q_t × P_base;  Deflactor = (PIB nominal / PIB real) × 100",
+   "variables": "Q_t: cantidades del año; P_base: precios del año base",
+   "ejemplo": "Nominal 2,530 y real 2,200 → deflactor = 115.",
+   "tema": "pib-real",
+   "palabras": "El deflactor mide cuánto han subido los precios respecto al año base. El PIB real quita ese efecto.",
+   "truco": "Nominal \"inflado\" ÷ deflactor = real."
+  },
+  {
+   "id": "F-MAC-03",
+   "nombre": "Tasa de crecimiento",
+   "expresion": "g = (X_t − X_t−1) / X_t−1 × 100",
+   "variables": "X: PIB real, INPC (inflación) o cualquier variable",
+   "ejemplo": "PIB real de 100 a 103 → g = 3 %. Per cápita ≈ g del PIB − g de la población.",
+   "tema": "pib-real",
+   "palabras": "Cuánto creció respecto al año anterior, en porcentaje.",
+   "truco": "(Nuevo − viejo) ÷ viejo."
+  },
+  {
+   "id": "F-MAC-01",
+   "nombre": "PIB por el lado del gasto",
+   "expresion": "Y = C + I + G + (X − M)",
+   "variables": "C: consumo; I: inversión; G: gasto de gobierno; X: exportaciones; M: importaciones",
+   "ejemplo": "C = 700, I = 200, G = 150, X = 120, M = 170 → Y = 1,000.",
+   "tema": "pib",
+   "palabras": "Todo lo que se gasta en bienes hechos en el país: familias, empresas, gobierno y extranjeros, menos lo que se compró afuera.",
+   "truco": "\"Ci Gi X menos M\": C + I + G + X − M."
+  },
+  {
+   "id": "F-MAC-04",
+   "nombre": "Inflación y desempleo",
+   "expresion": "π = (INPC_t − INPC_t−1)/INPC_t−1 × 100;  u = Desocupados / PEA × 100",
+   "variables": "INPC: Índice Nacional de Precios al Consumidor (INEGI); PEA: población económicamente activa (ENOE)",
+   "ejemplo": "Desocupados = 1.8 millones, PEA = 60 millones → u = 3 %.",
+   "tema": "indicadores"
+  },
+  {
+   "id": "F-MAC-08",
+   "nombre": "Balanza de pagos y ahorro",
+   "expresion": "CC + CK + CF (+ errores) = 0;  CC = S − I = (Sp − I) + (T − G)",
+   "variables": "CC: cuenta corriente; S: ahorro nacional",
+   "ejemplo": "S = 500, I = 560 → CC = −60",
+   "tema": "balanza"
+  },
+  {
+   "id": "F-MAC-09",
+   "nombre": "Tipo de cambio real y paridades",
+   "expresion": "e = E·P*/P;  PPC relativa: %ΔE ≈ π − π*;  paridad de tasas: i = i* + depreciación esperada",
+   "variables": "E: pesos por dólar; P*: precios externos",
+   "ejemplo": "π = 6 %, π* = 2 % → el peso se deprecia ≈ 4 %",
+   "tema": "balanza"
+  },
+  {
+   "id": "F-MAC-05",
+   "nombre": "Multiplicador del gasto",
+   "expresion": "k = 1 / (1 − PMC);  ΔY = k × ΔG",
+   "variables": "PMC: propensión marginal a consumir",
+   "ejemplo": "PMC = 0.8 → k = 5; ΔG = 100 → ΔY = 500.",
+   "tema": "consumo",
+   "palabras": "Cada peso de gasto nuevo se vuelve ingreso de alguien, que gasta una parte; al final el ingreso sube varias veces el gasto inicial.",
+   "truco": "1 ÷ (lo que se ahorra de cada peso)."
+  },
+  {
+   "id": "F-MAC-12",
+   "nombre": "IS-LM",
+   "expresion": "IS: Y = C(Y − T) + I(r) + G;  LM: M/P = L(Y, r);  equilibrio donde se cruzan",
+   "variables": "",
+   "ejemplo": "Y = 1,200 − 100r y Y = 600 + 200r → r = 2, Y = 1,000",
+   "tema": "is-lm"
+  },
+  {
+   "id": "F-MAC-13",
+   "nombre": "Dinero",
+   "expresion": "M = m·B;  m = (1 + e)/(e + r);  simple: 1/r;  M·V = P·Y;  Fisher: i ≈ r + πᵉ",
+   "variables": "e: efectivo/depósitos; r: reservas/depósitos",
+   "ejemplo": "e = 0.2, r = 0.1 → m = 4",
+   "tema": "politica"
+  },
+  {
+   "id": "F-MAC-14",
+   "nombre": "Finanzas públicas",
+   "expresion": "balance primario = ingresos − gasto sin intereses;  superávit primario que estabiliza la deuda = (r − g)·d",
+   "variables": "d: deuda/PIB; r: tasa real; g: crecimiento real",
+   "ejemplo": "d = 50 %, r = 5 %, g = 3 % → 1 % del PIB",
+   "tema": "politica"
+  },
+  {
+   "id": "F-MAC-06",
+   "nombre": "Regla del 70",
+   "expresion": "Años para duplicarse ≈ 70 / g (%)",
+   "variables": "g: tasa de crecimiento anual en porcentaje",
+   "ejemplo": "g = 2 % → 35 años; g = 7 % → 10 años.",
+   "tema": "crecimiento",
+   "palabras": "Divide 70 entre la tasa de crecimiento y obtienes cuántos años tarda algo en duplicarse.",
+   "truco": "Sirve igual para el PIB, la población o tus ahorros."
+  },
+  {
+   "id": "F-MAC-07",
+   "nombre": "Modelo de Solow",
+   "expresion": "Δk = s·f(k) − δk;  estado estacionario: s·f(k*) = δk*;  con población: s·f(k*) = (δ + n)k*",
+   "variables": "s: tasa de ahorro; δ: depreciación; n: crecimiento de la población; k: capital por trabajador",
+   "ejemplo": "f(k) = √k, s = 0.3, δ = 0.1 → k* = 9, y* = 3.",
+   "tema": "solow",
+   "palabras": "El capital por trabajador crece si lo que se invierte supera lo que se desgasta."
+  },
+  {
+   "id": "F-MAC-15",
+   "nombre": "Contabilidad del crecimiento",
+   "expresion": "gY = gA + α·gK + (1 − α)·gL",
+   "variables": "gA: crecimiento de la PTF; α: participación del capital",
+   "ejemplo": "gY = 4, gK = 5, gL = 2, α = 0.3 → gA = 1.1 %",
+   "tema": "crecimiento"
+  }
+ ],
+ "casos": [
+  {
+   "id": "MAC-2.1-C01",
+   "titulo": "Una economía que produce tortillas y cortes de cabello",
+   "texto": "Una pequeña economía solo produce dos bienes finales. Usa 2023 como año base.",
+   "tabla": {
+    "encabezados": [
+     "Bien",
+     "Precio 2023",
+     "Cantidad 2023",
+     "Precio 2024",
+     "Cantidad 2024"
+    ],
+    "filas": [
+     [
+      "Tortillas (kg)",
+      "20",
+      "50",
+      "24",
+      "60"
+     ],
+     [
+      "Cortes de cabello",
+      "100",
+      "10",
+      "110",
+      "12"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "MAC-2.1-C02",
+   "titulo": "Las cuentas nacionales de Valle Verde",
+   "texto": "La oficina de estadística de Valle Verde publicó los siguientes datos anuales (millones de pesos). La población del país es de 3 millones de personas.",
+   "tabla": {
+    "encabezados": [
+     "Concepto",
+     "Monto"
+    ],
+    "filas": [
+     [
+      "Consumo de los hogares (C)",
+      "600"
+     ],
+     [
+      "Inversión (I)",
+      "150"
+     ],
+     [
+      "Compras del gobierno (G)",
+      "200"
+     ],
+     [
+      "Transferencias del gobierno (pensiones y apoyos)",
+      "50"
+     ],
+     [
+      "Exportaciones (X)",
+      "180"
+     ],
+     [
+      "Importaciones (M)",
+      "230"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "MAC-2.1-C03",
+   "titulo": "Indicadores de un país en dos años",
+   "texto": "Usa la siguiente información para responder.",
+   "tabla": {
+    "encabezados": [
+     "Indicador",
+     "Año 1",
+     "Año 2"
+    ],
+    "filas": [
+     [
+      "INPC (índice)",
+      "125.0",
+      "130.0"
+     ],
+     [
+      "Población de 15 años y más (millones)",
+      "98",
+      "100"
+     ],
+     [
+      "Población económicamente activa, PEA (millones)",
+      "59",
+      "60"
+     ],
+     [
+      "Población ocupada (millones)",
+      "56.6",
+      "57.6"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "MAC-2.2-C01",
+   "titulo": "Una economía cerrada en la cruz keynesiana",
+   "texto": "En una economía cerrada:\n**C = 100 + 0.8(Y − T)**\n**I = 200**, **G = 150**, **T = 100**\nEl equilibrio se alcanza cuando el gasto planeado es igual a la producción (E = Y)."
+  },
+  {
+   "id": "MAC-2.2-C02",
+   "titulo": "Un modelo IS-LM numérico",
+   "texto": "En una economía cerrada, las curvas son:\n**IS: Y = 1,000 − 50r**\n**LM: Y = 600 + 50r**\ndonde Y es la producción y r la tasa de interés (%)."
+  },
+  {
+   "id": "MAC-2.3-C01",
+   "titulo": "El modelo de Solow en Tierra Alta",
+   "texto": "En Tierra Alta la producción por trabajador es **y = √k**. La tasa de ahorro es **s = 0.2**, la depreciación es **δ = 0.05** y la población crece a **n = 0.05** (5 % anual). No hay progreso tecnológico.\nLa acumulación de capital por trabajador es **Δk = s·f(k) − (δ + n)k**."
+  }
+ ]
+}

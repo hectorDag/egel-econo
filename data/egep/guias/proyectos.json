@@ -1,0 +1,585 @@
+{
+ "area": "Proyectos de inversión",
+ "lecciones": [
+  {
+   "tema": "conceptos",
+   "titulo": "Proyecto de inversión, tipos de inversión y crowding out",
+   "objetivo": "Saber qué es un proyecto de inversión, distinguir la inversión pública de la privada y entender el efecto desplazamiento.",
+   "simple": [
+    "Un proyecto de inversión es un plan para gastar dinero hoy esperando obtener algo mayor después. Toda inversión busca rentabilidad, tiene riesgo y dura un tiempo.",
+    "Si la hace el gobierno es pública (busca bienestar social); si la hace un particular es privada (busca ganancia)."
+   ],
+   "vida_real": {
+    "titulo": "Una cafetería y un hospital",
+    "texto": "Abrir una cafetería es inversión privada: si no deja ganancia, no se hace. Construir un hospital es inversión pública: aunque no deje ganancia en pesos, se justifica por la salud de la población. Si el gobierno pide prestado mucho para el hospital y sube la tasa de interés, quizá la cafetería ya no consiga crédito: eso es el crowding out."
+   },
+   "secciones": [
+    {
+     "titulo": "¿Qué es un proyecto de inversión?",
+     "texto": "Es la **unidad mínima de planeación**: un conjunto de actividades ordenadas para decidir si conviene invertir recursos. Su finalidad, en el caso público, es **crear, ampliar, mejorar, modernizar o recuperar** la capacidad de producir bienes o servicios."
+    },
+    {
+     "titulo": "Pública contra privada",
+     "texto": "Según quién la hace: **pública** (gobierno, busca rentabilidad social) o **privada** (particulares, busca ganancia).\nCriterios de toda inversión: **ser rentable**, **tener riesgo** y **ser temporal**."
+    },
+    {
+     "titulo": "Crowding out",
+     "texto": "Cuando el gasto público se financia con deuda, compite con las empresas por el ahorro disponible; la tasa de interés sube y la inversión privada baja. Es el **efecto desplazamiento**."
+    }
+   ],
+   "comprueba": [
+    {
+     "a": "La inversión pública se justifica únicamente si genera ganancia financiera.",
+     "v": false,
+     "por": "Se justifica por su rentabilidad social, aunque no deje ganancia en pesos."
+    },
+    {
+     "a": "El crowding out reduce la inversión privada.",
+     "v": true,
+     "por": "El gasto público sube la tasa y desplaza a la inversión privada."
+    }
+   ],
+   "clave": [
+    "Proyecto = plan para invertir hoy y obtener más después.",
+    "Pública = gobierno, beneficio social; privada = particulares, ganancia.",
+    "Crowding out = el gasto público desplaza al privado."
+   ],
+   "errores": [
+    "Creer que el crowding out estimula el gasto privado.",
+    "Confundir la finalidad del proyecto con sus fases."
+   ]
+  },
+  {
+   "tema": "ciclo",
+   "titulo": "Ciclo de proyectos y marco lógico",
+   "objetivo": "Identificar las etapas del ciclo de vida de un proyecto público y construir los elementos de la metodología de marco lógico y la MIR.",
+   "secciones": [
+    {
+     "titulo": "Ciclo del proyecto",
+     "texto": "1. **Preinversión**: idea → **perfil** (información existente, poco costo) → **prefactibilidad** → **factibilidad** (información más precisa). Cada etapa reduce la incertidumbre.\n2. **Inversión** o ejecución.\n3. **Operación**.\n4. **Evaluación ex post**: compara lo logrado con lo planeado."
+    },
+    {
+     "titulo": "Metodología de marco lógico",
+     "texto": "1. **Árbol de problemas**: problema central, **causas** (raíces) y **efectos** (ramas).\n2. **Árbol de objetivos**: se convierten los problemas en situaciones positivas (medios y fines).\n3. Selección de alternativas.\n4. **Matriz de Indicadores para Resultados (MIR)**."
+    },
+    {
+     "titulo": "La MIR",
+     "texto": "Filas (niveles de objetivo): **Fin** (objetivo superior al que contribuye), **Propósito** (resultado directo en la población objetivo), **Componentes** (bienes y servicios que entrega) y **Actividades**.\nColumnas: **resumen narrativo**, **indicadores**, **medios de verificación** y **supuestos** (factores externos que deben cumplirse).\n**Lógica vertical**: actividades → componentes → propósito → fin, si se cumplen los supuestos."
+    }
+   ],
+   "clave": [
+    "Preinversión: perfil → prefactibilidad → factibilidad.",
+    "Árbol de problemas: causas abajo, efectos arriba.",
+    "MIR: fin, propósito, componentes, actividades."
+   ],
+   "ejemplo": {
+    "enunciado": "Un municipio tiene alta deserción escolar en secundaria porque las familias no pueden pagar el transporte. Arma los niveles de la MIR de un programa de apoyo al transporte.",
+    "pasos": [
+     "Problema central: alta deserción escolar en secundaria. Causa: costo del transporte.",
+     "Fin: contribuir a elevar la escolaridad de la población del municipio.",
+     "Propósito: los estudiantes de secundaria de familias de bajos ingresos permanecen en la escuela.",
+     "Componente: apoyos de transporte entregados. Actividades: integrar el padrón, contratar rutas, entregar tarjetas. Supuesto: las rutas operan con regularidad."
+    ],
+    "solucion": "Problema central: alta deserción escolar en secundaria. Causa: costo del transporte. Fin: contribuir a elevar la escolaridad de la población del municipio. Propósito: los estudiantes de secundaria de familias de bajos ingresos permanecen en la escuela. Componente: apoyos de transporte entregados. Actividades: integrar el padrón, contratar rutas, entregar tarjetas. Supuesto: las rutas operan con regularidad."
+   },
+   "errores": [
+    "Confundir el propósito con un componente.",
+    "Poner los efectos como causas en el árbol de problemas.",
+    "Olvidar los supuestos, que son factores externos."
+   ],
+   "comprueba": [
+    {
+     "a": "El estudio de perfil es el más detallado de la preinversión.",
+     "v": false,
+     "por": "Es el menos detallado; la factibilidad es la más precisa."
+    },
+    {
+     "a": "En el árbol de problemas, las causas se ubican en las raíces.",
+     "v": true,
+     "por": "Los efectos van en las ramas."
+    },
+    {
+     "a": "Los componentes son los bienes y servicios que entrega el programa.",
+     "v": true,
+     "por": "Por ejemplo, becas entregadas."
+    },
+    {
+     "a": "Los supuestos de la MIR son actividades que controla el programa.",
+     "v": false,
+     "por": "Son factores externos."
+    }
+   ],
+   "simple": [
+    "Un proyecto pasa por tres fases: se estudia (preinversión), se construye (inversión) y se opera y evalúa (postinversión).",
+    "En la preinversión se va afinando: primero una idea general (perfil), luego se comparan alternativas (prefactibilidad) y al final el estudio detallado (factibilidad), con sus cuatro estudios: mercado, técnico, administrativo y financiero."
+   ],
+   "vida_real": {
+    "titulo": "Abrir un gimnasio",
+    "texto": "Perfil: \"en mi colonia no hay gimnasio\". Prefactibilidad: comparo rentar o construir. Factibilidad: estudio de mercado (cuántos socios), técnico (aparatos y local), administrativo (entrenadores y horarios) y financiero (cuánto dinero y de dónde). Luego construyo (inversión) y, al año, reviso si se cumplió lo planeado (postinversión)."
+   },
+   "diagrama": {
+    "tipo": "ciclo-proyecto"
+   }
+  },
+  {
+   "tema": "social",
+   "titulo": "Evaluación social y precios sociales",
+   "objetivo": "Distinguir entre precios de mercado y precios sociales, y valorar los costos y beneficios de un proyecto desde el punto de vista de la sociedad, en competencia perfecta o imperfecta y con oferta inelástica.",
+   "secciones": [
+    {
+     "titulo": "Privada vs. social",
+     "texto": "• **Privada**: flujos de efectivo del inversionista a precios de mercado.\n• **Social**: costos y beneficios para **toda la sociedad**, a **precios sociales** (sombra), incluyendo externalidades.\nUn proyecto puede ser privadamente no rentable y socialmente conveniente (o al revés)."
+    },
+    {
+     "titulo": "Qué se corrige",
+     "texto": "• **Transferencias** (impuestos, subsidios, aranceles): no son costos reales para la sociedad; se excluyen.\n• **Externalidades**: se incluyen (contaminación, ahorro de tiempo, accidentes evitados).\n• Comparar contra la situación **sin proyecto optimizada**: lo mejor que se haría sin el proyecto."
+    },
+    {
+     "titulo": "Precios sociales",
+     "texto": "• **Mano de obra**: con desempleo, el precio social es menor que el salario (su costo de oportunidad es bajo).\n• **Divisa**: puede diferir del tipo de cambio de mercado por distorsiones.\n• **Bienes comerciables**: se valoran con precios internacionales (en frontera).\n• **Competencia imperfecta**: el margen del monopolio es una transferencia; se valora con el costo marginal.\n• **Oferta inelástica**: el proyecto quita el insumo a otros usuarios; se valora con su precio de demanda (disposición a pagar)."
+    },
+    {
+     "titulo": "Tasa social de descuento",
+     "texto": "Costo de oportunidad social de los recursos. En México la fija la **SHCP** para proyectos de inversión pública."
+    }
+   ],
+   "clave": [
+    "Social: precios sombra, sin transferencias, con externalidades.",
+    "Desempleo → precio social del trabajo < salario.",
+    "Oferta inelástica → valorar con la disposición a pagar."
+   ],
+   "ejemplo": {
+    "enunciado": "Un proyecto contrata 100 trabajadores a 10,000 pesos al mes en una región con alto desempleo; se estima que su costo de oportunidad es 6,000. Además paga 2 millones de IVA por sus compras. ¿Cómo se ajustan estos costos en la evaluación social?",
+    "pasos": [
+     "Costo privado de mano de obra: 100 × 10,000 = 1,000,000 al mes.",
+     "Costo social: 100 × 6,000 = 600,000 al mes, porque sin el proyecto muchos estarían desempleados.",
+     "El IVA de 2 millones es una transferencia al gobierno: se excluye del costo social.",
+     "Resultado: el costo social del proyecto es menor que el privado."
+    ],
+    "solucion": "Costo privado de mano de obra: 100 × 10,000 = 1,000,000 al mes. Costo social: 100 × 6,000 = 600,000 al mes, porque sin el proyecto muchos estarían desempleados. El IVA de 2 millones es una transferencia al gobierno: se excluye del costo social. Resultado: el costo social del proyecto es menor que el privado."
+   },
+   "errores": [
+    "Incluir impuestos y subsidios como costos sociales.",
+    "Valorar el trabajo desempleado a su salario de mercado.",
+    "Comparar contra la situación actual en lugar de la situación sin proyecto optimizada."
+   ],
+   "comprueba": [
+    {
+     "a": "Los impuestos son transferencias en la evaluación social.",
+     "v": true,
+     "por": "No consumen recursos reales."
+    },
+    {
+     "a": "Con alto desempleo, el precio social de la mano de obra es mayor que el salario.",
+     "v": false,
+     "por": "Es menor."
+    },
+    {
+     "a": "Las externalidades se incluyen en la evaluación social.",
+     "v": true,
+     "por": "Son costos o beneficios para terceros."
+    },
+    {
+     "a": "El margen de ganancia de un monopolista es un costo social real.",
+     "v": false,
+     "por": "Es una transferencia."
+    }
+   ],
+   "simple": [
+    "La evaluación privada pregunta \"¿gana dinero el inversionista?\". La social pregunta \"¿gana la sociedad?\", e incluye efectos que no pasan por la caja: tiempo ahorrado, contaminación, empleos en otros lugares.",
+    "Siempre se compara la situación CON proyecto contra la situación SIN proyecto."
+   ],
+   "vida_real": {
+    "titulo": "El Tren Maya (Actividad 8)",
+    "texto": "Costó unos 470 mil mdp (contra 120 mil anunciados). En 2024 sus ingresos (276 mdp) cubrieron solo 9.7 % de sus gastos (2,837 mdp). Privadamente no es rentable; su evaluación social depende de efectos como el turismo regional, el empleo y los costos ambientales."
+   }
+  },
+  {
+   "tema": "sin-valor",
+   "titulo": "Indicadores sin valor del dinero en el tiempo",
+   "objetivo": "Calcular el periodo de recuperación, la tasa simple de rendimiento y el punto de equilibrio, y saber por qué son indicadores limitados.",
+   "simple": [
+    "Estos indicadores son \"rápidos\": suman pesos de distintos años como si valieran lo mismo. Sirven para una primera idea, pero no para decidir solos.",
+    "El periodo de recuperación responde \"¿en cuánto tiempo recupero lo que invertí?\". La tasa simple de rendimiento, \"¿qué porcentaje de la inversión gano cada año?\". El punto de equilibrio, \"¿cuánto debo vender para no perder?\"."
+   ],
+   "vida_real": {
+    "titulo": "El puesto de jugos",
+    "texto": "Compras un extractor de $12,000 y te deja $3,000 al mes: lo recuperas en 4 meses. Si la renta del puesto es $6,000 y cada jugo te deja $15 libres, necesitas vender 400 jugos al mes para no perder."
+   },
+   "secciones": [
+    {
+     "titulo": "Periodo de recuperación (PR)",
+     "texto": "Con flujos iguales: PR = inversión / flujo anual. Con flujos distintos, se acumulan hasta cubrir la inversión y se calcula la fracción del último año.\nDesventaja: ignora el valor del dinero en el tiempo y lo que pasa después de recuperar."
+    },
+    {
+     "titulo": "Tasa simple de rendimiento (TSR) y tasa promedio",
+     "texto": "TSR = utilidad neta anual / inversión. La tasa promedio usa la utilidad promedio de varios años."
+    },
+    {
+     "titulo": "Punto de equilibrio y presupuesto",
+     "texto": "Punto de equilibrio = CF / (P − CVu): ventas donde no hay utilidad ni pérdida. Sirve para conocer las ventas mínimas, separar costos fijos y variables y fijar precios mínimos.\nEl **presupuesto** detalla ingresos y egresos esperados durante la vida del proyecto. El **valor nominal** es el precio de referencia impreso en un título al emitirse."
+    }
+   ],
+   "tabla": {
+    "titulo": "¿Considera el valor del dinero en el tiempo?",
+    "encabezados": [
+     "No lo considera",
+     "Sí lo considera"
+    ],
+    "filas": [
+     [
+      "Periodo de recuperación",
+      "VPN (valor presente neto)"
+     ],
+     [
+      "Tasa simple de rendimiento",
+      "TIR (tasa interna de rendimiento)"
+     ],
+     [
+      "Tasa promedio de rendimiento",
+      "Relación beneficio/costo"
+     ],
+     [
+      "Punto de equilibrio",
+      "Periodo de recuperación descontado"
+     ]
+    ]
+   },
+   "ejemplo": {
+    "enunciado": "Inversión de $150,000 con flujos de $50,000, $40,000, $30,000 y $60,000. ¿Periodo de recuperación?",
+    "pasos": [
+     "Acumula: año 1 = 50,000; año 2 = 90,000; año 3 = 120,000.",
+     "Faltan 150,000 − 120,000 = 30,000.",
+     "El año 4 da 60,000: se necesita 30,000/60,000 = 0.5 del año.",
+     "PR = 3.5 años."
+    ]
+   },
+   "comprueba": [
+    {
+     "a": "El periodo de recuperación considera el valor del dinero en el tiempo.",
+     "v": false,
+     "por": "Suma pesos de distintos años como si valieran igual."
+    },
+    {
+     "a": "El punto de equilibrio indica cuántas unidades hay que vender para no ganar ni perder.",
+     "v": true,
+     "por": "Es donde ingresos totales = costos totales."
+    }
+   ],
+   "clave": [
+    "Sin valor del dinero: PR, TSR, tasa promedio, punto de equilibrio.",
+    "PR = inversión / flujo anual.",
+    "PE = CF / (P − CVu)."
+   ],
+   "errores": [
+    "Poner el VPN entre los indicadores sin valor del dinero.",
+    "Olvidar restar el costo variable en el punto de equilibrio."
+   ]
+  },
+  {
+   "tema": "vpn-tir",
+   "titulo": "Rentabilidad social y costo-eficiencia",
+   "objetivo": "Calcular e interpretar los indicadores de rentabilidad social (VPNS, TIRS, B/C) y usar el análisis costo-eficiencia y el costo anual equivalente.",
+   "secciones": [
+    {
+     "titulo": "Indicadores de rentabilidad social",
+     "texto": "• **VPN social**: VP de beneficios sociales − VP de costos sociales, a la tasa social de descuento. Se acepta si VPNS > 0.\n• **TIR social**: tasa que hace VPNS = 0; se acepta si supera la tasa social.\n• **Relación B/C** = VP beneficios / VP costos; se acepta si > 1.\nCon proyectos mutuamente excluyentes, se elige el de **mayor VPNS**."
+    },
+    {
+     "titulo": "Costo-eficiencia",
+     "texto": "Se usa cuando los beneficios son difíciles de valorar en dinero (salud, educación) o cuando el objetivo ya está decidido. Compara el **costo por unidad de resultado** (por ejemplo, costo por niño vacunado) y elige el menor."
+    },
+    {
+     "titulo": "Costo anual equivalente",
+     "texto": "**CAE = Inversión × i/[1 − (1 + i)⁻ⁿ] + costos anuales**.\nPermite comparar alternativas con **distinta vida útil**: se elige la de menor CAE."
+    }
+   ],
+   "clave": [
+    "VPNS > 0, TIRS > tasa social, B/C > 1.",
+    "Excluyentes: mayor VPNS.",
+    "CAE para vidas útiles distintas."
+   ],
+   "ejemplo": {
+    "enunciado": "Dos alternativas abastecen de agua a una colonia. A: inversión 500, vida 5 años, operación 40 al año. B: inversión 800, vida 10 años, operación 30 al año. Con tasa social de 10 %, ¿cuál conviene?",
+    "pasos": [
+     "CAE de A = 500 × 0.10/(1 − 1.1⁻⁵) + 40 = 131.90 + 40 = 171.90.",
+     "CAE de B = 800 × 0.10/(1 − 1.1⁻¹⁰) + 30 = 130.20 + 30 = 160.20.",
+     "B tiene menor costo anual equivalente.",
+     "Se elige B, aunque su inversión inicial es mayor."
+    ],
+    "solucion": "CAE de A = 500 × 0.10/(1 − 1.1⁻⁵) + 40 = 131.90 + 40 = 171.90. CAE de B = 800 × 0.10/(1 − 1.1⁻¹⁰) + 30 = 130.20 + 30 = 160.20. B tiene menor costo anual equivalente. Se elige B, aunque su inversión inicial es mayor."
+   },
+   "errores": [
+    "Comparar el VP de alternativas con vidas distintas sin igualar horizontes.",
+    "Elegir por TIR entre proyectos excluyentes.",
+    "Usar costo-eficiencia cuando sí se pueden valorar los beneficios en dinero."
+   ],
+   "comprueba": [
+    {
+     "a": "Un B/C mayor que 1 implica un VPN social positivo.",
+     "v": true,
+     "por": "Los beneficios superan los costos en valor presente."
+    },
+    {
+     "a": "Entre proyectos excluyentes se elige el de mayor TIR social.",
+     "v": false,
+     "por": "Se elige el de mayor VPN social."
+    },
+    {
+     "a": "El análisis costo-eficiencia busca el menor costo por unidad de resultado.",
+     "v": true,
+     "por": "Por ejemplo, costo por persona atendida."
+    },
+    {
+     "a": "El CAE solo considera la inversión inicial.",
+     "v": false,
+     "por": "También suma los costos anuales de operación."
+    }
+   ],
+   "simple": [
+    "Un peso hoy vale más que un peso mañana, porque hoy lo puedes invertir. Por eso, para comparar, todo se \"trae a hoy\" dividiendo entre (1 + i) por cada año.",
+    "VPN = lo que valen hoy todos los flujos menos lo que inviertes. Si es positivo, el proyecto rinde más que tu tasa exigida. La TIR es la tasa que deja el VPN en cero: el rendimiento propio del proyecto."
+   ],
+   "vida_real": {
+    "titulo": "¿Préstamo a tu primo?",
+    "texto": "Tu primo te pide $10,000 y promete devolverte $11,000 en un año. Si en CETES ganas 10 %, en un año tendrías $11,000 de todos modos: el VPN del préstamo es cero. Si promete $11,500, el VPN es positivo; si promete $10,500, negativo."
+   },
+   "interactivo": "vpn"
+  },
+  {
+   "tema": "riesgo",
+   "titulo": "Punto de equilibrio y análisis de sensibilidad",
+   "objetivo": "Calcular el punto de equilibrio y el margen de seguridad, y analizar el riesgo de un proyecto con sensibilidad y escenarios.",
+   "secciones": [
+    {
+     "titulo": "Punto de equilibrio",
+     "texto": "Nivel de ventas donde la utilidad es cero.\n• **Unidades**: Q* = CF/(P − CVu). P − CVu es el **margen de contribución** unitario.\n• **Pesos**: CF/(1 − CVu/P).\n• Para una utilidad meta: (CF + utilidad)/(P − CVu).\n• **Margen de seguridad** = (ventas previstas − equilibrio)/ventas previstas."
+    },
+    {
+     "titulo": "Apalancamiento operativo",
+     "texto": "Con más costos fijos, un cambio en ventas mueve más la utilidad de operación: más rendimiento potencial y más riesgo."
+    },
+    {
+     "titulo": "Sensibilidad y escenarios",
+     "texto": "• **Sensibilidad**: cambia **una** variable (precio, volumen, costo) y observa el VPN. Identifica variables **críticas**.\n• **Escenarios**: cambia varias a la vez (optimista, base, pesimista). Con probabilidades se obtiene el **VPN esperado**.\n• **Simulación Monte Carlo**: genera miles de escenarios aleatorios."
+    }
+   ],
+   "clave": [
+    "Q* = CF/(P − CVu).",
+    "Margen de seguridad = (ventas − equilibrio)/ventas.",
+    "Sensibilidad: una variable; escenarios: varias."
+   ],
+   "ejemplo": {
+    "enunciado": "Un proyecto tiene CF = 120,000, P = 80 y CVu = 50, y espera vender 5,000 unidades. Calcula el equilibrio, el margen de seguridad y cuántas unidades necesita para ganar 45,000.",
+    "pasos": [
+     "Margen de contribución = 80 − 50 = 30.",
+     "Equilibrio = 120,000/30 = 4,000 unidades (320,000 pesos).",
+     "Margen de seguridad = (5,000 − 4,000)/5,000 = 20 %.",
+     "Para ganar 45,000: (120,000 + 45,000)/30 = 5,500 unidades."
+    ],
+    "solucion": "Margen de contribución = 80 − 50 = 30. Equilibrio = 120,000/30 = 4,000 unidades (320,000 pesos). Margen de seguridad = (5,000 − 4,000)/5,000 = 20 %. Para ganar 45,000: (120,000 + 45,000)/30 = 5,500 unidades."
+   },
+   "errores": [
+    "Dividir los costos fijos entre el precio en lugar del margen de contribución.",
+    "Confundir sensibilidad con escenarios.",
+    "Olvidar sumar la utilidad meta a los costos fijos."
+   ],
+   "comprueba": [
+    {
+     "a": "Si suben los costos fijos, el punto de equilibrio aumenta.",
+     "v": true,
+     "por": "Se necesitan más ventas para cubrirlos."
+    },
+    {
+     "a": "El análisis de sensibilidad cambia todas las variables a la vez.",
+     "v": false,
+     "por": "Cambia una a la vez."
+    },
+    {
+     "a": "Un margen de seguridad de 25 % indica que las ventas pueden caer 25 % antes de tener pérdidas.",
+     "v": true,
+     "por": "Es la holgura sobre el equilibrio."
+    },
+    {
+     "a": "El margen de contribución es el precio más el costo variable.",
+     "v": false,
+     "por": "Es el precio menos el costo variable."
+    }
+   ],
+   "simple": [
+    "Los flujos del futuro no son seguros. Por eso se calcula un VPN esperado (el promedio) y una desviación estándar (qué tanto puede variar).",
+    "Con esos dos números y la curva normal se calcula la probabilidad de perder dinero: P(VPN ≤ 0)."
+   ],
+   "vida_real": {
+    "titulo": "Tu Actividad 7",
+    "texto": "El proyecto tenía un VPN esperado de $208,657 pero con una desviación de $411,926: mucha incertidumbre. Resultado: 30.62 % de probabilidad de perder. ¿Lo harías? Un inversionista conservador probablemente no; uno agresivo, quizá sí."
+   },
+   "interactivo": "riesgo-vpn"
+  }
+ ],
+ "formulas": [
+  {
+   "id": "F-PRO-05",
+   "nombre": "Interés simple y compuesto",
+   "expresion": "Simple: M = C(1 + i·n);  Compuesto: VF = VP(1 + i)ⁿ;  VP = VF/(1 + i)ⁿ",
+   "variables": "C o VP: capital; i: tasa por periodo; n: número de periodos",
+   "ejemplo": "10,000 al 10 % por 3 años → 13,310 (compuesto) vs. 13,000 (simple).",
+   "tema": "vpn-tir"
+  },
+  {
+   "id": "F-PRO-06",
+   "nombre": "Tasas efectiva y real",
+   "expresion": "Efectiva = (1 + j/m)ᵐ − 1;  Real = (1 + nominal)/(1 + inflación) − 1",
+   "variables": "j: tasa nominal anual; m: capitalizaciones por año",
+   "ejemplo": "12 % mensual → 12.68 % efectiva; 11 % con inflación de 4 % → 6.73 % real.",
+   "tema": "vpn-tir"
+  },
+  {
+   "id": "F-PRO-09",
+   "nombre": "Indicadores de evaluación social",
+   "expresion": "VPNS = Σ Bt/(1 + r)ᵗ − Σ Ct/(1 + r)ᵗ;  B/C = VP(B)/VP(C);  CAE = Inversión × FRC + Costo anual;  FRC = r/[1 − (1 + r)⁻ⁿ]",
+   "variables": "r: tasa social de descuento; FRC: factor de recuperación de capital",
+   "ejemplo": "Inversión 500 y beneficios de 150 × 5 años al 10 % → VPNS = 68.62; B/C = 1.14.",
+   "tema": "social"
+  },
+  {
+   "id": "F-PRO-10",
+   "nombre": "VPN y TIR",
+   "expresion": "VPN = −I0 + Σ FNEt/(1 + i)ᵗ;  TIR: tasa con VPN = 0;  aceptar si VPN > 0 (TIR > TREMA)",
+   "variables": "I0: inversión inicial; FNE: flujo neto de efectivo; i: TREMA",
+   "ejemplo": "−1,000; 300, 400, 500, 300 al 12 % → VPN = 133.28; TIR ≈ 18.0 %.",
+   "tema": "vpn-tir"
+  },
+  {
+   "id": "F-PRO-11",
+   "nombre": "PRI e índice de rentabilidad",
+   "expresion": "PRI: años hasta recuperar I0 con los flujos acumulados;  IR = VP(flujos)/I0",
+   "variables": "IR > 1 ↔ VPN > 0",
+   "ejemplo": "Acumulado 300, 700, 1,200 → PRI = 2 + 300/500 = 2.6 años.",
+   "tema": "vpn-tir"
+  },
+  {
+   "id": "F-PRO-13",
+   "nombre": "Punto de equilibrio",
+   "expresion": "PE (unidades) = CF/(P − CVu);  Unidades para utilidad meta = (CF + U)/(P − CVu)",
+   "variables": "CF: costos fijos; P: precio; CVu: costo variable unitario",
+   "ejemplo": "200,000/(50 − 30) = 10,000 unidades.",
+   "tema": "riesgo"
+  },
+  {
+   "id": "F-EG-PRO-VPN",
+   "tema": "vpn-tir",
+   "nombre": "Valor presente neto (VPN)",
+   "expresion": "VPN = −I₀ + Σ Fₜ / (1 + i)ᵗ",
+   "palabras": "Trae cada flujo futuro a pesos de hoy, súmalos y réstales la inversión. Si queda positivo, el proyecto rinde más que tu tasa exigida.",
+   "truco": "Dividir entre (1 + i)ᵗ es \"quitarle los intereses\" de t años."
+  },
+  {
+   "id": "F-EG-PRO-TIR",
+   "tema": "vpn-tir",
+   "nombre": "Tasa interna de rendimiento (TIR)",
+   "expresion": "TIR = i tal que VPN = 0",
+   "palabras": "La tasa que hace que el proyecto apenas recupere la inversión. Si es mayor que la tasa que exiges, conviene.",
+   "truco": "Se encuentra probando tasas (gráfica o interpolación) hasta que el VPN cambie de signo."
+  },
+  {
+   "id": "F-EG-PRO-BC",
+   "tema": "vpn-tir",
+   "nombre": "Relación beneficio/costo",
+   "expresion": "B/C = VP de beneficios / inversión",
+   "palabras": "Cuántos pesos (de hoy) regresan por cada peso invertido. Mayor que 1: conviene."
+  },
+  {
+   "id": "F-EG-PRO-VF",
+   "tema": "vpn-tir",
+   "nombre": "Valor futuro y presente",
+   "expresion": "VF = VP(1 + i)ⁿ ;  VP = VF / (1 + i)ⁿ",
+   "palabras": "Hacia el futuro se multiplica por (1 + i) cada año; hacia hoy se divide."
+  },
+  {
+   "id": "F-EG-PRO-PR",
+   "tema": "sin-valor",
+   "nombre": "Periodo de recuperación",
+   "expresion": "PR = I₀ / flujo anual (flujos iguales)",
+   "palabras": "En cuánto tiempo recuperas lo que invertiste, sin descontar."
+  },
+  {
+   "id": "F-EG-PRO-TSR",
+   "tema": "sin-valor",
+   "nombre": "Tasa simple de rendimiento",
+   "expresion": "TSR = utilidad neta anual / inversión",
+   "palabras": "Qué porcentaje de lo invertido ganas cada año."
+  },
+  {
+   "id": "F-EG-PRO-RIESGO",
+   "tema": "riesgo",
+   "nombre": "Probabilidad de pérdida",
+   "expresion": "z = (0 − E(VPN)) / σ ;  P(VPN ≤ 0) = P(Z ≤ z)",
+   "palabras": "Cuántas desviaciones estándar está el cero por debajo del VPN esperado; con eso se busca el área en la tabla normal.",
+   "truco": "Excel: =DISTR.NORM.N(0; E; σ; VERDADERO)"
+  },
+  {
+   "id": "F-EG-PRO-SIGMA",
+   "tema": "riesgo",
+   "nombre": "Desviación estándar del VPN",
+   "expresion": "Independientes: σ = √[Σ σₜ² / (1+i)²ᵗ] ; correlacionados: σ = Σ σₜ / (1+i)ᵗ",
+   "palabras": "Si los años son independientes, los riesgos se compensan (raíz de la suma de cuadrados); si están correlacionados, se suman."
+  }
+ ],
+ "casos": [
+  {
+   "id": "PRO-3.3-C01",
+   "titulo": "Evaluación social de un libramiento",
+   "texto": "Un municipio evalúa construir un libramiento. La inversión inicial es de **500 millones de pesos** (año 0) y generará beneficios sociales netos de **150 millones al año durante 5 años**. La tasa social de descuento es **10 %**."
+  },
+  {
+   "id": "PRO-3.3-C02",
+   "titulo": "Dos alternativas para abastecer de agua a una comunidad",
+   "texto": "Ambas alternativas dan el mismo servicio y duran 10 años. La tasa social de descuento es 10 %. El factor de recuperación de capital a 10 años y 10 % es **0.16275**.",
+   "tabla": {
+    "encabezados": [
+     "Alternativa",
+     "Inversión inicial",
+     "Costo de operación anual"
+    ],
+    "filas": [
+     [
+      "A. Pozo con planta de bombeo",
+      "1,000",
+      "100"
+     ],
+     [
+      "B. Pipas y tanques",
+      "600",
+      "180"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "PRO-3.4-C01",
+   "titulo": "Una planta de envasado de agua purificada",
+   "texto": "Un grupo de inversionistas evalúa una planta. Su tasa de rendimiento mínima aceptable (TREMA) es **12 %**. Los flujos netos de efectivo esperados (miles de pesos) son:",
+   "tabla": {
+    "encabezados": [
+     "Año",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "filas": [
+     [
+      "Flujo neto",
+      "−1,000",
+      "300",
+      "400",
+      "500",
+      "300"
+     ]
+    ]
+   }
+  }
+ ]
+}

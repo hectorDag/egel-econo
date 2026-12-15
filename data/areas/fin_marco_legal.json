@@ -1,0 +1,2087 @@
+{
+  "area": "MLR",
+  "version": 1,
+  "casos": [],
+  "preguntas": [
+    {
+      "id": "MLR-3.1-001",
+      "subarea": "3.1",
+      "tema": "autoridades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cuál es el objetivo prioritario del Banco de México según la Constitución?",
+      "opciones": {
+        "A": "Maximizar el crecimiento del PIB y del empleo mediante crédito directo a las empresas",
+        "B": "Procurar la estabilidad del poder adquisitivo de la moneda",
+        "C": "Recaudar impuestos y administrar el presupuesto de egresos de la federación"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: no es su mandato prioritario.",
+        "B": "Correcta: es su mandato prioritario; además promueve el sano desarrollo del sistema financiero y el buen funcionamiento de los pagos.",
+        "C": "Incorrecta: la recaudación corresponde a la SHCP mediante el SAT."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-002",
+      "subarea": "3.1",
+      "tema": "autoridades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué organismo regula y supervisa a los bancos y a las casas de bolsa en México?",
+      "opciones": {
+        "A": "Consar",
+        "B": "CNSF",
+        "C": "CNBV"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la Consar supervisa el sistema de ahorro para el retiro.",
+        "B": "Incorrecta: la CNSF supervisa seguros y fianzas.",
+        "C": "Correcta: la Comisión Nacional Bancaria y de Valores supervisa a las entidades bancarias y bursátiles, entre otras."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-003",
+      "subarea": "3.1",
+      "tema": "autoridades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué autoridad supervisa a las aseguradoras y afianzadoras?",
+      "opciones": {
+        "A": "CNBV",
+        "B": "CNSF",
+        "C": "Condusef"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: la CNBV supervisa el sector bancario y bursátil.",
+        "B": "Correcta: la Comisión Nacional de Seguros y Fianzas.",
+        "C": "Incorrecta: Condusef protege a los usuarios, no supervisa la solvencia de las aseguradoras."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-004",
+      "subarea": "3.1",
+      "tema": "autoridades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "Un usuario quiere presentar una queja porque su banco le cobró una comisión que no reconoce. ¿A qué organismo debe acudir si el banco no lo resuelve?",
+      "opciones": {
+        "A": "Banxico",
+        "B": "IPAB",
+        "C": "Condusef"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: Banxico no atiende quejas individuales de usuarios.",
+        "B": "Incorrecta: el IPAB administra el seguro de depósitos.",
+        "C": "Correcta: la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros atiende quejas y concilia."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-005",
+      "subarea": "3.1",
+      "tema": "autoridades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué organismo regula y supervisa a las Afores?",
+      "opciones": {
+        "A": "Consar",
+        "B": "CNSF",
+        "C": "IPAB"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la Comisión Nacional del Sistema de Ahorro para el Retiro.",
+        "B": "Incorrecta: supervisa seguros y fianzas.",
+        "C": "Incorrecta: administra el seguro de depósitos bancarios."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-006",
+      "subarea": "3.1",
+      "tema": "autoridades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué papel tiene la SHCP en el sistema financiero?",
+      "opciones": {
+        "A": "Es el banco central autónomo que fija la tasa de interés objetivo",
+        "B": "Es la autoridad hacendaria de la que dependen la CNBV, la CNSF y la Consar",
+        "C": "Es una asociación de bancos privados que se autorregula sin participación del gobierno"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el banco central es Banxico, que es autónomo.",
+        "B": "Correcta: CNBV, CNSF y Consar son órganos desconcentrados de la SHCP.",
+        "C": "Incorrecta: es una dependencia del gobierno federal."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-007",
+      "subarea": "3.1",
+      "tema": "autoridades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué función tiene el IPAB?",
+      "opciones": {
+        "A": "Garantizar los depósitos bancarios hasta un límite",
+        "B": "Fijar la tasa de interés objetivo y regular la cantidad de dinero en circulación",
+        "C": "Autorizar la emisión de acciones e inscribirlas en el Registro Nacional de Valores"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: protege el ahorro bancario hasta 400,000 UDIS por persona por banco.",
+        "B": "Incorrecta: eso lo hace Banxico.",
+        "C": "Incorrecta: la inscripción de valores corresponde a la CNBV."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-008",
+      "subarea": "3.1",
+      "tema": "autoridades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Una casa de bolsa incumple de forma reiterada las reglas de operación del mercado de valores. ¿Qué autoridad puede imponerle sanciones administrativas?",
+      "opciones": {
+        "A": "Condusef",
+        "B": "CNBV",
+        "C": "AMIB, con multas de carácter penal"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: Condusef atiende a los usuarios, pero no supervisa las reglas del mercado de valores.",
+        "B": "Correcta: la CNBV supervisa y sanciona a los intermediarios bursátiles.",
+        "C": "Incorrecta: la AMIB es autorregulatoria; no impone sanciones penales."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-009",
+      "subarea": "3.1",
+      "tema": "entidades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué operación es característica de un banco múltiple?",
+      "opciones": {
+        "A": "Administrar las cuentas individuales de los trabajadores para su retiro",
+        "B": "Captar depósitos del público y otorgar créditos",
+        "C": "Emitir pólizas de seguro y pagar indemnizaciones por siniestros"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: eso lo hacen las Afores.",
+        "B": "Correcta: la intermediación de captación y colocación es su función esencial.",
+        "C": "Incorrecta: eso lo hacen las aseguradoras."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-010",
+      "subarea": "3.1",
+      "tema": "entidades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué entidad actúa como intermediario en el mercado de valores, ejecutando operaciones de compra y venta de valores por cuenta de sus clientes?",
+      "opciones": {
+        "A": "Afianzadora",
+        "B": "Almacén general de depósito",
+        "C": "Casa de bolsa"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: otorga fianzas.",
+        "B": "Incorrecta: guarda mercancías y emite certificados de depósito.",
+        "C": "Correcta: la casa de bolsa intermedia en el mercado de valores."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-011",
+      "subarea": "3.1",
+      "tema": "entidades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué hace una afianzadora?",
+      "opciones": {
+        "A": "Garantiza ante un tercero que su cliente cumplirá una obligación",
+        "B": "Presta dinero a cambio de dejar en prenda un bien mueble del cliente",
+        "C": "Administra fondos de inversión y distribuye sus acciones al público"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: por ejemplo, una fianza de cumplimiento en un contrato de obra pública.",
+        "B": "Incorrecta: eso se parece al préstamo prendario.",
+        "C": "Incorrecta: eso lo hace una operadora de fondos."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-012",
+      "subarea": "3.1",
+      "tema": "entidades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué son las sociedades cooperativas de ahorro y préstamo (Socaps)?",
+      "opciones": {
+        "A": "Bancos de desarrollo que canalizan recursos federales a sectores prioritarios",
+        "B": "Entidades de ahorro y crédito popular formadas por sus socios",
+        "C": "Casas de cambio que compran y venden divisas al público en general"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: los bancos de desarrollo son entidades del gobierno federal.",
+        "B": "Correcta: atienden principalmente a sectores de menores ingresos y están reguladas.",
+        "C": "Incorrecta: las casas de cambio compran y venden divisas."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-013",
+      "subarea": "3.1",
+      "tema": "auxiliares",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué documentos emite un almacén general de depósito?",
+      "opciones": {
+        "A": "Pólizas de seguro sobre las mercancías almacenadas",
+        "B": "Certificados de depósito y bonos de prenda",
+        "C": "Cetes y otros títulos gubernamentales a descuento"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: las emiten las aseguradoras.",
+        "B": "Correcta: el certificado acredita la propiedad de la mercancía y el bono de prenda permite usarla como garantía de crédito.",
+        "C": "Incorrecta: los emite el gobierno federal."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-014",
+      "subarea": "3.1",
+      "tema": "auxiliares",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué caracteriza a una Sofom (sociedad financiera de objeto múltiple)?",
+      "opciones": {
+        "A": "Otorga crédito, arrendamiento o factoraje sin captar depósitos del público",
+        "B": "Capta depósitos de ahorro del público y los presta, igual que un banco múltiple",
+        "C": "Solo opera compraventa de divisas en ventanilla, sin otorgar créditos"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: se fondea con recursos propios, bancarios o del mercado, no con depósitos del público.",
+        "B": "Incorrecta: no puede captar depósitos del público.",
+        "C": "Incorrecta: eso describe a una casa de cambio."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-015",
+      "subarea": "3.1",
+      "tema": "auxiliares",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es una unión de crédito?",
+      "opciones": {
+        "A": "Una organización que da crédito y servicios a sus socios",
+        "B": "Un banco de desarrollo del gobierno federal que opera en segundo piso",
+        "C": "Un fondo de inversión que administra carteras de valores del público"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: suele agrupar productores o empresas de un mismo sector.",
+        "B": "Incorrecta: no es una entidad gubernamental de fomento.",
+        "C": "Incorrecta: no administra carteras de valores para el público."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-016",
+      "subarea": "3.1",
+      "tema": "auxiliares",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cuál es la actividad principal de una casa de cambio?",
+      "opciones": {
+        "A": "Comprar y vender divisas",
+        "B": "Otorgar créditos hipotecarios",
+        "C": "Emitir acciones"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: realiza operaciones de compraventa de divisas con el público.",
+        "B": "Incorrecta: no es su actividad.",
+        "C": "Incorrecta: no es su actividad."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-017",
+      "subarea": "3.1",
+      "tema": "autorregulacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué función tiene la AMIB como organismo autorregulatorio?",
+      "opciones": {
+        "A": "Garantizar los depósitos bancarios de los ahorradores hasta 400,000 UDIS",
+        "B": "Fijar la política monetaria y la tasa de interés interbancaria",
+        "C": "Emitir normas de conducta y certificar a los profesionales bursátiles"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: eso lo hace el IPAB.",
+        "B": "Incorrecta: eso lo hace Banxico.",
+        "C": "Correcta: la Asociación Mexicana de Instituciones Bursátiles certifica a asesores y promotores."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-018",
+      "subarea": "3.1",
+      "tema": "autorregulacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué hace una institución calificadora de valores?",
+      "opciones": {
+        "A": "Garantiza el pago de los bonos si el emisor incumple",
+        "B": "Opina sobre la calidad crediticia de emisores y emisiones",
+        "C": "Compra las emisiones que califica para colocarlas después"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: la calificación es una opinión, no una garantía.",
+        "B": "Correcta: su calificación orienta a los inversionistas sobre el riesgo de incumplimiento.",
+        "C": "Incorrecta: no adquiere las emisiones."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-019",
+      "subarea": "3.1",
+      "tema": "autorregulacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Por qué los estados financieros de una emisora deben ser dictaminados por un auditor externo independiente?",
+      "opciones": {
+        "A": "Porque el auditor externo decide cuántos dividendos se pagarán",
+        "B": "Para que la empresa obtenga una reducción en sus impuestos",
+        "C": "Para dar confianza de que la información es razonable"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: los dividendos los decide la asamblea de accionistas.",
+        "B": "Incorrecta: no es su objetivo.",
+        "C": "Correcta: la independencia del auditor reduce la asimetría de información."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-020",
+      "subarea": "3.1",
+      "tema": "autorregulacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Para que una empresa pueda colocar acciones entre el público en México, ¿qué requisitos básicos debe cumplir?",
+      "opciones": {
+        "A": "Inscribir sus valores en el RNV y listarlos en una bolsa",
+        "B": "Solo registrarse ante el SAT y publicar su balance en un periódico",
+        "C": "Obtener primero un crédito de la banca de desarrollo como aval"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la CNBV lleva el RNV y la bolsa establece los requisitos de listado.",
+        "B": "Incorrecta: el registro fiscal no basta para una oferta pública.",
+        "C": "Incorrecta: no es un requisito."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-021",
+      "subarea": "3.1",
+      "tema": "banca",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué distingue a la banca de desarrollo de la banca comercial?",
+      "opciones": {
+        "A": "No puede otorgar créditos; solo ofrece asesoría técnica",
+        "B": "Busca exclusivamente maximizar utilidades para sus accionistas privados",
+        "C": "Atiende sectores prioritarios con recursos del Estado"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: otorga crédito directo o de segundo piso.",
+        "B": "Incorrecta: ese es el objetivo de la banca comercial.",
+        "C": "Correcta: su objetivo es de fomento, aunque debe preservar su sostenibilidad financiera."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-022",
+      "subarea": "3.1",
+      "tema": "banca",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una empresa exportadora busca financiamiento y garantías para vender al extranjero. ¿Qué banco de desarrollo es el más afín?",
+      "opciones": {
+        "A": "Sociedad Hipotecaria Federal",
+        "B": "Banobras",
+        "C": "Bancomext"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: SHF impulsa el mercado de vivienda.",
+        "B": "Incorrecta: Banobras financia infraestructura y servicios públicos.",
+        "C": "Correcta: el Banco Nacional de Comercio Exterior apoya el comercio exterior."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-023",
+      "subarea": "3.1",
+      "tema": "banca",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué significa que un banco de desarrollo opere como banca de segundo piso?",
+      "opciones": {
+        "A": "Atiende directamente a cada cliente final en sus propias sucursales",
+        "B": "Canaliza recursos a través de otros intermediarios financieros",
+        "C": "Solo presta a gobiernos estatales y municipales"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: es una expresión técnica.",
+        "B": "Correcta: por ejemplo, fondea a bancos comerciales para que presten a las pymes.",
+        "C": "Incorrecta: no es su característica."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-024",
+      "subarea": "3.1",
+      "tema": "basilea",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un banco tiene un capital neto de 12,000 millones de pesos y activos ponderados por riesgo de 100,000 millones. ¿Cuál es su ICAP y cómo se compara con el mínimo de Basilea (8 %)?",
+      "opciones": {
+        "A": "12 %; lo supera",
+        "B": "8.3 %; apenas lo cumple",
+        "C": "1.2 %; no lo cumple"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: 12,000/100,000 = 12 % > 8 %.",
+        "B": "Incorrecta: 8.3 = 100,000/12,000 invierte la razón (en veces).",
+        "C": "Incorrecta: error de un orden de magnitud."
+      },
+      "formula": "F-MLR-3.1-01",
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-025",
+      "subarea": "3.1",
+      "tema": "basilea",
+      "tipo": "calculo",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Si los activos ponderados por riesgo del banco suben a 150,000 millones y el capital neto se mantiene en 12,000, ¿qué ocurre con el ICAP?",
+      "opciones": {
+        "A": "Sube a 18 % y el banco puede prestar más",
+        "B": "Baja a 8 %, justo en el mínimo de Basilea",
+        "C": "No cambia, porque el capital neto es el mismo"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: más activos ponderados reducen el ICAP.",
+        "B": "Correcta: 12,000/150,000 = 8 %.",
+        "C": "Incorrecta: el denominador cambió."
+      },
+      "formula": "F-MLR-3.1-01",
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-026",
+      "subarea": "3.1",
+      "tema": "basilea",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué busca el marco de Basilea II con los requerimientos de capital?",
+      "opciones": {
+        "A": "Prohibir que los bancos otorguen créditos riesgosos a empresas",
+        "B": "Fijar las tasas máximas de interés de los créditos bancarios",
+        "C": "Que los bancos tengan capital suficiente para los riesgos que asumen"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no prohíbe el crédito; lo condiciona al capital.",
+        "B": "Incorrecta: no fija tasas.",
+        "C": "Correcta: además incluye supervisión (pilar 2) y disciplina de mercado (pilar 3)."
+      },
+      "formula": "F-MLR-3.1-01",
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-027",
+      "subarea": "3.1",
+      "tema": "fintech",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué tipos de instituciones de tecnología financiera (ITF) contempla la Ley Fintech de 2018?",
+      "opciones": {
+        "A": "De financiamiento colectivo y de fondos de pago electrónico",
+        "B": "Bancos de desarrollo digitales y Afores en línea",
+        "C": "Casas de bolsa digitales y aseguradoras en línea"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: las ITF requieren autorización de la CNBV.",
+        "B": "Incorrecta: no son ITF.",
+        "C": "Incorrecta: no son ITF."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-028",
+      "subarea": "3.1",
+      "tema": "fintech",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Una plataforma digital reúne a muchos inversionistas para financiar proyectos de pequeñas empresas. ¿Qué figura de la Ley Fintech corresponde?",
+      "opciones": {
+        "A": "Casa de cambio",
+        "B": "Institución de fondos de pago electrónico",
+        "C": "Institución de financiamiento colectivo (crowdfunding)"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no corresponde.",
+        "B": "Incorrecta: esa figura administra fondos para pagos y transferencias.",
+        "C": "Correcta: puede ser de deuda, de capital o de copropiedad o regalías."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-029",
+      "subarea": "3.1",
+      "tema": "politica",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Banxico reduce su tasa de interés objetivo. ¿Qué decisión financiera se vuelve más atractiva para una empresa?",
+      "opciones": {
+        "A": "Posponer cualquier inversión",
+        "B": "Invertir todo en Cetes por su mayor rendimiento",
+        "C": "Financiar proyectos con deuda, porque el crédito se abarata"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la política expansiva busca estimular la inversión.",
+        "B": "Incorrecta: el rendimiento de los Cetes tiende a bajar.",
+        "C": "Correcta: una tasa menor reduce el costo de capital y puede volver rentables más proyectos."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.1-030",
+      "subarea": "3.1",
+      "tema": "politica",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "El gobierno aumenta su déficit y su deuda de forma considerable. ¿Qué efecto puede tener sobre las empresas?",
+      "opciones": {
+        "A": "Presionar al alza las tasas y encarecer su financiamiento",
+        "B": "Bajar automáticamente las tasas de interés por la mayor liquidez",
+        "C": "No tiene ningún efecto financiero sobre las empresas privadas"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: el gobierno compite por el ahorro disponible.",
+        "B": "Incorrecta: el efecto suele ser el contrario.",
+        "C": "Incorrecta: afecta tasas y percepción de riesgo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3), leyes y sitios oficiales (Banxico, CNBV, Condusef, Consar, IPAB) y bibliografía sugerida (Villegas y Ortega)"
+    },
+    {
+      "id": "MLR-3.2-001",
+      "subarea": "3.2",
+      "tema": "principios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Cuál es un principio básico de la ética profesional en el mercado de valores?",
+      "opciones": {
+        "A": "Anteponer los intereses del cliente a los propios",
+        "B": "Maximizar las comisiones del intermediario",
+        "C": "Compartir la información de los clientes con otros clientes"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: el intermediario actúa con lealtad hacia el cliente.",
+        "B": "Incorrecta: priorizar comisiones genera conflicto de interés.",
+        "C": "Incorrecta: viola la confidencialidad."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-002",
+      "subarea": "3.2",
+      "tema": "principios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué implica el principio de confidencialidad para un asesor de inversiones?",
+      "opciones": {
+        "A": "No informar al cliente sobre los riesgos para no preocuparlo",
+        "B": "Ocultar a la autoridad cualquier operación del cliente, incluso las sospechosas",
+        "C": "No revelar la información de sus clientes salvo requerimiento legal"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el cliente tiene derecho a conocer los riesgos.",
+        "B": "Incorrecta: la confidencialidad no ampara ocultar operaciones ilícitas.",
+        "C": "Correcta: la reserva tiene excepciones legales, como los requerimientos de autoridades."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-003",
+      "subarea": "3.2",
+      "tema": "principios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué significa actuar con integridad en el mercado de valores?",
+      "opciones": {
+        "A": "Conducirse con honestidad y no distorsionar el mercado",
+        "B": "Cumplir con las metas de ventas aunque se omita información al cliente",
+        "C": "Operar únicamente con clientes grandes y de bajo riesgo"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: protege la confianza en el mercado.",
+        "B": "Incorrecta: las metas no justifican faltas éticas.",
+        "C": "Incorrecta: no se relaciona con la integridad."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-004",
+      "subarea": "3.2",
+      "tema": "principios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Por qué es importante el trato equitativo a los clientes?",
+      "opciones": {
+        "A": "Para cobrar exactamente la misma comisión a todos los clientes sin excepción",
+        "B": "Para que ningún cliente sea favorecido injustamente",
+        "C": "Para que todos los clientes tengan el mismo portafolio de inversión"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: las comisiones pueden variar si se pactan con transparencia.",
+        "B": "Correcta: por ejemplo, no se deben asignar las mejores operaciones solo a ciertos clientes.",
+        "C": "Incorrecta: el portafolio depende del perfil de cada cliente."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-005",
+      "subarea": "3.2",
+      "tema": "principios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es la competencia leal entre intermediarios?",
+      "opciones": {
+        "A": "Competir con la calidad del servicio, sin desprestigiar a otros",
+        "B": "Ofrecer rendimientos garantizados en fondos de renta variable para atraer clientes",
+        "C": "Contactar a los clientes de otro intermediario con su base de datos"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la competencia debe basarse en información veraz.",
+        "B": "Incorrecta: prometer rendimientos garantizados en productos de mercado es engañoso.",
+        "C": "Incorrecta: usar información ajena es desleal."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-006",
+      "subarea": "3.2",
+      "tema": "principios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué debe hacer un promotor que recibe un regalo costoso de un cliente a cambio de dar prioridad a sus órdenes?",
+      "opciones": {
+        "A": "Aceptarlo, porque es una muestra de agradecimiento del cliente",
+        "B": "Rechazarlo e informarlo conforme a las políticas internas",
+        "C": "Aceptarlo y repartirlo con su equipo para que nadie se beneficie solo"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: está condicionado a un trato preferente.",
+        "B": "Correcta: genera un conflicto de interés y afecta el trato equitativo.",
+        "C": "Incorrecta: no elimina el conflicto."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-007",
+      "subarea": "3.2",
+      "tema": "dilemas",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un asesor realiza muchas compras y ventas en la cuenta de un cliente sin beneficio para él, solo para generar comisiones. ¿Cómo se llama esta práctica?",
+      "opciones": {
+        "A": "Rebalanceo",
+        "B": "Diversificación",
+        "C": "Churning"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el rebalanceo ajusta el portafolio a su objetivo, no busca comisiones.",
+        "B": "Incorrecta: diversificar busca reducir riesgo.",
+        "C": "Correcta: es una práctica indebida que antepone el interés del asesor."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-008",
+      "subarea": "3.2",
+      "tema": "dilemas",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Un operador sabe que un cliente institucional colocará una orden grande de compra y, antes de ejecutarla, compra para su cuenta propia. ¿Qué práctica es?",
+      "opciones": {
+        "A": "Arbitraje",
+        "B": "Front running",
+        "C": "Cobertura"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el arbitraje aprovecha diferencias de precio sin información de clientes.",
+        "B": "Correcta: usa información de órdenes de clientes en beneficio propio.",
+        "C": "Incorrecta: no reduce un riesgo, aprovecha información."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-009",
+      "subarea": "3.2",
+      "tema": "dilemas",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un grupo de personas difunde rumores falsos en redes sociales para hacer subir una acción y venderla a mayor precio. ¿Qué conducta es?",
+      "opciones": {
+        "A": "Oferta pública",
+        "B": "Análisis técnico",
+        "C": "Manipulación de mercado"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no es una colocación de valores.",
+        "B": "Incorrecta: el análisis técnico estudia precios, no difunde rumores.",
+        "C": "Correcta: está prohibida porque distorsiona la formación de precios."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-010",
+      "subarea": "3.2",
+      "tema": "dilemas",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Tu jefe te pide recomendar a un cliente conservador un fondo de alto riesgo porque deja más comisión al banco. ¿Qué es lo correcto?",
+      "opciones": {
+        "A": "Recomendarlo, porque la instrucción viene de su superior",
+        "B": "Recomendar solo lo razonable para el perfil del cliente",
+        "C": "Recomendarlo, pero sin explicar los riesgos para no perder la venta"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: una instrucción no justifica una práctica indebida.",
+        "B": "Correcta: el interés del cliente y la normatividad están por encima de las metas comerciales.",
+        "C": "Incorrecta: agrava la falta."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-011",
+      "subarea": "3.2",
+      "tema": "dilemas",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Un analista detecta que su empresa omitió un pasivo importante en un reporte que será publicado. ¿Cuál es la conducta ética?",
+      "opciones": {
+        "A": "Informarlo por los canales internos para que se corrija",
+        "B": "Guardar silencio para no afectar el precio de la acción ni a sus compañeros",
+        "C": "Vender sus acciones de la empresa antes de que se descubra el error"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la información al público debe ser veraz y completa.",
+        "B": "Incorrecta: sería complicidad con información engañosa.",
+        "C": "Incorrecta: además de antiético, sería uso de información privilegiada."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-012",
+      "subarea": "3.2",
+      "tema": "dilemas",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un asesor promete a un cliente que un fondo de renta variable \"nunca pierde\". ¿Qué principio viola?",
+      "opciones": {
+        "A": "Ninguno, si el fondo ha ganado en el pasado",
+        "B": "El de confidencialidad",
+        "C": "El de dar información clara, veraz y completa sobre los riesgos"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: el desempeño pasado no elimina el riesgo.",
+        "B": "Incorrecta: no revela información de terceros.",
+        "C": "Correcta: los rendimientos pasados no garantizan los futuros."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-013",
+      "subarea": "3.2",
+      "tema": "informacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué es la información privilegiada?",
+      "opciones": {
+        "A": "Información relevante de una emisora que aún no es pública",
+        "B": "Cualquier información financiera publicada en periódicos o reportes trimestrales",
+        "C": "Las recomendaciones de compra o venta que publican los analistas"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: operar con ella o transmitirla está prohibido por la Ley del Mercado de Valores.",
+        "B": "Incorrecta: lo público no es privilegiado.",
+        "C": "Incorrecta: los reportes públicos no son información privilegiada."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-014",
+      "subarea": "3.2",
+      "tema": "informacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "El director de finanzas de una empresa sabe que se anunciará una fusión y le cuenta a su hermano, quien compra acciones. ¿Quién incurre en una conducta indebida?",
+      "opciones": {
+        "A": "Ambos, el director y su hermano",
+        "B": "Solo el hermano, porque fue quien compró las acciones",
+        "C": "Ninguno, porque la información se compartió en un ámbito familiar"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la prohibición alcanza a quien transmite y a quien usa la información.",
+        "B": "Incorrecta: transmitirla también está prohibido.",
+        "C": "Incorrecta: el parentesco no exime."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-015",
+      "subarea": "3.2",
+      "tema": "informacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es un conflicto de interés en la asesoría financiera?",
+      "opciones": {
+        "A": "Un desacuerdo entre dos clientes sobre la misma inversión",
+        "B": "Cuando un interés propio puede influir en la recomendación al cliente",
+        "C": "Una diferencia de opinión entre analistas sobre el precio de una acción"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: no se refiere a disputas entre clientes.",
+        "B": "Correcta: debe identificarse, revelarse y gestionarse.",
+        "C": "Incorrecta: no es una simple diferencia de opinión."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-016",
+      "subarea": "3.2",
+      "tema": "informacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Un analista emite una recomendación de compra sobre una empresa en la que su institución es colocadora de una emisión. ¿Qué debe hacer?",
+      "opciones": {
+        "A": "Revelar ese conflicto de interés en el reporte",
+        "B": "Ocultarlo para no confundir al inversionista",
+        "C": "Abstenerse de cualquier análisis futuro de cualquier empresa"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la transparencia permite al inversionista valorar la recomendación.",
+        "B": "Incorrecta: ocultarlo es engañoso.",
+        "C": "Incorrecta: es una medida desproporcionada; basta con revelarlo y gestionarlo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-017",
+      "subarea": "3.2",
+      "tema": "informacion",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es la asimetría de información en los mercados financieros?",
+      "opciones": {
+        "A": "Cuando una de las partes tiene más o mejor información que la otra",
+        "B": "Que todos los inversionistas tengan la misma información al mismo tiempo",
+        "C": "Un error contable en los estados financieros de una emisora"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: genera problemas de selección adversa y riesgo moral; la regulación busca reducirla.",
+        "B": "Incorrecta: eso sería información simétrica.",
+        "C": "Incorrecta: no es un error contable."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-018",
+      "subarea": "3.2",
+      "tema": "esg",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué significan las siglas ESG?",
+      "opciones": {
+        "A": "Ambiental, social y de gobierno corporativo",
+        "B": "Estados, sociedades y gobiernos",
+        "C": "Economía, salud y género"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: del inglés Environmental, Social and Governance.",
+        "B": "Incorrecta: no es su significado.",
+        "C": "Incorrecta: no es su significado."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-019",
+      "subarea": "3.2",
+      "tema": "esg",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál de estos es un criterio de gobierno corporativo (G) en un análisis ESG?",
+      "opciones": {
+        "A": "Las emisiones de carbono y el consumo de energía",
+        "B": "La proporción de consejeros independientes",
+        "C": "Los programas de salud y seguridad de los trabajadores"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: es un criterio ambiental (E).",
+        "B": "Correcta: la independencia del consejo es un indicador de buen gobierno.",
+        "C": "Incorrecta: es un criterio social (S)."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-020",
+      "subarea": "3.2",
+      "tema": "esg",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál de estos es un criterio social (S)?",
+      "opciones": {
+        "A": "El consumo de agua y la gestión de residuos",
+        "B": "Las condiciones laborales y la relación con la comunidad",
+        "C": "La estructura de capital y el costo de la deuda"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: es un criterio ambiental.",
+        "B": "Correcta: abarca derechos laborales, diversidad, seguridad y comunidad.",
+        "C": "Incorrecta: es un tema financiero, no ESG."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-021",
+      "subarea": "3.2",
+      "tema": "esg",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es un reporte de sustentabilidad de una emisora?",
+      "opciones": {
+        "A": "El reporte de operaciones inusuales que se envía a la autoridad",
+        "B": "El estado de resultados y las notas a los estados financieros",
+        "C": "Un informe sobre su desempeño ambiental, social y de gobierno"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: ese reporte se relaciona con la prevención de lavado de dinero.",
+        "B": "Incorrecta: el estado de resultados es información financiera.",
+        "C": "Correcta: suele elaborarse con marcos reconocidos, como los estándares GRI."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-022",
+      "subarea": "3.2",
+      "tema": "esg",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Qué es el \"greenwashing\"?",
+      "opciones": {
+        "A": "Invertir únicamente en empresas de energías renovables",
+        "B": "Presentarse como más sustentable de lo que realmente se es",
+        "C": "Ocultar recursos ilícitos mediante donativos a proyectos ambientales"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: eso es una estrategia de inversión legítima.",
+        "B": "Correcta: es una práctica engañosa que afecta la confianza en las finanzas sostenibles.",
+        "C": "Incorrecta: no es su significado, aunque ambas son prácticas indebidas."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-023",
+      "subarea": "3.2",
+      "tema": "esg",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es la inversión socialmente responsable?",
+      "opciones": {
+        "A": "Donar parte de las utilidades a causas sociales",
+        "B": "Invertir solo en bonos del gobierno por su bajo riesgo",
+        "C": "Incorporar criterios ESG en las decisiones de inversión"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: es inversión, no filantropía.",
+        "B": "Incorrecta: no se limita a deuda gubernamental.",
+        "C": "Correcta: busca rendimiento financiero junto con impacto positivo o menor riesgo ESG."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-024",
+      "subarea": "3.2",
+      "tema": "esg",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Por qué un inversionista institucional puede considerar los riesgos ESG en su análisis?",
+      "opciones": {
+        "A": "Porque problemas ambientales, sociales o de gobierno pueden afectar el valor y el riesgo de la empresa",
+        "B": "Porque los riesgos ESG no tienen efecto financiero",
+        "C": "Porque la ley prohíbe invertir en cualquier empresa contaminante"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: por ejemplo, multas ambientales, conflictos laborales o fraudes afectan el valor.",
+        "B": "Incorrecta: pueden tener efectos financieros importantes.",
+        "C": "Incorrecta: no existe una prohibición general así."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-025",
+      "subarea": "3.2",
+      "tema": "verdes",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué es un bono verde?",
+      "opciones": {
+        "A": "Un bono que solo pueden emitir los bancos de desarrollo",
+        "B": "Deuda cuyos recursos financian proyectos ambientales",
+        "C": "Un bono con rendimiento garantizado por el gobierno federal"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: lo pueden emitir empresas, gobiernos o bancos.",
+        "B": "Correcta: por ejemplo, energía renovable, eficiencia energética o transporte limpio.",
+        "C": "Incorrecta: su riesgo depende del emisor."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-026",
+      "subarea": "3.2",
+      "tema": "verdes",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Un municipio quiere financiar hospitales y escuelas en zonas marginadas. ¿Qué tipo de bono se ajusta mejor?",
+      "opciones": {
+        "A": "Bono cupón cero sin destino específico",
+        "B": "Bono verde",
+        "C": "Bono social"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no comunica el destino social de los recursos.",
+        "B": "Incorrecta: el bono verde financia proyectos ambientales.",
+        "C": "Correcta: el uso de los recursos tiene un beneficio social."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-027",
+      "subarea": "3.2",
+      "tema": "verdes",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es un bono sustentable?",
+      "opciones": {
+        "A": "Un bono emitido por una empresa que no tiene otra deuda",
+        "B": "Un bono que nunca vence y paga cupones a perpetuidad",
+        "C": "Un bono que financia proyectos ambientales y sociales"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no tiene relación.",
+        "B": "Incorrecta: eso sería un bono perpetuo.",
+        "C": "Correcta: combina los usos de un bono verde y uno social."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-028",
+      "subarea": "3.2",
+      "tema": "verdes",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Por qué es importante la verificación externa (segunda opinión) en un bono verde?",
+      "opciones": {
+        "A": "Porque garantiza el pago del cupón y del principal",
+        "B": "Porque confirma que los recursos se usan en proyectos ambientales",
+        "C": "Porque sustituye a la calificación crediticia de la emisión"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: no garantiza el pago; eso depende del emisor.",
+        "B": "Correcta: reduce el riesgo de greenwashing.",
+        "C": "Incorrecta: evalúa el uso de recursos, no el riesgo de crédito."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-029",
+      "subarea": "3.2",
+      "tema": "verdes",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es un bono vinculado a la sostenibilidad (sustainability-linked)?",
+      "opciones": {
+        "A": "Un bono indexado a la inflación",
+        "B": "Un bono para financiar únicamente un proyecto verde específico",
+        "C": "Un bono cuyas condiciones, como la tasa, cambian según si el emisor cumple metas de sostenibilidad"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: eso describe un Udibono.",
+        "B": "Incorrecta: eso describe un bono verde de uso de recursos.",
+        "C": "Correcta: no requiere un destino específico de los recursos, sino metas medibles del emisor."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.2-030",
+      "subarea": "3.2",
+      "tema": "principios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Por qué un asesor de inversiones debe mantener vigente su certificación y actualizarse?",
+      "opciones": {
+        "A": "No es necesario; basta con la experiencia acumulada en ventas",
+        "B": "Porque así puede cobrar comisiones más altas a sus clientes",
+        "C": "Porque el profesionalismo exige competencia técnica"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la certificación y su actualización son requisitos para operar.",
+        "B": "Incorrecta: no es el propósito de la certificación.",
+        "C": "Correcta: la diligencia y la capacidad técnica protegen al cliente."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); principios generales de ética bursátil (AMIB, Grupo BMV) y de finanzas sostenibles (ONU, ICMA, GRI)"
+    },
+    {
+      "id": "MLR-3.3-001",
+      "subarea": "3.3",
+      "tema": "valores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es un \"evento relevante\" según la regulación del mercado de valores?",
+      "opciones": {
+        "A": "El cierre ordinario del ejercicio fiscal de la emisora",
+        "B": "La celebración de la asamblea anual ordinaria de accionistas",
+        "C": "Un hecho que puede influir en el precio de los valores de una emisora"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no es por sí mismo un evento relevante.",
+        "B": "Incorrecta: una asamblea ordinaria no es por sí misma un evento relevante.",
+        "C": "Correcta: debe difundirse oportunamente para evitar asimetría de información."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-002",
+      "subarea": "3.3",
+      "tema": "valores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué obligación periódica tiene una emisora listada en bolsa?",
+      "opciones": {
+        "A": "Cambiar de auditor cada trimestre",
+        "B": "Pagar dividendos cada mes",
+        "C": "Publicar reportes financieros trimestrales y anuales"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no existe esa obligación.",
+        "B": "Incorrecta: el pago de dividendos no es obligatorio con esa frecuencia.",
+        "C": "Correcta: la información periódica permite a los inversionistas evaluar a la emisora."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-003",
+      "subarea": "3.3",
+      "tema": "valores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Qué conducta prohíbe expresamente la Ley del Mercado de Valores a quien tiene información privilegiada?",
+      "opciones": {
+        "A": "Operar o recomendar valores de la emisora antes de que la información sea pública",
+        "B": "Leer y analizar los reportes trimestrales publicados",
+        "C": "Asistir y votar en la asamblea de accionistas"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: también prohíbe transmitir esa información.",
+        "B": "Incorrecta: los reportes trimestrales son públicos.",
+        "C": "Incorrecta: no es una conducta prohibida."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-004",
+      "subarea": "3.3",
+      "tema": "valores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es una oferta pública de valores?",
+      "opciones": {
+        "A": "Un ofrecimiento de valores al público en general, autorizado por la CNBV",
+        "B": "Una venta privada de acciones entre dos personas conocidas",
+        "C": "Un anuncio de dividendos publicado en la bolsa"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la autorización y el prospecto protegen a los inversionistas.",
+        "B": "Incorrecta: eso sería una colocación privada.",
+        "C": "Incorrecta: no es una colocación de valores."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-005",
+      "subarea": "3.3",
+      "tema": "valores",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué documento contiene la información de una emisión para que los inversionistas la evalúen antes de una oferta pública?",
+      "opciones": {
+        "A": "La declaración anual de impuestos de los accionistas",
+        "B": "El acta de nacimiento del director",
+        "C": "El prospecto de colocación"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: no es el documento de la oferta.",
+        "B": "Incorrecta: no es relevante.",
+        "C": "Correcta: describe al emisor, los valores, los riesgos y el destino de los recursos."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-006",
+      "subarea": "3.3",
+      "tema": "pld",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuáles son las etapas típicas del lavado de dinero?",
+      "opciones": {
+        "A": "Emisión, colocación y amortización",
+        "B": "Ahorro, inversión y consumo",
+        "C": "Colocación, estratificación e integración"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: son etapas de una emisión de deuda.",
+        "B": "Incorrecta: son conceptos económicos generales.",
+        "C": "Correcta: se introducen los recursos, se ocultan con múltiples operaciones y se reintegran como si fueran lícitos."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-007",
+      "subarea": "3.3",
+      "tema": "pld",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué significa la política \"conoce a tu cliente\" (KYC)?",
+      "opciones": {
+        "A": "Conocer solo su nombre y su número de cuenta",
+        "B": "Saber sus gustos personales para ofrecerle productos",
+        "C": "Identificar al cliente y conocer el origen de sus recursos"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: exige más información y verificación.",
+        "B": "Incorrecta: no se refiere a preferencias personales.",
+        "C": "Correcta: es la base de la prevención de operaciones con recursos de procedencia ilícita."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-008",
+      "subarea": "3.3",
+      "tema": "pld",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Un cliente con ingresos declarados modestos empieza a depositar grandes cantidades en efectivo fraccionadas en varios días. ¿Qué debe hacer la institución?",
+      "opciones": {
+        "A": "Analizarlo y, si no se justifica, reportarlo como operación inusual",
+        "B": "Advertir al cliente que será reportado para que lo explique",
+        "C": "Ignorarlo, porque cada depósito por separado es pequeño"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: el fraccionamiento para evadir umbrales es una señal de alerta.",
+        "B": "Incorrecta: avisar al cliente está prohibido; la confidencialidad del reporte es obligatoria.",
+        "C": "Incorrecta: el análisis debe considerar el patrón completo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-009",
+      "subarea": "3.3",
+      "tema": "pld",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué autoridad recibe y analiza los reportes de operaciones con posibles recursos de procedencia ilícita?",
+      "opciones": {
+        "A": "La AMIB",
+        "B": "Condusef",
+        "C": "La UIF de la SHCP"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la AMIB es autorregulatoria.",
+        "B": "Incorrecta: Condusef protege a los usuarios.",
+        "C": "Correcta: los reportes se presentan por conducto de la comisión supervisora correspondiente y la UIF los analiza."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-010",
+      "subarea": "3.3",
+      "tema": "pld",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es un reporte de operación interna preocupante?",
+      "opciones": {
+        "A": "El reporte de las utilidades del trimestre al consejo",
+        "B": "El que reporta conductas de un empleado que podrían favorecer ilícitos",
+        "C": "La queja de un cliente por un mal servicio en sucursal"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: no es información financiera.",
+        "B": "Correcta: la prevención también incluye al personal de la institución.",
+        "C": "Incorrecta: las quejas se atienden por otros canales."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-011",
+      "subarea": "3.3",
+      "tema": "pld",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "¿Por qué las personas políticamente expuestas (PEP) reciben un seguimiento más estricto?",
+      "opciones": {
+        "A": "Porque su cargo público implica mayor riesgo de corrupción",
+        "B": "Porque la ley les prohíbe tener cuentas bancarias a su nombre",
+        "C": "Porque pagan menos impuestos que el resto de los clientes"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: se les aplica una debida diligencia reforzada.",
+        "B": "Incorrecta: pueden tener cuentas, con mayor vigilancia.",
+        "C": "Incorrecta: no se relaciona con impuestos."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-012",
+      "subarea": "3.3",
+      "tema": "pld",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Un asesor de valores ayuda a un cliente a dividir una inversión en muchas cuentas a nombre de terceros para ocultar su origen. ¿En qué puede incurrir?",
+      "opciones": {
+        "A": "En nada, porque solo siguió las instrucciones del cliente",
+        "B": "Solo en una falta menor de servicio al cliente, sin sanción",
+        "C": "En responsabilidad administrativa y penal"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: la petición del cliente no exime.",
+        "B": "Incorrecta: es una conducta grave.",
+        "C": "Correcta: la ley sanciona a quien ayuda a ocultar el origen de los recursos."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-013",
+      "subarea": "3.3",
+      "tema": "titulos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué es un pagaré?",
+      "opciones": {
+        "A": "Una orden que se da a un banco para que pague a un tercero",
+        "B": "Una promesa incondicional de pagar una suma de dinero en una fecha",
+        "C": "Un contrato de arrendamiento con opción de compra"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: eso describe un cheque.",
+        "B": "Correcta: es una promesa de pago regulada por la Ley General de Títulos y Operaciones de Crédito.",
+        "C": "Incorrecta: no es un título de crédito."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-014",
+      "subarea": "3.3",
+      "tema": "titulos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuántas partes intervienen en una letra de cambio?",
+      "opciones": {
+        "A": "Tres",
+        "B": "Dos",
+        "C": "Cuatro"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: el girador ordena al girado pagar al beneficiario.",
+        "B": "Incorrecta: el pagaré tiene dos partes; la letra de cambio, tres.",
+        "C": "Incorrecta: no corresponde."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-015",
+      "subarea": "3.3",
+      "tema": "titulos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es el endoso de un título de crédito?",
+      "opciones": {
+        "A": "El pago de los intereses pactados en el título",
+        "B": "La transmisión del título a otra persona mediante firma",
+        "C": "La cancelación del título una vez pagado"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: no es un pago.",
+        "B": "Correcta: transmite los derechos del título al endosatario.",
+        "C": "Incorrecta: no lo cancela."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-016",
+      "subarea": "3.3",
+      "tema": "sociedades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué tipo de sociedad debe adoptar una empresa cuyas acciones se negocian en bolsa en México?",
+      "opciones": {
+        "A": "Sociedad anónima bursátil",
+        "B": "Sociedad cooperativa",
+        "C": "Sociedad civil"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: la Ley del Mercado de Valores le impone requisitos adicionales de gobierno corporativo.",
+        "B": "Incorrecta: no es la forma de una emisora de acciones listada.",
+        "C": "Incorrecta: no es una sociedad mercantil."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-017",
+      "subarea": "3.3",
+      "tema": "sociedades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Según la Ley del Mercado de Valores, ¿qué proporción mínima del consejo de administración de una S.A.B. debe ser independiente?",
+      "opciones": {
+        "A": "10 %",
+        "B": "25 %",
+        "C": "100 %"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: es menor al mínimo legal.",
+        "B": "Correcta: al menos 25 % de los consejeros deben ser independientes.",
+        "C": "Incorrecta: no se exige que todos sean independientes."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-018",
+      "subarea": "3.3",
+      "tema": "sociedades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué función tiene el comité de auditoría en una emisora?",
+      "opciones": {
+        "A": "Vigilar la información financiera, el control interno y al auditor externo",
+        "B": "Decidir el precio de los productos y las metas de venta",
+        "C": "Contratar y evaluar al personal de ventas y operación"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: está integrado por consejeros independientes.",
+        "B": "Incorrecta: es una decisión comercial.",
+        "C": "Incorrecta: es una función operativa."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-019",
+      "subarea": "3.3",
+      "tema": "sociedades",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "En una sociedad anónima, ¿hasta dónde responden los accionistas por las deudas de la sociedad?",
+      "opciones": {
+        "A": "Con todo su patrimonio personal",
+        "B": "Hasta el monto de sus aportaciones",
+        "C": "No responden de ninguna forma"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: eso ocurre en sociedades de responsabilidad ilimitada, como la colectiva.",
+        "B": "Correcta: la responsabilidad limitada es una ventaja de la S.A.",
+        "C": "Incorrecta: pueden perder lo que aportaron."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-020",
+      "subarea": "3.3",
+      "tema": "nif",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 1,
+      "casoId": null,
+      "enunciado": "¿Qué organismo emite las Normas de Información Financiera (NIF) en México?",
+      "opciones": {
+        "A": "El CINIF",
+        "B": "El SAT",
+        "C": "Banxico"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: el Consejo Mexicano de Normas de Información Financiera.",
+        "B": "Incorrecta: el SAT emite reglas fiscales, no contables.",
+        "C": "Incorrecta: Banxico no emite normas contables generales."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-021",
+      "subarea": "3.3",
+      "tema": "nif",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué normas contables deben usar las emisoras de valores en México para sus estados financieros?",
+      "opciones": {
+        "A": "Las NIIF (IFRS)",
+        "B": "Solo las reglas fiscales del SAT",
+        "C": "Cualquier norma contable que elija la empresa"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: las emisoras usan normas internacionales; otras entidades reguladas aplican criterios contables de la CNBV.",
+        "B": "Incorrecta: la contabilidad financiera no es fiscal.",
+        "C": "Incorrecta: la norma está regulada."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-022",
+      "subarea": "3.3",
+      "tema": "nif",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "Según el postulado de devengación contable, ¿cuándo se reconoce un ingreso?",
+      "opciones": {
+        "A": "Solo cuando se cobra en efectivo o por transferencia",
+        "B": "Cuando se gana, aunque no se haya cobrado",
+        "C": "Cuando lo decide el director de finanzas"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: eso sería contabilidad de caja.",
+        "B": "Correcta: los efectos se reconocen en el periodo en que ocurren.",
+        "C": "Incorrecta: debe seguir las normas."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-023",
+      "subarea": "3.3",
+      "tema": "nif",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Cuál es el objetivo de la Ley Federal de Transparencia y Acceso a la Información Pública?",
+      "opciones": {
+        "A": "Obligar a los bancos a revelar a cualquier persona las cuentas de sus clientes",
+        "B": "Garantizar el acceso a la información de los sujetos obligados",
+        "C": "Regular las tasas de interés que cobran los bancos"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: la información de los clientes está protegida.",
+        "B": "Correcta: aplica a quienes reciben y ejercen recursos públicos, como la banca de desarrollo.",
+        "C": "Incorrecta: no regula tasas."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-024",
+      "subarea": "3.3",
+      "tema": "nif",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué protege el secreto bancario (secreto financiero)?",
+      "opciones": {
+        "A": "Las tasas de interés y comisiones que cobran los bancos",
+        "B": "La estrategia comercial de los bancos frente a su supervisor, la CNBV",
+        "C": "La información de las operaciones de los clientes"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: las tasas deben ser públicas y transparentes.",
+        "B": "Incorrecta: los bancos no pueden ocultar información a su supervisor.",
+        "C": "Correcta: tiene excepciones legales para autoridades judiciales, fiscales y supervisoras."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-025",
+      "subarea": "3.3",
+      "tema": "usuarios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué ley obliga a informar el CAT y regula comisiones de los servicios financieros?",
+      "opciones": {
+        "A": "La Ley General de Sociedades Mercantiles",
+        "B": "La Ley de Transparencia y Ordenamiento de los Servicios Financieros",
+        "C": "La Ley Federal del Trabajo"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: regula la constitución de sociedades.",
+        "B": "Correcta: busca transparencia y competencia en precios y comisiones.",
+        "C": "Incorrecta: regula relaciones laborales."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-026",
+      "subarea": "3.3",
+      "tema": "usuarios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué debe contener la publicidad de un crédito para no ser engañosa?",
+      "opciones": {
+        "A": "Solo el monto máximo del crédito",
+        "B": "Solo la tasa mensual más baja",
+        "C": "El CAT y las condiciones relevantes de forma clara"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: omite el costo.",
+        "B": "Incorrecta: mostrar solo la tasa más baja puede inducir a error.",
+        "C": "Correcta: el usuario debe poder comparar el costo real."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-027",
+      "subarea": "3.3",
+      "tema": "usuarios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es el Registro Público de Usuarios (REUS) de Condusef?",
+      "opciones": {
+        "A": "Un registro de personas con deudas vencidas con bancos",
+        "B": "Un registro para no recibir publicidad de instituciones financieras",
+        "C": "Un registro de los accionistas de las instituciones financieras"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: el historial de crédito lo tienen las sociedades de información crediticia.",
+        "B": "Correcta: protege a los usuarios de llamadas y mensajes publicitarios no deseados.",
+        "C": "Incorrecta: no tiene relación."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-028",
+      "subarea": "3.3",
+      "tema": "usuarios",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 3,
+      "casoId": null,
+      "enunciado": "Un banco carga a la tarjeta de un cliente un seguro que nunca contrató. Según la regulación de protección al usuario, ¿qué puede hacer el cliente?",
+      "opciones": {
+        "A": "Nada, porque los bancos pueden cobrar cualquier producto",
+        "B": "Reclamar al banco por su unidad especializada y, si no se resuelve, acudir a Condusef",
+        "C": "Acudir solo al IPAB"
+      },
+      "correcta": "B",
+      "explicacion": {
+        "A": "Incorrecta: no se pueden cargar productos no contratados.",
+        "B": "Correcta: los productos vinculados requieren consentimiento expreso.",
+        "C": "Incorrecta: el IPAB no atiende reclamaciones."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-029",
+      "subarea": "3.3",
+      "tema": "titulos",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿Qué es un cheque?",
+      "opciones": {
+        "A": "Un certificado de depósito de mercancías",
+        "B": "Una promesa de pago entre dos particulares sin intervención de un banco",
+        "C": "Una orden incondicional de pago que el librador da a una institución de crédito para pagar a un beneficiario"
+      },
+      "correcta": "C",
+      "explicacion": {
+        "A": "Incorrecta: eso lo emite un almacén general de depósito.",
+        "B": "Incorrecta: eso describe un pagaré.",
+        "C": "Correcta: solo puede expedirse a cargo de una institución de crédito."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    },
+    {
+      "id": "MLR-3.3-030",
+      "subarea": "3.3",
+      "tema": "pld",
+      "tipo": "conceptual",
+      "formato": "unica",
+      "dificultad": 2,
+      "casoId": null,
+      "enunciado": "¿En qué se diferencia el financiamiento al terrorismo del lavado de dinero?",
+      "opciones": {
+        "A": "En el terrorismo importa el destino ilícito; en el lavado, el origen ilícito",
+        "B": "Son lo mismo: en ambos se oculta el origen ilícito del dinero",
+        "C": "El financiamiento al terrorismo no está regulado en el sistema financiero mexicano"
+      },
+      "correcta": "A",
+      "explicacion": {
+        "A": "Correcta: por eso las instituciones vigilan tanto el origen como el destino de los recursos.",
+        "B": "Incorrecta: difieren en el origen y el destino de los recursos.",
+        "C": "Incorrecta: las instituciones también deben prevenirlo y reportarlo."
+      },
+      "formula": null,
+      "fuente": "Guía Ceneval FINANZAS (área 3); LMV, LIC, LFPIORPI, LGTOC, LGSM, NIF (CINIF) y disposiciones de la CNBV"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "F-MLR-3.1-01",
+      "subarea": "3.1",
+      "nombre": "Índice de capitalización (ICAP)",
+      "expresion": "ICAP = Capital neto / Activos ponderados por riesgo",
+      "variables": "Basilea fija un mínimo de 8 %; México exige además suplementos",
+      "ejemplo": "12,000/100,000 = 12 %"
+    }
+  ]
+}

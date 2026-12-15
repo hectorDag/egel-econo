@@ -19,12 +19,12 @@ Vistas.simulacros = {
       const disp = cu.reduce((a, x) => a + Math.min(x.n, Datos.preguntas.filter(p => p.clave === x.clave).length), 0);
       return { n, disp, min: Math.round(n * Simulacro.MIN_POR_REACTIVO), cu };
     };
-    const reparto = d => d.cu.map(x => `${x.clave.split('|')[1]}: ${x.n}`).join(' · ');
+    const reparto = d => { const por = {}; d.cu.forEach(x => { const a = x.clave.split('|')[0]; por[a] = (por[a] || 0) + x.n; }); return Object.entries(por).map(([a, n]) => `${U.esc(Datos.area(a).nombre)}: ${n}`).join(' · '); };
     const ex = Datos.examen;
     const textos = {
-      completo: d => `${d.n} reactivos, igual que el examen real, con la proporción oficial.`,
-      parcial: d => `${d.n} reactivos (la mitad del examen) con la proporción oficial.`,
-      mini: d => `${d.n} reactivos repartidos según el peso oficial.`
+      completo: d => `${d.n} reactivos con la estructura del examen.`,
+      parcial: d => `${d.n} reactivos (la mitad del examen) con la misma proporción.`,
+      mini: d => `${d.n} reactivos repartidos según el peso de cada área.`
     };
     const tarjeta = tipo => {
       const d = desc(tipo);
@@ -34,11 +34,11 @@ Vistas.simulacros = {
           ${d.disp < d.n ? `<p class="nota">Por ahora el banco solo tiene ${d.disp} de los ${d.n} reactivos necesarios; el simulacro será más corto.</p>` : ''}
           <a class="btn btn-primario" href="#simulacros?nuevo=${tipo}">Empezar</a></section>`;
     };
-    c.innerHTML = `<header class="cab"><h1>Simulacros</h1><p class="sub">Tiempo oficial del ${U.esc(ex.nombre)}: ${Math.round(ex.minutosTotales / 60)} horas para ${ex.reactivosTotales} reactivos (≈ ${Simulacro.MIN_POR_REACTIVO.toFixed(1)} min por reactivo). Sin retroalimentación hasta terminar.</p></header>
+    c.innerHTML = `<header class="cab"><h1>Simulacros</h1><p class="sub">${U.esc(ex.nombre)}: ${ex.reactivosTotales} reactivos en ${Math.round(ex.minutosTotales / 60 * 10) / 10} horas (≈ ${Simulacro.MIN_POR_REACTIVO.toFixed(1)} min por reactivo). Sin retroalimentación hasta terminar; al final ves tu calificación por área y cada error con su explicación.</p></header>
       <div class="rejilla-3">${Simulacro.TIPOS.map(tarjeta).join('')}</div>
       <section class="tarjeta"><h2>Historial</h2>
-      ${e.simulacros.length ? `<div class="tabla-scroll"><table class="tabla"><thead><tr><th>Fecha</th><th>Tipo</th><th>Reactivos</th><th>Calificación</th><th>Tiempo</th><th></th></tr></thead><tbody>
-        ${e.simulacros.map((s, i) => ({ s, i })).reverse().map(({ s, i }) => `<tr><td>${U.fechaCorta(s.fecha)}</td><td>${Simulacro.corto(s.tipo)}</td><td>${s.n}</td>
+      ${e.simulacros.some(s => (s.examen || 'econo') === Datos.examen.id) ? `<div class="tabla-scroll"><table class="tabla"><thead><tr><th>Fecha</th><th>Tipo</th><th>Reactivos</th><th>Calificación</th><th>Tiempo</th><th></th></tr></thead><tbody>
+        ${e.simulacros.map((s, i) => ({ s, i })).filter(x => (x.s.examen || 'econo') === Datos.examen.id).reverse().map(({ s, i }) => `<tr><td>${U.fechaCorta(s.fecha)}</td><td>${Simulacro.corto(s.tipo)}</td><td>${s.n}</td>
           <td><b>${U.pct(s.ok, s.n)} %</b> (${s.ok}/${s.n})</td><td>${U.reloj(s.segundos)}</td><td><a href="#simulacros?ver=${i}">Ver</a></td></tr>`).join('')}
         </tbody></table></div>` : '<p class="gris">Todavía no has hecho simulacros.</p>'}</section>`;
   },
@@ -95,7 +95,6 @@ Vistas.simulacros = {
     const terminar = () => {
       clearInterval(tic);
       const res = Simulacro.calificar(s);
-      if (s.paso) Vistas.sesion.marcar(s.paso);
       App.barra();
       location.hash = '#simulacros?ver=' + (Progreso.e.simulacros.length - 1);
     };
@@ -122,21 +121,23 @@ Vistas.simulacros = {
   },
 
   resultado(c, r, idx) {
-    const filas = Object.entries(r.porSub).map(([clave, s]) => {
+    const porArea = r.porArea || {};
+    if (!r.porArea) Object.entries(r.porSub).forEach(([clave, s]) => { const a = clave.split('|')[0]; const x = porArea[a] || (porArea[a] = { n: 0, ok: 0 }); x.n += s.n; x.ok += s.ok; });
+    const filas = Object.entries(porArea).map(([a, s]) => {
       const p = U.pct(s.ok, s.n);
-      return `<tr><td>${U.esc(Datos.etiquetaSub(clave))}</td><td>${s.ok}/${s.n}</td><td><div class="barra ${p < 60 ? 'baja' : ''}"><span style="width:${p}%"></span></div></td><td><b>${p} %</b></td></tr>`;
+      return `<tr><td>${U.esc((Datos.area(a) || { nombre: a }).nombre)}</td><td>${s.ok}/${s.n}</td><td><div class="barra ${p < 60 ? 'baja' : ''}"><span style="width:${p}%"></span></div></td><td><b>${p} %</b></td></tr>`;
     }).join('');
     const calif = U.pct(r.ok, r.n);
     c.innerHTML = `<header class="cab"><h1>Resultado del simulacro</h1><p class="sub">${U.fechaLarga(r.fecha)} · ${Simulacro.nombre(r.tipo)} · tiempo usado ${U.reloj(r.segundos)}</p></header>
       <div class="kpis"><div class="kpi"><div class="kpi-val ${calif < 60 ? 'rojo' : 'verde'}">${calif} %</div><div class="kpi-etq">${r.ok} de ${r.n} correctas</div></div>
         <div class="kpi"><div class="kpi-val">${r.fallidas.length}</div><div class="kpi-etq">falladas (ya están en tus tarjetas)</div></div></div>
-      <section class="tarjeta"><h2>Por subárea</h2><div class="tabla-scroll"><table class="tabla"><thead><tr><th>Subárea</th><th>Aciertos</th><th></th><th>%</th></tr></thead><tbody>${filas}</tbody></table></div></section>
+      <section class="tarjeta"><h2>Calificación por área</h2><div class="tabla-scroll"><table class="tabla"><thead><tr><th>Área</th><th>Aciertos</th><th></th><th>%</th></tr></thead><tbody>${filas}</tbody></table></div></section>
       <div class="botones"><a class="btn" href="#simulacros">Volver a simulacros</a><button class="btn" id="rs-todas">Ver todas las preguntas</button></div>
-      <h2>Preguntas falladas</h2><div id="rs-lista">${this.lista(r, r.fallidas)}</div>`;
+      <h2>Lista de errores con su explicación</h2><div id="rs-lista">${this.lista(r, r.fallidas)}</div>`;
     U.el('#rs-todas').onclick = () => { U.el('#rs-lista').innerHTML = this.lista(r, r.ids); U.el('#rs-todas').remove(); };
   },
   lista(r, ids) {
     if (!ids.length) return '<p>¡Ninguna! 🎉</p>';
-    return ids.filter(id => Datos.porId[id]).map(id => `<div class="tarjeta">${Pregunta.html(Datos.porId[id], { revelar: true, sel: r.respuestas[id] ?? null, numero: r.ids.indexOf(id) + 1 })}</div>`).join('');
+    return ids.filter(id => Datos.porId[id]).map(id => `<div class="tarjeta">${Pregunta.html(Datos.porId[id], { revelar: true, sel: r.respuestas[id] ?? null, numero: r.ids.indexOf(id) + 1, modo: 'revision' })}</div>`).join('');
   }
 };
