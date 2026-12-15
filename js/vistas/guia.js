@@ -11,7 +11,7 @@ const Guia = {
   },
   nPreguntas(clave, tema) { return Datos.preguntas.filter(p => p.clave === clave && p.tema === tema).length; },
   hashLeccion(clave, tema, paso) { return `#leccion?clave=${encodeURIComponent(clave)}&tema=${tema}${paso ? '&paso=' + paso : ''}`; },
-  hashPractica(clave, tema, paso) { return `#practica?clave=${encodeURIComponent(clave)}&tema=${tema}&auto=1&n=${XP.META_PREGUNTAS}${paso ? '&paso=' + paso : ''}`; },
+  hashPractica(clave, tema, paso) { return `#practica?clave=${encodeURIComponent(clave)}&tema=${tema}&auto=1&n=${META_PREGUNTAS}${paso ? '&paso=' + paso : ''}`; },
   // Todos los temas del examen en orden.
   temas() {
     const out = [];
@@ -82,7 +82,7 @@ Vistas.leccion = {
     const l = Guia.leccion(clave, tema), nombre = Datos.nombreTema(clave, tema);
     const nPreg = Guia.nPreguntas(clave, tema);
     const practicar = Guia.hashPractica(clave, tema, q.paso);
-    const boton = `<a class="btn btn-primario btn-grande" href="${practicar}" id="lc-ir">Empezar ${Math.min(nPreg, XP.META_PREGUNTAS)} preguntas del tema →</a>`;
+    const boton = `<a class="btn btn-primario btn-grande" href="${practicar}" id="lc-ir">Empezar ${Math.min(nPreg, META_PREGUNTAS)} preguntas del tema →</a>`;
     if (!l) {
       c.innerHTML = `<header class="cab"><div class="gris">${U.esc(Datos.etiquetaSub(clave))}</div><h1>${U.esc(nombre)}</h1></header>
         <div class="tarjeta"><p>La lección de este tema todavía se está preparando. Mientras tanto puedes contestar sus preguntas; cada una explica por qué cada opción es correcta o incorrecta.</p>
@@ -118,7 +118,7 @@ Vistas.leccion = {
       ${formulas.map((f, i) => `<div class="lec-formula"><b>${U.esc(f.nombre)}</b> <button class="btn btn-texto" data-ver-f="${i}">Ver fórmula</button>
         <div class="lec-f-cuerpo" hidden><code class="expr">${U.esc(f.expresion)}</code>${f.palabras ? `<div><b>En palabras:</b> ${U.fmt(f.palabras)}</div>` : ''}
         ${f.variables ? `<div class="gris">${U.fmt(f.variables)}</div>` : ''}${f.truco ? `<div class="truco">💡 ${U.fmt(f.truco)}</div>` : ''}</div></div>`).join('')}
-      <p class="gris">Puedes agregarlas a tu repaso desde <a href="#formulas?area=${s.area.id}">Tarjetas de fórmulas</a>.</p></section>` });
+      ${Relaciona.delTema(clave, tema).length ? `<p class="gris">Al final de la sesión las vas a <a href="#relaciona?modo=tema&clave=${encodeURIComponent(clave)}&tema=${tema}">relacionar con su significado</a>.</p>` : ''}</section>` });
     if (l.ejemplo) pasos.push({ id: 'ej', corto: 'Ejemplo', html: `<section class="tarjeta lec-ejemplo"><h2>Ejemplo resuelto</h2><p class="lec-grande">${U.fmt(l.ejemplo.enunciado)}</p>
       <p class="gris">Intenta resolverlo en papel y después descubre la solución paso a paso.</p>
       <ol class="lec-pasos-ej">${pasosEj.map(x => `<li hidden>${U.fmt(x)}</li>`).join('')}</ol>

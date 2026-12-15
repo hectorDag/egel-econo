@@ -2,13 +2,7 @@ Vistas.ajustes = {
   render(c) {
     const cfg = Progreso.e.config;
     const estados = { cargada: '✔ cargada', pendiente: 'por agregar', error: '⚠ error al cargar' };
-    const exs = Datos.catalogo.examenes;
     c.innerHTML = `<header class="cab"><h1>Ajustes</h1></header>
-      <section class="tarjeta form"><h2>Examen que presentas</h2>
-        <label>Estructura del examen <select id="aj-ex">${exs.map(e => `<option value="${e.id}" ${e.id === Datos.examen.id ? 'selected' : ''}>${U.esc(e.nombre)} · ${e.reactivosTotales} reactivos</option>`).join('')}</select></label>
-        <p class="gris">El EGEP de la UVM usa las 6 áreas de los exámenes de práctica. Si te confirman un EGEL del Ceneval, cámbialo aquí: cada examen tiene su propio plan y banco, y tu progreso de cada uno se conserva.</p>
-        <div class="botones"><button class="btn" id="aj-ex-ok">Cambiar de examen</button></div>
-      </section>
       <section class="tarjeta form"><h2>Fecha meta y tiempo diario</h2>
         <div class="fila">
           <label>Fecha meta <input type="date" id="aj-meta" value="${cfg.fechaMeta}" min="${U.hoy()}"></label>
@@ -40,18 +34,6 @@ Vistas.ajustes = {
       Progreso.guardar();
       Plan.generar(); U.aviso('Ajustes guardados y plan recalculado'); App.ruta();
     };
-    U.el('#aj-ex-ok').onclick = async () => {
-      const id = U.el('#aj-ex').value;
-      if (id === Datos.examen.id) return U.aviso('Ya estás en ese examen');
-      // Cada examen guarda su propio plan
-      const planes = Progreso.e.planes || (Progreso.e.planes = {});
-      if (Progreso.e.plan) planes[Datos.examen.id] = Progreso.e.plan;
-      Progreso.e.config.examen = id;
-      Progreso.e.plan = planes[id] || null;
-      Progreso.guardar();
-      await Datos.cargar(id); Datos.migrarProgreso();
-      Plan.asegurar(); U.aviso('Examen cambiado a ' + Datos.examen.nombre); App.ruta();
-    };
     U.el('#aj-exp').onclick = () => Progreso.exportar();
     U.el('#aj-imp').onchange = ev => {
       const f = ev.target.files[0]; if (!f) return;
@@ -68,7 +50,7 @@ Vistas.ajustes = {
       lector.readAsText(f);
     };
     U.el('#aj-reset').onclick = () => {
-      if (!confirm('¿Seguro? Se borrarán respuestas, tarjetas, simulacros, racha y XP. Exporta un respaldo antes si lo quieres conservar.')) return;
+      if (!confirm('¿Seguro? Se borrarán respuestas, errores, simulacros, plan y racha. Exporta un respaldo antes si lo quieres conservar.')) return;
       Progreso.reiniciar(); Plan.generar(); U.aviso('Progreso borrado'); App.ruta();
     };
   }

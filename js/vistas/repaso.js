@@ -1,4 +1,4 @@
-/* Repaso de hoy: tarjetas de preguntas falladas y de fórmulas, con repetición espaciada (SM-2). */
+/* Repaso de hoy: tarjetas de preguntas falladas, con repetición espaciada (SM-2). */
 Vistas.repaso = {
   render(c, q) {
     const cola = Repaso.pendientes();
@@ -7,8 +7,8 @@ Vistas.repaso = {
       c.innerHTML = `<header class="cab"><h1>Repaso de hoy</h1></header>
         <section class="tarjeta"><h2>No tienes tarjetas pendientes hoy ✔</h2>
         <p>Tarjetas en total: <b>${r.total}</b> · mañana tocan: <b>${r.manana}</b> · dominadas (intervalo de 21 días o más): <b>${r.dominadas}</b>.</p>
-        <p class="gris">Cada pregunta que fallas se vuelve tarjeta y regresa al día siguiente. Si la aciertas, vuelve en 3 días, luego en 7 y cada vez más tarde. También puedes agregar fórmulas desde <a href="#formulas">Fórmulas</a>.</p>
-        <div class="botones">${q.paso ? '<a class="btn btn-primario" href="#sesion">Volver a la sesión de hoy</a>' : ''}<a class="btn" href="#formulas">Tarjetas de fórmulas</a></div></section>`;
+        <p class="gris">Cada pregunta que fallas se vuelve tarjeta y regresa al día siguiente. Si la aciertas, vuelve en 3 días, luego en 7 y cada vez más tarde.</p>
+        <div class="botones">${q.paso ? '<a class="btn btn-primario" href="#sesion">Volver a la sesión de hoy</a>' : ''}</div></section>`;
       Progreso.revisarMision();
       return;
     }
@@ -36,24 +36,10 @@ Vistas.repaso = {
       esperando = k => { if (k === '1' || k === 'Enter') elegir('bien'); else if (k === '2') elegir('dude'); else if (k === '0' && conMal) elegir('mal'); else return false; return true; };
     };
 
-    const mostrarFormula = id => {
-      const f = Datos.formulaPorId[id.slice(2)];
-      U.el('#rp-acc').innerHTML = '';
-      U.el('#rp-preg').innerHTML = `<div class="pregunta"><div class="num">Tarjeta ${hechas + 1} de ${total} · fórmula</div>
-        <div class="etiquetas"><span class="etq">${U.esc(Datos.etiquetaSub(f.clave))}</span><span class="etq">${U.esc(Datos.nombreTema(f.clave, f.tema))}</span></div>
-        <div class="enunciado">¿Recuerdas la fórmula de <b>${U.esc(f.nombre)}</b>${f.palabras ? ' y qué significa' : ''}?</div>
-        <div id="rp-f" hidden>${Vistas.formulas.ficha(f, true)}</div>
-        <button class="btn btn-primario" id="rp-ver">Mostrar (Enter)</button></div>`;
-      const ver = () => { U.el('#rp-f').hidden = false; U.el('#rp-ver').remove(); Progreso.anotar(sesion(), id, null, null); calificar(id, true); };
-      U.el('#rp-ver').onclick = ver;
-      esperando = k => { if (k === 'Enter' || k === ' ') { ver(); return true; } return false; };
-    };
-
     const mostrar = () => {
       marcador(); esperando = null;
       if (!cola.length) { Progreso.revisarMision(); App.barra(); return this.render(c, q); }
       const id = cola[0];
-      if (id.startsWith('F:')) return mostrarFormula(id);
       const p = Datos.porId[id];
       U.el('#rp-acc').innerHTML = '';
       ctl = Pregunta.montar(U.el('#rp-preg'), p, {

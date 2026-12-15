@@ -735,7 +735,17 @@
    "ejemplo": "Nominal 2,530 y real 2,200 → deflactor = 115.",
    "tema": "pib-real",
    "palabras": "El deflactor mide cuánto han subido los precios respecto al año base. El PIB real quita ese efecto.",
-   "truco": "Nominal \"inflado\" ÷ deflactor = real."
+   "truco": "Nominal \"inflado\" ÷ deflactor = real.",
+   "pares": [
+    [
+     "PIB real = Σ Qₜ × P_base",
+     "Producción del año valuada a precios del año base (sin inflación)"
+    ],
+    [
+     "Deflactor = PIB nominal / PIB real × 100",
+     "Cuánto han subido los precios de todo lo producido respecto al año base"
+    ]
+   ]
   },
   {
    "id": "F-MAC-03",
@@ -745,7 +755,13 @@
    "ejemplo": "PIB real de 100 a 103 → g = 3 %. Per cápita ≈ g del PIB − g de la población.",
    "tema": "pib-real",
    "palabras": "Cuánto creció respecto al año anterior, en porcentaje.",
-   "truco": "(Nuevo − viejo) ÷ viejo."
+   "truco": "(Nuevo − viejo) ÷ viejo.",
+   "pares": [
+    [
+     "g = (Xₜ − Xₜ₋₁) / Xₜ₋₁ × 100",
+     "Cuánto creció algo respecto al año anterior, en porcentaje"
+    ]
+   ]
   },
   {
    "id": "F-MAC-01",
@@ -755,7 +771,13 @@
    "ejemplo": "C = 700, I = 200, G = 150, X = 120, M = 170 → Y = 1,000.",
    "tema": "pib",
    "palabras": "Todo lo que se gasta en bienes hechos en el país: familias, empresas, gobierno y extranjeros, menos lo que se compró afuera.",
-   "truco": "\"Ci Gi X menos M\": C + I + G + X − M."
+   "truco": "\"Ci Gi X menos M\": C + I + G + X − M.",
+   "pares": [
+    [
+     "Y = C + I + G + (X − M)",
+     "PIB por el gasto: familias, empresas, gobierno y lo que el exterior nos compra neto"
+    ]
+   ]
   },
   {
    "id": "F-MAC-04",
@@ -763,7 +785,17 @@
    "expresion": "π = (INPC_t − INPC_t−1)/INPC_t−1 × 100;  u = Desocupados / PEA × 100",
    "variables": "INPC: Índice Nacional de Precios al Consumidor (INEGI); PEA: población económicamente activa (ENOE)",
    "ejemplo": "Desocupados = 1.8 millones, PEA = 60 millones → u = 3 %.",
-   "tema": "indicadores"
+   "tema": "indicadores",
+   "pares": [
+    [
+     "π = (INPCₜ − INPCₜ₋₁) / INPCₜ₋₁ × 100",
+     "Inflación: cuánto subió el precio de la canasta del consumidor"
+    ],
+    [
+     "u = Desocupados / PEA × 100",
+     "Tasa de desempleo: qué parte de quienes buscan trabajo no lo tienen"
+    ]
+   ]
   },
   {
    "id": "F-MAC-08",
@@ -771,7 +803,13 @@
    "expresion": "CC + CK + CF (+ errores) = 0;  CC = S − I = (Sp − I) + (T − G)",
    "variables": "CC: cuenta corriente; S: ahorro nacional",
    "ejemplo": "S = 500, I = 560 → CC = −60",
-   "tema": "balanza"
+   "tema": "balanza",
+   "pares": [
+    [
+     "CC = S − I",
+     "Si el país invierte más de lo que ahorra, tiene déficit en cuenta corriente"
+    ]
+   ]
   },
   {
    "id": "F-MAC-09",
@@ -779,7 +817,17 @@
    "expresion": "e = E·P*/P;  PPC relativa: %ΔE ≈ π − π*;  paridad de tasas: i = i* + depreciación esperada",
    "variables": "E: pesos por dólar; P*: precios externos",
    "ejemplo": "π = 6 %, π* = 2 % → el peso se deprecia ≈ 4 %",
-   "tema": "balanza"
+   "tema": "balanza",
+   "pares": [
+    [
+     "e = E·P* / P",
+     "Tipo de cambio real: cuántas canastas extranjeras cambias por una nacional"
+    ],
+    [
+     "%ΔE ≈ π − π*",
+     "Paridad de poder de compra: la moneda con más inflación se deprecia"
+    ]
+   ]
   },
   {
    "id": "F-MAC-05",
@@ -789,7 +837,13 @@
    "ejemplo": "PMC = 0.8 → k = 5; ΔG = 100 → ΔY = 500.",
    "tema": "consumo",
    "palabras": "Cada peso de gasto nuevo se vuelve ingreso de alguien, que gasta una parte; al final el ingreso sube varias veces el gasto inicial.",
-   "truco": "1 ÷ (lo que se ahorra de cada peso)."
+   "truco": "1 ÷ (lo que se ahorra de cada peso).",
+   "pares": [
+    [
+     "k = 1 / (1 − PMC)",
+     "Multiplicador: cuántas veces crece el ingreso por cada peso de gasto nuevo"
+    ]
+   ]
   },
   {
    "id": "F-MAC-12",
@@ -797,7 +851,17 @@
    "expresion": "IS: Y = C(Y − T) + I(r) + G;  LM: M/P = L(Y, r);  equilibrio donde se cruzan",
    "variables": "",
    "ejemplo": "Y = 1,200 − 100r y Y = 600 + 200r → r = 2, Y = 1,000",
-   "tema": "is-lm"
+   "tema": "is-lm",
+   "pares": [
+    [
+     "IS: Y = C + I(r) + G",
+     "Equilibrio del mercado de bienes: a mayor tasa de interés, menos inversión y producción"
+    ],
+    [
+     "LM: M/P = L(Y, r)",
+     "Equilibrio del mercado de dinero: la oferta de dinero iguala la demanda"
+    ]
+   ]
   },
   {
    "id": "F-MAC-13",
@@ -805,7 +869,21 @@
    "expresion": "M = m·B;  m = (1 + e)/(e + r);  simple: 1/r;  M·V = P·Y;  Fisher: i ≈ r + πᵉ",
    "variables": "e: efectivo/depósitos; r: reservas/depósitos",
    "ejemplo": "e = 0.2, r = 0.1 → m = 4",
-   "tema": "politica"
+   "tema": "politica",
+   "pares": [
+    [
+     "M·V = P·Y",
+     "Teoría cuantitativa: el dinero por las veces que circula es igual al gasto total"
+    ],
+    [
+     "i ≈ r + πᵉ",
+     "Efecto Fisher: la tasa nominal es la real más la inflación esperada"
+    ],
+    [
+     "m = 1 / r",
+     "Multiplicador del dinero: cuánto dinero crean los bancos por cada peso de reservas"
+    ]
+   ]
   },
   {
    "id": "F-MAC-14",
@@ -813,7 +891,13 @@
    "expresion": "balance primario = ingresos − gasto sin intereses;  superávit primario que estabiliza la deuda = (r − g)·d",
    "variables": "d: deuda/PIB; r: tasa real; g: crecimiento real",
    "ejemplo": "d = 50 %, r = 5 %, g = 3 % → 1 % del PIB",
-   "tema": "politica"
+   "tema": "politica",
+   "pares": [
+    [
+     "Balance primario = ingresos − gasto sin intereses",
+     "Si al gobierno le alcanza sin contar lo que paga de intereses de la deuda"
+    ]
+   ]
   },
   {
    "id": "F-MAC-06",
@@ -823,7 +907,13 @@
    "ejemplo": "g = 2 % → 35 años; g = 7 % → 10 años.",
    "tema": "crecimiento",
    "palabras": "Divide 70 entre la tasa de crecimiento y obtienes cuántos años tarda algo en duplicarse.",
-   "truco": "Sirve igual para el PIB, la población o tus ahorros."
+   "truco": "Sirve igual para el PIB, la población o tus ahorros.",
+   "pares": [
+    [
+     "Años ≈ 70 / g",
+     "Regla del 70: cuántos años tarda algo en duplicarse"
+    ]
+   ]
   },
   {
    "id": "F-MAC-07",
@@ -832,7 +922,13 @@
    "variables": "s: tasa de ahorro; δ: depreciación; n: crecimiento de la población; k: capital por trabajador",
    "ejemplo": "f(k) = √k, s = 0.3, δ = 0.1 → k* = 9, y* = 3.",
    "tema": "solow",
-   "palabras": "El capital por trabajador crece si lo que se invierte supera lo que se desgasta."
+   "palabras": "El capital por trabajador crece si lo que se invierte supera lo que se desgasta.",
+   "pares": [
+    [
+     "s·f(k*) = (δ + n)k*",
+     "Solow: el capital deja de crecer cuando lo que se invierte solo repone desgaste y población"
+    ]
+   ]
   },
   {
    "id": "F-MAC-15",
@@ -840,7 +936,13 @@
    "expresion": "gY = gA + α·gK + (1 − α)·gL",
    "variables": "gA: crecimiento de la PTF; α: participación del capital",
    "ejemplo": "gY = 4, gK = 5, gL = 2, α = 0.3 → gA = 1.1 %",
-   "tema": "crecimiento"
+   "tema": "crecimiento",
+   "pares": [
+    [
+     "gY = gA + α·gK + (1 − α)·gL",
+     "El crecimiento viene de tecnología, más capital y más trabajo"
+    ]
+   ]
   }
  ],
  "casos": [

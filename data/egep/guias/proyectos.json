@@ -424,7 +424,17 @@
    "expresion": "Simple: M = C(1 + i·n);  Compuesto: VF = VP(1 + i)ⁿ;  VP = VF/(1 + i)ⁿ",
    "variables": "C o VP: capital; i: tasa por periodo; n: número de periodos",
    "ejemplo": "10,000 al 10 % por 3 años → 13,310 (compuesto) vs. 13,000 (simple).",
-   "tema": "vpn-tir"
+   "tema": "vpn-tir",
+   "pares": [
+    [
+     "M = C(1 + i·n)",
+     "Interés simple: los intereses se calculan solo sobre el capital inicial"
+    ],
+    [
+     "VF = VP(1 + i)ⁿ",
+     "Interés compuesto: el dinero crece ganando intereses sobre intereses"
+    ]
+   ]
   },
   {
    "id": "F-PRO-06",
@@ -432,7 +442,17 @@
    "expresion": "Efectiva = (1 + j/m)ᵐ − 1;  Real = (1 + nominal)/(1 + inflación) − 1",
    "variables": "j: tasa nominal anual; m: capitalizaciones por año",
    "ejemplo": "12 % mensual → 12.68 % efectiva; 11 % con inflación de 4 % → 6.73 % real.",
-   "tema": "vpn-tir"
+   "tema": "vpn-tir",
+   "pares": [
+    [
+     "(1 + j/m)ᵐ − 1",
+     "Tasa efectiva: lo que realmente pagas o ganas en un año al capitalizar varias veces"
+    ],
+    [
+     "(1 + nominal) / (1 + inflación) − 1",
+     "Tasa real: lo que ganas de verdad después de la inflación"
+    ]
+   ]
   },
   {
    "id": "F-PRO-09",
@@ -440,7 +460,13 @@
    "expresion": "VPNS = Σ Bt/(1 + r)ᵗ − Σ Ct/(1 + r)ᵗ;  B/C = VP(B)/VP(C);  CAE = Inversión × FRC + Costo anual;  FRC = r/[1 − (1 + r)⁻ⁿ]",
    "variables": "r: tasa social de descuento; FRC: factor de recuperación de capital",
    "ejemplo": "Inversión 500 y beneficios de 150 × 5 años al 10 % → VPNS = 68.62; B/C = 1.14.",
-   "tema": "social"
+   "tema": "social",
+   "pares": [
+    [
+     "CAE = Inversión × FRC + costo anual",
+     "Costo anual equivalente: reparte la inversión en pagos iguales por año para comparar alternativas"
+    ]
+   ]
   },
   {
    "id": "F-PRO-10",
@@ -448,7 +474,8 @@
    "expresion": "VPN = −I0 + Σ FNEt/(1 + i)ᵗ;  TIR: tasa con VPN = 0;  aceptar si VPN > 0 (TIR > TREMA)",
    "variables": "I0: inversión inicial; FNE: flujo neto de efectivo; i: TREMA",
    "ejemplo": "−1,000; 300, 400, 500, 300 al 12 % → VPN = 133.28; TIR ≈ 18.0 %.",
-   "tema": "vpn-tir"
+   "tema": "vpn-tir",
+   "pares": []
   },
   {
    "id": "F-PRO-11",
@@ -456,7 +483,13 @@
    "expresion": "PRI: años hasta recuperar I0 con los flujos acumulados;  IR = VP(flujos)/I0",
    "variables": "IR > 1 ↔ VPN > 0",
    "ejemplo": "Acumulado 300, 700, 1,200 → PRI = 2 + 300/500 = 2.6 años.",
-   "tema": "vpn-tir"
+   "tema": "vpn-tir",
+   "pares": [
+    [
+     "IR = VP(flujos) / I₀",
+     "Índice de rentabilidad: cuánto valor presente regresa por cada peso invertido"
+    ]
+   ]
   },
   {
    "id": "F-PRO-13",
@@ -464,7 +497,13 @@
    "expresion": "PE (unidades) = CF/(P − CVu);  Unidades para utilidad meta = (CF + U)/(P − CVu)",
    "variables": "CF: costos fijos; P: precio; CVu: costo variable unitario",
    "ejemplo": "200,000/(50 − 30) = 10,000 unidades.",
-   "tema": "riesgo"
+   "tema": "riesgo",
+   "pares": [
+    [
+     "(CF + U) / (P − CVu)",
+     "Unidades a vender para cubrir los costos fijos y además ganar la utilidad meta"
+    ]
+   ]
   },
   {
    "id": "F-EG-PRO-VPN",
@@ -472,7 +511,13 @@
    "nombre": "Valor presente neto (VPN)",
    "expresion": "VPN = −I₀ + Σ Fₜ / (1 + i)ᵗ",
    "palabras": "Trae cada flujo futuro a pesos de hoy, súmalos y réstales la inversión. Si queda positivo, el proyecto rinde más que tu tasa exigida.",
-   "truco": "Dividir entre (1 + i)ᵗ es \"quitarle los intereses\" de t años."
+   "truco": "Dividir entre (1 + i)ᵗ es \"quitarle los intereses\" de t años.",
+   "pares": [
+    [
+     "VPN = −I₀ + Σ Fₜ / (1 + i)ᵗ",
+     "Valor de hoy de todos los flujos menos la inversión; si es positivo conviene"
+    ]
+   ]
   },
   {
    "id": "F-EG-PRO-TIR",
@@ -480,35 +525,65 @@
    "nombre": "Tasa interna de rendimiento (TIR)",
    "expresion": "TIR = i tal que VPN = 0",
    "palabras": "La tasa que hace que el proyecto apenas recupere la inversión. Si es mayor que la tasa que exiges, conviene.",
-   "truco": "Se encuentra probando tasas (gráfica o interpolación) hasta que el VPN cambie de signo."
+   "truco": "Se encuentra probando tasas (gráfica o interpolación) hasta que el VPN cambie de signo.",
+   "pares": [
+    [
+     "VPN(TIR) = 0",
+     "TIR: la tasa con la que el proyecto apenas recupera la inversión"
+    ]
+   ]
   },
   {
    "id": "F-EG-PRO-BC",
    "tema": "vpn-tir",
    "nombre": "Relación beneficio/costo",
    "expresion": "B/C = VP de beneficios / inversión",
-   "palabras": "Cuántos pesos (de hoy) regresan por cada peso invertido. Mayor que 1: conviene."
+   "palabras": "Cuántos pesos (de hoy) regresan por cada peso invertido. Mayor que 1: conviene.",
+   "pares": [
+    [
+     "B/C = VP beneficios / inversión",
+     "Cuántos pesos de hoy regresan por cada peso invertido"
+    ]
+   ]
   },
   {
    "id": "F-EG-PRO-VF",
    "tema": "vpn-tir",
    "nombre": "Valor futuro y presente",
    "expresion": "VF = VP(1 + i)ⁿ ;  VP = VF / (1 + i)ⁿ",
-   "palabras": "Hacia el futuro se multiplica por (1 + i) cada año; hacia hoy se divide."
+   "palabras": "Hacia el futuro se multiplica por (1 + i) cada año; hacia hoy se divide.",
+   "pares": [
+    [
+     "VP = VF / (1 + i)ⁿ",
+     "Traer a pesos de hoy una cantidad que recibirás en el futuro"
+    ]
+   ]
   },
   {
    "id": "F-EG-PRO-PR",
    "tema": "sin-valor",
    "nombre": "Periodo de recuperación",
    "expresion": "PR = I₀ / flujo anual (flujos iguales)",
-   "palabras": "En cuánto tiempo recuperas lo que invertiste, sin descontar."
+   "palabras": "En cuánto tiempo recuperas lo que invertiste, sin descontar.",
+   "pares": [
+    [
+     "PR = I₀ / flujo anual",
+     "En cuántos años recuperas lo invertido, sin considerar el valor del dinero en el tiempo"
+    ]
+   ]
   },
   {
    "id": "F-EG-PRO-TSR",
    "tema": "sin-valor",
    "nombre": "Tasa simple de rendimiento",
    "expresion": "TSR = utilidad neta anual / inversión",
-   "palabras": "Qué porcentaje de lo invertido ganas cada año."
+   "palabras": "Qué porcentaje de lo invertido ganas cada año.",
+   "pares": [
+    [
+     "TSR = utilidad anual / inversión",
+     "Qué porcentaje de lo invertido ganas cada año"
+    ]
+   ]
   },
   {
    "id": "F-EG-PRO-RIESGO",
@@ -516,14 +591,26 @@
    "nombre": "Probabilidad de pérdida",
    "expresion": "z = (0 − E(VPN)) / σ ;  P(VPN ≤ 0) = P(Z ≤ z)",
    "palabras": "Cuántas desviaciones estándar está el cero por debajo del VPN esperado; con eso se busca el área en la tabla normal.",
-   "truco": "Excel: =DISTR.NORM.N(0; E; σ; VERDADERO)"
+   "truco": "Excel: =DISTR.NORM.N(0; E; σ; VERDADERO)",
+   "pares": [
+    [
+     "z = (0 − E(VPN)) / σ",
+     "A cuántas desviaciones estándar está el cero del VPN esperado (para sacar P(VPN ≤ 0))"
+    ]
+   ]
   },
   {
    "id": "F-EG-PRO-SIGMA",
    "tema": "riesgo",
    "nombre": "Desviación estándar del VPN",
    "expresion": "Independientes: σ = √[Σ σₜ² / (1+i)²ᵗ] ; correlacionados: σ = Σ σₜ / (1+i)ᵗ",
-   "palabras": "Si los años son independientes, los riesgos se compensan (raíz de la suma de cuadrados); si están correlacionados, se suman."
+   "palabras": "Si los años son independientes, los riesgos se compensan (raíz de la suma de cuadrados); si están correlacionados, se suman.",
+   "pares": [
+    [
+     "σ = √[Σ σₜ² / (1+i)²ᵗ]",
+     "Riesgo del VPN si los años son independientes: los riesgos se compensan"
+    ]
+   ]
   }
  ],
  "casos": [

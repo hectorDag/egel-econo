@@ -1,7 +1,7 @@
 Vistas.inicio = {
   render(c) {
     const e = Progreso.e, cfg = e.config, hoy = U.hoy();
-    const d = Progreso.dia(), r = Repaso.resumen(), n = Progreso.nivel();
+    const d = Progreso.dia(), r = Repaso.resumen();
     const faltan = U.diasEntre(hoy, cfg.fechaMeta);
     const est = Progreso.estadisticas();
     let tn = 0, tok = 0; Object.values(est.area).forEach(s => { tn += s.n; tok += s.ok; });
@@ -14,7 +14,7 @@ Vistas.inicio = {
 
       <div class="kpis">
         <div class="kpi"><div class="kpi-val">🔥 ${Progreso.racha()}</div><div class="kpi-etq">${Progreso.racha() === 1 ? 'día' : 'días'} de racha (misión cumplida)</div></div>
-        <div class="kpi"><div class="kpi-val">Nivel ${n.nivel}</div><div class="barra"><span style="width:${n.dentro / XP.POR_NIVEL * 100}%"></span></div><div class="kpi-etq">${n.dentro} / ${XP.POR_NIVEL} XP para el siguiente</div></div>
+        <div class="kpi"><div class="kpi-val">${faltan >= 0 ? faltan : '—'}</div><div class="kpi-etq">días para tu fecha meta</div></div>
         <div class="kpi"><div class="kpi-val">${temasHechos} / ${temasTot}</div><div class="barra"><span style="width:${U.pct(temasHechos, temasTot) || 0}%"></span></div><div class="kpi-etq">sesiones de tema del plan</div></div>
         <div class="kpi"><div class="kpi-val">${tn ? U.pct(tok, tn) + ' %' : '—'}</div><div class="kpi-etq">aciertos acumulados (${tn} respuestas)</div></div>
       </div>
@@ -25,7 +25,7 @@ Vistas.inicio = {
           <p class="destacado">${U.esc(Plan.describir(item))}</p>
           ${item.tipo === 'estudio' && !hecho ? `<p class="gris">Llevas ${Math.min(Plan.practicadas(item), Plan.metaItem(item))} de ${Plan.metaItem(item)} preguntas de este tema. Si hoy no alcanzas, mañana sigues en el mismo tema: no se pierde.</p>` : ''}
           ${cal.atraso ? `<p class="nota">Vas ${cal.atraso} ${cal.atraso === 1 ? 'tema' : 'temas'} atrasado respecto al plan. Cuando termines el tema del día, usa <b>Adelantar</b> para recuperarlos.</p>` : ''}
-          <ol class="pasos-mini"><li>10 min · repaso de tarjetas</li><li>40 min · lección y preguntas del tema</li><li>10 min · corregir errores</li></ol>
+          <ol class="pasos-mini"><li>10 min · repaso de tarjetas</li><li>35 min · lección y preguntas del tema</li><li>5 min · relacionar fórmulas</li><li>10 min · corregir errores</li></ol>
           <div class="botones"><button class="btn btn-primario" onclick="App.ir('#sesion')">${hecho ? 'Ver sesión de hoy' : 'Empezar sesión de hoy'}</button>
           ${hecho && item.tipo === 'estudio' ? '<button class="btn" id="in-adelantar">Adelantar el siguiente tema</button>' : ''}</div>
         </section>
@@ -33,7 +33,7 @@ Vistas.inicio = {
         <section class="tarjeta">
           <h2>Misión del día ${d.mision ? '<span class="chip ok">Cumplida ✔</span>' : ''}</h2>
           <div class="mision">${m.pasos.map(p => `<div class="${p.hecho ? 'ok' : ''}">${p.hecho ? '✔' : '○'} ${U.esc(p.texto)} <span class="gris">${U.esc(p.det)}</span></div>`).join('')}</div>
-          <p class="gris">La misión es la sesión completa: no basta con contestar preguntas. Recompensa: +${XP.MISION} XP y un día más de racha. Hoy llevas ${d.xp} XP.</p>
+          <p class="gris">La misión es la sesión completa: no basta con contestar preguntas. Al cumplirla sumas un día más a tu racha.</p>
           <div class="botones">
             <button class="btn" onclick="App.ir('#repaso')" ${r.hoy ? '' : 'disabled'}>Repaso de hoy (${r.hoy})</button>
             <button class="btn" onclick="App.ir('#errores')">Corregir errores (${Progreso.erroresPendientes(hoy).length})</button>
@@ -67,6 +67,8 @@ Vistas.sesion = {
     const info = {
       repaso: { min: 10, hash: '#repaso?paso=repaso' },
       practica: { min: 40, hash: hashPractica, extra: item.tipo === 'estudio' ? 'Primero la lección (con explicación sencilla, ejemplo de la vida real y gráfica), después las preguntas.' : '' },
+      formulas: { min: 5, hash: item.tipo === 'estudio' ? `#relaciona?modo=tema&clave=${encodeURIComponent(item.clave)}&tema=${item.tema}&paso=formulas` : '#relaciona', extra: 'Une cada fórmula con lo que significa.' },
+      general: { min: 10, hash: '#relaciona?modo=general&paso=general', extra: 'Todas las fórmulas que ya viste (cada semana y al terminar un bloque).' },
       errores: { min: 10, hash: '#errores?ver=hoy&paso=errores', extra: 'Vuelves a contestar lo que fallaste, sin ver la respuesta.' }
     };
     const completa = m.cumplida;
@@ -81,7 +83,7 @@ Vistas.sesion = {
       }).join('')}</div>
       ${completa ? `<section class="tarjeta lec-final"><h2>¡Sesión completa! 🎉</h2><p>Cumpliste la misión del día.${item.tipo === 'estudio' ? ' Si tienes tiempo, puedes adelantar el siguiente tema.' : ''}</p>
         ${item.tipo === 'estudio' ? '<button class="btn btn-primario" id="se-adelantar">Adelantar el siguiente tema</button>' : ''}</section>`
-        : `<p class="gris">Los pasos se marcan solos: el 1 cuando no quedan tarjetas, el 2 al contestar ${XP.META_PREGUNTAS} preguntas del tema (o terminar el simulacro) y el 3 cuando corriges los errores de hoy.</p>`}`;
+        : `<p class="gris">Los pasos se marcan solos: el repaso cuando no quedan tarjetas, la práctica al contestar ${META_PREGUNTAS} preguntas del tema (o terminar el simulacro), las fórmulas al unirlas todas y los errores cuando corriges los de hoy.</p>`}`;
     const b = U.el('#se-adelantar');
     if (b) b.onclick = () => { if (Plan.adelantar()) { U.aviso('Siguiente tema listo'); App.ruta(); } else U.aviso('No hay más temas pendientes'); };
   }
